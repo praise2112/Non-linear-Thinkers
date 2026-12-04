@@ -8,7 +8,13 @@ from pathlib import Path
 from utils.models import InvoiceExtraction
 
 from .extraction import PRINTED_UID, digits
-from .printed import compact, iban_checksum_ok, is_printed_amount, reference_checksum_ok
+from .printed import (
+    compact,
+    iban_checksum_ok,
+    is_printed_amount,
+    is_printed_code,
+    reference_checksum_ok,
+)
 from .totals import TotalsBlock
 
 ROUNDING = 0.06  # two printed amounts closer than this count as equal (rounding to the cent)
@@ -76,6 +82,27 @@ def check(extraction: InvoiceExtraction, records: Records) -> list[RuleHit]:
         hits.append(RuleHit("reference_checksum", f"payment reference {reference} fails its check digits"))
     if extraction.issued_on and extraction.due_on and extraction.due_on < extraction.issued_on:
         hits.append(RuleHit("due_before_issue", f"due {extraction.due_on} is before the issue date {extraction.issued_on}"))
+    return hits
+
+
+def check_qr(extraction: InvoiceExtraction, payloads: list[dict], texts: tuple[str, ...]) -> list[RuleHit]:
+    """A QR value that differs from the field read, when every OCR text prints that read (so it is no misread)."""
+    printed = {"iban": extraction.payment.iban, "amount": extraction.total,
+               "currency": extraction.currency, "reference": extraction.payment.reference}
+    hits = []
+    for payload in payloads:
+        for field, encoded in payload.items():
+            read = printed[field]
+            if encoded is None or read is None:
+                continue
+            if field == "amount":
+                differs = round(encoded, 2) != round(read, 2)
+                confirmed = all(is_printed_amount(read, text) for text in texts)
+            else:
+                differs = compact(encoded) != compact(read)
+                confirmed = all(is_printed_code(read, text) for text in texts)
+            if differs and confirmed:
+                hits.append(RuleHit("qr_mismatch", f"QR code {field} {encoded} differs from the printed {read}"))
     return hits
 
 

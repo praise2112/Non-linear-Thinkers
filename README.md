@@ -47,11 +47,12 @@ Then:
 ```shell
 make ocr          # data/test/*.pdf -> .cache/ocr/test/<id>.txt
 make second-ocr   # data/test/*.pdf -> .cache/ocr/test_paddle/<id>.txt (PP-OCRv6, CPU)
+make qr           # data/test/*.pdf -> .cache/qr/test/<id>.json (payment QR codes, zxing-cpp)
 make predict      # both texts -> submission.csv and submission.reasons.jsonl
 ```
 
-`make predict` runs `make ocr` and `make second-ocr` first; both skip every invoice that already
-has its text file. The second OCR is plain PP-OCRv6, or the PDF's own text layer on a page that has
+`make predict` runs `make ocr`, `make second-ocr` and `make qr` first; each skips every invoice that already
+has its output file. The second OCR is plain PP-OCRv6, or the PDF's own text layer on a page that has
 one. It keeps printed typos that LightOnOCR
 sometimes corrects, so the pipeline can restore the issuer name, street and city as printed.
 `submission.csv` is the file for Kaggle. `submission.reasons.jsonl` holds, per invoice, the
@@ -109,6 +110,8 @@ How it works:
 5. Apertus 8B reads the totals block; code checks that the lines add up. When they do not, the 8B
    is shown its first answer and checks each value against the invoice before the failure counts.
 6. Code checks the invoice against the company records in `data/elsinore.sqlite`.
+   It also compares the payment QR code (Swiss QR-bill or EPC) with the IBAN, amount, currency and
+   reference read, when both OCR texts print the value read. The QR code never fills a field.
 7. Apertus 8B decides `pay` or `not_pay` from the extraction and the checks, and gives a reason.
    Any answer without valid JSON is asked once more, with a note asking for one complete JSON object.
 
