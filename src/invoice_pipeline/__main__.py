@@ -24,8 +24,9 @@ from .extraction import extract, with_reasked_iban
 from .llm import ApertusAnswerError, ApertusClient
 from .spelling import with_printed_spelling
 from .totals import (
-    extract_totals,
+    read_totals,
     reread_totals,
+    to_totals,
     with_net_total_subtotal,
     with_reported_amounts,
     with_summed_bases_subtotal,
@@ -68,8 +69,12 @@ def main():
 
     def run(invoice_id: str) -> dict:
         text = (args.text_dir / f"{invoice_id}.txt").read_text()
-        totals = extract_totals(reader, text)
-        extraction = without_unprinted_total(extract(reader, text), totals, text)
+        with ThreadPoolExecutor(1) as side:
+            fields = side.submit(extract, reader, text)
+            totals_answer = read_totals(reader, text)
+            extraction = fields.result()
+        totals = to_totals(totals_answer, text)
+        extraction = without_unprinted_total(extraction, totals, text)
         extraction = with_net_total_subtotal(with_totals_subtotal(extraction, totals, text), text)
         extraction = with_summed_bases_subtotal(extraction, totals, text)
         extraction = with_reasked_iban(reader, extraction, text)
@@ -80,7 +85,7 @@ def main():
             texts += (second_text,)
         sums = check_sums(totals, text)
         if sums:
-            sums = check_sums(with_reported_amounts(reread_totals(reader, text), extraction), text)
+            sums = check_sums(with_reported_amounts(reread_totals(reader, text, totals_answer), extraction), text)
         hits = check(extraction, records) + sums
         if args.qr_dir:
             payloads = json.loads((args.qr_dir / f"{invoice_id}.json").read_text())
