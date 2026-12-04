@@ -11,7 +11,7 @@ from .extraction import FIELDS, PRINTED_UID, VAT_PARTS, clean, is_buyer_uid, rea
 from .llm import IDENTITY, ApertusAnswerError, ApertusClient, neutralize_markers, object_schema
 from .printed import parse_amount
 from .spelling import with_printed_spelling
-from .totals import TotalsBlock, VatLine, reconcile_subtotal
+from .totals import TotalsBlock, VatLine, appears_only_as_net, reconcile_subtotal
 
 
 def printed_in(value: str, text: str) -> bool:
@@ -41,6 +41,10 @@ def process_invoice(reader: ApertusClient, text: str, spelling: str, records: Re
         lines = [VatLine(*(parse_amount(clean(fields[f"vat_{i}_{k}"])) for k in VAT_PARTS))
                  for i in range(len(rows))]
         extraction.subtotal = reconcile_subtotal(extraction.subtotal, lines, text)
+        if (extraction.total is not None and extraction.total == extraction.subtotal
+                and any(line.amount for line in lines)
+                and all(appears_only_as_net(extraction.total, transcript) for transcript in (text, spelling))):
+            extraction.total = None
         totals = TotalsBlock(extraction.subtotal, lines, extraction.total)
         return extraction, lines, check(extraction, records) + check_sums(totals)
 

@@ -89,6 +89,10 @@ def without_glued_tail(iban: str) -> str:
 def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
     text = {name: clean(answer.get(name)) for name in FIELDS}
     currency = (text["currency"] or "").upper()
+    markers = {"EUR": r"€|\bEUR\b", "CHF": r"\bCHF\b|\bS?Fr\.(?=\s*\d)"}
+    printed = [code for code, pattern in markers.items() if re.search(pattern, invoice_text, re.I)]
+    if len(printed) == 1:
+        currency = printed[0]
     country = (text["issuer_country"] or "").upper()
     issued = parse_date(text["issued_on"])
     due = parse_date(text["due_on"])
@@ -101,8 +105,12 @@ def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
     reference = text["reference"]
     if reference and not compact(reference).startswith("RF") and not re.fullmatch(r"[0-9]{27}", compact(reference)):
         # A QR bill can print the invoice title under "Additional information".
-        if INVOICE_LABEL.search(reference) or re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]{11,30}", compact(reference)):
+        customer_ref = re.search(r"(?:Ihre Referenz|your reference|votre référence|vostro riferimento)\s*[:#]?\s*" + re.escape(reference) + r"(?!\w)", invoice_text, re.I)
+        if customer_ref or compact(reference) not in compact(invoice_text) or INVOICE_LABEL.search(reference) or re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]{11,30}", compact(reference)):
             reference = None
+    iban = without_glued_tail(text["iban"]) if text["iban"] else None
+    if iban and compact(iban) not in compact(invoice_text):
+        iban = None
     return InvoiceExtraction(
         number=without_label(text["number"]) if is_invoice_number(text["number"], invoice_text) else None,
         issued_on=issued,
@@ -121,7 +129,7 @@ def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
         ),
         subtotal=parse_amount(text["subtotal"]),
         total=total,
-        payment=ExtractedPayment(iban=without_glued_tail(text["iban"]) if text["iban"] else None, reference=reference),
+        payment=ExtractedPayment(iban=iban, reference=reference),
     )
 
 
@@ -141,7 +149,10 @@ def with_legal_form(name: str | None, invoice_text: str) -> str | None:
 
 def is_invoice_number(number: str | None, invoice_text: str) -> bool:
     """A copied label word (Rechnung, Facture) or an order number is not the invoice number."""
-    return bool(number) and any(char.isdigit() for char in number) and not labelled_only_as_order(number, invoice_text)
+    if not number or not any(char.isdigit() for char in number) or ORDER_LABEL.match(number):
+        return False
+    pattern = r"(?<!\w)" + re.escape(number) + r"(?!\w)"
+    return bool(re.search(pattern, invoice_text, re.I)) and not labelled_only_as_order(number, invoice_text)
 
 
 def labelled_only_as_order(number: str, invoice_text: str) -> bool:

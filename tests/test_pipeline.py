@@ -160,3 +160,30 @@ def test_missing_uid_requires_agreement_between_transcripts(records, second, exp
 def test_invoice_memo_and_iban_are_not_payment_references(records, other_field):
     result = process_invoice(Reader({**FIELDS, "reference": other_field}), TEXT, TEXT, records)
     assert result["extraction"].payment.reference is None
+
+
+def test_invoice_identifiers_require_printed_evidence(records):
+    fields = {**FIELDS, "number": "Lieferung Nr. 4532", "iban": "CH0200000000000000000"}
+    result = process_invoice(Reader(fields), TEXT + "\nLieferung Nr. 4532", TEXT, records)
+    assert result["extraction"].number is None
+    assert result["extraction"].payment.iban is None
+    assert result["decision"] == "not_pay"
+
+
+def test_reconcile_address_context_and_currency(records):
+    fields = {**FIELDS, "issuer_city": "Zürich", "issuer_zip": "8001",
+              "issuer_street": "Seestrasse", "issuer_house_number": "18", "currency": None}
+    text = TEXT + "\nTotal 108.10 €\nSeestrasse 16\n8001 Zürch\nGerichtsstand Zürich"
+    result = process_invoice(Reader(fields), text, text, records)
+    assert result["extraction"].issuer.address.city == "Zürch"
+    assert result["extraction"].issuer.address.house_number == "16"
+    assert result["extraction"].currency == "EUR"
+
+
+@pytest.mark.parametrize(("gross_row", "expected"), [("", None), ("\nAmount due 100.00", 100)])
+def test_net_value_cannot_supply_an_absent_gross_total(records, gross_row, expected):
+    fields = {**FIELDS, "total": "100.00"}
+    text = f"{UID}\n{IBAN}\nInvoice INV-1\nNET TOTAL\n100.00\nVAT AT 8.1% ON 100.00\n8.10{gross_row}"
+    result = process_invoice(Reader(fields), text, text, records)
+    assert result["extraction"].total == expected
+    assert result["decision"] == "not_pay"

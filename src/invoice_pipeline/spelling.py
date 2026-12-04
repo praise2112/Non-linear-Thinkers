@@ -3,6 +3,7 @@
 LightOnOCR can autocorrect a printed typo ("Versoxi" to "Versoix"); PP-OCR copies what it sees.
 """
 
+import re
 import unicodedata
 from difflib import SequenceMatcher
 
@@ -16,9 +17,25 @@ LOOKALIKES = str.maketrans("I1|0’`", "lllo''")
 
 def with_printed_spelling(extraction: InvoiceExtraction, second_text: str) -> InvoiceExtraction:
     issuer = extraction.issuer
+    city = issuer.address.city
+    house = issuer.address.house_number
+    if issuer.address.zip and city:
+        # A footer may name the legal venue; use the postal address for city spelling.
+        postal = re.compile(r"^(?:[A-Z]{1,3}-)?" + re.escape(issuer.address.zip) + r"\s+([^\d|;:]+)$")
+        candidates = {m[1].strip() for line in second_text.splitlines() if (m := postal.fullmatch(line.strip()))}
+        if len(candidates) == 1:
+            candidate = candidates.pop()
+            if SequenceMatcher(None, city.casefold(), candidate.casefold()).ratio() >= 0.75:
+                city = candidate
+    if issuer.address.street and house:
+        street = re.escape(issuer.address.street)
+        numbers = re.findall(r"^" + street + r"[, ]+([0-9]+[a-zA-Z]?)\s*$", second_text, re.M | re.I)
+        if len(set(numbers)) == 1:
+            house = numbers[0]
     address = issuer.address.model_copy(update={
         "street": printed_spelling(issuer.address.street, second_text),
-        "city": printed_spelling(issuer.address.city, second_text),
+        "city": printed_spelling(city, second_text),
+        "house_number": house,
     })
     issuer = issuer.model_copy(update={"name": printed_spelling(issuer.name, second_text), "address": address})
     number = extraction.number

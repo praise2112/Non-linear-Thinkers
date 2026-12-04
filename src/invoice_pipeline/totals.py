@@ -4,7 +4,7 @@ import re
 from dataclasses import dataclass
 from decimal import Decimal
 
-from .printed import parse_amount
+from .printed import is_printed_amount, parse_amount
 
 
 @dataclass(frozen=True)
@@ -49,3 +49,20 @@ def reconcile_subtotal(subtotal: float | None, lines: list[VatLine], text: str) 
         if match:
             amounts.add(parse_amount(match["amount"]))
     return float(combined) if amounts == {float(combined)} else subtotal
+
+
+def appears_only_as_net(amount: float, transcript: str) -> bool:
+    """Require every printed occurrence to be explicitly labelled as net or a VAT base."""
+    previous = ""
+    found = False
+    for row in transcript.splitlines():
+        row = re.sub(r"<[^>]*>", " ", row).strip()
+        if not row:
+            continue
+        if is_printed_amount(amount, row):
+            label = row if re.search(r"[A-Za-z]", row.replace("CHF", "").replace("EUR", "")) else previous
+            if not re.search(r"\bNET TOTAL\b|\bVAT AT [\d.,]+% ON\b", label, re.I):
+                return False
+            found = True
+        previous = row
+    return found
