@@ -6,6 +6,7 @@ Without --base-url it starts `vllm serve` here; invoices with an <id>.txt are sk
 import argparse
 import base64
 import io
+import os
 import shutil
 import subprocess
 import sys
@@ -28,7 +29,7 @@ SERVE_ARGS = [
     "--max-model-len", "12288",
     "--limit-mm-per-prompt", '{"image": {"count": 1, "width": 2048, "height": 2048}}',
     "--default-chat-template-kwargs", '{"enable_thinking": false}',
-    "--gpu-memory-utilization", "0.85",
+    "--gpu-memory-utilization", os.environ.get("OCR_GPU_MEMORY_UTILIZATION", "0.85"),
 ]
 
 

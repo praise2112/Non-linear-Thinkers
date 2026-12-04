@@ -65,7 +65,7 @@ def check(extraction: InvoiceExtraction, records: Records) -> list[RuleHit]:
     if uid:
         printed = re.sub(r"\s+(MWST|TVA|IVA|VAT)\.?$", "", extraction.issuer.uid.strip(), flags=re.IGNORECASE)
         if not PRINTED_UID.fullmatch(printed):
-            hits.append(RuleHit("uid_format", f"Invalid CHE UID {printed}", ("issuer_uid",)))
+            hits.append(RuleHit("uid_format", f"Invalid CHE UID {printed}"))
         else:
             weights = (5, 4, 3, 2, 7, 6, 5, 4, 1)
             if sum(int(d) * w for d, w in zip(digits(printed), weights)) % 11:

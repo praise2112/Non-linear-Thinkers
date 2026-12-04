@@ -11,7 +11,7 @@ These run when `make predict` builds a submission.
 | --- | --- | --- | --- |
 | Apertus v1.5 8B, [`swiss-ai/Apertus-v1.5-8B`](https://huggingface.co/swiss-ai/Apertus-v1.5-8B), served as `apertus-v1-5-8b` (`LLM_NAME`) | `1519de0ae7f3d114879291810a58259966f64c99` on the Hub; the gateway does not report the revision it serves | Extracts fields and VAT rows together and rereads disputed fields once after validation | Apache-2.0 |
 | LightOnOCR-3 4B, [`lightonai/LightOnOCR-3-4B`](https://huggingface.co/lightonai/LightOnOCR-3-4B) | `b71010f095dc3735de7ee6b9969bff8f8f50b39a`, pinned in `src/invoice_pipeline/ocr.py` | Turns each PDF page into text, served by vLLM 0.34.0 | Apache-2.0 |
-| PP-OCRv6 medium, detection and recognition (`PP-OCRv6_medium_det`, `PP-OCRv6_medium_rec`), through PaddleOCR | paddleocr 3.7.0 and paddlepaddle 3.2.2, pinned in `pyproject.toml` (extra `second-ocr`, run on Python 3.13: paddlepaddle has no 3.14 wheel); the model files are the ones PaddleOCR 3.7.0 downloads | A second, plain OCR of each page, on CPU locally or on the same GPU after LightOnOCR in the Hugging Face job. LightOnOCR sometimes corrects a printed typo; when the issuer name, street or city Apertus read is not in this text, code takes the close match printed here | Apache-2.0 |
+| PP-OCRv6 medium, detection and recognition (`PP-OCRv6_medium_det`, `PP-OCRv6_medium_rec`), through PaddleOCR | paddleocr 3.7.0 and paddlepaddle 3.2.2, pinned in `pyproject.toml` (extra `second-ocr`, run on Python 3.13: paddlepaddle has no 3.14 wheel); the model files are the ones PaddleOCR 3.7.0 downloads | A second, plain OCR of each page, on CPU locally or concurrently on the same GPU as LightOnOCR in the Hugging Face job. LightOnOCR sometimes corrects a printed typo; when the issuer name, street or city Apertus read is not in this text, code takes the close match printed here | Apache-2.0 |
 
 ## Development only
 
@@ -30,8 +30,7 @@ We benchmarked these OCR models on 40 to 80 train invoices and did not keep them
 | Classic PaddleOCR: PP-OCRv5 mobile and server (detection and recognition) | latest on the Hub at the time | Apache-2.0 |
 | Tesseract 5.5.0 | system package | Apache-2.0 |
 
-The gateway's reasoning variants, `apertus-v1-5-8b-thinking` and `apertus-v1-5-70b-thinking`,
-were probed while setting up and not used.
+The 70B Thinking test submission uses the gateway model `apertus-v1-5-70b-thinking` for the first extraction and every targeted reread. The Python payment controls determine the disposition. The 8B Thinking variant was probed during setup.
 
 Coding assistants helped us write code, review it and analyse the train data during development.
 None of them runs in the pipeline or sees an invoice at runtime.

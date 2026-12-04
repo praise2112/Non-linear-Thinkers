@@ -1,5 +1,5 @@
 #!/bin/bash
-# Runs inside the Hugging Face Job that ocr_hf.sh starts: LightOnOCR and PP-OCRv6 share one GPU in sequence.
+# Runs inside the Hugging Face Job that ocr_hf.sh starts: LightOnOCR and PP-OCRv6 run concurrently on one GPU.
 # Usage: ocr_hf_job.sh <private HF dataset> <job name>; the texts go back to jobs/<name>/out/.
 set -uo pipefail
 DATASET=$1 NAME=$2
@@ -13,7 +13,7 @@ echo "pdfs=$(ls "$WORK/pdfs" | wc -l) pages=$pages gpu=$(nvidia-smi --query-gpu=
 
 (
 SECONDS=0
-PYTHONPATH=src python3 -m invoice_pipeline.ocr --pdf-dir "$WORK/pdfs" --out-dir "$OUT/ocr" --workers 32 2>&1 | tee "$OUT/ocr.log"
+OCR_GPU_MEMORY_UTILIZATION=0.65 PYTHONPATH=src python3 -m invoice_pipeline.ocr --pdf-dir "$WORK/pdfs" --out-dir "$OUT/ocr" --workers 32 2>&1 | tee "$OUT/ocr.log"
 ocr_status=${PIPESTATUS[0]}
 echo "ocr_seconds=$SECONDS" >> "$OUT/timings.txt"
 exit "$ocr_status"
@@ -26,14 +26,17 @@ pip install -q uv && uv venv -q --seed /work/paddle \
   && /work/paddle/bin/pip install -q paddleocr==3.7.0 pymupdf==1.27.2.3 httpx pillow numpy
 install_status=$?
 echo "second_ocr_install_seconds=$SECONDS" | tee -a "$OUT/timings.txt"
-wait "$lighton_pid"
-ocr_status=$?
-if (( install_status != 0 )); then exit "$install_status"; fi
+if (( install_status != 0 )); then
+  wait "$lighton_pid"
+  exit "$install_status"
+fi
 SECONDS=0
-PYTHONPATH=src /work/paddle/bin/python -m invoice_pipeline.second_ocr --device gpu --workers 4 \
+PYTHONPATH=src /work/paddle/bin/python -m invoice_pipeline.second_ocr --device gpu --workers 1 \
   --pdf-dir "$WORK/pdfs" --out-dir "$OUT/second_ocr" 2>&1 | tee "$OUT/second_ocr.log"
 second_status=${PIPESTATUS[0]}
 echo "second_ocr_seconds=$SECONDS" | tee -a "$OUT/timings.txt"
 
+wait "$lighton_pid"
+ocr_status=$?
 hf upload "$DATASET" "$OUT" "jobs/$NAME/out" --repo-type dataset
 exit $(( ocr_status || second_status ))

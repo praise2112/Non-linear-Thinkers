@@ -7,7 +7,7 @@ from openai import OpenAIError
 
 from .checks import Records, RuleHit, check, check_sums
 from .decision import decide
-from .extraction import FIELDS, VAT_PARTS, clean, read_fields, to_extraction
+from .extraction import FIELDS, PRINTED_UID, VAT_PARTS, clean, is_buyer_uid, read_fields, to_extraction
 from .llm import IDENTITY, ApertusAnswerError, ApertusClient, neutralize_markers, object_schema
 from .printed import parse_amount
 from .spelling import with_printed_spelling
@@ -30,6 +30,14 @@ def process_invoice(reader: ApertusClient, text: str, spelling: str, records: Re
 
     def validate():
         extraction = with_printed_spelling(to_extraction(fields, text + "\n" + spelling), spelling)
+        if not extraction.issuer.uid or not extraction.issuer.uid.upper().startswith("CHE"):
+            # Require the same unambiguous printed UID in both independent transcripts.
+            def issuer_uids(transcript):
+                return {uid for uid in PRINTED_UID.findall(transcript) if not is_buyer_uid(uid)}
+
+            candidates = issuer_uids(text)
+            if len(candidates) == 1 and candidates == issuer_uids(spelling):
+                extraction.issuer.uid = candidates.pop()
         lines = [VatLine(*(parse_amount(clean(fields[f"vat_{i}_{k}"])) for k in VAT_PARTS))
                  for i in range(len(rows))]
         extraction.subtotal = reconcile_subtotal(extraction.subtotal, lines, text)

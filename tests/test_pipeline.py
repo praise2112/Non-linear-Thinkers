@@ -144,3 +144,19 @@ def test_multiple_vat_bases_need_printed_subtotal(records, net_row, expected_sub
     result = process_invoice(Reader(fields), text, text, records)
     assert result["extraction"].subtotal == expected_subtotal
     assert result["decision"] == decision
+
+
+@pytest.mark.parametrize(("second", "expected"), [
+    (TEXT, UID),
+    (TEXT + "\nCHE-123.456.789", None),
+    (TEXT.replace(UID, "CHE-030.006.295"), None),
+])
+def test_missing_uid_requires_agreement_between_transcripts(records, second, expected):
+    result = process_invoice(Reader({**FIELDS, "issuer_uid": None}), TEXT, second, records)
+    assert result["extraction"].issuer.uid == expected
+
+
+@pytest.mark.parametrize("other_field", ["VAT Invoice 00038", "Fattura 2025-0059", IBAN])
+def test_invoice_memo_and_iban_are_not_payment_references(records, other_field):
+    result = process_invoice(Reader({**FIELDS, "reference": other_field}), TEXT, TEXT, records)
+    assert result["extraction"].payment.reference is None

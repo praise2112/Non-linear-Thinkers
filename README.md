@@ -71,7 +71,7 @@ make ocr-hf HF_DATASET=<you>/<private dataset>   # one A100 job; both texts land
 make predict                                     # both texts exist, so no OCR runs again
 ```
 
-The Hugging Face job installs GPU-enabled PaddlePaddle while LightOnOCR runs, then runs PP-OCRv6 on the same GPU.
+The Hugging Face job installs GPU-enabled PaddlePaddle while LightOnOCR runs, then starts PP-OCRv6 concurrently on the same GPU. LightOnOCR targets 65% GPU memory and PP-OCRv6 uses one worker.
 
 To OCR on another machine, serve the model there and pass its address:
 
@@ -90,6 +90,8 @@ an unreadable response is recorded as a pipeline error and the invoice is held.
 Keep both OCR caches to reproduce a run.
 
 ### Payment pipeline
+
+Set `LLM_NAME=apertus-v1-5-70b-thinking` to use the thinking model from the first extraction.
 
 1. LightOnOCR-3-4B reads the pages in order and PP-OCRv6 transcribes their printed spelling.
 2. Apertus extracts the invoice fields and VAT summary rows in one strict JSON response.

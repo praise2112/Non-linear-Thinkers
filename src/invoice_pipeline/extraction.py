@@ -98,6 +98,11 @@ def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
     total = parse_amount(text["total"])
     if total is not None and text["total"] not in invoice_text and not is_printed_amount(total, invoice_text):
         total = None
+    reference = text["reference"]
+    if reference and not compact(reference).startswith("RF") and not re.fullmatch(r"[0-9]{27}", compact(reference)):
+        # A QR bill can print the invoice title under "Additional information".
+        if INVOICE_LABEL.search(reference) or re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]{11,30}", compact(reference)):
+            reference = None
     return InvoiceExtraction(
         number=without_label(text["number"]) if is_invoice_number(text["number"], invoice_text) else None,
         issued_on=issued,
@@ -116,7 +121,7 @@ def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
         ),
         subtotal=parse_amount(text["subtotal"]),
         total=total,
-        payment=ExtractedPayment(iban=without_glued_tail(text["iban"]) if text["iban"] else None, reference=text["reference"]),
+        payment=ExtractedPayment(iban=without_glued_tail(text["iban"]) if text["iban"] else None, reference=reference),
     )
 
 

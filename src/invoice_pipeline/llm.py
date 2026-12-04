@@ -40,7 +40,8 @@ class ApertusClient:
             "model": self.model,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
             "temperature": 0,
-            "max_tokens": max_tokens,
+            # Thinking models share the completion budget between reasoning and JSON.
+            "max_tokens": max_tokens + 8192 if self.model.endswith("-thinking") else max_tokens,
         }
         key = hashlib.sha256(json.dumps([request, schema], sort_keys=True).encode()).hexdigest()
         cached = self.cache_dir / f"{key}.json"
