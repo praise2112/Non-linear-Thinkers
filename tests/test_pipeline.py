@@ -127,3 +127,20 @@ def test_spelling_reconciliation_precedes_duplicate_check(records):
     result = process_invoice(Reader({**FIELDS, "number": "INV-2025-103"}), lighton, spelling, records)
     assert result["extraction"].number == "INV-2025-108"
     assert result["reason_codes"] == ["already_paid"]
+
+
+@pytest.mark.parametrize(("net_row", "expected_subtotal", "decision"), [
+    ("Net total 150.00", 150, "pay"),
+    ("<tr><td>Imponibile</td><td>150,00 CHF</td></tr>", 150, "pay"),
+    ("Net total 149.00", 100, "not_pay"),
+    ("Net total 150.00\nNet total 100.00", 100, "not_pay"),
+    ("Order total 150.00", 100, "not_pay"),
+])
+def test_multiple_vat_bases_need_printed_subtotal(records, net_row, expected_subtotal, decision):
+    fields = {**FIELDS, "total": "158.10", "vat_lines": [
+        *FIELDS["vat_lines"], {"base": "50.00", "rate": "0", "amount": "0.00"},
+    ]}
+    text = f"{TEXT}\n50.00 at 0%: 0.00\n{net_row}\nTotal 158.10"
+    result = process_invoice(Reader(fields), text, text, records)
+    assert result["extraction"].subtotal == expected_subtotal
+    assert result["decision"] == decision
