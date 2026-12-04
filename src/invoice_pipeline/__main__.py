@@ -27,6 +27,7 @@ from .totals import (
     extract_totals,
     with_net_total_subtotal,
     with_reported_amounts,
+    with_summed_bases_subtotal,
     with_totals_subtotal,
     without_unprinted_total,
 )
@@ -77,6 +78,7 @@ def main():
         totals = with_fallback(extract_totals, text)
         extraction = without_unprinted_total(with_fallback(extract, text), totals, text)
         extraction = with_net_total_subtotal(with_totals_subtotal(extraction, totals, text), text)
+        extraction = with_summed_bases_subtotal(extraction, totals, text)
         extraction = with_reasked_iban(second_reader, extraction, text)
         if args.second_text_dir:
             second_text = (args.second_text_dir / f"{invoice_id}.txt").read_text()

@@ -79,7 +79,19 @@ def compact(text: str | None) -> str:
 
 
 def iban_checksum_ok(iban: str) -> bool:
-    if not re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]{8,30}", iban):
-        return False
-    rotated = iban[4:] + iban[:4]
+    return bool(re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]{8,30}", iban)) and mod97_ok(iban)
+
+
+def reference_checksum_ok(reference: str) -> bool:
+    """An RF creditor reference passes mod 97; a 27-digit QR reference passes the recursive mod 10."""
+    if reference.startswith("RF"):
+        return mod97_ok(reference)
+    carry = 0
+    for digit in reference:
+        carry = (0, 9, 4, 6, 8, 2, 7, 1, 3, 5)[(carry + int(digit)) % 10]
+    return carry == 0
+
+
+def mod97_ok(value: str) -> bool:
+    rotated = value[4:] + value[:4]
     return int("".join(str(int(char, 36)) for char in rotated)) % 97 == 1

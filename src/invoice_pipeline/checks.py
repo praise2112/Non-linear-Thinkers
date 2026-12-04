@@ -8,7 +8,7 @@ from pathlib import Path
 from utils.models import InvoiceExtraction
 
 from .extraction import PRINTED_UID, digits
-from .printed import compact, iban_checksum_ok, is_printed_amount
+from .printed import compact, iban_checksum_ok, is_printed_amount, reference_checksum_ok
 from .totals import TotalsBlock
 
 ROUNDING = 0.06  # two printed amounts closer than this count as equal (rounding to the cent)
@@ -71,6 +71,11 @@ def check(extraction: InvoiceExtraction, records: Records) -> list[RuleHit]:
         hits.append(RuleHit("iban_mismatch", f"printed IBAN {iban} differs from the vendor record {vendor['iban']}"))
     if iban and not iban_checksum_ok(iban):
         hits.append(RuleHit("iban_checksum", f"IBAN {iban} fails the mod-97 check"))
+    reference = compact(extraction.payment.reference)
+    if reference and not reference_checksum_ok(reference):
+        hits.append(RuleHit("reference_checksum", f"payment reference {reference} fails its check digits"))
+    if extraction.issued_on and extraction.due_on and extraction.due_on < extraction.issued_on:
+        hits.append(RuleHit("due_before_issue", f"due {extraction.due_on} is before the issue date {extraction.issued_on}"))
     return hits
 
 

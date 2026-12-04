@@ -13,6 +13,11 @@ MAX_VAT_RATE = 30  # above any VAT rate in Switzerland or the EU
 ROUNDING = 0.06  # two printed amounts closer than this count as equal (rounding to the cent)
 TOTAL_LABEL = re.compile(r"total|totale|gesamt|summe|montant|betrag|zahlen|pagare|payer|amount due|balance due|saldo|to pay|importo", re.IGNORECASE)
 NET_LABEL = re.compile(r"excl|exkl|netto|\bnet\b(?! [àa] payer)|\bHT\b|imponibile|zwischen|sub|ohne|hors|before|esclus|\bvor\b", re.IGNORECASE)
+NET_TOTAL_ROW = re.compile(
+    r"(?:net total|subtotal|total excl\. VAT|total HT|sous-total|zwischensumme|imponibile)\s*[:|]?\s*"
+    r"(?:(?:CHF|EUR|€)\s*)?(?P<amount>-?\d(?:[\d.,'’ ]*\d)?)(?:\s*(?:CHF|EUR|€))?",
+    re.IGNORECASE,
+)
 TOTALS_FIELDS = {
     "subtotal": "Net total before VAT of all rates together in the totals block, as printed. Never the base of one VAT line when several rates are printed.",
     **{
@@ -102,6 +107,20 @@ def with_net_total_subtotal(extraction: InvoiceExtraction, invoice_text: str) ->
         if value and value != subtotal and 0 < total - value <= value * MAX_VAT_RATE / 100 + ROUNDING and closes(value, total, invoice_text)
     }
     return extraction.model_copy(update={"subtotal": candidates.pop()}) if len(candidates) == 1 else extraction
+
+
+def with_summed_bases_subtotal(extraction: InvoiceExtraction, totals: TotalsBlock, invoice_text: str) -> InvoiceExtraction:
+    """The sum of the VAT bases, when our subtotal is one of several bases and every net-total row prints that sum."""
+    bases = [line.base for line in totals.vat_lines]
+    if len(bases) < 2 or None in bases or extraction.subtotal not in bases:
+        return extraction
+    combined = round(sum(bases), 2)
+    # One table row per line, so a label cannot claim the next row's amount.
+    rows = re.sub(r"<tr\b[^>]*>(.*?)</tr>", lambda row: "\n" + " ".join(re.sub(r"<[^>]+>", " ", row[1]).split()) + "\n",
+                  invoice_text, flags=re.IGNORECASE | re.DOTALL)
+    printed = {parse_amount(match["amount"]) for row in rows.splitlines()
+               if (match := NET_TOTAL_ROW.fullmatch(row.replace("*", "").strip(" |")))}
+    return extraction.model_copy(update={"subtotal": combined}) if printed == {combined} else extraction
 
 
 def closes(subtotal: float, total: float, invoice_text: str) -> bool:

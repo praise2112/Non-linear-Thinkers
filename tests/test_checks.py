@@ -1,3 +1,4 @@
+import sqlite3
 from datetime import date
 
 from invoice_pipeline.checks import bare_uid, check_sums
@@ -19,7 +20,7 @@ from invoice_pipeline.extraction import (
 from invoice_pipeline.printed import iban_checksum_ok
 from invoice_pipeline.totals import TotalsBlock, VatLine, is_labelled_total, with_totals_subtotal
 from utils.constants import Country, Currency
-from utils.models import InvoiceExtraction
+from utils.models import ExtractedPayment, InvoiceExtraction
 
 
 def totals(subtotal, lines, total):
@@ -292,3 +293,45 @@ def test_zero_rate_base_in_a_table_row_split_over_lines_completes_the_bases():
     text = "<tr>\n<td>0 %</td>\n<td>57.50</td>\n<td>0.00</td>\n</tr>\n<tr><td>8.1 %</td><td>53'850.00</td><td>4'361.85</td></tr>"
     block = totals(53907.5, [(8.1, 53850.0, 4361.85)], 58269.35)
     assert check_sums(block, text) == []
+
+
+def test_one_vat_base_taken_as_subtotal_becomes_the_printed_net_total():
+    from invoice_pipeline.totals import with_summed_bases_subtotal
+    block = totals(150.0, [(8.1, 100.0, 8.1), (2.6, 50.0, 1.3)], 159.4)
+    extraction = InvoiceExtraction(subtotal=100.0, total=159.4)
+    text = "<tr><td>8.1 %</td><td>100.00</td><td>8.10</td></tr>\n2.6 % 50.00 1.30\n<tr><td>Net total</td><td>CHF 150.00</td></tr>\nTotal 159.40"
+    assert with_summed_bases_subtotal(extraction, block, text).subtotal == 150.0
+    assert with_summed_bases_subtotal(extraction, block, text.replace("150.00", "149.00")).subtotal == 100.0
+    assert with_summed_bases_subtotal(extraction, block, text.replace("Net total", "Order total")).subtotal == 100.0
+    assert with_summed_bases_subtotal(extraction, block, text + "\nNet total 100.00").subtotal == 100.0
+
+
+def no_records(tmp_path):
+    from invoice_pipeline.checks import Records
+    path = tmp_path / "records.sqlite"
+    with sqlite3.connect(path) as connection:
+        connection.executescript("create table vendors (uid, iban, vendor_key); create table blacklist (uid, iban, name, reason);"
+                                 "create table paid_invoices (vendor_key, invoice_number);")
+    return Records(path)
+
+
+def test_payment_reference_with_wrong_check_digits_fails(tmp_path):
+    from invoice_pipeline.checks import check
+    records = no_records(tmp_path)
+
+    def rules(reference):
+        payment = ExtractedPayment(iban="CH5604835012345678009", reference=reference)
+        return {hit.rule for hit in check(InvoiceExtraction(payment=payment), records)}
+    assert "reference_checksum" not in rules("21 00000 00003 13947 14300 09017") | rules("RF18 5390 0754 7034") | rules(None)
+    assert "reference_checksum" in rules("210000000003139471430009018")
+    assert "reference_checksum" in rules("RF19539007547034")
+
+
+def test_due_date_before_the_issue_date_fails(tmp_path):
+    from invoice_pipeline.checks import check
+    records = no_records(tmp_path)
+
+    def rules(issued, due):
+        return {hit.rule for hit in check(InvoiceExtraction(issued_on=issued, due_on=due), records)}
+    assert "due_before_issue" in rules(date(2026, 2, 10), date(2026, 2, 9))
+    assert "due_before_issue" not in rules(date(2026, 2, 10), date(2026, 2, 10)) | rules(date(2026, 2, 10), None)

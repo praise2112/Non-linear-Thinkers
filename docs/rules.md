@@ -68,6 +68,7 @@ form, which writes the same 9 digits in the standard CHE-ddd.ddd.ddd form.
 | Totals-read subtotal: the subtotal from the separate totals-block read, when printed and not the total copied into it | `totals.py:with_totals_subtotal` | The field read misses or misreads the net total the totals block prints | 3 / 3 / 0 (1 decision) |
 | Net-labelled subtotal: the totals-read subtotal may equal the total when its line prints a net label | `totals.py:is_labelled_net` | A 0 % VAT invoice whose net total is also the gross total | 0 / 0 / 0 (guard) |
 | Net total closing the sum: when no printed VAT amount bridges subtotal and total, the one amount on a net-labelled line that does replaces the subtotal | `totals.py:with_net_total_subtotal` | A VAT base read as the net total on a multi-rate invoice | 0 / 0 / 0 (guard) |
+| Summed VAT bases: when the subtotal is one of several VAT bases and every net-total row prints their sum, the subtotal becomes that sum | `totals.py:with_summed_bases_subtotal` | A VAT base read as the net total when the VAT amounts are not printed as one sum | 0 / 0 / 0 (guard) |
 | Unprinted total: a total the text never prints, or one repeating the subtotal without a total label, is dropped | `totals.py:without_unprinted_total` | A total not printed on the page, or the subtotal repeated as the total | 10 / 10 / 0 (10 decisions) |
 
 ## 3. The not_pay rules
@@ -86,6 +87,8 @@ only rule firing.
 | `iban_mismatch`: the IBAN differs from the vendor record | 10 | 0 | 8 |
 | `iban_checksum`: the IBAN fails mod-97 | 10 | 0 | 8 |
 | `sums_wrong`: subtotal plus VAT is not the total (25), a VAT line is not rate times base (6), or the VAT bases do not add up to the subtotal (6) | 25 | 0 | 25 |
+| `reference_checksum`: the QR reference fails its mod-10 check digit or the RF reference fails mod-97 | 0 | 0 | 0 |
+| `due_before_issue`: the due date is before the issue date | 0 | 0 | 0 |
 
 The sums check works on a separate 8B read of the totals block (subtotal, VAT lines, total). Its
 safeguards, each switched off in turn on the same 400 invoices:
