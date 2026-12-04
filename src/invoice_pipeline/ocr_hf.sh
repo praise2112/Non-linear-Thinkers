@@ -2,7 +2,7 @@
 # Usage: ocr_hf.sh <private HF dataset> <pdf dir> <ocr dir> <second ocr dir> [flavor]
 # Runs both OCR steps of this checkout in one Hugging Face Job on one GPU, then downloads the texts.
 set -euo pipefail
-DATASET=$1 PDF_DIR=$2 OCR_DIR=$3 SECOND_OCR_DIR=$4 FLAVOR=${5:-a100-large}
+DATASET=$1 PDF_DIR=$2 OCR_DIR=$3 SECOND_OCR_DIR=$4 FLAVOR=${5:-h200}
 NAME=$(basename "$OCR_DIR")-$(date +%Y%m%d-%H%M%S)
 
 private() { hf datasets info "$DATASET" --format json | python3 -c 'import json, sys; sys.exit(not json.load(sys.stdin)["private"])'; }

@@ -10,7 +10,7 @@ OCR_BASE_URL ?=
 SECOND_OCR_DIR ?= .cache/ocr/test_paddle
 SUBMISSION ?= submission.csv
 HF_DATASET ?=
-HF_FLAVOR ?= a100-large
+HF_FLAVOR ?= h200
 
 help: # list the commands
 	@awk -F ':.*# ' '/^[a-z-]+:.*# /{printf "%-14s %s\n", $$1, $$2}' Makefile
