@@ -6,6 +6,7 @@ Without --base-url it starts `vllm serve` here; invoices with an <id>.txt are sk
 import argparse
 import base64
 import io
+import shlex
 import shutil
 import subprocess
 import sys
@@ -39,6 +40,8 @@ def main():
     parser.add_argument("--base-url", help="a running OpenAI-compatible server serving the model, "
                         "e.g. http://gpu-box:8000/v1; default: start vllm serve here")
     parser.add_argument("--workers", type=int, default=8, help="invoices in flight")
+    parser.add_argument("--vllm-args", default="", help="extra `vllm serve` arguments, which win over "
+                        "the defaults, e.g. --vllm-args='--quantization fp8 --max-num-seqs 4'")
     args = parser.parse_args()
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
@@ -51,7 +54,7 @@ def main():
     base_url = args.base_url
     if base_url is None:
         log_path = args.out_dir.with_name(f"{args.out_dir.name}.vllm.log")
-        server = start_server(log_path)
+        server = start_server(log_path, shlex.split(args.vllm_args))
         base_url = f"http://127.0.0.1:{PORT}/v1"
     try:
         failed = transcribe_all(todo, args.out_dir, base_url.rstrip("/"), args.workers)
@@ -74,12 +77,12 @@ def write_text_atomically(path: Path, text: str):
     partial.replace(path)
 
 
-def start_server(log_path: Path) -> subprocess.Popen:
+def start_server(log_path: Path, extra_args: list[str]) -> subprocess.Popen:
     vllm = shutil.which("vllm")
     if vllm is None:
         sys.exit("vllm is not on PATH: install it (see README) or pass --base-url")
     print(f"starting vllm serve {MODEL}, log in {log_path}", flush=True)
-    command = [vllm, "serve", MODEL, "--host", "127.0.0.1", "--port", str(PORT), *SERVE_ARGS]
+    command = [vllm, "serve", MODEL, "--host", "127.0.0.1", "--port", str(PORT), *SERVE_ARGS, *extra_args]
     server = subprocess.Popen(command, stdout=log_path.open("a"), stderr=subprocess.STDOUT)
     while server.poll() is None:
         try:
@@ -94,7 +97,8 @@ def start_server(log_path: Path) -> subprocess.Popen:
 def transcribe_all(pdfs: list[Path], out_dir: Path, base_url: str, workers: int) -> int:
     """Write each invoice's text as it finishes; return how many failed."""
     failed = 0
-    with httpx.Client(timeout=900) as client, ThreadPoolExecutor(workers) as pool:
+    limits = httpx.Limits(max_connections=None)
+    with httpx.Client(timeout=900, limits=limits) as client, ThreadPoolExecutor(workers) as pool:
         futures = {pool.submit(transcribe_invoice, client, base_url, pdf): pdf.stem for pdf in pdfs}
         for done, future in enumerate(as_completed(futures), 1):
             invoice_id = futures[future]
@@ -136,12 +140,13 @@ def render_pages(pdf_path: Path) -> list[str]:
 def transcribe_page(client: httpx.Client, base_url: str, png_base64: str) -> tuple[str, str]:
     # The image alone, with no prompt, is LightOnOCR's transcription mode.
     image = {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{png_base64}"}}
-    response = client.post(f"{base_url}/chat/completions", json={
-        "model": MODEL,
-        "messages": [{"role": "user", "content": [image]}],
-        "max_tokens": MAX_TOKENS,
-        "temperature": 0,
-    })
+    request = {"model": MODEL, "messages": [{"role": "user", "content": [image]}],
+               "max_tokens": MAX_TOKENS, "temperature": 0}
+    try:
+        response = client.post(f"{base_url}/chat/completions", json=request)
+    except httpx.TransportError:
+        # Under heavy load vLLM's server sometimes drops a connection; one retry recovers it.
+        response = client.post(f"{base_url}/chat/completions", json=request)
     response.raise_for_status()
     choice = response.json()["choices"][0]
     return choice["message"]["content"], choice["finish_reason"]

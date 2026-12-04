@@ -18,7 +18,8 @@ echo "pdfs=$(ls "$WORK/pdfs" | wc -l) pages=$pages gpu=$(nvidia-smi --query-gpu=
 install_pid=$!
 
 SECONDS=0
-PYTHONPATH=src python3 -m invoice_pipeline.ocr --pdf-dir "$WORK/pdfs" --out-dir "$OUT/ocr" --workers 32 2>&1 | tee "$OUT/ocr.log"
+PYTHONPATH=src python3 -m invoice_pipeline.ocr --pdf-dir "$WORK/pdfs" --out-dir "$OUT/ocr" --workers 64 \
+  --vllm-args="--no-enable-prefix-caching --mm-processor-cache-gb 0 --max-num-batched-tokens 16384" 2>&1 | tee "$OUT/ocr.log"
 ocr_status=${PIPESTATUS[0]}
 echo "ocr_seconds=$SECONDS" | tee -a "$OUT/timings.txt"
 

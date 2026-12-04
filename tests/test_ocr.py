@@ -1,10 +1,11 @@
 import base64
 import io
 
+import httpx
 import pymupdf
 from PIL import Image
 
-from invoice_pipeline.ocr import pending_pdfs, render_pages
+from invoice_pipeline.ocr import pending_pdfs, render_pages, transcribe_page
 
 
 def write_pdf(path, *page_sizes):
@@ -55,3 +56,17 @@ def test_pages_sent_at_once_come_back_in_page_order(tmp_path, monkeypatch):
 
     monkeypatch.setattr(ocr, "transcribe_page", transcribe_page)
     assert ocr.transcribe_invoice(None, "", pdf) == "page 417\n\npage 834\n\npage 1250"
+
+
+def test_a_dropped_connection_is_retried_once():
+    calls = []
+
+    def handler(request):
+        calls.append(request)
+        if len(calls) == 1:
+            raise httpx.RemoteProtocolError("Server disconnected without sending a response.")
+        return httpx.Response(200, json={"choices": [{"message": {"content": "page text"}, "finish_reason": "stop"}]})
+
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    assert transcribe_page(client, "http://server/v1", "") == ("page text", "stop")
+    assert len(calls) == 2
