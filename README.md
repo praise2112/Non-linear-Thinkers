@@ -71,6 +71,8 @@ make ocr-hf HF_DATASET=<you>/<private dataset>   # one A100 job; both texts land
 make predict                                     # both texts exist, so no OCR runs again
 ```
 
+The Hugging Face job installs GPU-enabled PaddlePaddle while LightOnOCR runs, then runs PP-OCRv6 on the same GPU.
+
 To OCR on another machine, serve the model there and pass its address:
 
 ```shell
@@ -89,7 +91,7 @@ Keep both OCR caches to reproduce a run.
 
 ### Payment pipeline
 
-1. LightOnOCR-3-4B reads the pages in order while PP-OCRv6 transcribes their printed spelling.
+1. LightOnOCR-3-4B reads the pages in order and PP-OCRv6 transcribes their printed spelling.
 2. Apertus extracts the invoice fields and VAT summary rows in one strict JSON response.
 3. Python reconciles issuer spelling and labelled invoice numbers against PP-OCR. It keeps the competition extraction schema for the CSV and includes VAT rows in the reasons JSONL.
 4. Python checks required fields, issuer UID format/checksum and registration, blacklist, IBAN checksum and vendor match, optional QR/RF reference checksum, prior payment, date order, and arithmetic. The arithmetic tolerance is 0.06 currency units.
