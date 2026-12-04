@@ -59,15 +59,15 @@ class TotalsBlock:
     total: float | None
 
 
-def extract_totals(client: ApertusClient, invoice_text: str) -> TotalsBlock:
+def read_totals(client: ApertusClient, invoice_text: str) -> dict:
+    """Apertus's answer for the totals block; to_totals parses it."""
     user = f"<invoice>\n{neutralize_markers(invoice_text)}\n</invoice>"
-    return to_totals(client.json_answer(TOTALS_SYSTEM, user, TOTALS_SCHEMA, max_tokens=600), invoice_text)
+    return client.json_answer(TOTALS_SYSTEM, user, TOTALS_SCHEMA, max_tokens=600)
 
 
-def reread_totals(client: ApertusClient, invoice_text: str) -> TotalsBlock:
+def reread_totals(client: ApertusClient, invoice_text: str, first: dict) -> TotalsBlock:
     """A second read: the first answer goes back to Apertus, which checks each value against the invoice."""
     user = f"<invoice>\n{neutralize_markers(invoice_text)}\n</invoice>"
-    first = client.json_answer(TOTALS_SYSTEM, user, TOTALS_SCHEMA, max_tokens=600)
     follow_up = (json.dumps(first, ensure_ascii=False), RECHECK)
     return to_totals(client.json_answer(TOTALS_SYSTEM, user, TOTALS_SCHEMA, max_tokens=600, follow_up=follow_up), invoice_text)
 
