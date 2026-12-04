@@ -1,3 +1,4 @@
+import sqlite3
 from datetime import date
 
 from invoice_pipeline.checks import bare_uid, check_sums
@@ -12,6 +13,7 @@ from invoice_pipeline.extraction import (
     labelled_only_as_order,
     reask_country,
     reask_currency,
+    reask_iban,
     with_legal_form,
     without_glued_tail,
     without_label,
@@ -19,7 +21,7 @@ from invoice_pipeline.extraction import (
 from invoice_pipeline.printed import iban_checksum_ok
 from invoice_pipeline.totals import TotalsBlock, VatLine, is_labelled_total, with_totals_subtotal
 from utils.constants import Country, Currency
-from utils.models import InvoiceExtraction
+from utils.models import ExtractedPayment, InvoiceExtraction
 
 
 def totals(subtotal, lines, total):
@@ -97,6 +99,23 @@ class AnswersWith:
         return self.answer
 
 
+class AnswersNullThenWith:
+    def __init__(self, answer):
+        self.answer = answer
+        self.follow_ups = []
+
+    def json_answer(self, system, user, schema, max_tokens, follow_up=None):
+        self.follow_ups.append(follow_up)
+        return self.answer if follow_up else {"iban": None}
+
+
+def test_iban_reask_asks_once_more_with_the_printed_iban_shapes_after_a_null():
+    client = AnswersNullThenWith({"iban": "IE86 VOBD 8521 8108 3993 10"})
+    text = "Kindly remit Fr. 716.70 to IE86 VOBD 8521 8108 3993 10 by 20/04/2026."
+    assert reask_iban(client, text) == "IE86 VOBD 8521 8108 3993 10"
+    assert "IE86 VOBD 8521 8108 3993 10" in client.follow_ups[1][1]
+
+
 def test_currency_reask_replaces_a_currency_the_invoice_never_prints():
     client = AnswersWith({"currency": "EUR"})
     assert reask_currency(client, Currency.CHF, "Total\n€ 1 848.51") == Currency.EUR
@@ -113,11 +132,14 @@ def test_currency_reask_ignores_an_answer_the_text_does_not_print():
     assert reask_currency(client, Currency.CHF, "Total EUR 20'028.77") == Currency.CHF
 
 
-def test_payment_reference_accepts_qr_and_rf_shapes_only():
-    assert is_payment_reference("21 00000 00003 13947 14300 09017")
-    assert is_payment_reference("RF18 5390 0754 7034")
-    assert not is_payment_reference("Rechnung 00066")
-    assert not is_payment_reference(None)
+def test_payment_reference_is_a_printed_qr_or_rf_reference():
+    printed = "Referenz 21 00000 00003 13947 14300 09017\nRF18 5390 0754 7034"
+    assert is_payment_reference("210000000003139471430009017", printed)
+    assert is_payment_reference("RF18 5390 0754 7034", printed)
+    assert not is_payment_reference("Rechnung 00066", "Rechnung 00066")
+    assert not is_payment_reference(None, printed)
+    assert not is_payment_reference("RF20240001", "Rechnung 2024-0001")
+    assert is_payment_reference("RF18 5390 0754 7034", "<td>RF18 5390</td><td>0754 7034</td>")
 
 
 def test_totals_subtotal_replaces_a_line_item_taken_as_subtotal():
@@ -261,3 +283,90 @@ def test_irish_routing_key_keeps_its_printed_code():
     assert with_eircode_tail("V94", "Dock Road\nLimerick V94 T9PX") == "V94 T9PX"
     assert with_eircode_tail("8001", "8001 Zürich") == "8001"
     assert with_eircode_tail("V94", "Order XV94 A1CD\nLimerick V94 T9PX") == "V94 T9PX"
+
+
+def test_net_total_that_closes_the_sum_replaces_a_vat_base_taken_as_subtotal():
+    from invoice_pipeline.totals import with_net_total_subtotal
+    text = "<td>0 %</td><td>57.50</td>\n<td>8.1 %</td><td>53'850.00</td><td>4'361.85</td>\nNet total 53'907.50\nTotal CHF 58'269.35"
+    extraction = InvoiceExtraction(subtotal=53850.0, total=58269.35)
+    assert with_net_total_subtotal(extraction, text).subtotal == 53907.5
+    assert with_net_total_subtotal(extraction.model_copy(update={"subtotal": 53907.5}), text).subtotal == 53907.5
+
+
+def test_net_labelled_subtotal_equal_to_the_total_is_taken():
+    text = "MWST 8.1% 1'830.00\nTotal netto 23'031.30\nTotal CHF 23'031.30"
+    extraction = InvoiceExtraction(subtotal=22606.5, total=23031.3)
+    totals = TotalsBlock(subtotal=23031.3, vat_lines=[], total=23031.3)
+    assert with_totals_subtotal(extraction, totals, text).subtotal == 23031.3
+
+
+def test_null_number_is_asked_from_a_table_column_headed_as_the_number():
+    from invoice_pipeline.extraction import reask_column_number
+    text = "<table><tr><th>Data</th><th>N° documento</th></tr><tr><td>01.02.2026</td><td>00011</td></tr></table>"
+    assert reask_column_number(AnswersWith({"number": "00011"}), text) == "00011"
+    client = AnswersWith({"number": "00011"})
+    assert reask_column_number(client, "Fattura\n00011") is None
+    assert client.calls == 0
+
+
+
+def test_zero_rate_base_in_a_table_row_split_over_lines_completes_the_bases():
+    text = "<tr>\n<td>0 %</td>\n<td>57.50</td>\n<td>0.00</td>\n</tr>\n<tr><td>8.1 %</td><td>53'850.00</td><td>4'361.85</td></tr>"
+    block = totals(53907.5, [(8.1, 53850.0, 4361.85)], 58269.35)
+    assert check_sums(block, text) == []
+
+
+def test_one_vat_base_taken_as_subtotal_becomes_the_printed_net_total():
+    from invoice_pipeline.totals import with_summed_bases_subtotal
+    block = totals(150.0, [(8.1, 100.0, 8.1), (2.6, 50.0, 1.3)], 159.4)
+    extraction = InvoiceExtraction(subtotal=100.0, total=159.4)
+    text = "<tr><td>8.1 %</td><td>100.00</td><td>8.10</td></tr>\n2.6 % 50.00 1.30\n<tr><td>Net total</td><td>CHF 150.00</td></tr>\nTotal 159.40"
+    assert with_summed_bases_subtotal(extraction, block, text).subtotal == 150.0
+    assert with_summed_bases_subtotal(extraction, block, text.replace("150.00", "149.00")).subtotal == 100.0
+    assert with_summed_bases_subtotal(extraction, block, text.replace("Net total", "Order total")).subtotal == 100.0
+    assert with_summed_bases_subtotal(extraction, block, text + "\nNet total 100.00").subtotal == 100.0
+
+
+def no_records(tmp_path):
+    from invoice_pipeline.checks import Records
+    path = tmp_path / "records.sqlite"
+    with sqlite3.connect(path) as connection:
+        connection.executescript("create table vendors (uid, iban, vendor_key); create table blacklist (uid, iban, name, reason);"
+                                 "create table paid_invoices (vendor_key, invoice_number);")
+    return Records(path)
+
+
+def test_payment_reference_with_wrong_check_digits_fails(tmp_path):
+    from invoice_pipeline.checks import check
+    records = no_records(tmp_path)
+
+    def rules(reference):
+        payment = ExtractedPayment(iban="CH5604835012345678009", reference=reference)
+        return {hit.rule for hit in check(InvoiceExtraction(payment=payment), records)}
+    assert "reference_checksum" not in rules("21 00000 00003 13947 14300 09017") | rules("RF18 5390 0754 7034") | rules(None)
+    assert "reference_checksum" in rules("210000000003139471430009018")
+    assert "reference_checksum" in rules("RF19539007547034")
+
+
+def test_due_date_before_the_issue_date_fails(tmp_path):
+    from invoice_pipeline.checks import check
+    records = no_records(tmp_path)
+
+    def rules(issued, due):
+        return {hit.rule for hit in check(InvoiceExtraction(issued_on=issued, due_on=due), records)}
+    assert "due_before_issue" in rules(date(2026, 2, 10), date(2026, 2, 9))
+    assert "due_before_issue" not in rules(date(2026, 2, 10), date(2026, 2, 10)) | rules(date(2026, 2, 10), None)
+
+
+def test_invoice_number_must_be_printed_as_a_whole_token():
+    assert is_invoice_number("2025-0012", "Rechnung Nr. 2025-0012")
+    assert not is_invoice_number("2025-001", "Rechnung Nr. 2025-0012")
+    assert not is_invoice_number("2025-0013", "Rechnung Nr. 2025-0012")
+
+
+def test_iban_the_text_never_prints_is_dropped():
+    from invoice_pipeline.extraction import is_printed_iban
+    text = "IBAN: CH56 0483 5012 3456 7800 9"
+    assert is_printed_iban("CH5604835012345678009", text)
+    assert not is_printed_iban("CH5604835012345678008", text)
+    assert is_printed_iban("CH5604835012345678009", "<td>CH56 0483 5012</td><td>3456 7800 9</td>")

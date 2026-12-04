@@ -74,3 +74,10 @@ def test_house_number_range_is_kept_as_read():
 def test_house_number_votes_count_both_street_spellings():
     lighton = "Rue du Lac 18\nRue du Lac 18"
     assert voted_house_number({"Rue du Lac", "Rue du Laac"}, "18", "1290", (lighton, "Rue du Laac 16")) == "18"
+
+
+def test_legal_form_misread_by_a_lookalike_letter_takes_the_printed_form():
+    from invoice_pipeline.spelling import with_legal_form_reading
+    texts = ("Tognola & Figli Sagi\nVia ai Ronchi 24", "Tognola & Figli Sagl")
+    assert with_legal_form_reading("Tognola & Figli Sagi", texts) == "Tognola & Figli Sagl"
+    assert with_legal_form_reading("Weber Logistik", ("Weber Logistik AG",)) == "Weber Logistik"

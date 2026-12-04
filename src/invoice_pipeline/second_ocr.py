@@ -1,5 +1,7 @@
 """OCR invoice PDFs into one <id>.txt per invoice with PP-OCRv6, on CPU or GPU (`make second-ocr`).
 
+A page with a usable text layer takes that text instead of the OCR.
+
 Invoices with an <id>.txt are skipped, so reruns resume.
 """
 
@@ -63,6 +65,10 @@ def transcribe_invoice(job: tuple[Path, Path]) -> str:
     pdf_path, out_dir = job
     pages = []
     for page in pymupdf.open(pdf_path):
+        native = page.get_text(sort=True).strip()
+        if usable_text(native):
+            pages.append(native)
+            continue
         pixmap = page.get_pixmap(dpi=200)
         image = np.frombuffer(pixmap.samples, np.uint8).reshape(pixmap.height, pixmap.width, pixmap.n)
         bgr = np.ascontiguousarray(image[:, :, 2::-1])
@@ -72,6 +78,12 @@ def transcribe_invoice(job: tuple[Path, Path]) -> str:
         pages.append("\n".join(line["text"] for line in reading_order(lines)))
     write_text_atomically(out_dir / f"{pdf_path.stem}.txt", "\n\n".join(pages) + "\n")
     return pdf_path.stem
+
+
+def usable_text(text: str) -> bool:
+    """A real text layer: enough words, no replacement or control characters (scans carry none or a sparse overlay)."""
+    return (len(text.split()) >= 8 and sum(char.isalnum() for char in text) >= 40
+            and "\ufffd" not in text and all(char.isprintable() or char.isspace() for char in text))
 
 
 def reading_order(lines: list[dict]) -> list[dict]:

@@ -10,8 +10,11 @@ from difflib import SequenceMatcher
 
 from utils.models import InvoiceExtraction
 
+from .extraction import ENDS_WITH_LEGAL_FORM
+
 MIN_SIMILARITY = 0.85
 LOOKALIKES = str.maketrans("I1|0’`", "lllo''")
+LOOKALIKE_LETTERS = set("liI1|t!")  # thin letters OCR swaps for each other
 
 
 def with_printed_spelling(extraction: InvoiceExtraction, second_text: str, invoice_text: str) -> InvoiceExtraction:
@@ -24,7 +27,8 @@ def with_printed_spelling(extraction: InvoiceExtraction, second_text: str, invoi
                                            (invoice_text, second_text)),
         "city": city_after_zip(zip_code, printed_spelling(issuer.address.city, second_text), second_text),
     })
-    issuer = issuer.model_copy(update={"name": printed_spelling(issuer.name, second_text), "address": address})
+    name = with_legal_form_reading(printed_spelling(issuer.name, second_text), (invoice_text, second_text))
+    issuer = issuer.model_copy(update={"name": name, "address": address})
     return extraction.model_copy(update={"issuer": issuer})
 
 
@@ -43,6 +47,19 @@ def printed_spelling(value: str | None, second_text: str) -> str | None:
                 best, best_similarity = candidate, similarity
     adds_number = any(char.isdigit() for char in best) and not any(char.isdigit() for char in value)
     return value if adds_number or same_glyphs(best, value) else best
+
+
+def with_legal_form_reading(name: str | None, texts: tuple[str, ...]) -> str | None:
+    """The name as a text prints it with a legal form, when ours differs from that by one look-alike letter (Sàri, Sàrl)."""
+    if not name or " " not in name or ENDS_WITH_LEGAL_FORM.search(name):
+        return name
+    prefix, last = name.rsplit(" ", 1)
+    for text in texts:
+        for word in re.findall(re.escape(prefix) + r"[ \t]+([^\s,;]+)", text):
+            differing = [pair for pair in zip(last, word) if pair[0] != pair[1]]
+            if len(word) == len(last) and len(differing) == 1 and set(differing[0]) <= LOOKALIKE_LETTERS and ENDS_WITH_LEGAL_FORM.search(word):
+                return f"{prefix} {word}"
+    return name
 
 
 def city_after_zip(zip_code: str | None, city: str | None, second_text: str) -> str | None:

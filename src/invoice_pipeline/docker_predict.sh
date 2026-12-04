@@ -1,5 +1,5 @@
 #!/bin/bash
-# The image's entry point (`make predict-docker`): LightOnOCR, then PP-OCRv6 on the GPU, then Apertus.
+# The image's entry point (`make predict-docker`): LightOnOCR, PP-OCRv6 on the GPU, the QR codes, then Apertus.
 # Reads /pdfs and /records/elsinore.sqlite, writes /out; /cache keeps OCR texts and Apertus answers.
 set -euo pipefail
 shopt -s nullglob
@@ -21,8 +21,10 @@ PYTHONPATH=/app/src /opt/paddle/bin/python -m invoice_pipeline.second_ocr --devi
   --pdf-dir /pdfs --out-dir /cache/ocr/paddle
 echo "second_ocr_seconds=$SECONDS"
 
+python -m invoice_pipeline.qr_bill --pdf-dir /pdfs --out-dir /cache/qr
+
 SECONDS=0
 python -m invoice_pipeline --ids /tmp/ids.csv --text-dir /cache/ocr/lighton \
-  --second-text-dir /cache/ocr/paddle --records /records/elsinore.sqlite \
+  --second-text-dir /cache/ocr/paddle --qr-dir /cache/qr --records /records/elsinore.sqlite \
   --cache-dir /cache/apertus --out /out/submission.csv
 echo "apertus_seconds=$SECONDS"

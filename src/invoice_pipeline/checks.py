@@ -8,10 +8,16 @@ from pathlib import Path
 from utils.models import InvoiceExtraction
 
 from .extraction import PRINTED_UID, digits
-from .printed import compact, iban_checksum_ok, is_printed_amount
+from .printed import (
+    compact,
+    iban_checksum_ok,
+    is_printed_amount,
+    is_printed_code,
+    reference_checksum_ok,
+)
 from .totals import TotalsBlock
 
-ROUNDING = 0.06
+ROUNDING = 0.06  # two printed amounts closer than this count as equal (rounding to the cent)
 ZERO_RATE = re.compile(r"(?<![\d.,])0(?:[.,]0+)?\s?%")
 
 
@@ -71,12 +77,39 @@ def check(extraction: InvoiceExtraction, records: Records) -> list[RuleHit]:
         hits.append(RuleHit("iban_mismatch", f"printed IBAN {iban} differs from the vendor record {vendor['iban']}"))
     if iban and not iban_checksum_ok(iban):
         hits.append(RuleHit("iban_checksum", f"IBAN {iban} fails the mod-97 check"))
+    reference = compact(extraction.payment.reference)
+    if reference and not reference_checksum_ok(reference):
+        hits.append(RuleHit("reference_checksum", f"payment reference {reference} fails its check digits"))
+    if extraction.issued_on and extraction.due_on and extraction.due_on < extraction.issued_on:
+        hits.append(RuleHit("due_before_issue", f"due {extraction.due_on} is before the issue date {extraction.issued_on}"))
+    return hits
+
+
+def check_qr(extraction: InvoiceExtraction, payloads: list[dict], texts: tuple[str, ...]) -> list[RuleHit]:
+    """A QR value that differs from the field read, when every OCR text prints that read (so it is no misread)."""
+    printed = {"iban": extraction.payment.iban, "amount": extraction.total,
+               "currency": extraction.currency, "reference": extraction.payment.reference}
+    hits = []
+    for payload in payloads:
+        for field, encoded in payload.items():
+            read = printed[field]
+            if encoded is None or read is None:
+                continue
+            if field == "amount":
+                differs = round(encoded, 2) != round(read, 2)
+                confirmed = all(is_printed_amount(read, text) for text in texts)
+            else:
+                differs = compact(encoded) != compact(read)
+                confirmed = all(is_printed_code(read, text) for text in texts)
+            if differs and confirmed:
+                hits.append(RuleHit("qr_mismatch", f"QR code {field} {encoded} differs from the printed {read}"))
     return hits
 
 
 def printed_at_zero_rate(amount: float, invoice_text: str) -> bool:
-    """A base the totals read left out, printed on a 0 % VAT line, so the bases do add up."""
-    return amount > 0 and any(ZERO_RATE.search(line) and is_printed_amount(amount, line) for line in invoice_text.splitlines())
+    """A base the totals read left out, printed on a 0 % VAT line or table row, so the bases do add up."""
+    rows = re.sub(r"<tr\b[^>]*>.*?</tr>", lambda row: " ".join(row.group().split()), invoice_text, flags=re.DOTALL)
+    return amount > 0 and any(ZERO_RATE.search(line) and is_printed_amount(amount, line) for line in rows.splitlines())
 
 
 def check_sums(totals: TotalsBlock, invoice_text: str = "") -> list[RuleHit]:

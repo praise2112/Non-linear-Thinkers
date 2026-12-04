@@ -1,4 +1,4 @@
-.PHONY: help uv install download-data lint format test score ocr second-ocr ocr-hf predict docker-build \
+.PHONY: help uv install download-data lint format test score ocr second-ocr qr ocr-hf predict docker-build \
 	predict-docker
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
@@ -10,6 +10,7 @@ OCR_DIR ?= .cache/ocr/test
 OCR_BASE_URL ?=
 OCR_SERVE_ARGS ?=
 SECOND_OCR_DIR ?= .cache/ocr/test_paddle
+QR_DIR ?= .cache/qr/test
 SUBMISSION ?= submission.csv
 HF_DATASET ?=
 HF_FLAVOR ?= h200
@@ -52,11 +53,14 @@ ocr: # OCR the PDFs of PDF_DIR into OCR_DIR, with a local vLLM, or the server at
 second-ocr: # OCR the PDFs of PDF_DIR into SECOND_OCR_DIR with PP-OCRv6 on CPU, to keep printed typos
 	uv run --isolated --python 3.13 --extra second-ocr python -m invoice_pipeline.second_ocr --pdf-dir "$(PDF_DIR)" --out-dir "$(SECOND_OCR_DIR)"
 
+qr: # decode the payment QR code of each PDF of PDF_DIR into QR_DIR, a check on the printed fields
+	uv run python -m invoice_pipeline.qr_bill --pdf-dir "$(PDF_DIR)" --out-dir "$(QR_DIR)"
+
 ocr-hf: # both OCR steps in one Hugging Face Job on a GPU (HF_FLAVOR), through the private dataset HF_DATASET
 	bash src/invoice_pipeline/ocr_hf.sh "$(HF_DATASET)" "$(PDF_DIR)" "$(OCR_DIR)" "$(SECOND_OCR_DIR)" "$(HF_FLAVOR)"
 
-predict: ocr second-ocr # read the OCR text with Apertus and write SUBMISSION, plus its .reasons.jsonl
-	uv run python -m invoice_pipeline --text-dir "$(OCR_DIR)" --second-text-dir "$(SECOND_OCR_DIR)" --out "$(SUBMISSION)"
+predict: ocr second-ocr qr # read the OCR text with Apertus and write SUBMISSION, plus its .reasons.jsonl
+	uv run python -m invoice_pipeline --text-dir "$(OCR_DIR)" --second-text-dir "$(SECOND_OCR_DIR)" --qr-dir "$(QR_DIR)" --out "$(SUBMISSION)"
 
 docker-build: # build the image IMAGE: vLLM with LightOnOCR, PP-OCRv6 on the GPU, and the pipeline
 	docker build -t "$(IMAGE)" .
