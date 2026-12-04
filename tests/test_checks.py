@@ -114,11 +114,13 @@ def test_currency_reask_ignores_an_answer_the_text_does_not_print():
     assert reask_currency(client, Currency.CHF, "Total EUR 20'028.77") == Currency.CHF
 
 
-def test_payment_reference_accepts_qr_and_rf_shapes_only():
-    assert is_payment_reference("21 00000 00003 13947 14300 09017")
-    assert is_payment_reference("RF18 5390 0754 7034")
-    assert not is_payment_reference("Rechnung 00066")
-    assert not is_payment_reference(None)
+def test_payment_reference_is_a_printed_qr_or_rf_reference():
+    printed = "Referenz 21 00000 00003 13947 14300 09017\nRF18 5390 0754 7034"
+    assert is_payment_reference("210000000003139471430009017", printed)
+    assert is_payment_reference("RF18 5390 0754 7034", printed)
+    assert not is_payment_reference("Rechnung 00066", "Rechnung 00066")
+    assert not is_payment_reference(None, printed)
+    assert not is_payment_reference("RF20240001", "Rechnung 2024-0001")
 
 
 def test_totals_subtotal_replaces_a_line_item_taken_as_subtotal():

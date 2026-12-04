@@ -48,6 +48,7 @@ contain, acts only when the text proves its condition, and breaks none of them.
 | IBAN glued tail: one or two characters past the country's IBAN length are dropped, only if the rest passes the mod-97 checksum | `extraction.py:without_glued_tail` | OCR glues the next character onto the IBAN | 4 / 4 / 0 (1 decision) |
 | IBAN re-ask: no IBAN read; the 70B is asked on the lines holding an IBAN-shaped string, answer kept only if printed | `extraction.py:with_reasked_iban`, `reask_iban` | The first read returns no IBAN although one is printed | 6 / 6 / 0 (1 decision) |
 | Reference shape: a payment reference that is neither 27 digits nor RF plus digits is dropped | `extraction.py:is_payment_reference` | Free text or an order reference after a "Referenz" label | 4 / 4 / 0 |
+| Reference grounding: a payment reference the text never prints is dropped | `extraction.py:is_payment_reference` | A reference the model builds from the invoice number when none is printed | 0 / 0 / 0 (guard) |
 
 ## 2. Corrections from the printed text
 

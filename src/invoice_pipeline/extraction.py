@@ -295,7 +295,7 @@ def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
         ),
         subtotal=parse_amount(text["subtotal"]),
         total=parse_amount(text["total"]),
-        payment=ExtractedPayment(iban=without_glued_tail(text["iban"]) if is_iban_shaped(text["iban"]) else None, reference=text["reference"] if is_payment_reference(text["reference"]) else None),
+        payment=ExtractedPayment(iban=without_glued_tail(text["iban"]) if is_iban_shaped(text["iban"]) else None, reference=text["reference"] if is_payment_reference(text["reference"], invoice_text) else None),
     )
 
 
@@ -318,9 +318,11 @@ def is_iban_shaped(iban: str | None) -> bool:
     return bool(iban) and IBAN_SHAPE.fullmatch(without_spaces(iban)) is not None
 
 
-def is_payment_reference(reference: str | None) -> bool:
-    """A QR reference (27 digits) or a creditor reference (RF); free text after the label is not one."""
-    return bool(reference) and PAYMENT_REFERENCE.fullmatch(without_spaces(reference)) is not None
+def is_payment_reference(reference: str | None, invoice_text: str) -> bool:
+    """A QR reference (27 digits) or a creditor reference (RF) that the text prints; free text after the label is not one."""
+    if not reference or PAYMENT_REFERENCE.fullmatch(without_spaces(reference)) is None:
+        return False
+    return compact(reference) in compact(invoice_text)
 
 
 def is_invoice_number(number: str | None, invoice_text: str) -> bool:
