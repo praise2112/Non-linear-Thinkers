@@ -112,6 +112,9 @@ How it works:
    The 70B runs on about 1 invoice in 11: the second reads in steps 3 and 5, and any answer the
    8B gives without valid JSON.
 
+[docs/rules.md](docs/rules.md) lists every rule code applies to Apertus output, with what it
+changes on the 400 train invoices.
+
 [MODELS.md](MODELS.md) lists every model we used, with its revision, role and licence.
 
 ## 🔧 Resources & Tools

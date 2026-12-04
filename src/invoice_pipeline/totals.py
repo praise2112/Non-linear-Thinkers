@@ -10,7 +10,7 @@ from .llm import IDENTITY, ApertusClient, neutralize_markers, object_schema
 from .printed import NUMBER, is_printed_amount, parse_amount
 
 MAX_VAT_RATE = 30  # above any VAT rate in Switzerland or the EU
-ROUNDING = 0.06  # a few cents of rounding; printed arithmetic errors are far larger
+ROUNDING = 0.06  # two printed amounts closer than this count as equal (rounding to the cent)
 TOTAL_LABEL = re.compile(r"total|totale|gesamt|summe|montant|betrag|zahlen|pagare|payer|amount due|balance due|saldo|to pay|importo", re.IGNORECASE)
 NET_LABEL = re.compile(r"excl|exkl|netto|\bnet\b(?! [àa] payer)|\bHT\b|imponibile|zwischen|sub|ohne|hors|before|esclus|\bvor\b", re.IGNORECASE)
 TOTALS_FIELDS = {
