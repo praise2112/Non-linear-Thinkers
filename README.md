@@ -51,7 +51,8 @@ make predict      # both texts -> submission.csv and submission.reasons.jsonl
 ```
 
 `make predict` runs `make ocr` and `make second-ocr` first; both skip every invoice that already
-has its text file. The second OCR is plain PP-OCRv6. It keeps printed typos that LightOnOCR
+has its text file. The second OCR is plain PP-OCRv6, or the PDF's own text layer on a page that has
+one. It keeps printed typos that LightOnOCR
 sometimes corrects, so the pipeline can restore the issuer name, street and city as printed.
 `submission.csv` is the file for Kaggle. `submission.reasons.jsonl` holds, per invoice, the
 extraction, the decision, Apertus's reason and the checks that fired. For train, set the paths,
@@ -103,7 +104,7 @@ How it works:
    invoice never prints, a country that contradicts the postal prefix, a due date printed only as
    payment terms (code adds the days), an issuer address that is Elsinore's own (the buyer), and a
    missing IBAN (asked once more with the IBAN-shaped strings the lines print, if the answer is null).
-4. PP-OCRv6 reads the pages again. When the issuer name, street or city is not in its text, code
+4. PP-OCRv6 reads the pages again (a page with a text layer gives that text instead). When the issuer name, street or city is not in its text, code
    takes its closest spelling, because LightOn can correct a typo the invoice prints.
 5. Apertus 8B reads the totals block; code checks that the lines add up. When they do not, the 8B
    is shown its first answer and checks each value against the invoice before the failure counts.
