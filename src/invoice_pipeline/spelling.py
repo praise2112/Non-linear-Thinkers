@@ -9,7 +9,7 @@ from difflib import SequenceMatcher
 
 from utils.models import InvoiceExtraction
 
-from .extraction import INVOICE_LABEL, is_invoice_number
+from .extraction import ENDS_WITH_LEGAL_FORM, INVOICE_LABEL, is_invoice_number
 
 MIN_SIMILARITY = 0.85
 LOOKALIKES = str.maketrans("I1|0’`", "lllo''")
@@ -37,7 +37,18 @@ def with_printed_spelling(extraction: InvoiceExtraction, second_text: str) -> In
         "city": printed_spelling(city, second_text),
         "house_number": house,
     })
-    issuer = issuer.model_copy(update={"name": printed_spelling(issuer.name, second_text), "address": address})
+    name = printed_spelling(issuer.name, second_text)
+    if name and address.street and house and not ENDS_WITH_LEGAL_FORM.search(name):
+        # Prefer a corroborated legal suffix in the issuer address block over a footer misread.
+        block = re.search(r"^([^\n]+)\n" + re.escape(address.street) + r"[, ]+"
+                          + re.escape(house) + r"[ \t]*$", second_text, re.M | re.I)
+        if block:
+            candidate = block[1].strip()
+            glyphs = str.maketrans({"i": "l", "1": "l", "|": "l"})
+            if (ENDS_WITH_LEGAL_FORM.search(candidate)
+                    and candidate.casefold().translate(glyphs) == name.casefold().translate(glyphs)):
+                name = candidate
+    issuer = issuer.model_copy(update={"name": name, "address": address})
     number = extraction.number
     if number and number not in second_text:
         lines = second_text.splitlines()

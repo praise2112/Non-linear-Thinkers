@@ -10,6 +10,7 @@ from .decision import decide
 from .extraction import FIELDS, PRINTED_UID, VAT_PARTS, clean, is_buyer_uid, read_fields, to_extraction
 from .llm import IDENTITY, ApertusAnswerError, ApertusClient, neutralize_markers, object_schema
 from .printed import parse_amount
+from .qr_merge import merge_qr
 from .spelling import with_printed_spelling
 from .totals import TotalsBlock, VatLine, appears_only_as_net, reconcile_subtotal
 
@@ -20,7 +21,9 @@ def printed_in(value: str, text: str) -> bool:
     return bool(pattern and re.search(r"(?<!\w)" + pattern + r"(?!\w)", text, re.IGNORECASE))
 
 
-def process_invoice(reader: ApertusClient, text: str, spelling: str, records: Records) -> dict:
+def process_invoice(reader: ApertusClient, text: str, spelling: str, records: Records, *, qr=None, spelling_pages=None) -> dict:
+    if qr is None:
+        qr = {"fields": {}, "errors": []}
     answer = read_fields(reader, text)
     fields = {key: answer.get(key) for key in FIELDS}
     rows = answer["vat_lines"]
@@ -30,6 +33,9 @@ def process_invoice(reader: ApertusClient, text: str, spelling: str, records: Re
 
     def validate():
         extraction = with_printed_spelling(to_extraction(fields, text + "\n" + spelling), spelling)
+        reference = extraction.payment.reference
+        if reference and not any(printed_in(reference, transcript) for transcript in (text, spelling)):
+            extraction.payment.reference = None
         if not extraction.issuer.uid or not extraction.issuer.uid.upper().startswith("CHE"):
             # Require the same unambiguous printed UID in both independent transcripts.
             def issuer_uids(transcript):
@@ -45,12 +51,14 @@ def process_invoice(reader: ApertusClient, text: str, spelling: str, records: Re
                 and any(line.amount for line in lines)
                 and all(appears_only_as_net(extraction.total, transcript) for transcript in (text, spelling))):
             extraction.total = None
+        qr_hits, before_qr = merge_qr(extraction, qr)
         totals = TotalsBlock(extraction.subtotal, lines, extraction.total)
-        return extraction, lines, check(extraction, records) + check_sums(totals)
+        return extraction, lines, qr_hits + check(extraction, records) + check_sums(totals), before_qr
 
-    extraction, lines, hits = validate()
+    extraction, lines, hits, before_qr = validate()
     targets = sorted({key for hit in hits for key in hit.reread_fields
-                      if clean(fields[key]) and not printed_in(str(fields[key]), spelling)})
+                      if key not in qr["fields"] and clean(fields[key]) and not printed_in(str(fields[key]), spelling)})
+    accepted_rereads = []
     if targets:
         properties = {}
         for key in targets:
@@ -77,11 +85,34 @@ def process_invoice(reader: ApertusClient, text: str, spelling: str, records: Re
                 if numeric and parse_amount(candidate) is None:
                     continue
                 fields[key] = candidate
+                accepted_rereads.append(key)
         if patch:
-            extraction, lines, hits = validate()
+            extraction, lines, hits, before_qr = validate()
+
+    review_reasons = []
+    for key, value in (("number", extraction.number), ("iban", extraction.payment.iban),
+                       ("reference", extraction.payment.reference)):
+        candidate = clean(fields[key])
+        if key not in qr["fields"] and candidate and value is None and not any(printed_in(candidate, t) for t in (text, spelling)):
+            review_reasons.append({"field": key, "reason": "unconfirmed_extraction"})
+
+    name = clean(fields["issuer_name"])
+    final_name = extraction.issuer.name
+    if (name and final_name and name.casefold() != final_name.casefold()
+            and printed_in(name, text) and printed_in(final_name, spelling)):
+        review_reasons.append({"field": "issuer_name", "reason": "conflicting_spellings"})
+
+    unresolved = {key for hit in hits for key in hit.reread_fields}
+    reread_failed = any(hit.rule == "reread_error" for hit in hits)
+    for key in targets:
+        if reread_failed or key in unresolved:
+            review_reasons.append({"field": key, "reason": "reread_failed" if reread_failed else "reread_unresolved"})
 
     decision = decide(hits)
     return {"extraction": extraction, "vat_lines": [asdict(line) for line in lines],
             "decision": decision.decision, "apertus_reason": decision.reason,
+            "provenance": {"spelling_pages": spelling_pages, "qr_fields": qr["fields"],
+                           "printed_before_qr": before_qr, "accepted_rereads": accepted_rereads},
+            "needs_review": bool(review_reasons), "review_reasons": review_reasons,
             "reason_codes": sorted({hit.rule for hit in hits}), "reread_fields": targets,
             "rules_fired": [{"rule": hit.rule, "evidence": hit.evidence} for hit in hits]}

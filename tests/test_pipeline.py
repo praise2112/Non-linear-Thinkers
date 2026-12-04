@@ -86,6 +86,8 @@ def test_confirmed_printed_failures_are_logged_together(records):
 def test_failed_reread_keeps_original_evidence(records, patch):
     result = process_invoice(Reader({**FIELDS, "reference": "RF123"}, patch), TEXT + "\nRF123", TEXT, records)
     assert result["extraction"].payment.reference == "RF123"
+    assert result["needs_review"]
+    assert result["review_reasons"][0]["field"] == "reference"
     assert "reference_checksum" in result["reason_codes"]
     assert result["decision"] == "not_pay"
 
@@ -107,6 +109,8 @@ def test_cli_writes_matching_outputs(tmp_path, records, monkeypatch):
     audit = json.loads(out.with_suffix(".reasons.jsonl").read_text())
     assert row["disposition"] == audit["decision"] == "pay"
     assert json.loads(row["extraction"]) == audit["extraction"]
+    assert audit["needs_review"] is False
+    assert audit["review_reasons"] == []
     assert audit["reason_codes"] == []
     assert audit["vat_lines"][0]["amount"] == 8.1
 
@@ -187,3 +191,29 @@ def test_net_value_cannot_supply_an_absent_gross_total(records, gross_row, expec
     result = process_invoice(Reader(fields), text, text, records)
     assert result["extraction"].total == expected
     assert result["decision"] == "not_pay"
+
+
+def test_amount_digits_without_printed_rf_prefix_do_not_trigger_hold(records):
+    text = TEXT + "\nBalance 108.10"
+    result = process_invoice(Reader({**FIELDS, "reference": "RF 10810"}), text, text, records)
+    assert result["extraction"].payment.reference is None
+    assert result["decision"] == "pay"
+
+
+def test_qr_overrides_before_checks_and_locks_fields(records):
+    reader = Reader(FIELDS)
+    qr = {"fields": {"iban": IBAN[:-1] + "0", "reference": None, "total": 108.10}, "errors": []}
+    result = process_invoice(reader, TEXT, TEXT, records, qr=qr, spelling_pages=["pdf_text"])
+    assert result["decision"] == "not_pay"
+    assert set(result["reason_codes"]) == {"iban_checksum", "iban_mismatch", "qr_printed_mismatch"}
+    assert result["reread_fields"] == []
+    assert result["extraction"].payment.iban == qr["fields"]["iban"]
+    assert result["provenance"]["printed_before_qr"]["iban"] == IBAN
+
+
+def test_qr_fills_missing_amount_and_rejects_conflicting_bills(records):
+    reader = Reader({**FIELDS, "total": None})
+    qr = {"fields": {"total": 108.10}, "errors": []}
+    assert process_invoice(reader, TEXT, TEXT, records, qr=qr)["decision"] == "pay"
+    disputed = {"fields": {}, "errors": ["Multiple Swiss QR-bills disagree"]}
+    assert process_invoice(Reader(FIELDS), TEXT, TEXT, records, qr=disputed)["reason_codes"] == ["qr_invalid"]

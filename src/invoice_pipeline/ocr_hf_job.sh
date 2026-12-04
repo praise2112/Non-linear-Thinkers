@@ -6,10 +6,13 @@ DATASET=$1 NAME=$2
 WORK=/work/jobs/$NAME
 OUT=$WORK/out
 mkdir -p "$OUT"
-cd /work && pip install -q pymupdf==1.27.2.3 httpx pillow
+cd /work && pip install -q pymupdf==1.27.2.3 httpx pillow zxing-cpp==3.2.1
 hf download "$DATASET" --repo-type dataset --include "jobs/$NAME/pdfs/*" --local-dir /work
 pages=$(python3 -c "import pymupdf, pathlib; print(sum(len(pymupdf.open(p)) for p in pathlib.Path('$WORK/pdfs').glob('*.pdf')))")
 echo "pdfs=$(ls "$WORK/pdfs" | wc -l) pages=$pages gpu=$(nvidia-smi --query-gpu=name --format=csv,noheader)" | tee "$OUT/timings.txt"
+
+PYTHONPATH=src python3 -m invoice_pipeline.pdf_qr --pdf-dir "$WORK/pdfs" --out-dir "$OUT/second_ocr" &
+qr_pid=$!
 
 (
 SECONDS=0
@@ -38,5 +41,8 @@ echo "second_ocr_seconds=$SECONDS" | tee -a "$OUT/timings.txt"
 
 wait "$lighton_pid"
 ocr_status=$?
+wait "$qr_pid"
+qr_status=$?
 hf upload "$DATASET" "$OUT" "jobs/$NAME/out" --repo-type dataset
-exit $(( ocr_status || second_status ))
+upload_status=$?
+exit $(( ocr_status || second_status || qr_status || upload_status ))

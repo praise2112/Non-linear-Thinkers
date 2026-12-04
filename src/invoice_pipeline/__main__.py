@@ -29,6 +29,7 @@ def main():
     parser.add_argument("--text-dir", type=Path, required=True, help="one <id>.txt per invoice")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--second-text-dir", type=Path, required=True, help="one <id>.txt per invoice from PP-OCR")
+    parser.add_argument("--pdf-evidence", action="store_true", help="require PDF spelling and Swiss QR sidecars")
     parser.add_argument("--ids", type=Path, help="CSV with an id column; default: every text file")
     parser.add_argument("--records", type=Path, default=Path("data/elsinore.sqlite"))
     parser.add_argument("--cache-dir", type=Path, default=Path(".cache/apertus"))
@@ -49,11 +50,18 @@ def main():
         try:
             text = (args.text_dir / f"{invoice_id}.txt").read_text()
             spelling = (args.second_text_dir / f"{invoice_id}.txt").read_text()
-            return {"id": invoice_id, **process_invoice(reader, text, spelling, records)}
+            evidence = {}
+            qr_path = args.second_text_dir / f"{invoice_id}.qr.json"
+            spelling_path = args.second_text_dir / f"{invoice_id}.spelling.json"
+            if args.pdf_evidence or qr_path.exists() or spelling_path.exists():
+                evidence["qr"] = json.loads(qr_path.read_text())
+                evidence["spelling_pages"] = json.loads(spelling_path.read_text())
+            return {"id": invoice_id, **process_invoice(reader, text, spelling, records, **evidence)}
         except (ApertusAnswerError, OpenAIError, ValueError, OSError) as error:
             print(f"{invoice_id}: {error!r}", flush=True)
             return {"id": invoice_id, "extraction": InvoiceExtraction(), "decision": Disposition.NOT_PAY.value,
-                    "apertus_reason": f"{PIPELINE_ERROR}{error!r}", "reason_codes": ["pipeline_error"], "rules_fired": [], "vat_lines": [], "reread_fields": []}
+                    "apertus_reason": f"{PIPELINE_ERROR}{error!r}", "needs_review": True, "review_reasons": [{"field": None, "reason": "pipeline_error"}], "provenance": {},
+                    "reason_codes": ["pipeline_error"], "rules_fired": [], "vat_lines": [], "reread_fields": []}
 
     with ThreadPoolExecutor(args.workers) as pool:
         results = list(pool.map(run_or_hold, ids))

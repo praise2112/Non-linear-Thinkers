@@ -46,14 +46,12 @@ Then:
 ```shell
 make ocr          # data/test/*.pdf -> .cache/ocr/test/<id>.txt
 make second-ocr   # data/test/*.pdf -> .cache/ocr/test_paddle/<id>.txt (PP-OCRv6, CPU)
-make predict      # both texts -> submission.csv and submission.reasons.jsonl
+make predict      # OCR and QR evidence -> submission.csv and submission.reasons.jsonl
 ```
 
-`make predict` runs `make ocr` and `make second-ocr` in parallel; both skip every invoice that already
-has its text file. The second OCR is plain PP-OCRv6. It keeps printed typos that LightOnOCR
-sometimes corrects, so the pipeline can restore the issuer name, street and city as printed.
-`submission.csv` is the file for Kaggle. `submission.reasons.jsonl` holds, per invoice, the
-extraction, decision, VAT lines, deterministic reasons and failed check codes. For train, set the paths,
+`make predict` runs LightOnOCR, spelling extraction and Swiss QR decoding in parallel. The spelling reader uses native PDF text per page when it has at least eight words, 40 alphanumeric characters and no corrupt characters. Other pages go through PP-OCRv6. QR and spelling provenance sidecars sit beside the spelling transcript. Use a separate output directory when changing PDF inputs.
+
+The submission contains one extraction and decision per invoice. Its reasons JSONL includes per-page spelling sources, decoded fields, their pre-merge printed values, accepted rereads, VAT lines and failed checks. For train, set the paths,
 then score:
 
 ```shell
@@ -93,11 +91,13 @@ Keep both OCR caches to reproduce a run.
 
 Set `LLM_NAME=apertus-v1-5-70b-thinking` to use the thinking model from the first extraction.
 
-1. LightOnOCR-3-4B reads the pages in order and PP-OCRv6 transcribes their printed spelling.
-2. Apertus extracts the invoice fields and VAT summary rows in one strict JSON response.
-3. Python reconciles issuer spelling and labelled invoice numbers against PP-OCR. It keeps the competition extraction schema for the CSV and includes VAT rows in the reasons JSONL.
-4. Python checks required fields, issuer UID format/checksum and registration, blacklist, IBAN checksum and vendor match, optional QR/RF reference checksum, prior payment, date order, and arithmetic. The arithmetic tolerance is 0.06 currency units.
-5. When a checksum or sum fails and PP-OCR does not corroborate an implicated value, Apertus rereads those fields together once. Python accepts printed candidates, reconciles again and reruns every check. Any remaining failure yields `not_pay`.
+[Pipeline diagram](diagram.svg)
+
+1. Read page text with LightOnOCR, select native text or PP-OCR for spelling, and decode Swiss QR-bills independently.
+2. Extract printed fields and VAT rows with one schema-constrained Apertus request and reconcile them against the spelling reference.
+3. Merge encoded payment fields and available Swico S1 invoice number, issue date and issuer UID. A contradiction with a populated printed field fires `qr_printed_mismatch`. A blank QR amount leaves the printed total in place. Malformed or conflicting Swiss bills fire `qr_invalid`.
+4. Run required-field, issuer, blacklist, IBAN, payment-reference, duplicate, date, arithmetic and QR consistency checks. Arithmetic uses a tolerance of 0.06 currency units.
+5. At most one targeted request rereads disputed non-QR fields, and only candidates found in the spelling reference may replace them. Reapply the merge and all checks. Any remaining failed check yields `not_pay`.
 
 [MODELS.md](MODELS.md) lists every model we used, with its revision, role and licence.
 

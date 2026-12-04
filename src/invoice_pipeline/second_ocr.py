@@ -4,6 +4,7 @@ Invoices with an <id>.txt are skipped, so reruns resume.
 """
 
 import argparse
+import json
 import os
 from multiprocessing import Pool
 from pathlib import Path
@@ -11,7 +12,7 @@ from pathlib import Path
 import numpy as np
 import pymupdf
 
-from .ocr import pending_pdfs, write_text_atomically
+from .ocr import write_text_atomically
 
 DETECTION_MODEL = "PP-OCRv6_medium_det"
 RECOGNITION_MODEL = "PP-OCRv6_medium_rec"
@@ -32,7 +33,8 @@ def main():
     os.environ.setdefault("PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK", "True")
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    todo = pending_pdfs(args.pdf_dir, args.out_dir)
+    todo = [p for p in sorted(args.pdf_dir.glob("*.pdf"))
+            if not all((args.out_dir / (p.stem + ext)).exists() for ext in (".txt", ".spelling.json"))]
     print(f"{len(todo)} invoices to OCR into {args.out_dir}", flush=True)
     if not todo:
         return
@@ -61,17 +63,31 @@ def load_model(device: str, threads: int):
 
 def transcribe_invoice(job: tuple[Path, Path]) -> str:
     pdf_path, out_dir = job
-    pages = []
-    for page in pymupdf.open(pdf_path):
-        pixmap = page.get_pixmap(dpi=200)
-        image = np.frombuffer(pixmap.samples, np.uint8).reshape(pixmap.height, pixmap.width, pixmap.n)
-        bgr = np.ascontiguousarray(image[:, :, 2::-1])
-        result = ocr.predict(bgr)[0]
-        lines = [{"text": text, "box": [int(v) for v in box]}
-                 for text, box in zip(result["rec_texts"], result["rec_boxes"])]
-        pages.append("\n".join(line["text"] for line in reading_order(lines)))
+    pages, sources = [], []
+    with pymupdf.open(pdf_path) as doc:
+        for page in doc:
+            native = page.get_text(sort=True).strip()
+            if usable_text(native):
+                pages.append(native)
+                sources.append("pdf_text")
+                continue
+            pixmap = page.get_pixmap(dpi=200)
+            image = np.frombuffer(pixmap.samples, np.uint8).reshape(pixmap.height, pixmap.width, pixmap.n)
+            bgr = np.ascontiguousarray(image[:, :, 2::-1])
+            result = ocr.predict(bgr)[0]
+            lines = [{"text": text, "box": [int(v) for v in box]}
+                     for text, box in zip(result["rec_texts"], result["rec_boxes"])]
+            pages.append("\n".join(line["text"] for line in reading_order(lines)))
+            sources.append("pp_ocr")
     write_text_atomically(out_dir / f"{pdf_path.stem}.txt", "\n\n".join(pages) + "\n")
+    write_text_atomically(out_dir / f"{pdf_path.stem}.spelling.json", json.dumps(sources))
     return pdf_path.stem
+
+
+def usable_text(text: str) -> bool:
+    """Reject sparse overlays and corrupt text layers on scanned pages."""
+    return (len(text.split()) >= 8 and sum(c.isalnum() for c in text) >= 40
+            and "\ufffd" not in text and all(c.isprintable() or c.isspace() for c in text))
 
 
 def reading_order(lines: list[dict]) -> list[dict]:

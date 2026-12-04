@@ -36,7 +36,7 @@ IBAN_LENGTH = {
     "GB": 22, "IE": 22, "SM": 27, "MC": 27, "DK": 18, "SE": 24, "NO": 15, "FI": 18, "PL": 28, "CZ": 24, "HU": 28,
     "SI": 19, "HR": 21, "GR": 27,
 }
-LEGAL_FORM = r"(?:AG|SA|S\.A\.|GmbH|Sàrl|Sarl|SARL|S\.à r\.l\.|Ltd\.?|SpA|S\.p\.A\.|Srl|S\.r\.l\.|BV|B\.V\.|KG|AB|Oy|NV|N\.V\.|Inc\.?|LLC|SAS|AS|A/S|Plc|plc|Lda|SE)"
+LEGAL_FORM = r"(?:AG|Sagl|SA|S\.A\.|GmbH|Sàrl|Sarl|SARL|S\.à r\.l\.|Ltd\.?|SpA|S\.p\.A\.|Srl|S\.r\.l\.|BV|B\.V\.|KG|AB|Oy|NV|N\.V\.|Inc\.?|LLC|SAS|AS|A/S|Plc|plc|Lda|SE)"
 ENDS_WITH_LEGAL_FORM = re.compile(r"\b" + LEGAL_FORM + r"$")
 SYSTEM = IDENTITY + """You read invoices sent to Elsinore Research AG, Basel, and copy fields off them for accounts payable.
 

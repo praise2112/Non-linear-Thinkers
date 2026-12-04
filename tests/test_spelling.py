@@ -38,3 +38,11 @@ def test_issuer_name_and_city_are_restored_together():
 def test_accent_or_spacing_misread_is_kept():
     assert printed_spelling("Neuchâtel", "2000 Neuchatel") == "Neuchâtel"
     assert printed_spelling("Rue du Lac", "Rue duLac 4") == "Rue du Lac"
+
+
+def test_legal_suffix_in_issuer_address_block_overrides_footer_glyph_error():
+    fields = InvoiceExtraction.model_validate({"issuer": {"name": "Esempio Sagi",
+        "address": {"street": "Via Alta", "house_number": "8"}}})
+    text = "Esempio Sagl\nVia Alta 8\n6900 Lugano\nFooter: Esempio Sagi"
+    assert with_printed_spelling(fields, text).issuer.name == "Esempio Sagl"
+    assert with_printed_spelling(fields, text.replace("Via Alta", "Via Bassa")).issuer.name == "Esempio Sagi"

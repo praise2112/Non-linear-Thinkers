@@ -24,5 +24,6 @@ hf download "$DATASET" --repo-type dataset --include "jobs/$NAME/out/*" --local-
 mkdir -p "$OCR_DIR" "$SECOND_OCR_DIR"
 cp "$STAGE/jobs/$NAME/out/ocr/"*.txt "$OCR_DIR/"
 cp "$STAGE/jobs/$NAME/out/second_ocr/"*.txt "$SECOND_OCR_DIR/"
+cp "$STAGE/jobs/$NAME/out/second_ocr/"*.json "$SECOND_OCR_DIR/"
 cat "$STAGE/jobs/$NAME/out/timings.txt"
 private || { echo "$DATASET became public: make it private now" >&2; exit 1; }
