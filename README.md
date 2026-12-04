@@ -50,9 +50,9 @@ make second-ocr   # data/test/*.pdf -> .cache/ocr/test_paddle/<id>.txt (PP-OCRv6
 make predict      # both texts -> submission.csv and submission.reasons.jsonl
 ```
 
-`make predict` runs `make ocr` and `make second-ocr` first; both skip every invoice that already
-has its text file. The second OCR is plain PP-OCRv6. It keeps printed typos that LightOnOCR
-sometimes corrects, so the pipeline can restore the issuer name, street and city as printed.
+`make predict` runs `make ocr` first, which skips every invoice that already has its text file.
+It does not use the second OCR (`make second-ocr`, plain PP-OCRv6). That OCR keeps printed typos
+that LightOnOCR sometimes corrects; without it the issuer name, street and city come from LightOn.
 `submission.csv` is the file for Kaggle. `submission.reasons.jsonl` holds, per invoice, the
 extraction, the decision, Apertus's reason and the checks that fired. For train, set the paths,
 then score:
