@@ -78,6 +78,11 @@ def compact(text: str | None) -> str:
     return without_spaces(text or "").upper()
 
 
+def is_printed_code(code: str, text: str) -> bool:
+    """The code appears in the text, ignoring spaces and case; tags and pipes go first, so a code split across table cells counts."""
+    return compact(code) in compact(re.sub(r"<[^>]+>|\|", "", text))
+
+
 def iban_checksum_ok(iban: str) -> bool:
     return bool(re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]{8,30}", iban)) and mod97_ok(iban)
 

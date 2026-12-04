@@ -10,7 +10,14 @@ from utils.constants import Country, Currency
 from utils.models import ExtractedAddress, ExtractedParty, ExtractedPayment, InvoiceExtraction
 
 from .llm import IDENTITY, ApertusClient, lines_prompt, neutralize_markers, object_schema
-from .printed import compact, iban_checksum_ok, parse_amount, parse_date, without_spaces
+from .printed import (
+    compact,
+    iban_checksum_ok,
+    is_printed_code,
+    parse_amount,
+    parse_date,
+    without_spaces,
+)
 
 FIELDS = {
     "number": "Invoice number only, without its label (Rechnung Nr., Facture N°, Fattura n., Invoice No.), which may be a table header above the value. Not an order, delivery, customer or reference number.",
@@ -303,7 +310,7 @@ def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
         ),
         subtotal=parse_amount(text["subtotal"]),
         total=parse_amount(text["total"]),
-        payment=ExtractedPayment(iban=without_glued_tail(text["iban"]) if is_iban_shaped(text["iban"]) else None, reference=text["reference"] if is_payment_reference(text["reference"], invoice_text) else None),
+        payment=ExtractedPayment(iban=without_glued_tail(text["iban"]) if is_printed_iban(text["iban"], invoice_text) else None, reference=text["reference"] if is_payment_reference(text["reference"], invoice_text) else None),
     )
 
 
@@ -321,6 +328,10 @@ def with_legal_form(name: str | None, invoice_text: str) -> str | None:
     return invoice_text[match.start():match.end()] if match else name
 
 
+def is_printed_iban(iban: str | None, invoice_text: str) -> bool:
+    return is_iban_shaped(iban) and is_printed_code(iban, invoice_text)
+
+
 def is_iban_shaped(iban: str | None) -> bool:
     """Country letters and check digits; an RF or QR payment reference copied into the IBAN is not one."""
     return bool(iban) and IBAN_SHAPE.fullmatch(without_spaces(iban)) is not None
@@ -330,13 +341,15 @@ def is_payment_reference(reference: str | None, invoice_text: str) -> bool:
     """A QR reference (27 digits) or a creditor reference (RF) that the text prints; free text after the label is not one."""
     if not reference or PAYMENT_REFERENCE.fullmatch(without_spaces(reference)) is None:
         return False
-    # Tags and pipes go first, so a reference split across table cells still counts as printed.
-    return compact(reference) in compact(re.sub(r"<[^>]+>|\|", "", invoice_text))
+    return is_printed_code(reference, invoice_text)
 
 
 def is_invoice_number(number: str | None, invoice_text: str) -> bool:
-    """A copied label word (Rechnung, Facture) or an order number is not the invoice number."""
-    return bool(number) and any(char.isdigit() for char in number) and not labelled_only_as_order(number, invoice_text)
+    """Printed as a whole token, and neither a copied label word (Rechnung, Facture) nor an order number."""
+    if not number or not any(char.isdigit() for char in number):
+        return False
+    printed = re.search(r"(?<!\w)" + re.escape(number) + r"(?!\w)", invoice_text, re.IGNORECASE)
+    return bool(printed) and not labelled_only_as_order(number, invoice_text)
 
 
 def labelled_only_as_order(number: str, invoice_text: str) -> bool:

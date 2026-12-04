@@ -356,3 +356,17 @@ def test_due_date_before_the_issue_date_fails(tmp_path):
         return {hit.rule for hit in check(InvoiceExtraction(issued_on=issued, due_on=due), records)}
     assert "due_before_issue" in rules(date(2026, 2, 10), date(2026, 2, 9))
     assert "due_before_issue" not in rules(date(2026, 2, 10), date(2026, 2, 10)) | rules(date(2026, 2, 10), None)
+
+
+def test_invoice_number_must_be_printed_as_a_whole_token():
+    assert is_invoice_number("2025-0012", "Rechnung Nr. 2025-0012")
+    assert not is_invoice_number("2025-001", "Rechnung Nr. 2025-0012")
+    assert not is_invoice_number("2025-0013", "Rechnung Nr. 2025-0012")
+
+
+def test_iban_the_text_never_prints_is_dropped():
+    from invoice_pipeline.extraction import is_printed_iban
+    text = "IBAN: CH56 0483 5012 3456 7800 9"
+    assert is_printed_iban("CH5604835012345678009", text)
+    assert not is_printed_iban("CH5604835012345678008", text)
+    assert is_printed_iban("CH5604835012345678009", "<td>CH56 0483 5012</td><td>3456 7800 9</td>")
