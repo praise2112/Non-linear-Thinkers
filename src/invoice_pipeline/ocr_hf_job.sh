@@ -17,6 +17,17 @@ echo "pdfs=$(ls "$WORK/pdfs" | wc -l) pages=$pages gpu=$(nvidia-smi --query-gpu=
   && /work/paddle/bin/pip install -q paddleocr==3.7.0 pymupdf==1.27.2.3 httpx pillow numpy) > "$OUT/paddle_install.log" 2>&1 &
 install_pid=$!
 
+# vLLM's first start compiles Triton kernels for minutes; the dataset may hold that cache for this GPU model.
+export TRITON_CACHE_DIR=/work/triton_cache
+cache_tar=triton_cache/$(nvidia-smi --query-gpu=name --format=csv,noheader | head -1 | tr ' ' _).tar
+mkdir -p "$TRITON_CACHE_DIR"
+hf download "$DATASET" --repo-type dataset --include "$cache_tar" --local-dir /work/cache --format quiet >/dev/null
+if [ -f "/work/cache/$cache_tar" ]; then
+  tar xf "/work/cache/$cache_tar" -C "$TRITON_CACHE_DIR" && echo "triton_cache=$cache_tar" | tee -a "$OUT/timings.txt"
+else
+  echo "triton_cache=none ($cache_tar not in the dataset)" | tee -a "$OUT/timings.txt"
+fi
+
 SECONDS=0
 PYTHONPATH=src python3 -m invoice_pipeline.ocr --pdf-dir "$WORK/pdfs" --out-dir "$OUT/ocr" --workers 64 \
   --serve-args="--no-enable-prefix-caching --mm-processor-cache-gb 0 --max-num-batched-tokens 16384" 2>&1 | tee "$OUT/ocr.log"
