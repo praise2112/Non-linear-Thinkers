@@ -240,3 +240,10 @@ def test_null_number_is_not_asked_again():
     assert reask_number(client, None, "Beleg-Nr.\n2025-0056") is None
     assert client.calls == 0
     assert reask_number(client, "Faktura", "Beleg-Nr.\n2025-0056") == "2025-0056"
+
+
+def test_base_printed_on_a_zero_rate_line_completes_the_vat_bases():
+    text = "Montant hors TVA 89 941,75\nTVA 0 % de 228,00 = 0,00\nTVA 8,1 % de 89 713,75 = 7 266,81"
+    block = totals(89941.75, [(8.1, 89713.75, 7266.81)], 97208.56)
+    assert check_sums(block, text) == []
+    assert check_sums(block, text.replace("TVA 0 %", "Rabatt")) != []

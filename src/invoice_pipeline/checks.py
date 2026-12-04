@@ -8,10 +8,11 @@ from pathlib import Path
 from utils.models import InvoiceExtraction
 
 from .extraction import PRINTED_UID, digits
-from .printed import compact, iban_checksum_ok
+from .printed import compact, iban_checksum_ok, is_printed_amount
 from .totals import TotalsBlock
 
 ROUNDING = 0.06
+ZERO_RATE = re.compile(r"(?<![\d.,])0(?:[.,]0+)?\s?%")
 
 
 @dataclass(frozen=True)
@@ -73,7 +74,12 @@ def check(extraction: InvoiceExtraction, records: Records) -> list[RuleHit]:
     return hits
 
 
-def check_sums(totals: TotalsBlock) -> list[RuleHit]:
+def printed_at_zero_rate(amount: float, invoice_text: str) -> bool:
+    """A base the totals read left out, printed on a 0 % VAT line, so the bases do add up."""
+    return amount > 0 and any(ZERO_RATE.search(line) and is_printed_amount(amount, line) for line in invoice_text.splitlines())
+
+
+def check_sums(totals: TotalsBlock, invoice_text: str = "") -> list[RuleHit]:
     """The printed arithmetic: each VAT line is rate x base, and subtotal plus VAT is the total."""
     hits = []
     for line in totals.vat_lines:
@@ -87,6 +93,7 @@ def check_sums(totals: TotalsBlock) -> list[RuleHit]:
             hits.append(RuleHit("sums_wrong", f"subtotal {totals.subtotal:.2f} + VAT {vat:.2f} = {totals.subtotal + vat:.2f}, printed total {totals.total:.2f}"))
     bases = [line.base for line in totals.vat_lines if line.base is not None]
     complete_bases = bases and len(bases) == len(totals.vat_lines)
-    if totals.subtotal is not None and complete_bases and abs(sum(bases) - totals.subtotal) > ROUNDING:
+    shortfall = totals.subtotal - sum(bases) if totals.subtotal is not None and complete_bases else 0
+    if abs(shortfall) > ROUNDING and not printed_at_zero_rate(shortfall, invoice_text):
         hits.append(RuleHit("sums_wrong", f"VAT bases add up to {sum(bases):.2f}, printed subtotal {totals.subtotal:.2f}"))
     return hits

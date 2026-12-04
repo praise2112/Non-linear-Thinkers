@@ -80,9 +80,9 @@ def main():
         if args.second_text_dir:
             second_text = (args.second_text_dir / f"{invoice_id}.txt").read_text()
             extraction = with_printed_spelling(extraction, second_text)
-        sums = check_sums(totals)
+        sums = check_sums(totals, text)
         if sums:
-            sums = check_sums(with_reported_amounts(extract_totals(decider, text), extraction))
+            sums = check_sums(with_reported_amounts(extract_totals(decider, text), extraction), text)
         hits = check(extraction, records) + sums
         decision = decide(decider, extraction, hits)
         return {"id": invoice_id, "extraction": extraction, "decision": decision.decision,
