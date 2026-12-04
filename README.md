@@ -39,7 +39,7 @@ You need:
   the project environment: `uv tool install vllm==0.34.0`. Without a GPU here, run the model on
   another machine (below) and point `OCR_BASE_URL` at it;
 - the Apertus gateway in `.env` (copy `.env.example`): `LLM_NAME` (the 8B reader),
-  `LLM_DECISION_NAME` (the 70B decider), `LLM_BASE_URL` and `LLM_API_KEY`. A value set in `.env`
+  `LLM_SECOND_READER_NAME` (the 70B, called only when a check asks for a second read), `LLM_BASE_URL` and `LLM_API_KEY`. A value set in `.env`
   wins over the same variable in the shell; an empty one leaves the shell's.
 
 Then:
@@ -108,7 +108,9 @@ How it works:
 5. Apertus 8B reads the totals block; code checks that the lines add up, and Apertus 70B reads it
    again when they do not.
 6. Code checks the invoice against the company records in `data/elsinore.sqlite`.
-7. Apertus 70B decides `pay` or `not_pay` from the extraction and the checks, and gives a reason.
+7. Apertus 8B decides `pay` or `not_pay` from the extraction and the checks, and gives a reason.
+   The 70B runs on about 1 invoice in 11: the second reads in steps 3 and 5, and any answer the
+   8B gives without valid JSON.
 
 [MODELS.md](MODELS.md) lists every model we used, with its revision, role and licence.
 

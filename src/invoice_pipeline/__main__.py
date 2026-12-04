@@ -51,16 +51,16 @@ def main():
     else:
         ids = sorted(path.stem for path in args.text_dir.glob("*.txt"))
     reader = ApertusClient(os.environ["LLM_NAME"], args.cache_dir)
-    if "LLM_DECISION_NAME" not in os.environ:
-        print(f"LLM_DECISION_NAME is not set: the 70B steps run on {os.environ['LLM_NAME']}", file=sys.stderr)
-    decider = ApertusClient(os.environ.get("LLM_DECISION_NAME", os.environ["LLM_NAME"]), args.cache_dir)
+    if "LLM_SECOND_READER_NAME" not in os.environ:
+        print(f"LLM_SECOND_READER_NAME is not set: the 70B steps run on {os.environ['LLM_NAME']}", file=sys.stderr)
+    second_reader = ApertusClient(os.environ.get("LLM_SECOND_READER_NAME", os.environ["LLM_NAME"]), args.cache_dir)
     records = Records(args.records)
 
     def with_fallback(read, text):
         try:
             return read(reader, text)
         except ApertusAnswerError:
-            return read(decider, text)
+            return read(second_reader, text)
 
     def run_or_hold(invoice_id: str) -> dict:
         """An invoice the pipeline cannot read is not paid; the error goes into its reason."""
@@ -76,15 +76,15 @@ def main():
         totals = with_fallback(extract_totals, text)
         extraction = without_unprinted_total(with_fallback(extract, text), totals, text)
         extraction = with_totals_subtotal(extraction, totals, text)
-        extraction = with_reasked_iban(decider, extraction, text)
+        extraction = with_reasked_iban(second_reader, extraction, text)
         if args.second_text_dir:
             second_text = (args.second_text_dir / f"{invoice_id}.txt").read_text()
             extraction = with_printed_spelling(extraction, second_text)
         sums = check_sums(totals, text)
         if sums:
-            sums = check_sums(with_reported_amounts(extract_totals(decider, text), extraction), text)
+            sums = check_sums(with_reported_amounts(extract_totals(second_reader, text), extraction), text)
         hits = check(extraction, records) + sums
-        decision = decide(decider, extraction, hits)
+        decision = decide(reader, extraction, hits)
         return {"id": invoice_id, "extraction": extraction, "decision": decision.decision,
                 "apertus_reason": decision.reason, "rules_fired": [asdict(hit) for hit in hits]}
 
@@ -100,7 +100,7 @@ def main():
             reasons.write(json.dumps({**result, "extraction": result["extraction"].model_dump(mode="json")},
                                      ensure_ascii=False) + "\n")
     print(f"wrote {len(results)} predictions to {args.out} and reasons to {reasons_path}")
-    for client in (reader, decider):
+    for client in (reader, second_reader):
         print(f"{client.model}: {client.gateway_calls} gateway calls, {client.tokens} tokens (cache hits are free)")
     failed = [result["id"] for result in results if result["apertus_reason"].startswith(PIPELINE_ERROR)]
     if failed:
