@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To pay, or not to pay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+<style>
+  :root {
+    --ink: #2a1d18; --ink-soft: #6f6157; --faint: #b3a596; --paper: #fbf7ee; --washi: #f3ecdd; --grid: #e6dbc4;
+    --wood: #b9824e; --wood-dark: #6b4a2e; --tatami: #d9c98c; --tatami-edge: #5d6b3a;
+    --apertus: #e58a4e; --apertus-dark: #b9541f;
+    --code: #3f63b0;
+    --pay: #4f9a57; --pay-dark: #2f6e3c; --pay-light: #e2f0dc;
+    --not: #b7354b; --not-dark: #7f1f33; --not-light: #f8e1e4;
+    --mark: #f3e6bf; --mark-strong: #ead08a;
+    --display: "Shippori Mincho B1", "Hiragino Mincho ProN", Georgia, serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+    --cut: 2px 3px 0 rgba(58, 36, 23, 0.12);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font: 16px/1.4 var(--body); color: var(--ink); min-height: 100vh; background: var(--washi); }
+  button { font: inherit; color: inherit; }
+  .quiet { color: var(--ink-soft); }
+
+  header { display: flex; align-items: center; gap: 10px 22px; flex-wrap: wrap; padding: 10px 24px; background: var(--ink);
+           color: var(--paper); border-bottom: 4px solid var(--wood); }
+  .brand h1 { font: 800 28px/1.05 var(--display); margin: 0; letter-spacing: 0.01em; }
+  .brand h1 span { color: #cdb9a6; font-weight: 600; }
+  .brand .team { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #cdb9a6; margin-top: 3px; }
+  #runtime { margin-left: auto; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; }
+  .chip { border: 1px solid #5a4a40; border-radius: 999px; padding: 4px 10px; color: #e9dccb; white-space: nowrap; }
+  .chip.live { background: var(--pay); border-color: var(--pay); color: #fff; font-weight: 700; }
+  .chip.live::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #fff; margin-right: 6px;
+                       animation: blink 1.2s ease-in-out infinite; }
+  .chip.replay { background: #f2b43a; border-color: #f2b43a; color: var(--ink); font-weight: 700; }
+  .seg { display: flex; border: 1px solid #5a4a40; border-radius: 999px; overflow: hidden; }
+  .seg[hidden] { display: none; }
+  .seg button { border: 0; background: transparent; color: #e9dccb; padding: 4px 11px; font-size: 13px; cursor: pointer; }
+  .seg button.on { background: var(--paper); color: var(--ink); font-weight: 700; }
+  .seg button:disabled { cursor: wait; }
+
+  /* The dojo: the duel, then the pipeline it is fought with */
+  #arena { position: relative; overflow: hidden; padding: 16px 24px 0; border-bottom: 3px solid var(--wood-dark);
+           background: linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 100% 72px,
+                       linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 72px 100%, #f6efe0; }
+  #arena::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 26px; background: var(--tatami);
+                  border-top: 3px solid var(--tatami-edge); }
+  .duel { position: relative; z-index: 1; display: grid; grid-template-columns: auto 1fr auto; align-items: end; gap: 12px;
+          max-width: 1320px; margin: 0 auto; }
+  .fighter { position: relative; display: flex; flex-direction: column; align-items: center; width: 130px; cursor: pointer;
+             -webkit-tap-highlight-color: transparent; }
+  .fighter svg { width: 100%; height: auto; overflow: visible; filter: drop-shadow(3px 4px 0 rgba(42, 29, 24, 0.2));
+                 transform-origin: 50% 100%; animation: bob 2.4s ease-in-out infinite; transition: transform 0.5s, filter 0.5s; }
+  #fighter-not svg { animation-delay: -1.2s; }
+  .fighter .tag { font: 800 13px/1 var(--display); letter-spacing: 0.06em; color: var(--paper); padding: 6px 10px; border-radius: 4px;
+                  margin: 2px 0 4px; position: relative; z-index: 2; white-space: nowrap; }
+  #fighter-pay .tag { background: var(--pay-dark); }
+  #fighter-not .tag { background: var(--not-dark); }
+  .fighter .flag { opacity: 0; transform: translateY(30px) scaleY(0.2); transform-origin: 50% 100%; transition: all 0.5s cubic-bezier(.2, 1.6, .4, 1); }
+  .fighter.win .flag { opacity: 1; transform: none; }
+  .fighter.win .flag path { animation: wave 0.8s ease-in-out infinite; transform-origin: 0 50%; }
+  .fighter .slash { position: absolute; top: 30%; left: -10%; width: 120%; height: 4px; border-radius: 2px; opacity: 0; pointer-events: none;
+                    background: linear-gradient(90deg, transparent, #fff 40%, #fff 60%, transparent); transform: rotate(-28deg) scaleX(0); }
+  .fighter.poke .slash { animation: slash 0.35s ease-out; }
+  .fighter.poke svg, .fighter.hop svg { animation: hop 0.45s ease-out; }
+  .fighter .bubble { position: absolute; top: -6px; left: 50%; transform: translate(-50%, -100%) scale(0.6); opacity: 0; pointer-events: none;
+                     background: var(--paper); border-radius: 10px; padding: 5px 10px; font: 600 13px var(--body); white-space: nowrap;
+                     box-shadow: var(--cut); transition: all 0.2s; z-index: 3; }
+  .fighter.talk .bubble { opacity: 1; transform: translate(-50%, -100%) scale(1); }
+  #fighter-pay .bubble, #fighter-pay.talk .bubble { left: 0; translate: 50% 0; }
+  #fighter-not .bubble, #fighter-not.talk .bubble { left: auto; right: 0; translate: 50% 0; }
+  .fighter.win svg { animation: cheer 0.55s ease-in-out 3; transform: scale(1.12); filter: drop-shadow(0 0 14px rgba(242, 180, 58, 0.85)); }
+  .fighter.bow svg { animation: none; transform: rotate(18deg) translateY(16px) scale(0.86); filter: saturate(0.25) brightness(0.92); }
+  #fighter-pay.bow svg { transform: rotate(-18deg) translateY(16px) scale(0.86); }
+  .fighter.bow .tag { opacity: 0.45; }
+
+  .middle { min-width: 0; padding-bottom: 34px; text-align: center; }
+  #intro { font: 600 clamp(20px, 2.4vw, 32px)/1.25 var(--display); margin: 0 auto 6px; max-width: 820px; }
+  #intro-sub { font-size: 15px; color: var(--ink-soft); margin: 0 0 16px; }
+  #now { display: flex; justify-content: center; align-items: baseline; gap: 14px; margin-bottom: 4px; min-height: 30px; }
+  #now-name { font: 600 14px var(--mono); color: var(--ink-soft); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #clock { font: 800 26px/1 var(--body); font-variant-numeric: tabular-nums; }
+  .rope { position: relative; height: 30px; margin: 0 -14px 12px; --pull: 0; }
+  .rope::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 6px; margin-top: -3px; border-radius: 3px;
+                  background: repeating-linear-gradient(115deg, #c8a06a 0 8px, #9c7442 8px 14px); }
+  .rope .center { position: absolute; left: 50%; top: 2px; bottom: 2px; width: 2px; background: rgba(42, 29, 24, 0.3); }
+  .knot { position: absolute; top: -6px; left: calc(50% + var(--pull) * 42%); width: 32px; height: 42px; margin-left: -16px;
+          background: var(--paper); border-radius: 3px; box-shadow: var(--cut); transform: rotate(-6deg);
+          transition: left 0.6s cubic-bezier(.3, 1.4, .5, 1); }
+  .knot::before { content: ""; position: absolute; inset: 8px 6px auto; height: 20px;
+                  background: repeating-linear-gradient(var(--ink-soft) 0 2px, transparent 2px 6px); opacity: 0.5; }
+
+  /* Pipeline diagram: nodes light up as their stage runs */
+  #pipeline { position: relative; display: grid; grid-template-columns: 0.7fr 1.25fr 1.1fr 0.9fr 0.9fr 1fr; gap: 0 34px; align-items: center;
+              background: rgba(251, 247, 238, 0.94); border-radius: 10px; padding: 12px 14px; box-shadow: var(--cut); text-align: left; }
+  #wires { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+  #wires path { fill: none; stroke: var(--faint); stroke-width: 1.6; }
+  #wires path.live { stroke: var(--apertus); stroke-dasharray: 5 5; animation: flow 0.6s linear infinite; }
+  #wires path.done { stroke: var(--ink); }
+  .col { display: flex; flex-direction: column; gap: 8px; }
+  .node { position: relative; z-index: 1; border: 1.5px solid var(--grid); border-radius: 8px; background: var(--paper); padding: 6px 9px 7px;
+          transition: border-color 0.3s, background 0.3s, opacity 0.3s, transform 0.3s; }
+  .node b { display: block; font-size: 13.5px; line-height: 1.2; }
+  .node small { display: block; font-size: 11px; line-height: 1.3; color: var(--ink-soft); }
+  .node .t { float: right; margin: 1px 0 0 6px; font: 600 11px var(--mono); color: var(--ink-soft); }
+  .node.apertus b::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--apertus); margin-right: 6px; vertical-align: 1px; }
+  .node.code b::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; background: var(--code); margin-right: 6px; vertical-align: 1px; }
+  .node.optional { border-style: dashed; }
+  .node.running { border-color: var(--apertus); box-shadow: 0 0 0 3px rgba(229, 138, 78, 0.18); animation: glow 1.2s ease-in-out infinite; }
+  .node.done { border-color: var(--ink); }
+  .node.skipped { opacity: 0.45; }
+  .node.failed { border-color: var(--not); background: var(--not-light); }
+  .node.verdict-pay { border-color: var(--pay); background: var(--pay-light); }
+  .node.verdict-not_pay { border-color: var(--not); background: var(--not-light); }
+  body.idle .node { border-color: #cbbda5; }
+
+  /* Samples and the upload card */
+  #samples { padding: 14px 24px 6px; }
+  #samples h2 { font: 800 19px/1 var(--display); margin: 0 0 10px; }
+  #sample-list { display: flex; gap: 14px; overflow-x: auto; overflow-y: hidden; padding: 4px 4px 12px; scroll-snap-type: x mandatory; }
+  .card { flex: 0 0 176px; scroll-snap-align: start; text-align: left; cursor: pointer; border: 0; padding: 0; background: var(--paper);
+          border-radius: 10px; box-shadow: var(--cut); overflow: hidden; position: relative; transition: transform 0.2s, box-shadow 0.2s; }
+  .card:hover:not(:disabled) { transform: translateY(-3px); box-shadow: 4px 7px 0 rgba(58, 36, 23, 0.14); }
+  .card:disabled { cursor: wait; opacity: 0.55; }
+  .card.current { outline: 2px solid var(--ink); opacity: 1; }
+  .card img { display: block; width: 100%; height: 118px; object-fit: cover; object-position: top; background: #fff; border-bottom: 1px solid var(--grid); }
+  .card .text { display: block; padding: 8px 10px 9px; }
+  .card .vendor { display: block; font-weight: 700; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card .teaser { display: block; font-size: 13px; color: var(--ink-soft); }
+  .card .verdict-badge { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; justify-content: space-between; align-items: center;
+                         font: 800 12px var(--body); letter-spacing: 0.04em; color: #fff; border-radius: 6px; padding: 4px 8px; }
+  .card .verdict-badge.pay { background: var(--pay); }
+  .card .verdict-badge.not_pay { background: var(--not); }
+  .card .verdict-badge.error { background: #a0782a; }
+  .card .verdict-badge span { font: 600 11px var(--mono); white-space: nowrap; }
+  .card.upload { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; min-height: 168px;
+                 background: transparent; border: 2px dashed var(--faint); box-shadow: none; color: var(--ink-soft); padding: 12px; }
+  .card.upload b { font-size: 26px; line-height: 1; color: var(--ink); }
+  .card.upload input { display: none; }
+  body.dragging .card.upload, body.dragging #arena { outline: 3px dashed var(--apertus); outline-offset: -6px; }
+
+  /* The board */
+  main { display: grid; grid-template-columns: 30fr 28fr 42fr; gap: 16px; padding: 8px 24px 22px; align-items: start; }
+  body.idle main { display: none; }
+  .panel { background: var(--paper); border-radius: 12px; box-shadow: var(--cut); padding: 14px 16px; min-width: 0; }
+  .panel h2 { font: 800 18px/1.1 var(--display); margin: 0 0 10px; }
+  .panel h2 .quiet { font: 400 12px var(--body); margin-left: 6px; }
+  .panel h3 { font: 700 11.5px/1.2 var(--body); text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft); margin: 16px 0 8px; }
+
+  /* Each page is sized to fit the viewer whole, so a second page is one scroll or click away. */
+  #pages { display: grid; gap: 10px; height: 58vh; overflow: auto; border-radius: 6px; position: relative; padding: 6px;
+           background: var(--washi); container-type: size; scroll-snap-type: y proximity; }
+  #pages img { max-width: 100%; max-height: 100cqh; margin: 0 auto; display: block; border-radius: 4px; scroll-snap-align: start;
+               box-shadow: 0 1px 4px rgba(42, 29, 24, 0.25); cursor: zoom-in; }
+  #page-bar { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 6px; font: 600 12px var(--mono);
+              color: var(--ink-soft); }
+  #page-bar[hidden], #lightbox .flip[hidden] { display: none; }
+  #page-bar button, #lightbox .flip { font: 700 15px/1 var(--body); color: var(--ink); background: var(--paper); border: 1px solid var(--grid);
+                                      border-radius: 999px; width: 28px; height: 28px; cursor: pointer; }
+  #page-bar button:disabled, #lightbox .flip:disabled { opacity: 0.35; cursor: default; }
+  #pages.scanning::after { content: ""; position: absolute; left: 0; right: 0; height: 18%; top: 0; pointer-events: none;
+                           background: linear-gradient(transparent, rgba(229, 138, 78, 0.3) 70%, var(--apertus) 72%, transparent 74%);
+                           animation: scan 1.6s ease-in-out infinite; }
+  #ocr-panel { max-height: 40vh; overflow: auto; margin-top: 10px; border-radius: 6px; background: var(--washi); }
+  #ocr { font: 12.5px/1.5 var(--mono); padding: 8px 0; }
+  #ocr div { padding: 0 10px; white-space: pre-wrap; word-break: break-word; transition: background 0.3s; }
+  #ocr div:empty { display: none; }
+  #ocr div.hit { background: var(--mark); }
+  #ocr div.focus { background: var(--mark-strong); box-shadow: inset 3px 0 0 var(--ink); }
+  #ocr .n { color: var(--faint); display: inline-block; width: 3em; user-select: none; }
+
+  #timeline { position: relative; padding-top: 18px; }
+  .lane { display: grid; grid-template-columns: 132px 1fr; align-items: center; height: 20px; }
+  .lane .who { font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink-soft); }
+  .track { position: relative; height: 100%; border-left: 1.5px solid var(--ink); }
+  .bar { position: absolute; top: 5px; height: 10px; min-width: 3px; border-radius: 3px; background: var(--lane);
+         transition: left 0.12s linear, width 0.12s linear; }
+  .bar.open { background: repeating-linear-gradient(-45deg, var(--lane) 0 5px, color-mix(in srgb, var(--lane) 50%, white) 5px 10px);
+              background-size: 14px 14px; animation: march 0.6s linear infinite; }
+  .bar .dur { position: absolute; left: calc(100% + 4px); top: -3px; font: 600 10.5px var(--mono); color: var(--ink-soft); white-space: nowrap; }
+  .lane.ocr { --lane: var(--wood-dark); }
+  .lane.apertus { --lane: var(--apertus); }
+  .lane.code { --lane: var(--code); }
+  .axis { position: relative; height: 18px; margin-left: 132px; font: 10.5px var(--mono); color: var(--ink-soft); }
+  .axis span { position: absolute; top: 3px; transform: translateX(-50%); white-space: nowrap; transition: left 0.3s; }
+  #timeline-grid { position: absolute; left: 132px; right: 0; top: 18px; bottom: 18px; pointer-events: none; }
+  .gridline { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--grid); transition: left 0.3s; }
+  .nowline { position: absolute; top: -4px; bottom: 0; width: 2px; background: var(--apertus); transition: left 0.12s linear; }
+  .nowline.total { background: var(--ink); }
+  .nowline.total::after { content: attr(data-total); position: absolute; top: -18px; left: 50%; transform: translateX(-50%); font: 700 11px var(--mono); color: var(--ink);
+                          background: var(--paper); padding: 0 4px; white-space: nowrap; }
+
+  ol#stages { list-style: none; margin: 0; padding: 0; }
+  #stages li { display: grid; grid-template-columns: 20px 1fr auto; gap: 0 8px; padding: 6px 0; border-bottom: 1px solid var(--washi); }
+  #stages .dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--grid); margin-top: 4px; }
+  #stages li.running .dot { border-color: var(--apertus); border-top-color: transparent; animation: spin 0.8s linear infinite; }
+  #stages li.done .dot { background: var(--ink); border-color: var(--ink); }
+  #stages li.skipped .dot { border-style: dashed; }
+  #stages li.failed .dot { background: var(--not); border-color: var(--not); }
+  #stages li.pending { color: var(--faint); }
+  #stages .name { font-weight: 600; font-size: 14.5px; }
+  #stages .at { font: 600 12.5px var(--mono); color: var(--ink-soft); }
+  #stages .detail { grid-column: 2 / 4; font-size: 13px; color: var(--ink-soft); }
+  #stages .detail:empty { display: none; }
+  #calls { font-size: 13px; color: var(--ink-soft); margin-top: 10px; }
+  #error { color: var(--not); font-weight: 700; }
+
+  #decision { border-radius: 10px; padding: 14px 16px; background: var(--washi); margin-bottom: 4px; }
+  #decision .waiting { font: 600 18px var(--display); color: var(--ink-soft); }
+  #decision .verdict { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+                       font: 800 clamp(30px, 3.4vw, 48px)/1 var(--display); }
+  #decision .verdict span { font: 700 18px var(--body); color: var(--ink); }
+  #decision .rules { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  #decision .reason { font-size: 16px; margin-top: 8px; color: var(--ink); }
+  #decision.pay { background: var(--pay-light); color: var(--pay-dark); box-shadow: inset 4px 0 0 var(--pay); }
+  #decision.not_pay { background: var(--not-light); color: var(--not); box-shadow: inset 4px 0 0 var(--not); }
+  #decision.error { background: #fbf0d6; color: #6b4300; }
+  #decision.error .verdict { font-size: 28px; }
+  #decision.error .reason { font-size: 14px; }
+  .rule { display: inline-flex; gap: 6px; align-items: baseline; background: var(--not); color: #fff; border-radius: 5px; padding: 3px 9px;
+          font-size: 13.5px; font-weight: 700; }
+  .rule code { font: 11.5px var(--mono); opacity: 0.85; }
+
+  #fields { width: 100%; border-collapse: collapse; }
+  #fields td { padding: 4px 6px; border-bottom: 1px solid var(--washi); vertical-align: top; }
+  #fields td.label { color: var(--ink-soft); white-space: nowrap; width: 1%; font-size: 14px; }
+  #fields td.value { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #fields td.value.none { font-weight: 400; color: var(--faint); }
+  #fields td.where { font: 12px/1.45 var(--mono); color: var(--ink-soft); word-break: break-word; }
+  #fields td.where .line-no { color: var(--faint); margin-right: 6px; }
+  #fields td.where b { color: var(--ink); font-weight: 600; }
+  #fields tr { cursor: pointer; transition: background 0.2s; }
+  #fields tr:hover, #fields tr.focus { background: var(--mark); }
+  #fields .changed::after { content: "re-asked"; font: 700 10px var(--body); text-transform: uppercase; letter-spacing: 0.06em;
+                            border: 1px solid var(--apertus); color: var(--apertus-dark); border-radius: 4px; padding: 0 4px; margin-left: 6px; vertical-align: 2px; }
+
+  #controls { margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; list-style: none; }
+  #controls li { display: grid; grid-template-columns: 22px 1fr; align-items: start; gap: 0 6px; padding: 4px 6px; border-radius: 6px;
+                 font-size: 14px; transition: opacity 0.25s; }
+  #controls li.waiting { opacity: 0.15; }
+  #controls li:not(.waiting) .mark { animation: stamp 0.35s cubic-bezier(.2, 1.6, .4, 1); }
+  #controls .mark { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 12px;
+                    color: #fff; background: var(--code); }
+  #controls li.fail { grid-column: 1 / 3; background: var(--not-light); font-weight: 700; }
+  #controls li.fail .mark { background: var(--not); }
+  #controls li.skip .mark { background: var(--grid); color: var(--ink-soft); }
+  #controls li.skip { color: var(--ink-soft); }
+  #controls code { font: 11px var(--mono); color: var(--faint); display: block; font-weight: 400; }
+  #controls .evidence { grid-column: 2; font: 500 13.5px/1.35 var(--body); color: var(--not-dark); margin-top: 2px; }
+  details { margin-top: 14px; }
+  details summary { cursor: pointer; color: var(--ink-soft); font-size: 13px; }
+  pre#row { font: 12px/1.4 var(--mono); background: var(--washi); padding: 8px; border-radius: 6px; overflow: auto; }
+
+  /* The verdict reveal and the page lightbox */
+  .overlay { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 18px; background: rgba(42, 29, 24, 0.74);
+             backdrop-filter: blur(3px); cursor: pointer; }
+  .overlay[hidden] { display: none; }
+  #lightbox { grid-template-columns: auto minmax(0, 1fr) auto; gap: 14px; }
+  #lightbox img { max-width: 100%; max-height: calc(100vh - 36px); justify-self: center; border-radius: 6px;
+                  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); cursor: zoom-out; }
+  #lightbox .flip { width: 44px; height: 44px; font-size: 22px; }
+  #lightbox .count { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); color: var(--paper); font: 600 13px var(--mono); }
+
+  /* Chrome draws arrow buttons once the standard properties are set, so they go to other browsers only. */
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+  ::-webkit-scrollbar-button { display: none; }
+  ::-webkit-scrollbar-thumb { background: var(--faint); border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
+  ::-webkit-scrollbar-thumb:hover { background-color: var(--wood); }
+  @supports not selector(::-webkit-scrollbar) { * { scrollbar-width: thin; scrollbar-color: var(--faint) transparent; } }
+  .scroll-card { position: relative; width: min(940px, 100%); max-height: 100%; overflow: auto; background: var(--paper); border-radius: 12px;
+                 padding: clamp(18px, 4vw, 40px); text-align: center; box-shadow: 8px 10px 0 rgba(0, 0, 0, 0.25);
+                 border-top: 12px solid var(--wood); border-bottom: 12px solid var(--wood); }
+  .kicker { font: 700 14px var(--body); letter-spacing: 0.16em; text-transform: uppercase; color: var(--apertus-dark); display: flex; gap: 10px;
+            align-items: center; justify-content: center; }
+  .kicker svg { width: 30px; height: 30px; }
+  .hanko { display: inline-block; font: 800 clamp(52px, 11vw, 132px)/1 var(--display); margin: 16px 0 6px; padding: 0.06em 0.28em 0.12em;
+           border: 0.05em solid currentColor; border-radius: 0.1em; transform: rotate(-4deg); white-space: nowrap;
+           box-shadow: inset 0 0 0 0.03em var(--paper), inset 0 0 0 0.045em currentColor; }
+  #reveal.pay .hanko { color: var(--pay); }
+  #reveal.not_pay .hanko { color: var(--not); font-size: clamp(34px, 8vw, 96px); }
+  #reveal-time { font: 800 clamp(22px, 3vw, 34px)/1.1 var(--body); font-variant-numeric: tabular-nums; margin: 6px 0 14px; min-height: 1.1em; }
+  #reveal-time small { display: block; font: 500 13px var(--body); color: var(--ink-soft); margin-top: 4px; }
+  .reveal-rules { display: flex; flex-direction: column; gap: 6px; align-items: center; margin: 0 0 12px; }
+  .reveal-rules .rule { font-size: clamp(14px, 1.8vw, 18px); padding: 5px 12px; }
+  .reveal-rules .evidence { font-size: clamp(13px, 1.6vw, 16px); color: var(--not-dark); max-width: 700px; }
+  .reveal-rules .clean { font-size: clamp(15px, 1.9vw, 19px); color: var(--pay-dark); font-weight: 700; }
+  .sentence { font: 600 clamp(18px, 2.4vw, 27px)/1.35 var(--display); margin: 8px auto 6px; max-width: 760px; }
+  .sentence .w { display: inline-block; white-space: pre; }
+  #reveal-meta { font: 500 12.5px var(--mono); color: var(--ink-soft); margin-top: 6px; }
+  #reveal button { margin-top: 16px; border: 0; background: var(--ink); color: var(--paper); border-radius: 999px; padding: 10px 22px;
+                   font-weight: 700; cursor: pointer; }
+
+  body.idle .fighter { width: 170px; }
+  body.idle #now { display: none; }
+  body:not(.idle) #intro, body:not(.idle) #intro-sub { display: none; }
+
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes blink { 50% { opacity: 0.3; } }
+  @keyframes bob { 50% { transform: translateY(-5px); } }
+  @keyframes hop { 40% { transform: translateY(-24px) rotate(-5deg); } }
+  @keyframes cheer { 50% { transform: translateY(-28px) scale(1.12); } }
+  @keyframes wave { 50% { transform: skewY(-8deg) scaleX(0.92); } }
+  @keyframes slash { 0% { opacity: 1; transform: rotate(-28deg) scaleX(0); } 60% { opacity: 1; transform: rotate(-28deg) scaleX(1); } 100% { opacity: 0; transform: rotate(-28deg) scaleX(1); } }
+  @keyframes scan { 0% { top: -18%; } 100% { top: 100%; } }
+  @keyframes stamp { from { transform: scale(2.2); opacity: 0; } }
+  @keyframes march { to { background-position: 14px 0; } }
+  @keyframes flow { to { stroke-dashoffset: -10; } }
+  @keyframes glow { 50% { box-shadow: 0 0 0 6px rgba(229, 138, 78, 0.1); } }
+  @keyframes arrive { from { transform: translateY(12px); opacity: 0; } }
+  body.idle .card { animation: arrive 0.45s ease-out backwards; }
+  body.idle .card:nth-child(2) { animation-delay: 0.06s; }
+  body.idle .card:nth-child(3) { animation-delay: 0.12s; }
+  body.idle .card:nth-child(4) { animation-delay: 0.18s; }
+  body.idle .card:nth-child(n+5) { animation-delay: 0.24s; }
+
+  @media (min-width: 1100px) and (min-height: 760px) {
+    body:not(.idle) { height: 100vh; display: grid; grid-template-rows: auto auto auto 1fr; }
+    body:not(.idle) main { min-height: 0; align-items: stretch; }
+    body:not(.idle) .panel { overflow: auto; }
+    body:not(.idle) #scroll { display: flex; flex-direction: column; overflow: hidden; }
+    body:not(.idle) #pages { flex: 1 1 58%; height: auto; min-height: 0; }
+    body:not(.idle) #ocr-panel { flex: 1 1 42%; max-height: none; }
+    body:not(.idle) .fighter { width: 96px; }
+    body:not(.idle) #arena { padding-top: 8px; }
+    body:not(.idle) .middle { padding-bottom: 30px; }
+    body:not(.idle) #samples { padding-top: 8px; }
+    body:not(.idle) #samples h2 { display: none; }
+    body:not(.idle) #sample-list { padding-bottom: 6px; }
+    body:not(.idle) .card { flex-basis: 220px; display: grid; grid-template-columns: 42px 1fr; align-items: center; }
+    body:not(.idle) .card img { height: 54px; border: 0; border-right: 1px solid var(--grid); }
+    body:not(.idle) .card .text { padding: 4px 8px; }
+    body:not(.idle) .card .teaser { display: none; }
+    body:not(.idle) .card .verdict-badge { position: static; grid-column: 1 / 3; border-radius: 0; padding: 2px 8px; }
+    body:not(.idle) .card.upload { min-height: 0; display: flex; flex-direction: row; padding: 6px 10px; }
+    body:not(.idle) .card.upload b { font-size: 18px; }
+  }
+  @media (max-width: 1099px) {
+    main { grid-template-columns: 1fr 1fr; }
+    #evidence { grid-column: 1 / 3; grid-row: 1; }
+    #pipeline { grid-template-columns: repeat(3, 1fr); gap: 10px 18px; }
+    #wires { display: none; }
+  }
+  @media (max-width: 720px) {
+    body { font-size: 15px; }
+    header { padding: 8px 14px; }
+    .brand h1 { font-size: 21px; }
+    #runtime { margin-left: 0; width: 100%; }
+    #arena { padding: 12px 10px 0; }
+    .fighter, body.idle .fighter { width: 74px; }
+    .fighter .tag { font-size: 10px; padding: 4px 6px; }
+    #intro { font-size: 19px; }
+    #pipeline { grid-template-columns: 1fr 1fr; padding: 8px; gap: 6px 8px; }
+    .col { gap: 6px; }
+    .node small { display: none; }
+    .brand .team { font-size: 10.5px; }
+    .middle { display: contents; }
+    #intro, #intro-sub, #now { grid-column: 1 / 4; }
+    #intro { grid-row: 1; }
+    #intro-sub { grid-row: 2; margin-bottom: 4px; }
+    #now { grid-row: 2; }
+    #fighter-pay, #fighter-not { grid-row: 3; }
+    .rope { grid-column: 2; grid-row: 3; align-self: center; margin: 0 -8px; }
+    #pipeline { grid-column: 1 / 4; grid-row: 4; margin: 4px 0 12px; }
+    #arena::after { display: none; }
+    #samples { padding: 12px 12px 0; }
+    .card { flex-basis: 46%; }
+    main { grid-template-columns: 1fr; padding: 8px 12px 18px; gap: 16px; }
+    #evidence { grid-column: auto; grid-row: 1; }
+    .lane { grid-template-columns: 112px 1fr; }
+    .axis { margin-left: 112px; }
+    .axis span:nth-child(even) { display: none; }
+    #timeline-grid { left: 112px; }
+    #controls { grid-template-columns: 1fr; }
+    #controls li.fail { grid-column: auto; }
+    #fields tr { display: grid; grid-template-columns: auto 1fr; border-bottom: 1px solid var(--washi); }
+    #fields td { border: 0; padding: 3px 4px; }
+    #fields td.label { width: auto; }
+    #fields td.value { white-space: normal; text-align: right; }
+    #fields td.where { grid-column: 1 / 3; padding-bottom: 6px; }
+    #fields td.where:empty { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body class="idle">
+<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ninja" viewBox="0 0 120 140">
+      <ellipse cx="60" cy="134" rx="40" ry="5" fill="rgba(42,29,24,.18)"/>
+      <rect x="36" y="108" width="18" height="26" rx="8" style="fill: var(--suit-dark)"/>
+      <rect x="66" y="108" width="18" height="26" rx="8" style="fill: var(--suit-dark)"/>
+      <circle cx="60" cy="72" r="46" style="fill: var(--suit)"/>
+      <path d="M18 60 Q60 40 102 60 L102 70 Q60 52 18 70Z" fill="#2a2530"/>
+      <path d="M100 62 q16 -6 18 -20 q-6 12 -20 12Z M100 66 q18 2 20 -6 q-10 10 -20 2Z" fill="#2a2530"/>
+      <rect x="26" y="68" width="68" height="26" rx="13" fill="#fbf6ea"/>
+      <g class="eyes">
+        <ellipse cx="46" cy="81" rx="5" ry="6.5" fill="#2a1d18"/>
+        <ellipse cx="74" cy="81" rx="5" ry="6.5" fill="#2a1d18"/>
+        <circle cx="47.5" cy="78.5" r="1.6" fill="#fff"/><circle cx="75.5" cy="78.5" r="1.6" fill="#fff"/>
+      </g>
+      <path d="M38 72 L52 75 M82 72 L68 75" stroke="#2a1d18" stroke-width="3" stroke-linecap="round"/>
+      <rect x="22" y="100" width="76" height="8" rx="4" fill="#2a2530"/>
+      <path d="M30 40 Q40 28 52 30" stroke="rgba(255,255,255,.35)" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 40 40">
+      <g fill="#e58a4e">
+        <circle cx="20" cy="20" r="12"/>
+        <path d="M20 1 l3 8 h-6Z M20 39 l3 -8 h-6Z M1 20 l8 3 v-6Z M39 20 l-8 3 v-6Z M6 6 l7 4 -3 3Z M34 34 l-7 -4 3 -3Z M34 6 l-4 7 -3 -3Z M6 34 l4 -7 3 3Z"/>
+      </g>
+      <rect x="9" y="14" width="22" height="4" rx="2" fill="#fbf6ea"/>
+      <circle cx="16" cy="22" r="1.6" fill="#2a1d18"/><circle cx="24" cy="22" r="1.6" fill="#2a1d18"/>
+      <path d="M16 26 q4 3 8 0" stroke="#2a1d18" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="brand">
+    <h1>To pay, <span>or not to pay</span></h1>
+    <div class="team">Non-linear Thinkers · Hack Apertus x Artificialy</div>
+  </div>
+  <div id="runtime"><div class="seg" id="model-seg" hidden></div></div>
+</header>
+
+<section id="arena">
+  <div class="duel">
+    <div class="fighter" id="fighter-pay" role="button" aria-label="To pay ninja">
+      <span class="bubble"></span>
+      <svg viewBox="0 0 120 170" style="--suit: var(--pay); --suit-dark: var(--pay-dark)" aria-hidden="true">
+        <g class="flag"><rect x="6" y="0" width="4" height="96" fill="#6b4a2e"/><path d="M10 2 h34 l-8 13 l8 13 h-34Z" fill="var(--pay)"/></g>
+        <use href="#ninja" x="0" y="30" width="120" height="140"/>
+      </svg>
+      <span class="slash"></span>
+      <div class="tag">TO PAY</div>
+    </div>
+    <div class="middle">
+      <p id="intro">Every invoice starts a duel. Apertus reads, code verifies, Apertus decides and says why.</p>
+      <p id="intro-sub">Pick an invoice below, or drop your own PDF anywhere on the page.</p>
+      <div id="now"><span id="now-name"></span><span id="clock">0.0 s</span></div>
+      <div class="rope" id="rope"><span class="center"></span><span class="knot"></span></div>
+      <div id="pipeline" aria-label="The pipeline">
+        <svg id="wires" aria-hidden="true"></svg>
+        <div class="col"><div class="node" id="n-pdf" data-stages="pdf"><b>PDF</b><small>pages rendered</small></div></div>
+        <div class="col">
+          <div class="node" id="n-ocr" data-stages="pages_rendered ocr_text"><b>LightOnOCR-3 4B</b><small data-role="OCR"></small></div>
+          <div class="node" id="n-second" data-stages="second_text"><b>PP-OCRv6</b><small data-role="Second OCR"></small></div>
+          <div class="node" id="n-qr" data-stages="qr"><b>QR code</b><small data-role="QR code"></small></div>
+        </div>
+        <div class="col">
+          <div class="node apertus" id="n-fields" data-stages="fields_read"><b>Apertus reads fields</b><small data-role="Apertus"></small></div>
+          <div class="node apertus" id="n-totals" data-stages="totals_read"><b>Apertus reads totals</b><small data-role="Apertus"></small></div>
+        </div>
+        <div class="col"><div class="node code" id="n-checks" data-stages="checks"><b>Code checks</b><small>sums, IBAN, records, QR</small></div></div>
+        <div class="col"><div class="node apertus optional" id="n-reasks" data-stages="reasks totals_rechecked"><b>Re-asks</b><small>only if a check fails</small></div></div>
+        <div class="col"><div class="node apertus" id="n-decision" data-stages="decision"><b>Apertus decides</b><small>pay or not, and why</small></div></div>
+      </div>
+    </div>
+    <div class="fighter" id="fighter-not" role="button" aria-label="Not to pay ninja">
+      <span class="bubble"></span>
+      <svg viewBox="0 0 120 170" style="--suit: var(--not); --suit-dark: var(--not-dark)" aria-hidden="true">
+        <g class="flag"><rect x="110" y="0" width="4" height="96" fill="#6b4a2e"/><path d="M110 2 h-34 l8 13 l-8 13 h34Z" fill="var(--not)"/></g>
+        <use href="#ninja" x="0" y="30" width="120" height="140" transform="translate(120 0) scale(-1 1)"/>
+      </svg>
+      <span class="slash"></span>
+      <div class="tag">NOT TO PAY</div>
+    </div>
+  </div>
+</section>
+
+<section id="samples">
+  <h2>Pick an invoice to judge</h2>
+  <div id="sample-list">
+    <label class="card upload" id="upload-card"><b>+</b>Drop or choose your own PDF<input type="file" id="file" accept="application/pdf"></label>
+  </div>
+</section>
+
+<main>
+  <section class="panel" id="scroll">
+    <h2>The invoice <span class="quiet" id="ocr-source"></span></h2>
+    <div id="pages"></div>
+    <div id="page-bar" hidden><button type="button" id="page-prev" aria-label="previous page">&lsaquo;</button>
+      <span id="page-count"></span><button type="button" id="page-next" aria-label="next page">&rsaquo;</button></div>
+    <div id="ocr-panel"><div id="ocr"></div></div>
+  </section>
+  <section class="panel" id="log">
+    <h2>Timeline</h2>
+    <div id="timeline">
+      <div id="timeline-grid"></div>
+      <div id="lanes"></div>
+      <div class="axis" id="axis"></div>
+    </div>
+    <h3>Stages</h3>
+    <ol id="stages"></ol>
+    <div id="calls"></div>
+    <div id="error"></div>
+  </section>
+  <section class="panel" id="evidence">
+    <div id="decision"></div>
+    <h3>Fields Apertus read, and the line that prints each</h3>
+    <table id="fields"></table>
+    <h3>Code checks</h3>
+    <ul id="controls"></ul>
+    <details><summary>The submission row, as the batch run writes it</summary><pre id="row"></pre></details>
+  </section>
+</main>
+
+<div class="overlay" id="reveal" hidden>
+  <div class="scroll-card" role="dialog" aria-live="assertive">
+    <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg><span id="reveal-kicker">Apertus decides</span></div>
+    <div class="hanko" id="reveal-verdict"></div>
+    <div id="reveal-time"></div>
+    <div class="reveal-rules" id="reveal-rules"></div>
+    <div class="sentence" id="reveal-sentence"></div>
+    <div id="reveal-meta"></div>
+    <button type="button">See the evidence</button>
+  </div>
+</div>
+<div class="overlay" id="lightbox" hidden>
+  <button type="button" class="flip" id="lightbox-prev" aria-label="previous page">&lsaquo;</button>
+  <img alt="invoice page, enlarged">
+  <button type="button" class="flip" id="lightbox-next" aria-label="next page">&rsaquo;</button>
+  <span class="count" id="lightbox-count"></span>
+</div>
+<script>
+const STAGES = [
+  ["pdf", "PDF received"],
+  ["pages_rendered", "Pages rendered"],
+  ["ocr_text", "OCR text (LightOnOCR-3 4B)"],
+  ["second_text", "Second text (text layer or PP-OCRv6)"],
+  ["qr", "Payment QR code"],
+  ["fields_read", "Apertus 8B reads the fields"],
+  ["totals_read", "Apertus 8B reads the totals"],
+  ["reasks", "Re-asks"],
+  ["totals_rechecked", "Totals re-check"],
+  ["checks", "Code checks"],
+  ["decision", "Apertus 8B decides"],
+];
+const CONTROLS = [
+  ["missing_field", "UID, number, total and IBAN are printed"],
+  ["uid_unknown", "Vendor UID is in the records"],
+  ["already_paid", "Not paid before"],
+  ["blacklisted", "Not on the blacklist"],
+  ["iban_mismatch", "IBAN matches the vendor record"],
+  ["iban_checksum", "IBAN check digits (mod 97)"],
+  ["reference_checksum", "Payment reference check digits"],
+  ["due_before_issue", "Due date is after the issue date"],
+  ["sums_wrong", "Totals add up"],
+  ["qr_mismatch", "QR code agrees with the printed fields"],
+];
+const SAMPLES = {
+  "doc-2904ccd51d2b.pdf": ["Hofer IT Solutions GmbH", "A clean invoice?"],
+  "doc-16cbe14e820f.pdf": ["Hofer IT Solutions GmbH", "Same vendor, new bank?"],
+  "doc-0cf919e83d23.pdf": ["Arnold Revision AG", "A phone photo"],
+  "doc-b170e05c5ae5.pdf": ["Hofer Repairs AG", "Seen this one before?"],
+  "doc-0f2e7a785e68.pdf": ["Industrieservice Jacoby", "Needs a second look"],
+};
+const LANES = [
+  ["ocr", "LightOnOCR", "ocr"],
+  ["second", "PP-OCRv6", "ocr"],
+  ["qr", "QR decode", "ocr"],
+  ["fields", "Apertus: fields", "apertus"],
+  ["totals", "Apertus: totals", "apertus"],
+  ["reasks", "Apertus: re-asks", "apertus"],
+  ["checks", "Code checks", "code"],
+  ["decide", "Apertus decides", "apertus"],
+];
+const WIRES = [
+  ["n-pdf", "n-ocr"], ["n-pdf", "n-second"], ["n-pdf", "n-qr"],
+  ["n-ocr", "n-fields"], ["n-ocr", "n-totals"],
+  ["n-fields", "n-checks"], ["n-totals", "n-checks"],
+  ["n-checks", "n-reasks"], ["n-checks", "n-decision"], ["n-reasks", "n-decision"],
+];
+const TAUNTS = { pay: ["The supplier is waiting!", "Pay it!", "Hai!"], not: ["Not so fast!", "Show me the IBAN.", "Hmph."] };
+const VERDICTS = { pay: "PAY", not_pay: "DO NOT PAY" };
+const $ = (id) => document.getElementById(id);
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let state, timer, mode = {}, running = false, model;
+
+// All page text from invoices, the model or the server goes through textContent.
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function motion() { return calm ? null : window.gsap; }
+function secs(value) { return `${value.toFixed(1)} s`; }
+function money(value) { return value.toLocaleString("de-CH", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+function shown(value) {
+  if (value === null || value === undefined || value === "") return "none";
+  return typeof value === "number" ? money(value) : String(value);
+}
+function stem(name) { return name.replace(/\.pdf$/i, ""); }
+function shortModel(name) {
+  const size = /(\d+)b$/i.exec(name || "");
+  return size ? `${size[1]}B` : name;
+}
+function restartClass(node, name) {
+  node.classList.remove(name);
+  void node.offsetWidth;
+  node.classList.add(name);
+}
+
+function renderRuntime() {
+  const chips = [el("span", `chip ${mode.replay ? "replay" : "live"}`, mode.replay ? "Replay" : "Live")];
+  if (mode.replay) chips.push(el("span", "chip", "recorded OCR and Apertus answers"));
+  const gpu = (mode.stack || []).find(([role]) => role === "GPU");
+  if (gpu) chips.push(el("span", "chip", gpu[1]));
+  $("runtime").replaceChildren(...chips, $("model-seg"));
+  const roles = Object.fromEntries(mode.stack || []);
+  document.querySelectorAll("#pipeline small[data-role]").forEach((small) => {
+    const role = small.dataset.role;
+    const title = small.previousElementSibling.textContent;
+    const what = (roles[role] || "").replace(title, "").replace(/^[,\s]+/, "");
+    small.textContent = role === "Apertus" ? `v1.5 ${shortModel(model)}, ${what}` : what;
+  });
+  requestAnimationFrame(drawWires);
+}
+
+function pickModel(name) {
+  model = name;
+  document.querySelectorAll("#model-seg button").forEach((b) => b.classList.toggle("on", b.dataset.model === name));
+  renderRuntime();
+}
+
+fetch("/mode").then((r) => r.json()).then((m) => {
+  mode = m;
+  const models = m.models || [];
+  $("model-seg").replaceChildren(...models.map((name) => {
+    const button = el("button", "", `Apertus ${shortModel(name)}`);
+    button.type = "button";
+    button.dataset.model = name;
+    if (m.replay && name !== models[0]) button.title = "Replay: answers exist only for invoices run with this model before";
+    button.addEventListener("click", () => { if (!running) pickModel(name); });
+    return button;
+  }));
+  $("model-seg").hidden = models.length < 2;
+  pickModel(models[0]);
+});
+
+fetch("/samples").then((r) => (r.ok ? r.json() : [])).then((names) => {
+  const known = Object.keys(SAMPLES).filter((name) => names.includes(name));
+  const cards = [...known, ...names.filter((name) => !known.includes(name))].map((name) => {
+    const [vendor, teaser] = SAMPLES[name] || [stem(name), "A training invoice"];
+    const card = el("button", "card");
+    card.type = "button";
+    card.dataset.name = name;
+    const image = el("img");
+    image.src = `/previews/${encodeURIComponent(name)}`;
+    image.alt = "";
+    image.loading = "lazy";
+    const text = el("span", "text");
+    text.append(el("span", "vendor", vendor), el("span", "teaser", teaser));
+    card.append(image, text);
+    card.addEventListener("click", () => runSample(name));
+    return card;
+  });
+  $("sample-list").prepend(...cards);
+  $("samples").querySelector("h2").textContent = cards.length ? "Pick an invoice to judge" : "Judge an invoice";
+});
+
+async function runSample(name) {
+  if (running) return;
+  const response = await fetch(`/samples/${encodeURIComponent(name)}`);
+  if (!response.ok) return;
+  run(new File([await response.blob()], name, { type: "application/pdf" }));
+}
+
+function drawWires() {
+  const svg = $("wires");
+  if (getComputedStyle(svg).display === "none") return;
+  const box = $("pipeline").getBoundingClientRect();
+  svg.replaceChildren(...WIRES.map(([from, to]) => {
+    const a = $(from).getBoundingClientRect();
+    const b = $(to).getBoundingClientRect();
+    const x1 = a.right - box.left, y1 = a.top + a.height / 2 - box.top;
+    const x2 = b.left - box.left, y2 = b.top + b.height / 2 - box.top;
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute("d", `M${x1} ${y1} C${x1 + 18} ${y1}, ${x2 - 18} ${y2}, ${x2} ${y2}`);
+    path.dataset.from = from;
+    path.dataset.to = to;
+    return path;
+  }));
+  paintWires();
+}
+
+function paintWires() {
+  document.querySelectorAll("#wires path").forEach((path) => {
+    const from = $(path.dataset.from).classList, to = $(path.dataset.to).classList;
+    path.setAttribute("class", from.contains("done") && to.contains("running") ? "live"
+      : from.contains("done") && (to.contains("done") || to.contains("failed") || [...to].some((c) => c.startsWith("verdict"))) ? "done" : "");
+  });
+}
+
+// The checks light up one by one; the verdict and later events wait for the last one.
+function later(action) {
+  const run = state;
+  setTimeout(() => { if (state === run) action(); }, Math.max(0, run.revealDone - performance.now()));
+}
+
+function pull(value) {
+  state.pull = Math.max(-1, Math.min(1, value));
+  $("rope").style.setProperty("--pull", state.pull);
+}
+
+function fighters(winner) {
+  for (const side of ["pay", "not"]) {
+    const node = $(`fighter-${side}`);
+    node.classList.remove("win", "bow", "hop");
+    if (winner) node.classList.add((side === "pay") === (winner === "pay") ? "win" : "bow");
+  }
+}
+
+function hop(side) { restartClass($(`fighter-${side}`), "hop"); }
+
+function poke(side) {
+  const fighter = $(`fighter-${side}`);
+  const lines = TAUNTS[side];
+  fighter.querySelector(".bubble").textContent = lines[Math.floor(Math.random() * lines.length)];
+  restartClass(fighter, "poke");
+  fighter.classList.add("talk");
+  clearTimeout(fighter.talkTimer);
+  fighter.talkTimer = setTimeout(() => fighter.classList.remove("talk"), 1300);
+}
+
+function markCard(decision, seconds) {
+  const card = document.querySelector(`.card[data-name="${CSS.escape(state.name)}"]`);
+  if (!card) return;
+  card.querySelector(".verdict-badge")?.remove();
+  const badge = el("span", `verdict-badge ${decision}`, VERDICTS[decision] || "NOT DECIDED");
+  badge.append(el("span", "", `${shortModel(state.model)} · ${secs(seconds)}`));
+  card.prepend(badge);
+  motion()?.from(badge, { scale: 0.6, opacity: 0, duration: 0.35, ease: "back.out(2)" });
+}
+
+function setSamplesDisabled(disabled) {
+  document.querySelectorAll("#model-seg button, .card:not(.upload)").forEach((button) => { button.disabled = disabled; });
+  document.querySelectorAll(".card").forEach((card) => card.classList.toggle("current", disabled && card.dataset.name === state?.name));
+}
+
+function showError(message) {
+  clearInterval(timer);
+  closeOpenBars(serverNow());
+  running = false;
+  setSamplesDisabled(false);
+  $("error").textContent = message;
+  $("decision").className = "error";
+  $("decision").replaceChildren(el("div", "verdict", "NOT DECIDED"),
+    el("div", "reason", `${message} The batch run holds such an invoice as not_pay. Run it again, or switch to the replay tab.`));
+  markCard("error", serverNow());
+}
+
+function reset(name) {
+  state = { model, stages: Object.fromEntries(STAGES.map(([key]) => [key, { status: "pending" }])), calls: [], lines: [], fields: {},
+            started: performance.now(), revealDone: 0, hits: [], name, pull: 0 };
+  running = true;
+  const firstRun = document.body.classList.contains("idle");
+  document.body.classList.remove("idle");
+  setSamplesDisabled(true);
+  $("reveal").hidden = true;
+  $("now-name").textContent = name;
+  pull(0);
+  fighters(null);
+  $("pages").replaceChildren();
+  updatePageBar();
+  $("pages").classList.add("scanning");
+  $("ocr").replaceChildren(); $("ocr-source").textContent = "";
+  $("error").textContent = ""; $("calls").textContent = "";
+  $("fields").replaceChildren(); $("controls").replaceChildren(); $("row").textContent = "";
+  $("decision").className = "";
+  $("decision").replaceChildren(el("div", "waiting", "The duel is on: reading the invoice"));
+  $("stages").replaceChildren(...STAGES.map(([key, label]) => {
+    const li = el("li", "pending");
+    li.dataset.stage = key;
+    li.append(el("span", "dot"), el("span", "name", label.replace("Apertus 8B", `Apertus ${shortModel(state.model)}`)), el("span", "at"), el("span", "detail"));
+    return li;
+  }));
+  document.querySelectorAll(".node").forEach((node) => { node.className = node.className.replace(/ (running|done|skipped|failed|verdict-\S+)/g, ""); node.querySelector(".t")?.remove(); });
+  buildTimeline();
+  clearInterval(timer);
+  timer = setInterval(() => {
+    $("clock").textContent = secs((performance.now() - state.started) / 1000);
+    renderTimeline(serverNow());
+  }, 100);
+  setStage("pdf", "running", "");
+  requestAnimationFrame(drawWires);
+  if (firstRun) motion()?.from("main .panel", { y: 40, opacity: 0, stagger: 0.1, duration: 0.5, ease: "power3.out" });
+  if (matchMedia("(max-width: 720px)").matches) $("arena").scrollIntoView({ behavior: calm ? "auto" : "smooth" });
+}
+
+const RANK = ["running", "failed", "done", "skipped", "pending"];
+function setStage(key, status, detail, at) {
+  state.stages[key] = { status, at };
+  const li = $("stages").querySelector(`[data-stage="${key}"]`);
+  li.classList.remove("pending", "running", "done", "skipped", "failed");
+  li.classList.add(status);
+  li.querySelector(".at").textContent = at === undefined ? "" : secs(at);
+  li.querySelector(".detail").textContent = detail;
+  const node = document.querySelector(`.node[data-stages~="${key}"]`);
+  if (!node) return;
+  const parts = node.dataset.stages.split(" ").map((k) => state.stages[k]);
+  const nodeStatus = RANK.find((s) => parts.some((p) => p.status === s));
+  const shownStatus = nodeStatus === "pending" && parts.some((p) => p.status === "skipped") ? "skipped" : nodeStatus;
+  node.classList.remove("pending", "running", "done", "skipped", "failed");
+  if (shownStatus !== "pending") node.classList.add(shownStatus);
+  const times = parts.filter((p) => p.status === "done" && p.at !== undefined).map((p) => p.at);
+  node.querySelector(".t")?.remove();
+  if (times.length && shownStatus === "done") node.prepend(el("span", "t", secs(Math.max(...times))));
+  if (shownStatus === "running") motion()?.fromTo(node, { scale: 0.96 }, { scale: 1, duration: 0.35, ease: "back.out(2)" });
+  paintWires();
+}
+
+// Swimlanes: a bar opens when its work starts and grows until the event that ends it.
+function buildTimeline() {
+  state.lanes = {};
+  $("lanes").replaceChildren(...LANES.map(([key, label, kind]) => {
+    const row = el("div", `lane ${kind}`);
+    row.append(el("span", "who", label.replace("Apertus", `Apertus ${shortModel(state.model)}`)));
+    const track = el("div", "track");
+    row.append(track);
+    state.lanes[key] = { track, bars: [] };
+    return row;
+  }));
+  state.nowLine = el("div", "nowline");
+  state.scale = undefined;
+  renderTimeline(0);
+}
+
+function openBar(key, start) {
+  const bar = { start, end: null, node: el("div", "bar open") };
+  state.lanes[key].bars.push(bar);
+  state.lanes[key].track.append(bar.node);
+}
+
+function closeBar(key, end, start) {
+  const lane = state.lanes[key];
+  if (!lane.bars.some((bar) => bar.end === null)) openBar(key, start ?? end);
+  const bar = lane.bars.find((b) => b.end === null);
+  bar.end = end;
+  if (start !== undefined) bar.start = start;
+  bar.node.classList.remove("open");
+  if (end - bar.start >= 0.05) bar.node.append(el("span", "dur", secs(end - bar.start)));
+}
+
+function closeOpenBars(end) {
+  for (const key of Object.keys(state.lanes)) {
+    if (state.lanes[key].bars.some((bar) => bar.end === null)) closeBar(key, end);
+  }
+}
+
+function serverNow() {
+  return (performance.now() - state.started) / 1000 - (state.offset ?? 0);
+}
+
+function renderTimeline(now) {
+  const floor = mode.replay ? 1 : 4;
+  const scale = [1, 2, 4, 6, 8, 10, 15, 20, 30, 45, 60, 90, 120, 180, 300].find((s) => s >= Math.max(floor, now * 1.12)) || now * 1.15;
+  const tick = [0.25, 0.5, 1, 2, 5, 10, 15, 30, 60].find((t) => scale / t <= 5);
+  const at = (t) => `${(Math.min(t, scale) / scale) * 100}%`;
+  for (const lane of Object.values(state.lanes)) {
+    for (const bar of lane.bars) {
+      const end = bar.end ?? Math.max(now, bar.start);
+      bar.node.style.left = at(bar.start);
+      bar.node.style.width = `${((Math.min(end, scale) - bar.start) / scale) * 100}%`;
+    }
+  }
+  state.nowLine.style.left = at(now);
+  if (state.scale === scale) return;
+  state.scale = scale;
+  const marks = [];
+  for (let t = 0; t <= scale + 1e-9; t += tick) marks.push(t);
+  $("axis").replaceChildren(...marks.map((t) => { const label = el("span", "", `${+t.toFixed(2)} s`); label.style.left = at(t); return label; }));
+  $("timeline-grid").replaceChildren(...marks.map((t) => { const line = el("div", "gridline"); line.style.left = at(t); return line; }), state.nowLine);
+}
+
+function callLane(name) {
+  if (name.startsWith("fields read")) return "fields";
+  if (name.startsWith("totals read")) return "totals";
+  if (name.startsWith("decision")) return "decide";
+  return "reasks";
+}
+
+function callSeconds(name) {
+  const call = state.calls.find((c) => c.name === name);
+  return call ? `, the call took ${secs(call.seconds)}` : "";
+}
+
+function pageImages() { return [...$("pages").querySelectorAll("img")]; }
+
+function currentPage() {
+  const pages = $("pages");
+  const top = pages.getBoundingClientRect().top;
+  const distances = pageImages().map((img) => Math.abs(img.getBoundingClientRect().top - top));
+  return distances.indexOf(Math.min(...distances));
+}
+
+function showPage(index) {
+  const img = pageImages()[index];
+  if (img) $("pages").scrollTo({ top: img.offsetTop - 6, behavior: calm ? "auto" : "smooth" });
+}
+
+function updatePageBar() {
+  const count = pageImages().length;
+  $("page-bar").hidden = count < 2;
+  if (count < 2) return;
+  const page = currentPage();
+  $("page-count").textContent = `page ${page + 1} of ${count}`;
+  $("page-prev").disabled = page === 0;
+  $("page-next").disabled = page === count - 1;
+}
+
+function openPage(index) {
+  const images = pageImages();
+  if (!images[index]) return;
+  state.lightboxPage = index;
+  $("lightbox").querySelector("img").src = images[index].src;
+  $("lightbox-prev").hidden = $("lightbox-next").hidden = images.length < 2;
+  $("lightbox-prev").disabled = index === 0;
+  $("lightbox-next").disabled = index === images.length - 1;
+  $("lightbox-count").textContent = images.length > 1 ? `page ${index + 1} of ${images.length}` : "";
+  $("lightbox").hidden = false;
+}
+
+function focusLine(row) {
+  document.querySelectorAll("#ocr div.focus, #fields tr.focus").forEach((d) => d.classList.remove("focus"));
+  row.classList.add("focus");
+  const line = $(`l${row.dataset.line}`);
+  if (!line) return;
+  line.classList.add("focus");
+  // Measured from the panel's box: the line's offsetParent is not the panel, so offsetTop overshoots.
+  const panel = $("ocr-panel");
+  const top = panel.scrollTop + line.getBoundingClientRect().top - panel.getBoundingClientRect().top;
+  panel.scrollTo({ top: top - (panel.clientHeight - line.offsetHeight) / 2, behavior: calm ? "auto" : "smooth" });
+}
+
+function renderFields(rows) {
+  const first = !$("fields").rows.length;
+  $("fields").replaceChildren(...rows.map((row) => {
+    const before = state.fields[row.label];
+    const changed = before !== undefined && JSON.stringify(before) !== JSON.stringify(row.value);
+    state.fields[row.label] = row.value;
+    const tr = el("tr");
+    tr.dataset.line = row.line ?? "";
+    const value = el("td", `value${row.value === null ? " none" : ""}${changed ? " changed" : ""}`, shown(row.value));
+    const where = el("td", "where");
+    if (row.line !== null) {
+      where.append(el("span", "line-no", `line ${row.line + 1}`), el("b", "", state.lines[row.line].slice(0, 90)));
+    } else if (row.value !== null) {
+      where.append(el("span", "quiet", row.label === "Country" ? "an ISO code, read from the address" : "not found as printed"));
+    }
+    tr.append(el("td", "label", row.label), value, where);
+    tr.addEventListener("mouseenter", () => focusLine(tr));
+    tr.addEventListener("click", () => focusLine(tr));
+    return tr;
+  }));
+  document.querySelectorAll("#ocr div.hit").forEach((d) => d.classList.remove("hit"));
+  rows.forEach((row) => { if (row.line !== null) $(`l${row.line}`)?.classList.add("hit"); });
+  if (first) motion()?.from("#fields tr", { x: -14, opacity: 0, stagger: 0.035, duration: 0.3, ease: "power2.out" });
+}
+
+function renderControls(hits, qrFound) {
+  const step = calm ? 0 : 200;
+  state.revealDone = performance.now() + CONTROLS.length * step + (calm ? 0 : 400);
+  $("controls").replaceChildren(...CONTROLS.map(([rule, label]) => {
+    const failed = hits.filter((h) => h.rule === rule);
+    const skip = rule === "qr_mismatch" && !qrFound;
+    const li = el("li", `${skip ? "skip" : failed.length ? "fail" : "pass"} waiting`);
+    const text = el("span", "", label);
+    text.append(el("code", "", skip ? `${rule}: no payment QR code` : rule));
+    li.append(el("span", "mark", skip ? "-" : failed.length ? "✗" : "✓"), text);
+    failed.forEach((h) => li.append(el("div", "evidence", h.evidence)));
+    return li;
+  }));
+  $("controls").querySelectorAll("li").forEach((li, i) => setTimeout(() => {
+    li.classList.remove("waiting");
+    if (li.classList.contains("fail")) { hop("not"); pull(state.pull + 0.45); }
+    else if (li.classList.contains("pass")) { pull(state.pull - 0.06); if (i % 3 === 0) hop("pay"); }
+  }, (i + 1) * step));
+}
+
+function totalsDetail(t) {
+  const vat = t.vat_lines.map((l) => `VAT ${l.rate ?? "?"} % ${l.amount === null ? "?" : money(l.amount)}`).join(", ");
+  return `subtotal ${shown(t.subtotal)}${vat ? ", " + vat : ""}, total ${shown(t.total)}`;
+}
+
+function ruleChips(container, withEvidence) {
+  const rules = [...new Set(state.hits.map((h) => h.rule))];
+  for (const rule of rules) {
+    const label = CONTROLS.find(([key]) => key === rule)?.[1] || rule;
+    const chip = el("span", "rule", `✗ ${label}`);
+    chip.append(el("code", "", rule));
+    container.append(chip);
+    if (withEvidence) state.hits.filter((h) => h.rule === rule).forEach((h) => container.append(el("div", "evidence", h.evidence)));
+  }
+  return rules.length;
+}
+
+function showDecision(e) {
+  $("decision").className = e.decision;
+  const rules = el("div", "rules");
+  ruleChips(rules, false);
+  const verdict = el("div", "verdict", VERDICTS[e.decision]);
+  verdict.append(el("span", "", ""));
+  $("decision").replaceChildren(verdict, rules, el("div", "reason", `Apertus ${shortModel(state.model)}: “${e.reason}”`));
+  $("n-decision").classList.add(`verdict-${e.decision}`);
+  paintWires();
+  pull(e.decision === "pay" ? -1 : 1);
+  fighters(e.decision);
+  revealVerdict(e);
+}
+
+function revealVerdict(e) {
+  const overlay = $("reveal");
+  overlay.className = `overlay ${e.decision}`;
+  $("reveal-verdict").textContent = VERDICTS[e.decision];
+  $("reveal-kicker").textContent = `Apertus ${shortModel(state.model)} decides`;
+  const rules = $("reveal-rules");
+  rules.replaceChildren();
+  if (!ruleChips(rules, true)) rules.append(el("div", "clean", `All ${CONTROLS.length} code checks pass.`));
+  const words = `“${e.reason}”`.split(/(\s+)/).map((word) => el("span", "w", word));
+  $("reveal-sentence").replaceChildren(...words);
+  renderTotals();
+  overlay.hidden = false;
+  const gsap = motion();
+  if (!gsap) return;
+  const card = overlay.querySelector(".scroll-card");
+  // The stamp starts scaled up; hidden overflow keeps scrollbars from flashing until it lands.
+  card.style.overflow = "hidden";
+  gsap.timeline({ onComplete: () => { card.style.overflow = ""; } })
+    .from(overlay, { opacity: 0, duration: 0.25 })
+    .from(card, { y: 70, scaleY: 0.2, opacity: 0, duration: 0.45, ease: "power3.out" })
+    .from(".scroll-card .kicker", { y: -10, opacity: 0, duration: 0.25 })
+    .from("#reveal-verdict", { scale: 3.2, rotation: -22, opacity: 0, duration: 0.32, ease: "power4.in" }, "+=0.15")
+    .add(() => impact(e.decision, card))
+    .from("#reveal-time", { y: 12, opacity: 0, duration: 0.3 }, "+=0.1")
+    .from("#reveal-rules > *", { y: 12, opacity: 0, stagger: 0.12, duration: 0.3, ease: "power2.out" })
+    .from(words, { opacity: 0, y: 6, stagger: Math.min(0.035, 1.6 / words.length), duration: 0.2 }, "+=0.05")
+    .from("#reveal-meta, #reveal button", { opacity: 0, duration: 0.3 });
+}
+
+function impact(decision, card) {
+  window.gsap.fromTo(card, { x: -14, rotation: -0.6 }, { x: 0, rotation: 0, duration: 0.6, ease: "elastic.out(1.2, 0.25)" });
+  if (!window.confetti) return;
+  const box = $("reveal-verdict").getBoundingClientRect();
+  const origin = { x: (box.left + box.width / 2) / innerWidth, y: (box.top + box.height / 2) / innerHeight };
+  if (decision === "pay") {
+    confetti({ particleCount: 120, spread: 100, startVelocity: 40, origin, scalar: 1.05, zIndex: 60,
+               colors: ["#f3a3bf", "#f8c8d8", "#a8d8a0", "#4f9a57", "#fbf6ea"] });
+  } else {
+    confetti({ particleCount: 60, spread: 70, startVelocity: 32, gravity: 1.6, origin, shapes: ["square"], scalar: 0.9, zIndex: 60,
+               colors: ["#b7354b", "#7f1f33", "#2a1d18"] });
+  }
+}
+
+// Total seconds and calls arrive with done, which may land before or after the reveal starts.
+function renderTotals() {
+  if (!state.done) return $("reveal-time").replaceChildren();
+  const calls = `${state.done.calls} calls to Apertus ${shortModel(state.model)}`;
+  const time = el("span", "", `${secs(state.done.at)} from PDF to decision`);
+  $("reveal-time").replaceChildren(time, el("small", "", calls + (mode.replay ? ", replayed from the cache" : "")));
+  $("reveal-meta").textContent = stem(state.name);
+  const verdictTime = document.querySelector("#decision .verdict span");
+  if (verdictTime) verdictTime.textContent = secs(state.done.at);
+}
+
+function closeReveal() { $("reveal").hidden = true; }
+
+function onEvent(e) {
+  state.offset ??= (performance.now() - state.started) / 1000 - e.at;
+  switch (e.stage) {
+    case "pdf":
+      ["ocr", "second", "qr"].forEach((key) => openBar(key, e.at));
+      setStage("pdf", "done", `${e.name}, ${e.pages} page${e.pages > 1 ? "s" : ""}`, e.at);
+      $("pages").replaceChildren(...e.thumbnails.map((src, index) => {
+        const img = el("img");
+        img.src = src;
+        img.alt = `invoice page ${index + 1}, click to enlarge`;
+        img.addEventListener("click", () => openPage(index));
+        return img;
+      }));
+      $("pages").scrollTop = 0;
+      updatePageBar();
+      motion()?.from("#pages img", { y: 16, opacity: 0, stagger: 0.1, duration: 0.4, ease: "power2.out" });
+      if (mode.replay) setStage("pages_rendered", "skipped", "skipped: the OCR text is replayed from the cache");
+      else setStage("pages_rendered", "running", "");
+      ["ocr_text", "second_text", "qr"].forEach((k) => setStage(k, "running", ""));
+      break;
+    case "pages_rendered":
+      setStage("pages_rendered", "done", `${e.pages} page${e.pages > 1 ? "s" : ""} at 300 dpi, sent to LightOnOCR as each is ready`, e.at);
+      break;
+    case "ocr_text":
+      state.lines = e.lines;
+      $("pages").classList.remove("scanning");
+      $("ocr").replaceChildren(...e.lines.map((line, i) => {
+        const div = el("div");
+        div.id = `l${i}`;
+        if (line) div.append(el("span", "n", String(i + 1)), line);
+        return div;
+      }));
+      $("ocr-source").textContent = mode.replay ? "OCR text replayed from the cache" : "OCR text read live";
+      setStage("ocr_text", "done", `${e.lines.filter((l) => l).length} lines` + (mode.replay ? ", replayed from the cache" : ""), e.at);
+      closeBar("ocr", e.at);
+      openBar("fields", e.at);
+      openBar("totals", e.at);
+      ["fields_read", "totals_read"].forEach((k) => setStage(k, "running", ""));
+      break;
+    case "second_text":
+      closeBar("second", e.at);
+      setStage("second_text", "done", `${e.lines} lines; used for printed spellings and the QR check`, e.at);
+      break;
+    case "qr":
+      state.qrFound = e.payloads.length > 0;
+      closeBar("qr", e.at);
+      setStage("qr", "done", e.payloads.length ? e.payloads.map((p) =>
+        `IBAN ${shown(p.iban)}, amount ${shown(p.amount)} ${shown(p.currency)}`).join("; ") : "none on the invoice", e.at);
+      break;
+    case "call": {
+      state.calls.push(e);
+      closeBar(callLane(e.name), e.at, Math.max(0, e.at - e.seconds));
+      const reasks = state.calls.filter((c) => callLane(c.name) === "reasks" && !c.name.startsWith("totals re-check"));
+      if (reasks.length) setStage("reasks", "done", reasks.map((c) => c.name).join(", "), e.at);
+      break;
+    }
+    case "totals_read":
+      setStage("totals_read", "done", totalsDetail(e) + callSeconds("totals read"), e.at);
+      break;
+    case "fields_read":
+      setStage("fields_read", "done", `${e.fields.filter((r) => r.value !== null).length} of ${e.fields.length} fields` +
+        callSeconds("fields read"), e.at);
+      renderFields(e.fields);
+      break;
+    case "extraction":
+      renderFields(e.fields);
+      break;
+    case "totals_rechecked":
+      setStage("totals_rechecked", "done", "the sums failed, so Apertus checked its totals read: " + totalsDetail(e), e.at);
+      break;
+    case "checks":
+      if (state.stages.reasks.status === "pending") setStage("reasks", "skipped", "none needed: every field passed its code check");
+      if (state.stages.totals_rechecked.status === "pending") setStage("totals_rechecked", "skipped", "not needed: the sums add up");
+      state.hits = e.hits;
+      closeBar("checks", e.at, e.at);
+      openBar("decide", e.at);
+      renderControls(e.hits, state.qrFound);
+      setStage("checks", e.hits.length ? "failed" : "done", e.hits.length
+        ? `${e.hits.length} failed: ${[...new Set(e.hits.map((h) => h.rule))].join(", ")}` : `all ${CONTROLS.length} controls pass`, e.at);
+      setStage("decision", "running", "");
+      break;
+    case "decision":
+      later(() => {
+        setStage("decision", "done", e.decision + callSeconds("decision"), e.at);
+        showDecision(e);
+      });
+      state.decision = e.decision;
+      break;
+    case "result":
+      $("row").textContent = JSON.stringify(e.extraction, null, 1) + "\n" + e.decision;
+      break;
+    case "error":
+      state.decision = "error";
+      closeOpenBars(e.at);
+      showError(e.message);
+      for (const [key] of STAGES) if (state.stages[key].status === "running") setStage(key, "failed", "", e.at);
+      break;
+    case "done":
+      clearInterval(timer);
+      closeOpenBars(e.at);
+      renderTimeline(e.at);
+      state.nowLine.classList.add("total");
+      state.nowLine.dataset.total = `total ${secs(e.at)}`;
+      $("clock").textContent = secs(e.at);
+      $("calls").textContent = `${e.calls} Apertus calls, ${e.gateway_calls} sent to the gateway` +
+        (e.calls > e.gateway_calls ? `, ${e.calls - e.gateway_calls} answered from the cache` : "");
+      state.done = e;
+      later(() => {
+        running = false;
+        setSamplesDisabled(false);
+        if (state.decision !== "error") markCard(state.decision, e.at);
+        renderTotals();
+      });
+      break;
+  }
+}
+
+async function run(file) {
+  if (running || !file || !file.name.toLowerCase().endsWith(".pdf")) return;
+  reset(file.name);
+  let finished = false;
+  try {
+    const response = await fetch("/run", { method: "POST", body: file, headers: { "X-Filename": file.name, "X-Model": state.model } });
+    if (response.status === 409) return showError("Another invoice is still running on the server. Wait for it to finish.");
+    if (!response.ok) return showError(`The server refused the PDF (${response.status}).`);
+    const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+    let buffer = "";
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += value;
+      let end;
+      while ((end = buffer.indexOf("\n\n")) >= 0) {
+        const event = buffer.slice(0, end);
+        buffer = buffer.slice(end + 2);
+        if (!event.startsWith("data: ")) continue;
+        const parsed = JSON.parse(event.slice(6));
+        finished ||= parsed.stage === "done";
+        onEvent(parsed);
+      }
+    }
+  } catch (error) {
+    return showError(`Lost the connection to the demo server: ${error.message}`);
+  }
+  if (!finished) showError("The demo server closed the stream before the end.");
+}
+
+$("file").addEventListener("change", (e) => { run(e.target.files[0]); e.target.value = ""; });
+$("reveal").addEventListener("click", closeReveal);
+$("lightbox").addEventListener("click", () => { $("lightbox").hidden = true; });
+$("lightbox-prev").addEventListener("click", (e) => { e.stopPropagation(); openPage(state.lightboxPage - 1); });
+$("lightbox-next").addEventListener("click", (e) => { e.stopPropagation(); openPage(state.lightboxPage + 1); });
+$("page-prev").addEventListener("click", () => showPage(currentPage() - 1));
+$("page-next").addEventListener("click", () => showPage(currentPage() + 1));
+$("pages").addEventListener("scroll", () => requestAnimationFrame(updatePageBar), { passive: true });
+$("fighter-pay").addEventListener("click", () => poke("pay"));
+$("fighter-not").addEventListener("click", () => poke("not"));
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { closeReveal(); $("lightbox").hidden = true; }
+  if (!$("lightbox").hidden && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+    openPage(state.lightboxPage + (e.key === "ArrowLeft" ? -1 : 1));
+  }
+});
+window.addEventListener("resize", () => requestAnimationFrame(drawWires));
+document.fonts?.ready.then(() => requestAnimationFrame(drawWires));
+window.addEventListener("dragover", (e) => { e.preventDefault(); document.body.classList.add("dragging"); });
+window.addEventListener("dragleave", () => document.body.classList.remove("dragging"));
+window.addEventListener("drop", (e) => {
+  e.preventDefault();
+  document.body.classList.remove("dragging");
+  run(e.dataTransfer.files[0]);
+});
+</script>
+</body>
+</html>

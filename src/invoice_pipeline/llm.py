@@ -35,7 +35,7 @@ class ApertusClient:
         self.tokens = 0
         self._count_lock = threading.Lock()
         self.cache_dir.mkdir(parents=True, exist_ok=True)
-        self.client = OpenAI(
+        self.client = None if offline else OpenAI(
             base_url=os.environ["LLM_BASE_URL"],
             api_key=os.environ["LLM_API_KEY"],
             timeout=180,
@@ -68,7 +68,7 @@ class ApertusClient:
         answer, record = None, {}
         formats: list[dict] = [strict, {"type": "json_object"}]
         for response_format in formats:
-            response = self.client.chat.completions.create(**request, response_format=response_format)  # type: ignore[call-overload]
+            response = self.client.chat.completions.create(**request, response_format=response_format)  # type: ignore[call-overload, union-attr]
             with self._count_lock:
                 self.gateway_calls += 1
                 self.tokens += response.usage.total_tokens if response.usage else 0

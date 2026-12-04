@@ -1,0 +1,480 @@
+"""A web page to drop one invoice PDF into and watch it go through each stage to a decision.
+
+Live: LightOnOCR at --ocr-base-url, PP-OCRv6 kept loaded, Apertus through LLM_*. Replay: --text-dir and
+--second-text-dir give the OCR texts by PDF name, and --offline answers only from the Apertus cache.
+--samples-dir offers its PDFs on the page, to run with one click.
+"""
+
+import argparse
+import base64
+import importlib.metadata
+import json
+import os
+import queue
+import re
+import shlex
+import subprocess
+import sys
+import tempfile
+import threading
+import time
+import traceback
+from collections.abc import Callable
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, wait
+from dataclasses import asdict
+from datetime import date
+from html import unescape
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+import httpx
+import pymupdf
+from dotenv import dotenv_values
+
+from utils.constants import Country
+from utils.models import InvoiceExtraction
+
+from . import decision, extraction, totals
+from .checks import Records
+from .llm import REPAIR, ApertusClient
+from .ocr import SERVE_ARGS, render_pages, transcribe_rendered
+from .predict import predict
+from .printed import is_printed_amount, is_printed_code, parse_date
+from .qr_bill import decode_pdf
+
+PAGE = Path(__file__).with_name("demo.html")
+APERTUS_MODELS = ["apertus-v1-5-8b", "apertus-v1-5-70b"]
+CALL_NAMES = {
+    extraction.SYSTEM: "fields read",
+    totals.TOTALS_SYSTEM: "totals read",
+    extraction.NUMBER_SYSTEM: "number re-ask",
+    extraction.UID_SYSTEM: "UID re-ask",
+    extraction.CURRENCY_SYSTEM: "currency re-ask",
+    extraction.TERMS_SYSTEM: "due date from the payment terms",
+    extraction.COUNTRY_SYSTEM: "country re-ask",
+    extraction.ADDRESS_SYSTEM: "issuer address re-ask",
+    extraction.IBAN_SYSTEM: "IBAN re-ask",
+    decision.SYSTEM: "decision",
+}
+FIELDS = [
+    ("Invoice number", "number"),
+    ("Issue date", "issued_on"),
+    ("Due date", "due_on"),
+    ("Currency", "currency"),
+    ("Issuer", "issuer.name"),
+    ("Street", "issuer.address.street"),
+    ("House number", "issuer.address.house_number"),
+    ("ZIP", "issuer.address.zip"),
+    ("City", "issuer.address.city"),
+    ("Country", "issuer.address.country"),
+    ("UID", "issuer.uid"),
+    ("Subtotal", "subtotal"),
+    ("Total", "total"),
+    ("IBAN", "payment.iban"),
+    ("Reference", "payment.reference"),
+]
+# A short value is located on the line that also prints its neighbour, when there is one.
+NEAR = {
+    "issuer.address.house_number": "issuer.address.street",
+    "issuer.address.zip": "issuer.address.city",
+    "issuer.address.city": "issuer.address.zip",
+}
+DATE_LIKE = re.compile(
+    r"\d{4}-\d{2}-\d{2}|\d{1,2}\s?[./-]\s?\d{1,2}\s?[./-]\s?\d{2,4}"
+    r"|\d{1,2}\.?\s+[^\W\d_]{3,}\.?\s+\d{4}|[^\W\d_]{3,}\.?\s+\d{1,2},?\s+\d{4}"
+)
+MAX_PDF_BYTES = 30_000_000
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Serve the demo page: drop an invoice PDF, watch every stage.")
+    parser.add_argument("--host", default="127.0.0.1")
+    parser.add_argument("--port", type=int, default=8000)
+    parser.add_argument("--ocr-base-url", help="live: the LightOnOCR server, e.g. http://127.0.0.1:8017/v1")
+    parser.add_argument("--text-dir", type=Path, help="replay: LightOnOCR's <id>.txt per invoice, found by PDF name")
+    parser.add_argument("--second-text-dir", type=Path, help="replay: PP-OCRv6's <id>.txt per invoice")
+    parser.add_argument("--second-python", default=sys.executable,
+                        help="live: the Python that has paddleocr, kept running with the model loaded")
+    parser.add_argument("--second-device", choices=["cpu", "gpu"], default="cpu")
+    parser.add_argument("--offline", action="store_true", help="answer only from the Apertus cache, 0 gateway calls")
+    parser.add_argument("--records", type=Path, default=Path("data/elsinore.sqlite"))
+    parser.add_argument("--cache-dir", type=Path, default=Path(".cache/apertus"))
+    parser.add_argument("--no-cache", action="store_true", help="live: ask Apertus on every run, never reuse an answer")
+    parser.add_argument("--samples-dir", type=Path, help="PDFs the page offers as one-click samples")
+    args = parser.parse_args()
+    if (args.ocr_base_url is None) == (args.text_dir is None):
+        parser.error("give exactly one of --ocr-base-url (live) and --text-dir (replay)")
+    if args.no_cache and args.offline:
+        parser.error("--no-cache needs the gateway; --offline answers only from the cache")
+    os.environ.update({name: value for name, value in dotenv_values().items() if value})
+
+    work_dir = Path(tempfile.mkdtemp(prefix="invoice-demo-"))
+    second_ocr = None
+    if args.ocr_base_url and args.second_text_dir is None:
+        print("loading PP-OCRv6", flush=True)
+        second_ocr = SecondOcr(args.second_python, args.second_device, work_dir / "second_ocr")
+    readers = {}
+    cache_dir = work_dir / "apertus" if args.no_cache else args.cache_dir
+    for model in dict.fromkeys([os.environ["LLM_NAME"], *APERTUS_MODELS]):
+        readers[model] = ObservedClient(model, cache_dir, offline=args.offline, forget=args.no_cache)
+        if readers[model].client:
+            # On stage a stuck call must end in an error the page shows, not in minutes of retries.
+            readers[model].client = readers[model].client.with_options(timeout=60, max_retries=2)
+    demo = Demo(
+        readers=readers,
+        records=Records(args.records),
+        ocr_base_url=args.ocr_base_url,
+        text_dir=args.text_dir,
+        second_text_dir=args.second_text_dir,
+        second_ocr=second_ocr,
+        work_dir=work_dir,
+        stack=runtime_stack(args, second_ocr is not None),
+    )
+    server = ThreadingHTTPServer((args.host, args.port), handler_for(demo, sample_pdfs(args.samples_dir)))
+    print(f"demo on http://{args.host}:{args.port} ({demo.mode()})", flush=True)
+    server.serve_forever()
+
+
+def runtime_stack(args: argparse.Namespace, second_ocr_live: bool) -> list[list[str]]:
+    """What runs behind the page, as (role, what) rows, read from the running parts where they can say."""
+    rows = []
+    if args.ocr_base_url:
+        try:
+            gpu = subprocess.run(["nvidia-smi", "--query-gpu=name", "--format=csv,noheader"], capture_output=True,
+                                 text=True, timeout=10, check=True).stdout.splitlines()[0]
+            rows.append(["GPU", gpu])
+        except (OSError, subprocess.SubprocessError, IndexError):
+            pass
+        speculative = json.loads(SERVE_ARGS[SERVE_ARGS.index("--speculative-config") + 1])["method"]
+        try:
+            vllm = "vLLM " + httpx.get(args.ocr_base_url.rstrip("/").removesuffix("/v1") + "/version", timeout=5).json()["version"]
+        except (httpx.HTTPError, ValueError, KeyError):
+            vllm = "vLLM"
+        rows.append(["OCR", f"LightOnOCR-3 4B, bf16, {vllm}, {speculative} speculative decoding"])
+    else:
+        rows.append(["OCR", "LightOnOCR-3 4B texts, replayed from the cache"])
+    if second_ocr_live:
+        paddle = subprocess.run([*shlex.split(args.second_python), "-c",
+                                 "import importlib.metadata as m; print(m.version('paddleocr'))"],
+                                capture_output=True, text=True, timeout=60, check=True).stdout.strip()
+        rows.append(["Second OCR", f"PP-OCRv6 medium, paddleocr {paddle}, on the {args.second_device}"])
+    elif args.second_text_dir:
+        rows.append(["Second OCR", "PP-OCRv6 medium texts, replayed from the cache"])
+    rows.append(["QR code", f"zxing-cpp {importlib.metadata.version('zxing-cpp')}"])
+    if args.offline:
+        rows.append(["Apertus", "cached answers only"])
+    else:
+        rows.append(["Apertus", "through the event gateway" + (", asked fresh on every run" if args.no_cache else "")])
+    return rows
+
+
+class ObservedClient(ApertusClient):
+    """Tells the invoice being shown about each Apertus request as it ends."""
+
+    on_call: Callable[[dict], None] = staticmethod(lambda call: None)
+
+    def __init__(self, model: str, cache_dir: Path, offline: bool = False, forget: bool = False):
+        super().__init__(model, cache_dir, offline)
+        self.forget = forget
+
+    def cached_answer(self, messages: list[dict], schema: dict, max_tokens: int) -> dict:
+        started = time.monotonic()
+        record = super().cached_answer(messages, schema, max_tokens)
+        if self.forget:
+            # Only safe on a cache dir private to this server: a forgetting client empties it after every call.
+            for path in self.cache_dir.glob("*.json"):
+                path.unlink(missing_ok=True)
+        self.on_call({"name": call_name(messages), "seconds": round(time.monotonic() - started, 2),
+                      "answered": record["answer"] is not None})
+        return record
+
+
+def call_name(messages: list[dict]) -> str:
+    name = CALL_NAMES.get(messages[0]["content"], "other")
+    if len(messages) > 2:
+        name = "totals re-check" if name == "totals read" else f"{name}, second turn"
+    if messages[1]["content"].endswith(REPAIR):
+        name += ", asked again for valid JSON"
+    return name
+
+
+class SecondOcr:
+    """PP-OCRv6 kept loaded in its own Python (second_ocr.py --serve); one PDF at a time.
+    A worker that died is started again on the next PDF."""
+
+    def __init__(self, python: str, device: str, out_dir: Path):
+        self.command = [*shlex.split(python), "-m", "invoice_pipeline.second_ocr", "--serve",
+                        "--device", device, "--out-dir", str(out_dir)]
+        self.out_dir = out_dir
+        self.lock = threading.Lock()
+        self.start()
+
+    def start(self):
+        self.process = subprocess.Popen(self.command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True,
+                                        env={**os.environ, "PYTHONPATH": str(Path(__file__).parents[1])})
+        self.read_until(lambda line: line == "ready")
+
+    def text(self, pdf_path: Path) -> str:
+        out_path = str(self.out_dir / f"{pdf_path.stem}.txt")
+        with self.lock:
+            if self.process.poll() is not None:
+                self.start()
+            self.process.stdin.write(f"{pdf_path}\n")
+            self.process.stdin.flush()
+            line = self.read_until(lambda line: line == out_path or line.startswith(f"{out_path}\t"))
+        if line != out_path:
+            raise RuntimeError(f"PP-OCRv6 failed: {line.split(chr(9), 1)[1]}")
+        return Path(out_path).read_text()
+
+    def read_until(self, wanted: Callable[[str], bool]) -> str:
+        """Paddle's own output lines are skipped."""
+        for line in self.process.stdout:
+            if wanted(line.rstrip("\n")):
+                return line.rstrip("\n")
+        raise RuntimeError(f"PP-OCRv6 stopped with code {self.process.wait()}")
+
+
+class Demo:
+    """The kept state: Apertus client, records, OCR connections. One invoice runs at a time."""
+
+    def __init__(self, readers: dict[str, ObservedClient], records: Records, ocr_base_url: str | None,
+                 text_dir: Path | None, second_text_dir: Path | None, second_ocr: SecondOcr | None,
+                 work_dir: Path, stack: list[list[str]] | None = None):
+        self.readers = readers
+        self.default_model = next(iter(readers))
+        self.stack = stack or []
+        self.records = records
+        self.ocr_base_url = ocr_base_url.rstrip("/") if ocr_base_url else None
+        self.text_dir = text_dir
+        self.second_text_dir = second_text_dir
+        self.second_ocr = second_ocr
+        self.work_dir = work_dir
+        self.busy = threading.Lock()
+        self.http = httpx.Client(timeout=120, limits=httpx.Limits(max_connections=None))
+        self.renderer = ProcessPoolExecutor(4)
+
+    def mode(self) -> dict:
+        reader = self.readers[self.default_model]
+        return {
+            "ocr": f"LightOnOCR live at {self.ocr_base_url}" if self.ocr_base_url else f"cached texts in {self.text_dir}",
+            "second_ocr": ("PP-OCRv6 live" if self.second_ocr else f"cached texts in {self.second_text_dir}"
+                           if self.second_text_dir else "off"),
+            "apertus": f"{reader.model}, " + ("cache only" if reader.client is None else "live gateway"),
+            "replay": self.ocr_base_url is None,
+            "models": list(self.readers),
+            "stack": self.stack,
+        }
+
+    def run(self, pdf_path: Path, emit: Callable[[dict], None], model: str | None = None):
+        """Emits one event per stage, each with its time since the drop, and always ends with done.
+        model picks one of the readers; the first one by default."""
+        started = time.monotonic()
+        reader = self.readers[model or self.default_model]
+
+        def emit_at(stage: str, **details):
+            emit({"stage": stage, "at": round(time.monotonic() - started, 2), **details})
+
+        calls, gateway_before, tokens_before = 0, reader.gateway_calls, reader.tokens
+
+        def on_call(call: dict):
+            nonlocal calls
+            calls += 1
+            emit_at("call", **call)
+
+        reader.on_call = on_call
+        try:
+            with ThreadPoolExecutor(4) as side:
+                self.predict_streamed(pdf_path, reader, side, emit_at)
+        except Exception as error:  # noqa: BLE001
+            # Any failure ends this invoice on the page and in the log; the server keeps serving.
+            traceback.print_exc()
+            emit_at("error", message=repr(error))
+        emit_at("done", calls=calls, gateway_calls=reader.gateway_calls - gateway_before,
+                tokens=reader.tokens - tokens_before)
+
+    def predict_streamed(self, pdf_path: Path, reader: ObservedClient, side: ThreadPoolExecutor,
+                         emit_at: Callable[..., None]):
+        with pymupdf.open(pdf_path) as document:
+            thumbnails = [thumbnail(page) for page in document]
+        emit_at("pdf", name=pdf_path.name, pages=len(thumbnails), thumbnails=thumbnails)
+        qr = side.submit(decode_pdf, pdf_path)
+        qr.add_done_callback(lambda done: done.exception() or emit_at("qr", payloads=done.result()))
+        second = side.submit(self.second_text, pdf_path)
+        second.add_done_callback(lambda done: done.exception() or emit_at(
+            "second_text", source=self.mode()["second_ocr"], lines=(done.result() or "").count("\n")))
+
+        if self.ocr_base_url:
+            renders = render_pages(pdf_path, self.renderer)
+            first = side.submit(transcribe_rendered, self.http, self.ocr_base_url, pdf_path.stem, renders)
+            wait(renders)
+            emit_at("pages_rendered", pages=len(renders))
+            text = first.result()
+        else:
+            text = cached_text(self.text_dir, pdf_path)
+        lines = plain_lines(text)
+        emit_at("ocr_text", lines=lines, source=self.mode()["ocr"])
+
+        def report(stage: str, value: object):
+            emit_at(stage, **as_json(stage, value, lines))
+
+        result = predict(pdf_path.stem, text, second.result, qr.result, reader, self.records, report)
+        emit_at("result", **{**result, "extraction": result["extraction"].model_dump(mode="json")})
+
+    def second_text(self, pdf_path: Path) -> str | None:
+        if self.second_ocr:
+            return self.second_ocr.text(pdf_path)
+        if self.second_text_dir:
+            return cached_text(self.second_text_dir, pdf_path)
+        return None
+
+
+def cached_text(text_dir: Path, pdf_path: Path) -> str:
+    path = text_dir / f"{pdf_path.stem}.txt"
+    if not path.exists():
+        raise ValueError(f"replay mode needs {path}: only invoices OCR'd before can be replayed")
+    return path.read_text()
+
+
+def thumbnail(page: pymupdf.Page) -> str:
+    image = page.get_pixmap(dpi=80).tobytes("jpeg", jpg_quality=80)
+    return "data:image/jpeg;base64," + base64.b64encode(image).decode()
+
+
+def plain_lines(text: str) -> list[str]:
+    """The OCR text's lines, table cells joined by a bar and other markup dropped; numbering kept."""
+    lines = []
+    for line in text.split("\n"):
+        line = re.sub(r"</t[dh]>", " | ", line)
+        line = unescape(re.sub(r"<[^>]+>|\*\*|^#+ ", " ", line))
+        lines.append(" ".join(line.split()).strip(" |"))
+    return lines
+
+
+def as_json(stage: str, value: object, lines: list[str]) -> dict:
+    if isinstance(value, InvoiceExtraction):
+        return {"fields": field_rows(value, lines)}
+    if stage == "checks":
+        return {"hits": [asdict(hit) for hit in value]}
+    return asdict(value)
+
+
+def field_rows(extraction: InvoiceExtraction, lines: list[str]) -> list[dict]:
+    """Each field's value and the OCR line that prints it (None when no line does)."""
+    values = extraction.model_dump()
+    rows = []
+    for label, path in FIELDS:
+        value = field_value(values, path)
+        near = field_value(values, NEAR[path]) if path in NEAR else None
+        line = printed_line(value, lines, near)
+        rows.append({"label": label, "value": value, "line": line})
+    return rows
+
+
+def field_value(values: dict, path: str):
+    for key in path.split("."):
+        values = values[key]
+    return values
+
+
+def printed_line(value, lines: list[str], near=None) -> int | None:
+    """The index of the first line that prints value, preferring one that also prints near."""
+    if value is None or value == "" or isinstance(value, Country):
+        return None
+    matches = [index for index, line in enumerate(lines) if prints(value, line)]
+    both = [index for index in matches if near and prints(near, lines[index])]
+    return (both or matches or [None])[0]
+
+
+def prints(value, line: str) -> bool:
+    if isinstance(value, float):
+        return is_printed_amount(value, line)
+    if isinstance(value, date):
+        return any(parse_date(found) == value for found in DATE_LIKE.findall(line))
+    if value.isdigit() and len(value) <= 5:
+        return re.search(rf"(?<!\d){value}(?!\d)", line) is not None
+    return is_printed_code(value, line)
+
+
+def sample_pdfs(samples_dir: Path | None) -> dict[str, Path]:
+    """The sample PDFs by file name, sorted; none without a folder."""
+    if samples_dir is None:
+        return {}
+    return {path.name: path for path in sorted(samples_dir.glob("*.pdf"))}
+
+
+def handler_for(demo: Demo, samples: dict[str, Path]) -> type[BaseHTTPRequestHandler]:
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):
+            sample = samples.get(self.path.removeprefix("/samples/"))
+            preview = samples.get(self.path.removeprefix("/previews/"))
+            if self.path == "/":
+                self.send_body(PAGE.read_bytes(), "text/html; charset=utf-8")
+            elif self.path == "/mode":
+                self.send_body(json.dumps(demo.mode()).encode(), "application/json")
+            elif self.path == "/samples":
+                self.send_body(json.dumps(list(samples)).encode(), "application/json")
+            elif self.path.startswith("/samples/") and sample:
+                self.send_body(sample.read_bytes(), "application/pdf")
+            elif self.path.startswith("/previews/") and preview:
+                with pymupdf.open(preview) as document:
+                    image = document[0].get_pixmap(dpi=40).tobytes("jpeg", jpg_quality=75)
+                self.send_body(image, "image/jpeg")
+            else:
+                self.send_error(404)
+
+        def do_POST(self):
+            """The PDF is the body, its file name the X-Filename header, the Apertus model the optional
+            X-Model header; the answer is a stream of server-sent events, which proxies pass on without buffering."""
+            length = int(self.headers.get("Content-Length", 0))
+            name = re.sub(r"[^\w.-]", "_", Path(self.headers.get("X-Filename", "invoice.pdf")).name)
+            model = self.headers.get("X-Model") or demo.default_model
+            if self.path != "/run" or not name.lower().endswith(".pdf") or not 0 < length <= MAX_PDF_BYTES:
+                self.send_error(400, "POST /run with a PDF body and its X-Filename")
+                return
+            if model not in demo.readers:
+                self.send_error(400, f"X-Model must be one of {', '.join(demo.readers)}")
+                return
+            if not demo.busy.acquire(blocking=False):
+                self.send_error(409, "another invoice is running")
+                return
+            pdf_path = demo.work_dir / "pdfs" / name
+            try:
+                pdf_path.parent.mkdir(parents=True, exist_ok=True)
+                pdf_path.write_bytes(self.rfile.read(length))
+            except OSError:
+                demo.busy.release()
+                raise
+            events = queue.Queue()
+
+            def run_then_release():
+                """The run finishes and frees the demo even when the page goes away mid-stream."""
+                try:
+                    demo.run(pdf_path, events.put, model)
+                finally:
+                    demo.busy.release()
+
+            threading.Thread(target=run_then_release, daemon=True).start()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/event-stream")
+            self.send_header("Cache-Control", "no-cache")
+            self.send_header("X-Accel-Buffering", "no")
+            self.end_headers()
+            while True:
+                event = events.get()
+                self.wfile.write(f"data: {json.dumps(event, default=str, ensure_ascii=False)}\n\n".encode())
+                self.wfile.flush()
+                if event["stage"] == "done":
+                    return
+
+        def send_body(self, body: bytes, content_type: str):
+            self.send_response(200)
+            self.send_header("Content-Type", content_type)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+    return Handler
+
+
+if __name__ == "__main__":
+    main()

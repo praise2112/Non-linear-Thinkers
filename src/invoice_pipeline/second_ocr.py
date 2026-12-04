@@ -2,11 +2,13 @@
 
 A page with a usable text layer takes that text instead of the OCR.
 
-Invoices with an <id>.txt are skipped, so reruns resume.
+Invoices with an <id>.txt are skipped, so reruns resume. With --serve the model stays loaded:
+each PDF path read on stdin is written to <out-dir>/<id>.txt, then that path is printed.
 """
 
 import argparse
 import os
+import sys
 from multiprocessing import Pool
 from pathlib import Path
 
@@ -23,17 +25,23 @@ ocr = None
 
 def main():
     parser = argparse.ArgumentParser(description="OCR invoice PDFs to <id>.txt with PP-OCRv6.")
-    parser.add_argument("--pdf-dir", type=Path, required=True)
+    parser.add_argument("--pdf-dir", type=Path)
     parser.add_argument("--out-dir", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=2, help="invoices in parallel")
     parser.add_argument("--threads", type=int, default=4, help="CPU threads per worker")
     parser.add_argument("--device", choices=["cpu", "gpu"], default="cpu", help="gpu needs paddlepaddle-gpu")
+    parser.add_argument("--serve", action="store_true", help="keep the model loaded and take PDF paths on stdin")
     args = parser.parse_args()
     os.environ["OMP_NUM_THREADS"] = str(args.threads)
     # PaddleX otherwise probes every model host on startup, which can hang offline.
     os.environ.setdefault("PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK", "True")
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
+    if args.serve:
+        serve(args.out_dir, args.device, args.threads)
+        return
+    if args.pdf_dir is None:
+        parser.error("--pdf-dir is required unless --serve")
     todo = pending_pdfs(args.pdf_dir, args.out_dir)
     print(f"{len(todo)} invoices to OCR into {args.out_dir}", flush=True)
     if not todo:
@@ -61,8 +69,28 @@ def load_model(device: str, threads: int):
     )
 
 
+def serve(out_dir: Path, device: str, threads: int):
+    """A failed PDF prints its path, a tab and the error, and the loop goes on."""
+    load_model(device, threads)
+    print("ready", flush=True)
+    for line in sys.stdin:
+        pdf_path = Path(line.strip())
+        out_path = out_dir / f"{pdf_path.stem}.txt"
+        try:
+            write_text_atomically(out_path, invoice_text(pdf_path))
+        except Exception as error:  # noqa: BLE001
+            print(f"{out_path}\t{error!r}", flush=True)
+            continue
+        print(out_path, flush=True)
+
+
 def transcribe_invoice(job: tuple[Path, Path]) -> str:
     pdf_path, out_dir = job
+    write_text_atomically(out_dir / f"{pdf_path.stem}.txt", invoice_text(pdf_path))
+    return pdf_path.stem
+
+
+def invoice_text(pdf_path: Path) -> str:
     pages = []
     for page in pymupdf.open(pdf_path):
         native = page.get_text(sort=True).strip()
@@ -76,8 +104,7 @@ def transcribe_invoice(job: tuple[Path, Path]) -> str:
         lines = [{"text": text, "box": [int(v) for v in box]}
                  for text, box in zip(result["rec_texts"], result["rec_boxes"])]
         pages.append("\n".join(line["text"] for line in reading_order(lines)))
-    write_text_atomically(out_dir / f"{pdf_path.stem}.txt", "\n\n".join(pages) + "\n")
-    return pdf_path.stem
+    return "\n\n".join(pages) + "\n"
 
 
 def usable_text(text: str) -> bool:

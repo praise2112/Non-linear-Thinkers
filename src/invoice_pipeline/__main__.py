@@ -9,7 +9,6 @@ import json
 import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import asdict
 from pathlib import Path
 
 from dotenv import dotenv_values
@@ -18,21 +17,9 @@ from openai import OpenAIError
 from utils.constants import Disposition, SubmissionColumn
 from utils.models import InvoiceExtraction
 
-from .checks import Records, check, check_printed_ibans, check_qr, check_sums
-from .decision import decide
-from .extraction import extract, with_reasked_iban
+from .checks import Records
 from .llm import ApertusAnswerError, ApertusClient, CacheMissError
-from .spelling import with_printed_spelling
-from .totals import (
-    read_totals,
-    reread_totals,
-    to_totals,
-    with_net_total_subtotal,
-    with_reported_amounts,
-    with_summed_bases_subtotal,
-    with_totals_subtotal,
-    without_unprinted_total,
-)
+from .predict import predict
 
 PIPELINE_ERROR = "pipeline error, not checked: "
 
@@ -69,30 +56,14 @@ def main():
                     "apertus_reason": f"{PIPELINE_ERROR}{error!r}", "rules_fired": []}
 
     def run(invoice_id: str) -> dict:
+        def second_text() -> str | None:
+            return (args.second_text_dir / f"{invoice_id}.txt").read_text() if args.second_text_dir else None
+
+        def qr_payloads() -> list[dict] | None:
+            return json.loads((args.qr_dir / f"{invoice_id}.json").read_text()) if args.qr_dir else None
+
         text = (args.text_dir / f"{invoice_id}.txt").read_text()
-        with ThreadPoolExecutor(1) as side:
-            fields = side.submit(extract, reader, text)
-            totals_answer = read_totals(reader, text)
-            extraction = fields.result()
-        totals = to_totals(totals_answer, text)
-        extraction = without_unprinted_total(extraction, totals, text)
-        extraction = with_net_total_subtotal(with_totals_subtotal(extraction, totals, text), text)
-        extraction = with_summed_bases_subtotal(extraction, totals, text)
-        extraction = with_reasked_iban(reader, extraction, text)
-        texts = (text,)
-        if args.second_text_dir:
-            second_text = (args.second_text_dir / f"{invoice_id}.txt").read_text()
-            extraction = with_printed_spelling(extraction, second_text, text)
-            texts += (second_text,)
-        sums = check_sums(totals, text)
-        if sums:
-            sums = check_sums(with_reported_amounts(reread_totals(reader, text, totals_answer), extraction), text)
-        hits = check(extraction, records) + sums
-        payloads = json.loads((args.qr_dir / f"{invoice_id}.json").read_text()) if args.qr_dir else []
-        hits += check_qr(extraction, payloads, texts) + check_printed_ibans(extraction, records, payloads, texts)
-        decision = decide(reader, extraction, hits)
-        return {"id": invoice_id, "extraction": extraction, "decision": decision.decision,
-                "apertus_reason": decision.reason, "rules_fired": [asdict(hit) for hit in hits]}
+        return predict(invoice_id, text, second_text, qr_payloads, reader, records)
 
     with ThreadPoolExecutor(args.workers) as pool:
         results = list(pool.map(run_or_hold, ids))

@@ -11,7 +11,13 @@ import shutil
 import subprocess
 import sys
 import time
-from concurrent.futures import Executor, ProcessPoolExecutor, ThreadPoolExecutor, as_completed
+from concurrent.futures import (
+    Executor,
+    Future,
+    ProcessPoolExecutor,
+    ThreadPoolExecutor,
+    as_completed,
+)
 from pathlib import Path
 
 import httpx
@@ -117,14 +123,21 @@ def transcribe_all(pdfs: list[Path], out_dir: Path, base_url: str, workers: int)
 
 
 def transcribe_invoice(client: httpx.Client, base_url: str, pdf_path: Path, renderer: Executor) -> str:
-    """Each page goes to the server as soon as renderer has rendered it; the text keeps the page order."""
+    return transcribe_rendered(client, base_url, pdf_path.stem, render_pages(pdf_path, renderer))
+
+
+def render_pages(pdf_path: Path, renderer: Executor) -> list[Future[str]]:
     with pymupdf.open(pdf_path) as document:
-        renders = [renderer.submit(render_page, pdf_path, number) for number in range(len(document))]
+        return [renderer.submit(render_page, pdf_path, number) for number in range(len(document))]
+
+
+def transcribe_rendered(client: httpx.Client, base_url: str, invoice_id: str, renders: list[Future[str]]) -> str:
+    """Each page goes to the server as soon as it is rendered; the text keeps the page order."""
     with ThreadPoolExecutor(max(len(renders), 1)) as pages_pool:
         answers = list(pages_pool.map(lambda render: transcribe_page(client, base_url, render.result()), renders))
     for number, (_, finish_reason) in enumerate(answers, 1):
         if finish_reason == "length":
-            print(f"{pdf_path.stem} page {number}: cut at {MAX_TOKENS} tokens", flush=True)
+            print(f"{invoice_id} page {number}: cut at {MAX_TOKENS} tokens", flush=True)
     return "\n\n".join(text for text, _ in answers)
 
 

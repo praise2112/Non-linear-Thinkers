@@ -1,5 +1,5 @@
 .PHONY: help uv install download-data lint format test score ocr second-ocr qr ocr-hf predict docker-build \
-	predict-docker reproduce
+	predict-docker reproduce demo
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
 GROUND_TRUTHS ?= data/train.csv
@@ -20,6 +20,8 @@ CACHE ?= .cache
 MODEL_CACHE ?= $(HOME)/.cache/invoice-pipeline-models
 RECORDS ?= data/elsinore.sqlite
 ENV_FILE ?= .env
+DEMO_PORT ?= 8000
+SECOND_PYTHON ?= uv run --isolated --python 3.13 --extra second-ocr python
 
 help: # list the commands
 	@awk -F ':.*# ' '/^[a-z-]+:.*# /{printf "%-14s %s\n", $$1, $$2}' Makefile
@@ -83,3 +85,7 @@ reproduce: # rebuild the uploaded sub-v23 submission offline from the OCR texts 
 	  --second-text-dir reproduce/ocr/test_paddle --qr-dir reproduce/qr/test \
 	  --cache-dir .cache/reproduce/apertus --out .cache/reproduce/submission.csv
 	echo "58c0a511e5098a9decc1d05316ccdf9b0201154991f62a3ebe47c7aa05d6ee14  .cache/reproduce/submission.csv" | sha256sum -c
+
+demo: # the demo page on DEMO_PORT: live on the OCR server at OCR_BASE_URL, else a replay of OCR_DIR and SECOND_OCR_DIR from the Apertus cache
+	uv run python -m invoice_pipeline.demo --port "$(DEMO_PORT)" --cache-dir "$(CACHE)/apertus" \
+	  $(if $(OCR_BASE_URL),--ocr-base-url "$(OCR_BASE_URL)" --second-python "$(SECOND_PYTHON)",--text-dir "$(OCR_DIR)" --second-text-dir "$(SECOND_OCR_DIR)" --offline)

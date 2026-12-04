@@ -164,6 +164,20 @@ For an air-gapped machine, run the command once on a connected machine (one PDF 
 copy the image (`docker save invoice-pipeline`, `docker load` there) and the `MODEL_CACHE`
 folder across, and add `HF_HUB_OFFLINE=1` to `.env`.
 
+## Watch one invoice go through (demo page)
+
+`make demo` serves a page on port 8000 (`DEMO_PORT`). Drop an invoice PDF on it and each stage
+shows up as it finishes, with its time: OCR text, second text, QR code, the Apertus reads and
+re-asks, the code checks with their rule codes and evidence, and Apertus's decision with its
+reason. Each field sits next to the OCR line that prints it. The page runs the same code as
+`make predict`, so it gives the same answers for the same texts.
+
+- Live: `make demo OCR_BASE_URL=http://127.0.0.1:8017/v1` with LightOnOCR served there (`make ocr`
+  shows the settings). PP-OCRv6 stays loaded in `SECOND_PYTHON` for the whole session.
+- Replay, no GPU and no gateway call: `make demo OCR_DIR=<texts> SECOND_OCR_DIR=<texts>` takes
+  the OCR texts by PDF name and answers only from the saved Apertus answers in `CACHE`, so it
+  replays invoices that ran before.
+
 ## 🔧 Resources & Tools
 
 Check our resources & tools page for detailed information:
