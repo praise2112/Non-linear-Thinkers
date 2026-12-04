@@ -31,3 +31,7 @@ build/
 
 # The log files of your runs
 /logs/
+.cache/
+/submission.csv
+/train_submission.csv
+*.reasons.jsonl

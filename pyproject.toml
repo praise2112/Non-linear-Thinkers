@@ -8,9 +8,18 @@ requires-python = ">=3.12"
 
 # What `utils/` needs, in the versions Kaggle scores with. Add yours with `uv add <package>`.
 dependencies = [
+    "dateparser>=1.2",
+    "httpx>=0.29.0",
+    "openai>=2",
     "pandas>=2.3,<3",
+    "pillow>=13.0.0",
     "pydantic>=2.10,<3",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
 ]
+
+[project.optional-dependencies]
+second-ocr = ["paddleocr==3.7.0", "paddlepaddle==3.2.2"]
 
 [dependency-groups]
 dev = [
