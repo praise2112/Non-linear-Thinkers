@@ -13,7 +13,9 @@ mkdir -p "$HOME"
 { echo id; for pdf in "${pdfs[@]}"; do basename "$pdf" .pdf; done; } > /tmp/ids.csv
 
 SECONDS=0
-python -m invoice_pipeline.ocr --pdf-dir /pdfs --out-dir /cache/ocr/lighton --serve-args "${OCR_SERVE_ARGS:-}"
+# Same OCR settings as the HF job; OCR_SERVE_ARGS replaces the three serving flags.
+python -m invoice_pipeline.ocr --pdf-dir /pdfs --out-dir /cache/ocr/lighton --workers 64 \
+  --serve-args="${OCR_SERVE_ARGS:---no-enable-prefix-caching --mm-processor-cache-gb 0 --max-num-batched-tokens 16384}"
 echo "ocr_seconds=$SECONDS"
 
 SECONDS=0
