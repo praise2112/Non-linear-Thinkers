@@ -15,7 +15,7 @@ IDENTITY = "You are Apertus, developed by the Swiss AI Initiative in Switzerland
 
 
 class ApertusAnswerError(Exception):
-    """Apertus returned no parsable JSON object, with the strict schema nor without it."""
+    """Apertus returned an unreadable answer or one outside the requested schema."""
 
 
 class ApertusClient:
@@ -47,30 +47,27 @@ class ApertusClient:
         if cached.exists():
             record = json.loads(cached.read_text())
             if record["answer"] is None:
-                raise ApertusAnswerError(f"no JSON object in the cached answer: {record}")
-            return record["answer"]
+                raise ApertusAnswerError("No JSON object in cached answer")
+            return checked_answer(record["answer"], schema)
 
         strict = {"type": "json_schema", "json_schema": {"name": "answer", "strict": True, "schema": schema}}
-        answer, record = None, {}
-        formats: list[dict] = [strict, {"type": "json_object"}]
-        for response_format in formats:
-            response = self.client.chat.completions.create(**request, response_format=response_format)  # type: ignore[call-overload]
-            with self._count_lock:
-                self.gateway_calls += 1
-                self.tokens += response.usage.total_tokens if response.usage else 0
-            choice = response.choices[0]
-            record = {"served_model": response.model, "finish_reason": choice.finish_reason,
-                      "format": response_format["type"], "raw": choice.message.content}
-            if choice.finish_reason == "stop":
-                answer = parse_json_object(choice.message.content or "")
-            if answer is not None:
-                break
+
+        response = self.client.chat.completions.create(**request, response_format=strict)  # type: ignore[call-overload]
+        with self._count_lock:
+            self.gateway_calls += 1
+            self.tokens += response.usage.total_tokens if response.usage else 0
+        choice = response.choices[0]
+        record = {"served_model": response.model, "finish_reason": choice.finish_reason,
+                  "format": strict["type"], "raw": choice.message.content}
+        answer = None
+        if choice.finish_reason == "stop":
+            answer = parse_json_object(choice.message.content or "")
         partial = cached.with_name(f"{key}.{threading.get_ident()}.part")
         partial.write_text(json.dumps({"request": request, **record, "answer": answer}, ensure_ascii=False))
         partial.replace(cached)
         if answer is None:
-            raise ApertusAnswerError(f"no JSON object in the answer: {record}")
-        return answer
+            raise ApertusAnswerError("No JSON object in gateway answer")
+        return checked_answer(answer, schema)
 
 
 def parse_json_object(content: str) -> dict | None:
@@ -92,13 +89,23 @@ def object_schema(properties: dict) -> dict:
     return {"type": "object", "properties": properties, "required": list(properties), "additionalProperties": False}
 
 
-def lines_prompt(lines) -> str:
-    """Invoice lines as the user message of a re-ask: neutralized, capped at 2000 characters."""
-    return "<lines>\n" + neutralize_markers("\n".join(lines))[:2000] + "\n</lines>"
-
-
 def neutralize_markers(document: str) -> str:
     """Untrusted text must not contain the tokens the server reads as the end of reasoning."""
     for marker in REASONING_MARKERS:
         document = document.replace(marker, marker.replace("<", "‹").replace(">", "›"))
     return document
+
+def checked_answer(value, schema):
+    """Verify the strict object, array and nullable-string shapes used in our requests."""
+    kind = schema["type"]
+    if kind == "object" and isinstance(value, dict) and value.keys() == schema["properties"].keys():
+        for key, child in schema["properties"].items():
+            checked_answer(value[key], child)
+    elif kind == "array" and isinstance(value, list):
+        for item in value:
+            checked_answer(item, schema["items"])
+    elif kind == ["string", "null"] and (value is None or isinstance(value, str)):
+        pass
+    else:
+        raise ApertusAnswerError("Gateway answer does not match the requested schema")
+    return value

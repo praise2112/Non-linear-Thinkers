@@ -1,0 +1,129 @@
+import csv
+import json
+import sqlite3
+import sys
+
+import pytest
+
+from invoice_pipeline import __main__ as cli
+from invoice_pipeline.checks import Records, reference_ok
+from invoice_pipeline.llm import ApertusAnswerError
+from invoice_pipeline.pipeline import process_invoice
+
+UID = "CHE-626.912.325"
+IBAN = "CH5604835012345678009"
+FIELDS = {"issuer_uid": UID, "issuer_name": "Example AG", "iban": IBAN, "number": "INV-1",
+          "issued_on": "01.01.2025", "due_on": "31.01.2025", "currency": "CHF",
+          "subtotal": "100.00", "total": "108.10",
+          "vat_lines": [{"rate": "8.1", "base": "100.00", "amount": "8.10"}]}
+TEXT = f"{UID}\nExample AG\nInvoice INV-1\n{IBAN}\nNet 100.00\nVAT 8.1% 8.10\nGross 108.10"
+
+
+class Reader:
+    model = "fixture"
+    gateway_calls = tokens = 0
+
+    def __init__(self, *answers):
+        self.answers = iter(answers)
+        self.schemas = []
+
+    def json_answer(self, system, user, schema, max_tokens):
+        self.schemas.append(schema["required"])
+        answer = next(self.answers)
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+
+@pytest.fixture
+def records(tmp_path):
+    path = tmp_path / "records.db"
+    with sqlite3.connect(path) as db:
+        db.executescript("""
+            CREATE TABLE vendors(vendor_key, uid, iban);
+            CREATE TABLE blacklist(uid, iban, name, reason);
+            CREATE TABLE paid_invoices(vendor_key, invoice_number);
+        """)
+        db.execute("INSERT INTO vendors VALUES (1, ?, ?)", (UID, IBAN))
+    return Records(path)
+
+
+@pytest.mark.parametrize(("value", "valid"), [
+    ("210000000003139471430009017", True), ("210000000003139471430009018", False),
+    ("RF18539007547034", True), ("RF19539007547034", False), ("RF1", False),
+])
+def test_reference_checks(value, valid):
+    assert reference_ok(value) == valid
+
+
+def test_one_targeted_reread_rechecks_every_control(records):
+    bad_iban = IBAN[:-1] + "0"
+    lighton = TEXT.replace(IBAN, bad_iban).replace("108.10", "109.10")
+    reader = Reader({**FIELDS, "iban": bad_iban, "total": "109.10"}, {"iban": IBAN, "total": "108.10"})
+    records.paid.add((1, "INV-1"))
+    result = process_invoice(reader, lighton, TEXT, records)
+    assert reader.schemas[1:] == [["iban", "total"]]
+    assert result["extraction"].total == 108.10
+    assert result["extraction"].payment.iban == IBAN
+    assert result["reason_codes"] == ["already_paid"]
+    assert result["decision"] == "not_pay"
+
+
+def test_confirmed_printed_failures_are_logged_together(records):
+    bad_uid = UID[:-1] + "9"
+    bad_iban = IBAN[:-1] + "0"
+    fields = {**FIELDS, "issuer_uid": bad_uid, "iban": bad_iban, "reference": "RF123",
+              "currency": None, "due_on": "01.01.2024", "total": "109.10"}
+    text = f"{bad_uid}\n{bad_iban}\nRF123\n109.10\n100.00\n8.1% 8.10"
+    records.blacklist_by["name"]["example ag"] = {"name": "Example AG", "reason": "blocked"}
+    result = process_invoice(Reader(fields), text, text, records)
+    assert set(result["reason_codes"]) == {"uid_checksum", "uid_unknown", "missing_field",
+        "blacklisted", "iban_checksum", "reference_checksum", "date_order", "sums_wrong"}
+
+
+@pytest.mark.parametrize("patch", [{"reference": None}, {"reference": "RF18539007547034"},
+                                   ApertusAnswerError("invalid JSON")])
+def test_failed_reread_keeps_original_evidence(records, patch):
+    result = process_invoice(Reader({**FIELDS, "reference": "RF123"}, patch), TEXT + "\nRF123", TEXT, records)
+    assert result["extraction"].payment.reference == "RF123"
+    assert "reference_checksum" in result["reason_codes"]
+    assert result["decision"] == "not_pay"
+
+
+def test_cli_writes_matching_outputs(tmp_path, records, monkeypatch):
+    text_dir = tmp_path / "ocr"
+    text_dir.mkdir()
+    (text_dir / "one.txt").write_text(TEXT)
+    out = tmp_path / "submission.csv"
+    monkeypatch.setattr(sys, "argv", ["predict", "--text-dir", str(text_dir), "--second-text-dir",
+                                     str(text_dir), "--out", str(out)])
+    monkeypatch.setattr(cli, "Records", lambda path: records)
+    monkeypatch.setattr(cli, "dotenv_values", dict)
+    monkeypatch.setenv("LLM_NAME", "fixture")
+    monkeypatch.setattr(cli, "ApertusClient", lambda model, cache: Reader(FIELDS))
+    cli.main()
+    with out.open() as stream:
+        row, = csv.DictReader(stream)
+    audit = json.loads(out.with_suffix(".reasons.jsonl").read_text())
+    assert row["disposition"] == audit["decision"] == "pay"
+    assert json.loads(row["extraction"]) == audit["extraction"]
+    assert audit["reason_codes"] == []
+    assert audit["vat_lines"][0]["amount"] == 8.1
+
+
+def test_exact_tolerance_and_missing_vat_amount(records):
+    for total, codes in (("108.16", []), ("108.17", ["sums_wrong"])):
+        text = TEXT.replace("108.10", total)
+        result = process_invoice(Reader({**FIELDS, "total": total}), text, text, records)
+        assert result["reason_codes"] == codes
+    fields = {**FIELDS, "vat_lines": [{"rate": "8.1", "base": "100", "amount": None}]}
+    assert process_invoice(Reader(fields), TEXT, TEXT, records)["decision"] == "not_pay"
+
+
+def test_spelling_reconciliation_precedes_duplicate_check(records):
+    records.paid.add((1, "INV-2025-108"))
+    lighton = TEXT.replace("INV-1", "INV-2025-103")
+    spelling = TEXT.replace("INV-1", "INV-2025-108")
+    result = process_invoice(Reader({**FIELDS, "number": "INV-2025-103"}), lighton, spelling, records)
+    assert result["extraction"].number == "INV-2025-108"
+    assert result["reason_codes"] == ["already_paid"]

@@ -38,8 +38,7 @@ You need:
 - for the OCR step, an NVIDIA GPU with 16 GB or more and vLLM 0.34.0 on your `PATH`, kept out of
   the project environment: `uv tool install vllm==0.34.0`. Without a GPU here, run the model on
   another machine (below) and point `OCR_BASE_URL` at it;
-- the Apertus gateway in `.env` (copy `.env.example`): `LLM_NAME` (the 8B reader),
-  `LLM_DECISION_NAME` (the 70B fallback reader), `LLM_BASE_URL` and `LLM_API_KEY`. A value set in `.env`
+- the Apertus gateway in `.env` (copy `.env.example`): `LLM_NAME`, `LLM_BASE_URL` and `LLM_API_KEY`. A value set in `.env`
   wins over the same variable in the shell; an empty one leaves the shell's.
 
 Then:
@@ -50,11 +49,11 @@ make second-ocr   # data/test/*.pdf -> .cache/ocr/test_paddle/<id>.txt (PP-OCRv6
 make predict      # both texts -> submission.csv and submission.reasons.jsonl
 ```
 
-`make predict` runs `make ocr` and `make second-ocr` first; both skip every invoice that already
+`make predict` runs `make ocr` and `make second-ocr` in parallel; both skip every invoice that already
 has its text file. The second OCR is plain PP-OCRv6. It keeps printed typos that LightOnOCR
 sometimes corrects, so the pipeline can restore the issuer name, street and city as printed.
 `submission.csv` is the file for Kaggle. `submission.reasons.jsonl` holds, per invoice, the
-extraction, the decision, Apertus's reason and the checks that fired. For train, set the paths,
+extraction, decision, VAT lines, deterministic reasons and failed check codes. For train, set the paths,
 then score:
 
 ```shell
@@ -85,30 +84,16 @@ make ocr OCR_BASE_URL=http://<that machine>:8000/v1
 Reruns are reproducible. Every Apertus answer is saved in `.cache/apertus/<hash>.json`, keyed
 by a hash of the whole request (model, prompt, invoice text, schema, settings), and calls run at
 temperature 0. A rerun on the same OCR text reads the saved answers and makes no gateway call;
-an answer with no valid JSON is saved too, so its fallback to the 70B repeats as well. An invoice
-the pipeline still cannot read gets `not_pay`, with the error as its reason, and the run goes on.
-Keep `.cache/ocr/` too: the OCR also runs at temperature 0, but GPU batching can change a
-character now and then.
+an unreadable response is recorded as a pipeline error and the invoice is held.
+Keep both OCR caches to reproduce a run.
 
-How it works:
+### Payment pipeline
 
-1. OCR: each PDF page is rendered at 300 dpi, shrunk to 2048 px on its longest edge, and
-   transcribed by LightOnOCR-3 4B.
-2. Extraction: Apertus 8B copies each field as the invoice prints it; code parses the amounts
-   and dates.
-3. Code checks the extraction against the text: a UID garbled by the OCR is taken from the text,
-   and a number printed only as an order or customer number is dropped. When a field contradicts
-   the text, Apertus is asked again on just the relevant lines: an invoice number that came back
-   as a label word or an order number, a missing UID, a currency the
-   invoice never prints, a country that contradicts the postal prefix, a due date printed only as
-   payment terms (code adds the days), an issuer address that is Elsinore's own (the buyer), and,
-   on the 70B, a missing IBAN.
-4. PP-OCRv6 reads the pages again. When the issuer name, street or city is not in its text, code
-   takes its closest spelling, because LightOn can correct a typo the invoice prints.
-5. Apertus 8B reads the totals block; code checks that the lines add up, and Apertus 70B reads it
-   again when they do not.
-6. Code checks the invoice against the company records in `data/elsinore.sqlite`.
-7. Python returns `not_pay` with the failed controls and their evidence, or `pay` when all controls pass. The reasons file retains the existing `apertus_reason` key for compatibility.
+1. LightOnOCR-3-4B reads the pages in order while PP-OCRv6 transcribes their printed spelling.
+2. Apertus extracts the invoice fields and VAT summary rows in one strict JSON response.
+3. Python reconciles issuer spelling and labelled invoice numbers against PP-OCR. It keeps the competition extraction schema for the CSV and includes VAT rows in the reasons JSONL.
+4. Python checks required fields, issuer UID format/checksum and registration, blacklist, IBAN checksum and vendor match, optional QR/RF reference checksum, prior payment, date order, and arithmetic. The arithmetic tolerance is 0.06 currency units.
+5. When a checksum or sum fails and PP-OCR does not corroborate an implicated value, Apertus rereads those fields together once. Python accepts printed candidates, reconciles again and reruns every check. Any remaining failure yields `not_pay`.
 
 [MODELS.md](MODELS.md) lists every model we used, with its revision, role and licence.
 

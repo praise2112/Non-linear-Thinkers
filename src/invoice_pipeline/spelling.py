@@ -1,4 +1,4 @@
-"""Restore the printed spelling of the issuer's name, street and city from a second OCR's text.
+"""Reconcile the invoice number and issuer spelling from a second OCR's text.
 
 LightOnOCR can autocorrect a printed typo ("Versoxi" to "Versoix"); PP-OCR copies what it sees.
 """
@@ -7,6 +7,8 @@ import unicodedata
 from difflib import SequenceMatcher
 
 from utils.models import InvoiceExtraction
+
+from .extraction import INVOICE_LABEL, is_invoice_number
 
 MIN_SIMILARITY = 0.85
 LOOKALIKES = str.maketrans("I1|0’`", "lllo''")
@@ -19,7 +21,15 @@ def with_printed_spelling(extraction: InvoiceExtraction, second_text: str) -> In
         "city": printed_spelling(issuer.address.city, second_text),
     })
     issuer = issuer.model_copy(update={"name": printed_spelling(issuer.name, second_text), "address": address})
-    return extraction.model_copy(update={"issuer": issuer})
+    number = extraction.number
+    if number and number not in second_text:
+        lines = second_text.splitlines()
+        labelled_lines = [line for i, line in enumerate(lines)
+                          if INVOICE_LABEL.search(line) or (i and INVOICE_LABEL.search(lines[i - 1]))]
+        printed = printed_spelling(number, "\n".join(labelled_lines))
+        if is_invoice_number(printed, second_text):
+            number = printed
+    return extraction.model_copy(update={"issuer": issuer, "number": number})
 
 
 def printed_spelling(value: str | None, second_text: str) -> str | None:

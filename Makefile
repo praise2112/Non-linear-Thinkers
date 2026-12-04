@@ -47,5 +47,6 @@ second-ocr: # OCR the PDFs of PDF_DIR into SECOND_OCR_DIR with PP-OCRv6 on CPU, 
 ocr-hf: # both OCR steps in one Hugging Face Job on a GPU (HF_FLAVOR), through the private dataset HF_DATASET
 	bash src/invoice_pipeline/ocr_hf.sh "$(HF_DATASET)" "$(PDF_DIR)" "$(OCR_DIR)" "$(SECOND_OCR_DIR)" "$(HF_FLAVOR)"
 
-predict: ocr second-ocr # read the OCR text with Apertus and write SUBMISSION, plus its .reasons.jsonl
+predict: # read the OCR text with Apertus and write SUBMISSION, plus its .reasons.jsonl
+	$(MAKE) -j2 ocr second-ocr
 	uv run python -m invoice_pipeline --text-dir "$(OCR_DIR)" --second-text-dir "$(SECOND_OCR_DIR)" --out "$(SUBMISSION)"

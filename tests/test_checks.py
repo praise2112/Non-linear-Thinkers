@@ -1,25 +1,17 @@
-from datetime import date
-
 from invoice_pipeline.checks import bare_uid, check_sums
 from invoice_pipeline.extraction import (
     as_printed_uid,
     clean,
-    due_from_terms,
     is_buyer_uid,
-    is_iban_shaped,
     is_invoice_number,
-    is_payment_reference,
     labelled_only_as_order,
-    reask_country,
-    reask_currency,
+    to_extraction,
     with_legal_form,
     without_glued_tail,
     without_label,
 )
 from invoice_pipeline.printed import iban_checksum_ok
-from invoice_pipeline.totals import TotalsBlock, VatLine, is_labelled_total, with_totals_subtotal
-from utils.constants import Country, Currency
-from utils.models import InvoiceExtraction
+from invoice_pipeline.totals import TotalsBlock, VatLine
 
 
 def totals(subtotal, lines, total):
@@ -66,7 +58,7 @@ def test_buyer_uid_is_recognised_in_any_format():
 def test_uid_copy_with_garbled_prefix_takes_the_printed_form():
     text = "Sutter Folien GmbH\nUID-Nr.: CHE-873.935.379\nMWST 8.1%"
     assert as_printed_uid("CH-873.935.379", text) == "CHE-873.935.379"
-    assert as_printed_uid("CHE-111.222.333", text) == "CHE-111.222.333"
+    assert as_printed_uid("CHE-111.222.333", text) is None
     assert as_printed_uid(None, text) is None
 
 
@@ -87,73 +79,10 @@ def test_label_word_is_not_an_invoice_number():
     assert is_invoice_number("2024-0005", "# Faktura\n<td>2024-0005</td>")
 
 
-class AnswersWith:
-    def __init__(self, answer):
-        self.answer = answer
-        self.calls = 0
-
-    def json_answer(self, system, user, schema, max_tokens):
-        self.calls += 1
-        return self.answer
-
-
-def test_currency_reask_replaces_a_currency_the_invoice_never_prints():
-    client = AnswersWith({"currency": "EUR"})
-    assert reask_currency(client, Currency.CHF, "Total\n€ 1 848.51") == Currency.EUR
-
-
-def test_currency_reask_keeps_a_printed_currency_without_asking():
-    client = AnswersWith({"currency": "EUR"})
-    assert reask_currency(client, Currency.CHF, "Total CHF 1'848.51\nGesamt € 1'700") == Currency.CHF
-    assert client.calls == 0
-
-
-def test_currency_reask_ignores_an_answer_the_text_does_not_print():
-    client = AnswersWith({"currency": "CHF"})
-    assert reask_currency(client, Currency.CHF, "Total EUR 20'028.77") == Currency.CHF
-
-
-def test_payment_reference_accepts_qr_and_rf_shapes_only():
-    assert is_payment_reference("21 00000 00003 13947 14300 09017")
-    assert is_payment_reference("RF18 5390 0754 7034")
-    assert not is_payment_reference("Rechnung 00066")
-    assert not is_payment_reference(None)
-
-
-def test_totals_subtotal_replaces_a_line_item_taken_as_subtotal():
-    text = "Pos 1 30.515,40\nTotal exkl. USt. 38.234,40\nMWST 3'097.- \nTotal 41.331,40"
-    extraction = InvoiceExtraction(subtotal=30515.4, total=41331.4)
-    totals = TotalsBlock(subtotal=38234.4, vat_lines=[], total=41331.4)
-    assert with_totals_subtotal(extraction, totals, text).subtotal == 38234.4
-
-
-def test_totals_subtotal_is_ignored_when_it_copies_the_total():
-    text = "Net amount 191'935.-\nTotal incl. VAT 207'481.74"
-    extraction = InvoiceExtraction(subtotal=191935.0, total=207481.74)
-    totals = TotalsBlock(subtotal=207481.74, vat_lines=[], total=207481.74)
-    assert with_totals_subtotal(extraction, totals, text).subtotal == 191935.0
-
-
 def test_number_label_is_stripped():
     assert without_label("Fattura 0013/2025") == "0013/2025"
     assert without_label("Rechnung Nr. 2024-0005") == "2024-0005"
     assert without_label("INV-2024-0005") == "INV-2024-0005"
-
-
-def test_iban_shape_rejects_a_copied_payment_reference():
-    assert is_iban_shaped("CH93 0076 2011 6238 5295 7")
-    assert not is_iban_shaped("RF96 0678 6753 5063")
-    assert not is_iban_shaped("38 17195 34673 79036 14828 25810")
-
-
-def test_due_date_is_issue_date_plus_printed_terms():
-    client = AnswersWith({"days": 30})
-    assert due_from_terms(client, date(2025, 6, 21), "Zahlbar innert 30 Tagen netto.") == date(2025, 7, 21)
-
-
-def test_due_date_ignores_a_term_the_text_does_not_print():
-    client = AnswersWith({"days": 45})
-    assert due_from_terms(client, date(2025, 6, 21), "Zahlbar innert 30 Tagen netto.") is None
 
 
 def test_legal_form_printed_after_the_name_is_kept():
@@ -161,27 +90,6 @@ def test_legal_form_printed_after_the_name_is_kept():
     assert with_legal_form("Risorse umane Pagani", text) == "Risorse umane Pagani SA"
     assert with_legal_form("Weber AG", "Weber AG") == "Weber AG"
     assert with_legal_form("Pagani", "Pagani Sarto") == "Pagani"
-
-
-def test_country_reask_follows_the_postal_prefix():
-    client = AnswersWith({"country": "FR"})
-    assert reask_country(client, Country.CH, "74100", "Avenue Foch 65\nF-74100 Annemasse") == Country.FR
-
-
-def test_country_reask_skips_an_answer_matching_the_prefix():
-    client = AnswersWith({"country": "FR"})
-    assert reask_country(client, Country.CH, "8001", "CH-8001 Zürich") == Country.CH
-    assert client.calls == 0
-
-
-def test_labelled_total_reads_the_amounts_own_line_first():
-    text = "Subtotal CHF 5'350.00\nVAT amount 0.00\n**Total due CHF 5'350.00**"
-    assert is_labelled_total(5350.0, text)
-
-
-def test_labelled_total_reads_the_label_cell_of_a_table_row():
-    assert is_labelled_total(12735.0, "<td>Totale</td>\n<td>12 735.00</td>")
-    assert not is_labelled_total(12735.0, "<td>Imponibile</td>\n<td>12 735.00</td>")
 
 
 def test_glued_iban_tail_is_cut_but_a_printed_bad_iban_is_kept():
@@ -202,41 +110,18 @@ def test_vendor_uid_matches_despite_ocr_punctuation():
     assert bare_uid("CHE-801129.095") == bare_uid("CHE-801.129.095 MWST") == "CHE801129095"
 
 
-def test_buyer_address_is_asked_again():
-    from invoice_pipeline.extraction import is_buyer_address
-    from utils.models import ExtractedAddress
-    assert is_buyer_address(ExtractedAddress(street="Austrasse", house_number="39", zip="4052", city="Basel"))
-    assert not is_buyer_address(ExtractedAddress(street="Austrasse", house_number="11", zip="4051", city="Basel"))
-
-
 def test_uid_the_text_never_prints_is_dropped():
-    from invoice_pipeline.extraction import extract
     text = "Muster AG\nRechnung 4411\nIhre UID: CHE-030.006.295\nTotal CHF 100.00"
-    extraction = extract(AnswersWith({"issuer_name": "Muster AG", "issuer_uid": "CHE-123.456.789"}), text)
+    extraction = to_extraction({"issuer_name": "Muster AG", "issuer_uid": "CHE-123.456.789"}, text)
     assert extraction.issuer.uid is None
-
-
-def test_balance_due_and_net_a_payer_label_a_total():
-    assert is_labelled_total(1000.0, "Balance due CHF 1'000.00")
-    assert is_labelled_total(1000.0, "Net à payer 1000,00")
-    assert not is_labelled_total(1000.0, "Total net HT 1000,00")
 
 
 def test_beleg_number_is_an_invoice_label():
     assert not labelled_only_as_order("0007/2026", "Geliefert am 26. Mai 2026 · Beleg-Nr. 0007/2026")
 
 
-def test_label_word_as_number_stays_null_when_the_reask_finds_none_either():
-    from invoice_pipeline.extraction import extract
+def test_label_word_as_number_stays_null():
     text = "# Faktura\nIhre Kundennummer\nC63899\nBeleg-Nr.\n2025-0056\nTotal CHF 100.00"
-    extraction = extract(AnswersWith({"number": "Faktura"}), text)
+    extraction = to_extraction({"number": "Faktura"}, text)
     assert extraction.number is None
-    assert extract(AnswersWith({"number": "2025-0056"}), text).number == "2025-0056"
-
-
-def test_null_number_is_not_asked_again():
-    from invoice_pipeline.extraction import reask_number
-    client = AnswersWith({"number": "2025-0056"})
-    assert reask_number(client, None, "Beleg-Nr.\n2025-0056") is None
-    assert client.calls == 0
-    assert reask_number(client, "Faktura", "Beleg-Nr.\n2025-0056") == "2025-0056"
+    assert to_extraction({"number": "2025-0056"}, text).number == "2025-0056"

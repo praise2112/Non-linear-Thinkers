@@ -9,7 +9,6 @@ import json
 import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import asdict
 from pathlib import Path
 
 from dotenv import dotenv_values
@@ -18,17 +17,9 @@ from openai import OpenAIError
 from utils.constants import Disposition, SubmissionColumn
 from utils.models import InvoiceExtraction
 
-from .checks import Records, check, check_sums
-from .decision import decide
-from .extraction import extract, with_reasked_iban
+from .checks import Records
 from .llm import ApertusAnswerError, ApertusClient
-from .spelling import with_printed_spelling
-from .totals import (
-    extract_totals,
-    with_reported_amounts,
-    with_totals_subtotal,
-    without_unprinted_total,
-)
+from .pipeline import process_invoice
 
 PIPELINE_ERROR = "pipeline error, not checked: "
 
@@ -37,7 +28,7 @@ def main():
     parser = argparse.ArgumentParser(description="Extract invoice fields and decide pay or not_pay.")
     parser.add_argument("--text-dir", type=Path, required=True, help="one <id>.txt per invoice")
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--second-text-dir", type=Path, help="one <id>.txt per invoice from PP-OCR")
+    parser.add_argument("--second-text-dir", type=Path, required=True, help="one <id>.txt per invoice from PP-OCR")
     parser.add_argument("--ids", type=Path, help="CSV with an id column; default: every text file")
     parser.add_argument("--records", type=Path, default=Path("data/elsinore.sqlite"))
     parser.add_argument("--cache-dir", type=Path, default=Path(".cache/apertus"))
@@ -51,42 +42,18 @@ def main():
     else:
         ids = sorted(path.stem for path in args.text_dir.glob("*.txt"))
     reader = ApertusClient(os.environ["LLM_NAME"], args.cache_dir)
-    if "LLM_DECISION_NAME" not in os.environ:
-        print(f"LLM_DECISION_NAME is not set: the 70B steps run on {os.environ['LLM_NAME']}", file=sys.stderr)
-    fallback_reader = ApertusClient(os.environ.get("LLM_DECISION_NAME", os.environ["LLM_NAME"]), args.cache_dir)
     records = Records(args.records)
-
-    def with_fallback(read, text):
-        try:
-            return read(reader, text)
-        except ApertusAnswerError:
-            return read(fallback_reader, text)
 
     def run_or_hold(invoice_id: str) -> dict:
         """An invoice the pipeline cannot read is not paid; the error goes into its reason."""
         try:
-            return run(invoice_id)
+            text = (args.text_dir / f"{invoice_id}.txt").read_text()
+            spelling = (args.second_text_dir / f"{invoice_id}.txt").read_text()
+            return {"id": invoice_id, **process_invoice(reader, text, spelling, records)}
         except (ApertusAnswerError, OpenAIError, ValueError, OSError) as error:
             print(f"{invoice_id}: {error!r}", flush=True)
             return {"id": invoice_id, "extraction": InvoiceExtraction(), "decision": Disposition.NOT_PAY.value,
-                    "apertus_reason": f"{PIPELINE_ERROR}{error!r}", "rules_fired": []}
-
-    def run(invoice_id: str) -> dict:
-        text = (args.text_dir / f"{invoice_id}.txt").read_text()
-        totals = with_fallback(extract_totals, text)
-        extraction = without_unprinted_total(with_fallback(extract, text), totals, text)
-        extraction = with_totals_subtotal(extraction, totals, text)
-        extraction = with_reasked_iban(fallback_reader, extraction, text)
-        if args.second_text_dir:
-            second_text = (args.second_text_dir / f"{invoice_id}.txt").read_text()
-            extraction = with_printed_spelling(extraction, second_text)
-        sums = check_sums(totals)
-        if sums:
-            sums = check_sums(with_reported_amounts(extract_totals(fallback_reader, text), extraction))
-        hits = check(extraction, records) + sums
-        decision = decide(hits)
-        return {"id": invoice_id, "extraction": extraction, "decision": decision.decision,
-                "apertus_reason": decision.reason, "rules_fired": [asdict(hit) for hit in hits]}
+                    "apertus_reason": f"{PIPELINE_ERROR}{error!r}", "reason_codes": ["pipeline_error"], "rules_fired": [], "vat_lines": [], "reread_fields": []}
 
     with ThreadPoolExecutor(args.workers) as pool:
         results = list(pool.map(run_or_hold, ids))
@@ -100,8 +67,7 @@ def main():
             reasons.write(json.dumps({**result, "extraction": result["extraction"].model_dump(mode="json")},
                                      ensure_ascii=False) + "\n")
     print(f"wrote {len(results)} predictions to {args.out} and reasons to {reasons_path}")
-    for client in (reader, fallback_reader):
-        print(f"{client.model}: {client.gateway_calls} gateway calls, {client.tokens} tokens (cache hits are free)")
+    print(f"{reader.model}: {reader.gateway_calls} gateway calls, {reader.tokens} tokens")
     failed = [result["id"] for result in results if result["apertus_reason"].startswith(PIPELINE_ERROR)]
     if failed:
         sys.exit(f"{len(failed)} invoices hit a pipeline error and were written as not_pay: {', '.join(failed)}")

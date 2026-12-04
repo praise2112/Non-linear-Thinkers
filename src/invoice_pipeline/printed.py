@@ -79,7 +79,11 @@ def compact(text: str | None) -> str:
 
 
 def iban_checksum_ok(iban: str) -> bool:
-    if not re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]{8,30}", iban):
+    if not re.fullmatch(r"(?!RF)[A-Z]{2}[0-9]{2}[A-Z0-9]{11,30}", iban):
         return False
-    rotated = iban[4:] + iban[:4]
+    return mod97_ok(iban)
+
+
+def mod97_ok(value: str) -> bool:
+    rotated = value[4:] + value[:4]
     return int("".join(str(int(char, 36)) for char in rotated)) % 97 == 1

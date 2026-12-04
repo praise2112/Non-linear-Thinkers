@@ -3,21 +3,23 @@
 import re
 import sqlite3
 from dataclasses import dataclass
+from decimal import Decimal
 from pathlib import Path
 
 from utils.models import InvoiceExtraction
 
 from .extraction import PRINTED_UID, digits
-from .printed import compact, iban_checksum_ok
+from .printed import compact, iban_checksum_ok, mod97_ok
 from .totals import TotalsBlock
 
-ROUNDING = 0.06
+ROUNDING = Decimal("0.06")
 
 
 @dataclass(frozen=True)
 class RuleHit:
     rule: str
     evidence: str
+    reread_fields: tuple[str, ...] = ()
 
 
 def bare_uid(uid: str | None) -> str:
@@ -55,9 +57,19 @@ def check(extraction: InvoiceExtraction, records: Records) -> list[RuleHit]:
     hits = []
 
     for field, value in (("issuer UID", uid), ("invoice number", extraction.number),
-                         ("total", extraction.total), ("IBAN", iban)):
+                         ("total", extraction.total), ("IBAN", iban), ("currency", extraction.currency),
+                         ("issue date", extraction.issued_on), ("due date", extraction.due_on),
+                         ("subtotal", extraction.subtotal)):
         if value is None or value == "":
             hits.append(RuleHit("missing_field", f"no {field} printed"))
+    if uid:
+        printed = re.sub(r"\s+(MWST|TVA|IVA|VAT)\.?$", "", extraction.issuer.uid.strip(), flags=re.IGNORECASE)
+        if not PRINTED_UID.fullmatch(printed):
+            hits.append(RuleHit("uid_format", f"Invalid CHE UID {printed}", ("issuer_uid",)))
+        else:
+            weights = (5, 4, 3, 2, 7, 6, 5, 4, 1)
+            if sum(int(d) * w for d, w in zip(digits(printed), weights)) % 11:
+                hits.append(RuleHit("uid_checksum", f"UID {printed} fails mod 11", ("issuer_uid",)))
     if uid and vendor is None:
         hits.append(RuleHit("uid_unknown", f"UID {extraction.issuer.uid} is not in vendors"))
     if vendor and extraction.number and (vendor["vendor_key"], compact(extraction.number)) in records.paid:
@@ -69,24 +81,47 @@ def check(extraction: InvoiceExtraction, records: Records) -> list[RuleHit]:
     if vendor and vendor["iban"] and iban and iban != compact(vendor["iban"]):
         hits.append(RuleHit("iban_mismatch", f"printed IBAN {iban} differs from the vendor record {vendor['iban']}"))
     if iban and not iban_checksum_ok(iban):
-        hits.append(RuleHit("iban_checksum", f"IBAN {iban} fails the mod-97 check"))
+        hits.append(RuleHit("iban_checksum", f"IBAN {iban} fails the mod-97 check", ("iban",)))
+    reference = compact(extraction.payment.reference)
+    if reference and not reference_ok(reference):
+        hits.append(RuleHit("reference_checksum", f"Invalid payment reference {reference}", ("reference",)))
+    if extraction.issued_on and extraction.due_on and extraction.due_on < extraction.issued_on:
+        hits.append(RuleHit("date_order", "Due date precedes issue date"))
     return hits
+
+
+def reference_ok(value: str) -> bool:
+    if re.fullmatch(r"RF[0-9]{2}[A-Z0-9]{1,21}", value):
+        return mod97_ok(value)
+    if not re.fullmatch(r"[0-9]{27}", value):
+        return False
+    carry = 0
+    table = (0, 9, 4, 6, 8, 2, 7, 1, 3, 5)
+    for digit in value:
+        carry = table[(carry + int(digit)) % 10]
+    return carry == 0
 
 
 def check_sums(totals: TotalsBlock) -> list[RuleHit]:
     """The printed arithmetic: each VAT line is rate x base, and subtotal plus VAT is the total."""
     hits = []
-    for line in totals.vat_lines:
-        if line.rate is not None and line.base is not None and line.amount is not None:
-            expected = line.base * line.rate / 100
-            if abs(expected - line.amount) > ROUNDING:
-                hits.append(RuleHit("sums_wrong", f"VAT {line.rate}% of {line.base:.2f} is {expected:.2f}, printed {line.amount:.2f}"))
-    if totals.subtotal is not None and totals.total is not None and totals.vat_lines:
-        vat = sum(line.amount for line in totals.vat_lines if line.amount is not None)
-        if abs(totals.subtotal + vat - totals.total) > ROUNDING:
-            hits.append(RuleHit("sums_wrong", f"subtotal {totals.subtotal:.2f} + VAT {vat:.2f} = {totals.subtotal + vat:.2f}, printed total {totals.total:.2f}"))
-    bases = [line.base for line in totals.vat_lines if line.base is not None]
-    complete_bases = bases and len(bases) == len(totals.vat_lines)
-    if totals.subtotal is not None and complete_bases and abs(sum(bases) - totals.subtotal) > ROUNDING:
-        hits.append(RuleHit("sums_wrong", f"VAT bases add up to {sum(bases):.2f}, printed subtotal {totals.subtotal:.2f}"))
+    def compare(actual, expected, fields, label):
+        if abs(actual - expected) > ROUNDING:
+            hits.append(RuleHit("sums_wrong", f"{label}: expected {expected:.2f}, printed {actual:.2f}", tuple(fields)))
+
+    for i, line in enumerate(totals.vat_lines):
+        if line.amount is None:
+            hits.append(RuleHit("missing_field", f"VAT summary row {i + 1} has no readable tax amount"))
+        if None not in (line.rate, line.base, line.amount):
+            rate, base, amount = (Decimal(str(x)) for x in (line.rate, line.base, line.amount))
+            compare(amount, base * rate / 100, [f"vat_{i}_{k}" for k in ("rate", "base", "amount")], f"VAT row {i+1}")
+    if totals.subtotal is not None:
+        subtotal = Decimal(str(totals.subtotal))
+        if totals.total is not None and all(line.amount is not None for line in totals.vat_lines):
+            vat = sum(Decimal(str(line.amount)) for line in totals.vat_lines)
+            fields = [f"vat_{i}_amount" for i in range(len(totals.vat_lines))]
+            compare(Decimal(str(totals.total)), subtotal + vat, ["subtotal", "total", *fields], "Subtotal plus VAT")
+        if totals.vat_lines and all(line.base is not None for line in totals.vat_lines):
+            bases = sum(Decimal(str(line.base)) for line in totals.vat_lines)
+            compare(subtotal, bases, ["subtotal", *(f"vat_{i}_base" for i in range(len(totals.vat_lines)))], "VAT bases")
     return hits
