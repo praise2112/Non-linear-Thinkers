@@ -286,3 +286,9 @@ def test_null_number_is_asked_from_a_table_column_headed_as_the_number():
     assert reask_column_number(client, "Fattura\n00011") is None
     assert client.calls == 0
 
+
+
+def test_zero_rate_base_in_a_table_row_split_over_lines_completes_the_bases():
+    text = "<tr>\n<td>0 %</td>\n<td>57.50</td>\n<td>0.00</td>\n</tr>\n<tr><td>8.1 %</td><td>53'850.00</td><td>4'361.85</td></tr>"
+    block = totals(53907.5, [(8.1, 53850.0, 4361.85)], 58269.35)
+    assert check_sums(block, text) == []

@@ -75,8 +75,9 @@ def check(extraction: InvoiceExtraction, records: Records) -> list[RuleHit]:
 
 
 def printed_at_zero_rate(amount: float, invoice_text: str) -> bool:
-    """A base the totals read left out, printed on a 0 % VAT line, so the bases do add up."""
-    return amount > 0 and any(ZERO_RATE.search(line) and is_printed_amount(amount, line) for line in invoice_text.splitlines())
+    """A base the totals read left out, printed on a 0 % VAT line or table row, so the bases do add up."""
+    rows = re.sub(r"<tr\b[^>]*>.*?</tr>", lambda row: " ".join(row.group().split()), invoice_text, flags=re.DOTALL)
+    return amount > 0 and any(ZERO_RATE.search(line) and is_printed_amount(amount, line) for line in rows.splitlines())
 
 
 def check_sums(totals: TotalsBlock, invoice_text: str = "") -> list[RuleHit]:
