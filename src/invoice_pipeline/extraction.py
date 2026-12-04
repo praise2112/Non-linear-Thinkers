@@ -322,7 +322,8 @@ def is_payment_reference(reference: str | None, invoice_text: str) -> bool:
     """A QR reference (27 digits) or a creditor reference (RF) that the text prints; free text after the label is not one."""
     if not reference or PAYMENT_REFERENCE.fullmatch(without_spaces(reference)) is None:
         return False
-    return compact(reference) in compact(invoice_text)
+    # Tags and pipes go first, so a reference split across table cells still counts as printed.
+    return compact(reference) in compact(re.sub(r"<[^>]+>|\|", "", invoice_text))
 
 
 def is_invoice_number(number: str | None, invoice_text: str) -> bool:

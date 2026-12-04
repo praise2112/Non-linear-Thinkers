@@ -121,6 +121,7 @@ def test_payment_reference_is_a_printed_qr_or_rf_reference():
     assert not is_payment_reference("Rechnung 00066", "Rechnung 00066")
     assert not is_payment_reference(None, printed)
     assert not is_payment_reference("RF20240001", "Rechnung 2024-0001")
+    assert is_payment_reference("RF18 5390 0754 7034", "<td>RF18 5390</td><td>0754 7034</td>")
 
 
 def test_totals_subtotal_replaces_a_line_item_taken_as_subtotal():
