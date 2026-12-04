@@ -33,7 +33,11 @@ class Records:
     """Elsinore's vendors, blacklist and paid invoices, indexed for lookups."""
 
     def __init__(self, sqlite_path: Path):
-        with sqlite3.connect(sqlite_path) as connection:
+        path = Path(sqlite_path)
+        if not path.is_file():
+            raise FileNotFoundError("Company records database was not found.")
+        uri = f"{path.resolve().as_uri()}?mode=ro"
+        with sqlite3.connect(uri, uri=True) as connection:
             connection.row_factory = sqlite3.Row
             vendors = [dict(row) for row in connection.execute("select * from vendors")]
             blacklist = [dict(row) for row in connection.execute("select * from blacklist")]

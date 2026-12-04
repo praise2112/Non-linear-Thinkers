@@ -11,6 +11,8 @@ SECOND_OCR_DIR ?= .cache/ocr/test_paddle
 SUBMISSION ?= submission.csv
 HF_DATASET ?=
 HF_FLAVOR ?= a100-large
+HF_TIMEOUT ?= 30m
+MEMORY ?= false
 
 help: # list the commands
 	@awk -F ':.*# ' '/^[a-z-]+:.*# /{printf "%-14s %s\n", $$1, $$2}' Makefile
@@ -45,7 +47,7 @@ second-ocr: # OCR the PDFs of PDF_DIR into SECOND_OCR_DIR with PP-OCRv6 on CPU, 
 	uv run --isolated --python 3.13 --extra second-ocr python -m invoice_pipeline.second_ocr --pdf-dir "$(PDF_DIR)" --out-dir "$(SECOND_OCR_DIR)"
 
 ocr-hf: # both OCR steps in one Hugging Face Job on a GPU (HF_FLAVOR), through the private dataset HF_DATASET
-	bash src/invoice_pipeline/ocr_hf.sh "$(HF_DATASET)" "$(PDF_DIR)" "$(OCR_DIR)" "$(SECOND_OCR_DIR)" "$(HF_FLAVOR)"
+	bash src/invoice_pipeline/ocr_hf.sh "$(HF_DATASET)" "$(PDF_DIR)" "$(OCR_DIR)" "$(SECOND_OCR_DIR)" "$(HF_FLAVOR)" "$(HF_TIMEOUT)"
 
 predict: ocr second-ocr # read the OCR text with Apertus and write SUBMISSION, plus its .reasons.jsonl
-	uv run python -m invoice_pipeline --text-dir "$(OCR_DIR)" --second-text-dir "$(SECOND_OCR_DIR)" --out "$(SUBMISSION)"
+	uv run python -m invoice_pipeline --text-dir "$(OCR_DIR)" --second-text-dir "$(SECOND_OCR_DIR)" --out "$(SUBMISSION)" $(if $(filter true,$(MEMORY)),--memory)

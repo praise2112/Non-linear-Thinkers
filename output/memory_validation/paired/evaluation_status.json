@@ -1,0 +1,4 @@
+{
+  "status": "not_executable",
+  "reason": "Model calls are disabled. Re-run with --allow-model-calls only after authorization."
+}

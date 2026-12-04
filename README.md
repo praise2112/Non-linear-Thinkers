@@ -57,6 +57,13 @@ sometimes corrects, so the pipeline can restore the issuer name, street and city
 extraction, the decision, Apertus's reason and the checks that fired. For train, set the paths,
 then score:
 
+The optional Memory Layer is off by default, so make predict uses the existing prompts and
+decision flow. Enable advisory vendor/history context with make predict MEMORY=true. It reads
+data/elsinore.sqlite read-only, adds context only to the final decision prompt, and never edits
+extracted invoice values. If optional Memory lookup fails after the existing records have loaded,
+that invoice continues without Memory. See [MEMORY_LAYER.md](MEMORY_LAYER.md) for data limits and
+evaluation status.
+
 ```shell
 make predict PDF_DIR=data/train OCR_DIR=.cache/ocr/train \
   SECOND_OCR_DIR=.cache/ocr/train_paddle SUBMISSION=train_submission.csv

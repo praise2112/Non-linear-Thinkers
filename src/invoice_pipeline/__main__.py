@@ -11,6 +11,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 from pathlib import Path
+from time import perf_counter
 
 from dotenv import dotenv_values
 from openai import OpenAIError
@@ -22,6 +23,7 @@ from .checks import Records, check, check_sums
 from .decision import decide
 from .extraction import extract, with_reasked_iban
 from .llm import ApertusAnswerError, ApertusClient
+from .memory import MemoryProvider, MemoryUnavailableError
 from .spelling import with_printed_spelling
 from .totals import (
     extract_totals,
@@ -40,6 +42,11 @@ def main():
     parser.add_argument("--second-text-dir", type=Path, help="one <id>.txt per invoice from PP-OCR")
     parser.add_argument("--ids", type=Path, help="CSV with an id column; default: every text file")
     parser.add_argument("--records", type=Path, default=Path("data/elsinore.sqlite"))
+    parser.add_argument(
+        "--memory",
+        action="store_true",
+        help="Add read-only vendor and paid-invoice context to the decision prompt.",
+    )
     parser.add_argument("--cache-dir", type=Path, default=Path(".cache/apertus"))
     parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
@@ -55,6 +62,15 @@ def main():
         print(f"LLM_DECISION_NAME is not set: the 70B steps run on {os.environ['LLM_NAME']}", file=sys.stderr)
     decider = ApertusClient(os.environ.get("LLM_DECISION_NAME", os.environ["LLM_NAME"]), args.cache_dir)
     records = Records(args.records)
+    memory = None
+    if args.memory:
+        try:
+            memory = MemoryProvider(args.records)
+        except MemoryUnavailableError:
+            print(
+                "Memory database unavailable; continuing with the original pipeline.",
+                file=sys.stderr,
+            )
 
     def with_fallback(read, text):
         try:
@@ -84,9 +100,31 @@ def main():
         if sums:
             sums = check_sums(with_reported_amounts(extract_totals(decider, text), extraction), text)
         hits = check(extraction, records) + sums
-        decision = decide(decider, extraction, hits)
-        return {"id": invoice_id, "extraction": extraction, "decision": decision.decision,
-                "apertus_reason": decision.reason, "rules_fired": [asdict(hit) for hit in hits]}
+        memory_context = None
+        memory_status = None
+        memory_seconds = None
+        if memory is not None:
+            memory_started = perf_counter()
+            try:
+                memory_context = memory.retrieve(extraction, text)
+                memory_status = "available"
+            except MemoryUnavailableError:
+                memory_status = "unavailable"
+            memory_seconds = perf_counter() - memory_started
+        decision = decide(decider, extraction, hits, memory_context=memory_context)
+        result = {
+            "id": invoice_id,
+            "extraction": extraction,
+            "decision": decision.decision,
+            "apertus_reason": decision.reason,
+            "rules_fired": [asdict(hit) for hit in hits],
+        }
+        if memory_context is not None:
+            result["memory_context"] = memory_context
+        if memory is not None:
+            result["memory_status"] = memory_status
+            result["memory_seconds"] = memory_seconds
+        return result
 
     with ThreadPoolExecutor(args.workers) as pool:
         results = list(pool.map(run_or_hold, ids))

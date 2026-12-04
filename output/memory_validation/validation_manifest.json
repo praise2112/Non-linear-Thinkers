@@ -1,0 +1,19 @@
+{
+  "manifest": "C:\\Users\\Elizabeth\\Downloads\\aperturs\\Non-linear-Thinkers\\output\\memory_validation\\validation_manifest.csv",
+  "selected_count": 80,
+  "selected_dispositions": {
+    "pay": 40,
+    "not_pay": 40
+  },
+  "training_rows": 400,
+  "eligible_by_disposition": {
+    "pay": 168,
+    "not_pay": 164
+  },
+  "excluded_rows": {
+    "missing_uid_or_invoice_number": 37,
+    "exact_uid_and_invoice_number_in_paid_history": 31
+  },
+  "leakage_rule": "Exclude rows whose exact normalized UID and invoice number occur together in paid_invoices.",
+  "selection_rule": "Stratified by disposition; lowest SHA-256 rank for fixed seed string apertus-memory-validation-v1."
+}
