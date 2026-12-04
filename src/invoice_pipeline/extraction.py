@@ -119,16 +119,15 @@ def extract(client: ApertusClient, invoice_text: str) -> InvoiceExtraction:
     extraction = to_extraction(answer, invoice_text)
     number = extraction.number or reask_number(client, clean(answer.get("number")), invoice_text)
     uid = reask_uid(client, extraction.issuer.uid, invoice_text)
-    uid = uid if uid and PRINTED_UID.search(uid) and digits(uid) in digits(invoice_text) else None
+    uid = canonical_uid(uid) if uid and PRINTED_UID.search(uid) and digits(uid) in digits(invoice_text) else None
     currency = reask_currency(client, extraction.currency, invoice_text)
     due_on = extraction.due_on or due_from_terms(client, extraction.issued_on, invoice_text)
     address = extraction.issuer.address
     if is_buyer_address(address):
         address = reask_issuer_address(client, invoice_text)
-    country = reask_country(client, address.country, address.zip, invoice_text)
+    zip_code = with_eircode_tail(address.zip, invoice_text)
+    address = address.model_copy(update={"zip": zip_code, "country": reask_country(client, address.country, zip_code, invoice_text)})
     issuer = extraction.issuer.model_copy(update={"uid": uid, "address": address})
-    if country != address.country:
-        issuer = issuer.model_copy(update={"address": address.model_copy(update={"country": country})})
     return extraction.model_copy(update={"number": number, "currency": currency, "due_on": due_on, "issuer": issuer})
 
 
@@ -313,6 +312,20 @@ def as_printed_uid(uid: str | None, invoice_text: str) -> str | None:
     """The UID as the text prints it, when the model's copy has the same digits but a garbled prefix."""
     same_digits = {match for match in PRINTED_UID.findall(invoice_text) if digits(match) == digits(uid)}
     return same_digits.pop() if uid and len(same_digits) == 1 else uid
+
+
+def canonical_uid(uid: str) -> str:
+    """CHE-ddd.ddd.ddd, the form invoices print, when OCR dropped a dot or a dash."""
+    number = digits(uid)
+    return f"CHE-{number[:3]}.{number[3:6]}.{number[6:]}" if len(number) == 9 else uid
+
+
+def with_eircode_tail(zip_code: str | None, invoice_text: str) -> str | None:
+    """An Irish routing key (V94) with the code printed right after it (V94 T9PX)."""
+    if not zip_code or not re.fullmatch(r"[A-Z]\d{2}", zip_code):
+        return zip_code
+    match = re.search(r"(?<![A-Z0-9])" + re.escape(zip_code) + r" ([A-Z0-9]{4})\b", invoice_text)
+    return f"{zip_code} {match.group(1)}" if match else zip_code
 
 
 def digits(text: str | None) -> str:

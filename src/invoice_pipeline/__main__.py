@@ -79,12 +79,15 @@ def main():
         extraction = with_reasked_iban(second_reader, extraction, text)
         if args.second_text_dir:
             second_text = (args.second_text_dir / f"{invoice_id}.txt").read_text()
-            extraction = with_printed_spelling(extraction, second_text)
+            extraction = with_printed_spelling(extraction, second_text, text)
         sums = check_sums(totals, text)
         if sums:
             sums = check_sums(with_reported_amounts(extract_totals(second_reader, text), extraction), text)
         hits = check(extraction, records) + sums
-        decision = decide(reader, extraction, hits)
+        try:
+            decision = decide(reader, extraction, hits)
+        except ApertusAnswerError:
+            decision = decide(second_reader, extraction, hits)
         return {"id": invoice_id, "extraction": extraction, "decision": decision.decision,
                 "apertus_reason": decision.reason, "rules_fired": [asdict(hit) for hit in hits]}
 

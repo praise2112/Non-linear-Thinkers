@@ -247,3 +247,17 @@ def test_base_printed_on_a_zero_rate_line_completes_the_vat_bases():
     block = totals(89941.75, [(8.1, 89713.75, 7266.81)], 97208.56)
     assert check_sums(block, text) == []
     assert check_sums(block, text.replace("TVA 0 %", "Rabatt")) != []
+
+
+def test_uid_missing_a_dot_takes_the_printed_form():
+    from invoice_pipeline.extraction import extract
+    text = "Muster AG\nRechnung 4411\nUID: CHE-801129.095\nTotal CHF 100.00"
+    extraction = extract(AnswersWith({"issuer_name": "Muster AG", "issuer_uid": "CHE-801129.095"}), text)
+    assert extraction.issuer.uid == "CHE-801.129.095"
+
+
+def test_irish_routing_key_keeps_its_printed_code():
+    from invoice_pipeline.extraction import with_eircode_tail
+    assert with_eircode_tail("V94", "Dock Road\nLimerick V94 T9PX") == "V94 T9PX"
+    assert with_eircode_tail("8001", "8001 Zürich") == "8001"
+    assert with_eircode_tail("V94", "Order XV94 A1CD\nLimerick V94 T9PX") == "V94 T9PX"
