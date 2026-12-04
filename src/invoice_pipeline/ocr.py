@@ -30,6 +30,8 @@ SERVE_ARGS = [
     "--limit-mm-per-prompt", '{"image": {"count": 1, "width": 2048, "height": 2048}}',
     "--default-chat-template-kwargs", '{"enable_thinking": false}',
     "--gpu-memory-utilization", "0.85",
+    # Guesses the next tokens from earlier output; at temperature 0 the kept text is the model's own.
+    "--speculative-config", '{"method": "suffix", "num_speculative_tokens": 8}',
 ]
 
 
