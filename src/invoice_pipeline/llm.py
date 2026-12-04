@@ -12,10 +12,11 @@ from openai import OpenAI
 REASONING_END = re.compile(r"<\|inner_suffix\|>|</think>")
 REASONING_MARKERS = ("<|inner_prefix|>", "<|inner_suffix|>", "<think>", "</think>", "</thought>", "<channel|>")
 IDENTITY = "You are Apertus, developed by the Swiss AI Initiative in Switzerland.\n"
+REPAIR = "An earlier answer to this request was not valid JSON. Answer with one complete JSON object: every key once, each string closed by a plain double quote."
 
 
 class ApertusAnswerError(Exception):
-    """Apertus returned no parsable JSON object, with the strict schema nor without it."""
+    """Apertus returned no parsable JSON object, with the strict schema nor without it, nor when asked again with a repair note."""
 
 
 class ApertusClient:
@@ -35,20 +36,25 @@ class ApertusClient:
             max_retries=5,
         )
 
-    def json_answer(self, system: str, user: str, schema: dict, max_tokens: int) -> dict:
-        request = {
-            "model": self.model,
-            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-            "temperature": 0,
-            "max_tokens": max_tokens,
-        }
+    def json_answer(self, system: str, user: str, schema: dict, max_tokens: int, follow_up: tuple[str, str] | None = None) -> dict:
+        """The answer's JSON object, asked once more with a repair note if none came back.
+        follow_up (an earlier answer, a new user message) is sent as a second turn."""
+        for content in (user, f"{user}\n\n{REPAIR}"):
+            messages = [{"role": "system", "content": system}, {"role": "user", "content": content}]
+            if follow_up:
+                messages += [{"role": "assistant", "content": follow_up[0]}, {"role": "user", "content": follow_up[1]}]
+            record = self.cached_answer(messages, schema, max_tokens)
+            if record["answer"] is not None:
+                return record["answer"]
+        raise ApertusAnswerError(f"no JSON object in the answer, nor when asked again: {record}")
+
+    def cached_answer(self, messages: list[dict], schema: dict, max_tokens: int) -> dict:
+        """The cached or new answer record, its "answer" None when no format gave a JSON object."""
+        request = {"model": self.model, "messages": messages, "temperature": 0, "max_tokens": max_tokens}
         key = hashlib.sha256(json.dumps([request, schema], sort_keys=True).encode()).hexdigest()
         cached = self.cache_dir / f"{key}.json"
         if cached.exists():
-            record = json.loads(cached.read_text())
-            if record["answer"] is None:
-                raise ApertusAnswerError(f"no JSON object in the cached answer: {record}")
-            return record["answer"]
+            return json.loads(cached.read_text())
 
         strict = {"type": "json_schema", "json_schema": {"name": "answer", "strict": True, "schema": schema}}
         answer, record = None, {}
@@ -65,12 +71,11 @@ class ApertusClient:
                 answer = parse_json_object(choice.message.content or "")
             if answer is not None:
                 break
+        record = {"request": request, **record, "answer": answer}
         partial = cached.with_name(f"{key}.{threading.get_ident()}.part")
-        partial.write_text(json.dumps({"request": request, **record, "answer": answer}, ensure_ascii=False))
+        partial.write_text(json.dumps(record, ensure_ascii=False))
         partial.replace(cached)
-        if answer is None:
-            raise ApertusAnswerError(f"no JSON object in the answer: {record}")
-        return answer
+        return record
 
 
 def parse_json_object(content: str) -> dict | None:

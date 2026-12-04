@@ -13,6 +13,7 @@ from invoice_pipeline.extraction import (
     labelled_only_as_order,
     reask_country,
     reask_currency,
+    reask_iban,
     with_legal_form,
     without_glued_tail,
     without_label,
@@ -96,6 +97,23 @@ class AnswersWith:
     def json_answer(self, system, user, schema, max_tokens):
         self.calls += 1
         return self.answer
+
+
+class AnswersNullThenWith:
+    def __init__(self, answer):
+        self.answer = answer
+        self.follow_ups = []
+
+    def json_answer(self, system, user, schema, max_tokens, follow_up=None):
+        self.follow_ups.append(follow_up)
+        return self.answer if follow_up else {"iban": None}
+
+
+def test_iban_reask_asks_once_more_with_the_printed_iban_shapes_after_a_null():
+    client = AnswersNullThenWith({"iban": "IE86 VOBD 8521 8108 3993 10"})
+    text = "Kindly remit Fr. 716.70 to IE86 VOBD 8521 8108 3993 10 by 20/04/2026."
+    assert reask_iban(client, text) == "IE86 VOBD 8521 8108 3993 10"
+    assert "IE86 VOBD 8521 8108 3993 10" in client.follow_ups[1][1]
 
 
 def test_currency_reask_replaces_a_currency_the_invoice_never_prints():

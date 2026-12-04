@@ -1,7 +1,7 @@
 # Rules applied to Apertus output
 
-Apertus v1.5 8B reads every field off the OCR text of an invoice. Apertus v1.5 70B reads again
-only when one of the checks below asks for it, or when the 8B returns no valid JSON. PP-OCRv6, a second, plain OCR, is used only to
+Apertus v1.5 8B reads every field off the OCR text of an invoice, and reads again when one of the
+checks below asks for it, or when it returns no valid JSON. PP-OCRv6, a second, plain OCR, is used only to
 restore the printed spelling of a name or address Apertus has already read. Code never invents a
 value: each rule drops an Apertus answer, asks Apertus again on the relevant lines, combines
 Apertus answers (a due date from the issue date and the printed payment term), or replaces an
@@ -46,7 +46,7 @@ contain, acts only when the text proves its condition, and breaks none of them.
 | Due date from terms: no due date printed but a term in days is; the 8B reads the days, code adds them to the issue date, kept only if that number of days is printed | `extraction.py:due_from_terms` | "zahlbar innert 30 Tagen" with no date | 7 / 7 / 0 |
 | IBAN shape: an IBAN without country letters and check digits is dropped | `extraction.py:is_iban_shaped` | A payment reference (RF or QR) copied into the IBAN | 4 / 4 / 0 (1 decision) |
 | IBAN glued tail: one or two characters past the country's IBAN length are dropped, only if the rest passes the mod-97 checksum | `extraction.py:without_glued_tail` | OCR glues the next character onto the IBAN | 4 / 4 / 0 (1 decision) |
-| IBAN re-ask: no IBAN read; the 70B is asked on the lines holding an IBAN-shaped string, answer kept only if printed | `extraction.py:with_reasked_iban`, `reask_iban` | The first read returns no IBAN although one is printed | 6 / 6 / 0 (1 decision) |
+| IBAN re-ask: no IBAN read; the 8B is asked on the lines holding an IBAN-shaped string, and after a null once more with those strings listed; answer kept only if printed | `extraction.py:with_reasked_iban`, `reask_iban` | The first read returns no IBAN although one is printed | 6 / 6 / 0 (1 decision) |
 | Reference shape: a payment reference that is neither 27 digits nor RF plus digits is dropped | `extraction.py:is_payment_reference` | Free text or an order reference after a "Referenz" label | 4 / 4 / 0 |
 | Reference grounding: a payment reference the text never prints is dropped | `extraction.py:is_payment_reference` | A reference the model builds from the invoice number when none is printed | 0 / 0 / 0 (guard) |
 
@@ -96,7 +96,7 @@ safeguards, each switched off in turn on the same 400 invoices:
 
 | Safeguard | Code | Switched off |
 |---|---|---|
-| A failed sum is confirmed by a 70B re-read before it counts | `__main__.py:run` | 1 pay invoice turns not_pay (an 8B misread) |
+| A failed sum is confirmed by an 8B re-read, shown its first answer, before it counts | `totals.py:reread_totals` | 1 pay invoice turns not_pay (an 8B misread) |
 | The re-read keeps the subtotal and total we report, so it cannot repair a printed error | `totals.py:with_reported_amounts` | 1 not_pay invoice turns pay |
 | A base missing from the VAT lines but printed on a 0 % line counts | `checks.py:printed_at_zero_rate` | 0 changed (guard) |
 | A VAT rate read as over 30 % is divided by 10 ("8,1 %" read as 81) | `totals.py:extract_totals` | 0 changed (guard) |

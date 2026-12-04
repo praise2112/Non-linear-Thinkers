@@ -38,8 +38,8 @@ You need:
 - for the OCR step, an NVIDIA GPU with 16 GB or more and vLLM 0.34.0 on your `PATH`, kept out of
   the project environment: `uv tool install vllm==0.34.0`. Without a GPU here, run the model on
   another machine (below) and point `OCR_BASE_URL` at it;
-- the Apertus gateway in `.env` (copy `.env.example`): `LLM_NAME` (the 8B reader),
-  `LLM_SECOND_READER_NAME` (the 70B, called only when a check asks for a second read), `LLM_BASE_URL` and `LLM_API_KEY`. A value set in `.env`
+- the Apertus gateway in `.env` (copy `.env.example`): `LLM_NAME` (the 8B reader), `LLM_BASE_URL`
+  and `LLM_API_KEY`. A value set in `.env`
   wins over the same variable in the shell; an empty one leaves the shell's.
 
 Then:
@@ -85,7 +85,7 @@ make ocr OCR_BASE_URL=http://<that machine>:8000/v1
 Reruns are reproducible. Every Apertus answer is saved in `.cache/apertus/<hash>.json`, keyed
 by a hash of the whole request (model, prompt, invoice text, schema, settings), and calls run at
 temperature 0. A rerun on the same OCR text reads the saved answers and makes no gateway call;
-an answer with no valid JSON is saved too, so its fallback to the 70B repeats as well. An invoice
+an answer with no valid JSON is saved too, so the repair request that follows it repeats as well. An invoice
 the pipeline still cannot read gets `not_pay`, with the error as its reason, and the run goes on.
 Keep `.cache/ocr/` too: the OCR also runs at temperature 0, but GPU batching can change a
 character now and then.
@@ -101,16 +101,15 @@ How it works:
    the text, Apertus is asked again on just the relevant lines: an invoice number that came back
    as a label word or an order number, a missing UID, a currency the
    invoice never prints, a country that contradicts the postal prefix, a due date printed only as
-   payment terms (code adds the days), an issuer address that is Elsinore's own (the buyer), and,
-   on the 70B, a missing IBAN.
+   payment terms (code adds the days), an issuer address that is Elsinore's own (the buyer), and a
+   missing IBAN (asked once more with the IBAN-shaped strings the lines print, if the answer is null).
 4. PP-OCRv6 reads the pages again. When the issuer name, street or city is not in its text, code
    takes its closest spelling, because LightOn can correct a typo the invoice prints.
-5. Apertus 8B reads the totals block; code checks that the lines add up, and Apertus 70B reads it
-   again when they do not.
+5. Apertus 8B reads the totals block; code checks that the lines add up. When they do not, the 8B
+   is shown its first answer and checks each value against the invoice before the failure counts.
 6. Code checks the invoice against the company records in `data/elsinore.sqlite`.
 7. Apertus 8B decides `pay` or `not_pay` from the extraction and the checks, and gives a reason.
-   The 70B runs on about 1 invoice in 11: the second reads in steps 3 and 5, and any answer the
-   8B gives without valid JSON.
+   Any answer without valid JSON is asked once more, with a note asking for one complete JSON object.
 
 [docs/rules.md](docs/rules.md) lists every rule code applies to Apertus output, with what it
 changes on the 400 train invoices.

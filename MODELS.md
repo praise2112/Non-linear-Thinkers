@@ -9,8 +9,7 @@ These run when `make predict` builds a submission.
 
 | Model | Revision | Role | Licence |
 | --- | --- | --- | --- |
-| Apertus v1.5 8B, [`swiss-ai/Apertus-v1.5-8B`](https://huggingface.co/swiss-ai/Apertus-v1.5-8B), served as `apertus-v1-5-8b` (`LLM_NAME`) | `1519de0ae7f3d114879291810a58259966f64c99` on the Hub; the gateway does not report the revision it serves | Reads the invoice fields as printed strings, reads the totals block, re-asks on the relevant lines for an invoice number, a missing UID, a currency, a country, a due date, or an issuer address that is the buyer's; decides `pay` or `not_pay` with a reason | Apache-2.0 |
-| Apertus v1.5 70B, [`swiss-ai/Apertus-v1.5-70B`](https://huggingface.co/swiss-ai/Apertus-v1.5-70B), served as `apertus-v1-5-70b` (`LLM_SECOND_READER_NAME`) | `b212ebf8758bcd8200cc26b83a3f14759a94aa56` on the Hub; same caveat | Second reader, called only when a check asks for it: confirms a totals read that fails the sums check, re-asks for a missing IBAN, reads again when the 8B gives no valid JSON | Apache-2.0 |
+| Apertus v1.5 8B, [`swiss-ai/Apertus-v1.5-8B`](https://huggingface.co/swiss-ai/Apertus-v1.5-8B), served as `apertus-v1-5-8b` (`LLM_NAME`) | `1519de0ae7f3d114879291810a58259966f64c99` on the Hub; the gateway does not report the revision it serves | Reads the invoice fields as printed strings, reads the totals block, re-asks on the relevant lines for an invoice number, a missing UID or IBAN, a currency, a country, a due date, or an issuer address that is the buyer's; checks its totals read again when the sums fail; decides `pay` or `not_pay` with a reason | Apache-2.0 |
 | LightOnOCR-3 4B, [`lightonai/LightOnOCR-3-4B`](https://huggingface.co/lightonai/LightOnOCR-3-4B) | `b71010f095dc3735de7ee6b9969bff8f8f50b39a`, pinned in `src/invoice_pipeline/ocr.py` | Turns each PDF page into text, served by vLLM 0.34.0 | Apache-2.0 |
 | PP-OCRv6 medium, detection and recognition (`PP-OCRv6_medium_det`, `PP-OCRv6_medium_rec`), through PaddleOCR | paddleocr 3.7.0 and paddlepaddle 3.2.2, pinned in `pyproject.toml` (extra `second-ocr`, run on Python 3.13: paddlepaddle has no 3.14 wheel); the model files are the ones PaddleOCR 3.7.0 downloads | A second, plain OCR of each page, on CPU, or on GPU with paddlepaddle-gpu 3.2.2 (cu126) in `make ocr-hf`. LightOnOCR sometimes corrects a printed typo; when the issuer name, street or city Apertus read is not in this text, code takes the close match printed here | Apache-2.0 |
 
@@ -30,6 +29,10 @@ We benchmarked these OCR models on 40 to 80 train invoices and did not keep them
 | [`ibm-granite/granite-docling-258M`](https://huggingface.co/ibm-granite/granite-docling-258M), through docling | `cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a` | Apache-2.0; docling MIT |
 | Classic PaddleOCR: PP-OCRv5 mobile and server (detection and recognition) | latest on the Hub at the time | Apache-2.0 |
 | Tesseract 5.5.0 | system package | Apache-2.0 |
+
+Apertus v1.5 70B, [`swiss-ai/Apertus-v1.5-70B`](https://huggingface.co/swiss-ai/Apertus-v1.5-70B)
+(`b212ebf8758bcd8200cc26b83a3f14759a94aa56`, served as `apertus-v1-5-70b`), was the second reader of
+earlier versions: it confirmed failed sums, re-asked for a missing IBAN and read again after invalid JSON.
 
 The gateway's reasoning variants, `apertus-v1-5-8b-thinking` and `apertus-v1-5-70b-thinking`,
 were probed while setting up and not used.
