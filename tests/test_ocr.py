@@ -1,11 +1,12 @@
 import base64
 import io
+from concurrent.futures import ThreadPoolExecutor
 
 import httpx
 import pymupdf
 from PIL import Image
 
-from invoice_pipeline.ocr import pending_pdfs, render_pages, transcribe_page
+from invoice_pipeline.ocr import pending_pdfs, render_page, transcribe_page
 
 
 def write_pdf(path, *page_sizes):
@@ -23,7 +24,7 @@ def test_large_pages_shrink_to_2048_px_and_small_pages_keep_their_300_dpi_size(t
     pdf = tmp_path / "doc.pdf"
     write_pdf(pdf, (595, 842), (144, 72))
 
-    a4, small = render_pages(pdf)
+    a4, small = render_page(pdf, 0), render_page(pdf, 1)
 
     assert image_size(a4) == (1447, 2048)
     assert image_size(small) == (600, 300)
@@ -55,7 +56,8 @@ def test_pages_sent_at_once_come_back_in_page_order(tmp_path, monkeypatch):
         return f"page {width}", "stop"
 
     monkeypatch.setattr(ocr, "transcribe_page", transcribe_page)
-    assert ocr.transcribe_invoice(None, "", pdf) == "page 417\n\npage 834\n\npage 1250"
+    with ThreadPoolExecutor() as renderer:
+        assert ocr.transcribe_invoice(None, "", pdf, renderer) == "page 417\n\npage 834\n\npage 1250"
 
 
 def test_a_dropped_connection_is_retried_once():

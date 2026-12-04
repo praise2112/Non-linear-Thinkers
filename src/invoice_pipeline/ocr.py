@@ -11,7 +11,7 @@ import shutil
 import subprocess
 import sys
 import time
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import Executor, ProcessPoolExecutor, ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import httpx
@@ -98,8 +98,9 @@ def transcribe_all(pdfs: list[Path], out_dir: Path, base_url: str, workers: int)
     """Write each invoice's text as it finishes; return how many failed."""
     failed = 0
     limits = httpx.Limits(max_connections=None)
-    with httpx.Client(timeout=900, limits=limits) as client, ThreadPoolExecutor(workers) as pool:
-        futures = {pool.submit(transcribe_invoice, client, base_url, pdf): pdf.stem for pdf in pdfs}
+    with httpx.Client(timeout=900, limits=limits) as client, ThreadPoolExecutor(workers) as pool, \
+            ProcessPoolExecutor() as renderer:
+        futures = {pool.submit(transcribe_invoice, client, base_url, pdf, renderer): pdf.stem for pdf in pdfs}
         for done, future in enumerate(as_completed(futures), 1):
             invoice_id = futures[future]
             try:
@@ -113,28 +114,27 @@ def transcribe_all(pdfs: list[Path], out_dir: Path, base_url: str, workers: int)
     return failed
 
 
-def transcribe_invoice(client: httpx.Client, base_url: str, pdf_path: Path) -> str:
-    """All pages of the invoice are sent at once; the text keeps the page order."""
-    images = render_pages(pdf_path)
-    with ThreadPoolExecutor(max(len(images), 1)) as pages_pool:
-        answers = list(pages_pool.map(lambda image: transcribe_page(client, base_url, image), images))
+def transcribe_invoice(client: httpx.Client, base_url: str, pdf_path: Path, renderer: Executor) -> str:
+    """Each page goes to the server as soon as renderer has rendered it; the text keeps the page order."""
+    with pymupdf.open(pdf_path) as document:
+        renders = [renderer.submit(render_page, pdf_path, number) for number in range(len(document))]
+    with ThreadPoolExecutor(max(len(renders), 1)) as pages_pool:
+        answers = list(pages_pool.map(lambda render: transcribe_page(client, base_url, render.result()), renders))
     for number, (_, finish_reason) in enumerate(answers, 1):
         if finish_reason == "length":
             print(f"{pdf_path.stem} page {number}: cut at {MAX_TOKENS} tokens", flush=True)
     return "\n\n".join(text for text, _ in answers)
 
 
-def render_pages(pdf_path: Path) -> list[str]:
-    """Each page as a base64 PNG, rendered at 300 dpi and shrunk to fit LONGEST_EDGE."""
-    pages = []
-    for page in pymupdf.open(pdf_path):
-        pixmap = page.get_pixmap(dpi=300)
-        image = Image.frombytes("RGB", (pixmap.width, pixmap.height), pixmap.samples)
-        image.thumbnail((LONGEST_EDGE, LONGEST_EDGE))
-        buffer = io.BytesIO()
-        image.save(buffer, format="PNG")
-        pages.append(base64.b64encode(buffer.getvalue()).decode())
-    return pages
+def render_page(pdf_path: Path, number: int) -> str:
+    """The page as a base64 PNG, rendered at 300 dpi and shrunk to fit LONGEST_EDGE."""
+    with pymupdf.open(pdf_path) as document:
+        pixmap = document[number].get_pixmap(dpi=300)
+    image = Image.frombytes("RGB", (pixmap.width, pixmap.height), pixmap.samples)
+    image.thumbnail((LONGEST_EDGE, LONGEST_EDGE))
+    buffer = io.BytesIO()
+    image.save(buffer, format="PNG", compress_level=1)
+    return base64.b64encode(buffer.getvalue()).decode()
 
 
 def transcribe_page(client: httpx.Client, base_url: str, png_base64: str) -> tuple[str, str]:
