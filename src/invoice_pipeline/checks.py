@@ -11,7 +11,7 @@ from .extraction import PRINTED_UID, digits
 from .printed import compact, iban_checksum_ok, is_printed_amount
 from .totals import TotalsBlock
 
-ROUNDING = 0.06
+ROUNDING = 0.06  # a few cents of rounding; printed arithmetic errors are far larger
 ZERO_RATE = re.compile(r"(?<![\d.,])0(?:[.,]0+)?\s?%")
 
 

@@ -261,3 +261,28 @@ def test_irish_routing_key_keeps_its_printed_code():
     assert with_eircode_tail("V94", "Dock Road\nLimerick V94 T9PX") == "V94 T9PX"
     assert with_eircode_tail("8001", "8001 Zürich") == "8001"
     assert with_eircode_tail("V94", "Order XV94 A1CD\nLimerick V94 T9PX") == "V94 T9PX"
+
+
+def test_net_total_that_closes_the_sum_replaces_a_vat_base_taken_as_subtotal():
+    from invoice_pipeline.totals import with_net_total_subtotal
+    text = "<td>0 %</td><td>57.50</td>\n<td>8.1 %</td><td>53'850.00</td><td>4'361.85</td>\nNet total 53'907.50\nTotal CHF 58'269.35"
+    extraction = InvoiceExtraction(subtotal=53850.0, total=58269.35)
+    assert with_net_total_subtotal(extraction, text).subtotal == 53907.5
+    assert with_net_total_subtotal(extraction.model_copy(update={"subtotal": 53907.5}), text).subtotal == 53907.5
+
+
+def test_net_labelled_subtotal_equal_to_the_total_is_taken():
+    text = "MWST 8.1% 1'830.00\nTotal netto 23'031.30\nTotal CHF 23'031.30"
+    extraction = InvoiceExtraction(subtotal=22606.5, total=23031.3)
+    totals = TotalsBlock(subtotal=23031.3, vat_lines=[], total=23031.3)
+    assert with_totals_subtotal(extraction, totals, text).subtotal == 23031.3
+
+
+def test_null_number_is_asked_from_a_table_column_headed_as_the_number():
+    from invoice_pipeline.extraction import reask_column_number
+    text = "<table><tr><th>Data</th><th>N° documento</th></tr><tr><td>01.02.2026</td><td>00011</td></tr></table>"
+    assert reask_column_number(AnswersWith({"number": "00011"}), text) == "00011"
+    client = AnswersWith({"number": "00011"})
+    assert reask_column_number(client, "Fattura\n00011") is None
+    assert client.calls == 0
+

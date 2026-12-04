@@ -2,6 +2,8 @@
 
 import re
 from datetime import date, timedelta
+from html import unescape
+from itertools import pairwise
 
 from utils.constants import Country, Currency
 from utils.models import ExtractedAddress, ExtractedParty, ExtractedPayment, InvoiceExtraction
@@ -26,10 +28,17 @@ FIELDS = {
     "iban": "IBAN to pay to, as printed. It may be labelled IBAN, Account, Konto, Compte, Conto or Bank account, or appear only in the payment part (Konto / Zahlbar an, Account / Payable to).",
     "reference": "Payment reference: 27 digits (QR reference) or RF followed by digits, labelled Referenz, Référence, Riferimento, Reference or Verwendungszweck.",
 }
+# Elsinore Research AG, the buyer every invoice is addressed to (brief and company records).
 BUYER_UID_DIGITS = "030006295"
 PRINTED_UID = re.compile(r"CHE[-\s]?\d{3}[.\s]?\d{3}[.\s]?\d{3}")
 ORDER_LABEL = re.compile(r"order|bestell|auftrag|commande|ordine|ordre|customer|kunde|client|delivery|liefer|livraison|consegna|bolla", re.IGNORECASE)
 INVOICE_LABEL = re.compile(r"invoice|rechnung|facture|fattura|faktura|beleg|document|re\.-nr", re.IGNORECASE)
+NUMBER_HEADER = re.compile(
+    r"^(?:(?:rechnungs?|invoice|facture|fattura|beleg|document[o]?|doc\.?)\s*(?:-?nr\.?|no\.?|n[°º.]|#|number|nummer|num[ée]ro)"
+    r"|(?:n[°º.]|nr\.?|no\.?|num[ée]ro|number|nummer)\s*(?:de |di |du )?(?:la )?(?:rechnung|invoice|facture|fattura|beleg|document[o]?)"
+    r"|rechnungsnummer|belegnummer)$", re.IGNORECASE)
+TABLE_ROW = re.compile(r"<tr\b[^>]*>(.*?)</tr>", re.DOTALL | re.IGNORECASE)
+TABLE_CELL = re.compile(r"<t[hd]\b[^>]*>(.*?)</t[hd]>", re.DOTALL | re.IGNORECASE)
 LEADING_INVOICE_LABEL = re.compile(r"^(?:" + INVOICE_LABEL.pattern + r")\b\s*(?:nr\.?|no\.?|n°|n\.|num(?:ber|ero|éro)?)?\s*[:#]?\s*", re.IGNORECASE)
 IBAN_SHAPE = re.compile(r"(?!RF)[A-Z]{2}\d{2}[0-9A-Z]{11,30}")
 IBAN_LENGTH = {
@@ -37,7 +46,7 @@ IBAN_LENGTH = {
     "GB": 22, "IE": 22, "SM": 27, "MC": 27, "DK": 18, "SE": 24, "NO": 15, "FI": 18, "PL": 28, "CZ": 24, "HU": 28,
     "SI": 19, "HR": 21, "GR": 27,
 }
-LEGAL_FORM = r"(?:AG|SA|S\.A\.|GmbH|Sàrl|Sarl|SARL|S\.à r\.l\.|Ltd\.?|SpA|S\.p\.A\.|Srl|S\.r\.l\.|BV|B\.V\.|KG|AB|Oy|NV|N\.V\.|Inc\.?|LLC|SAS|AS|A/S|Plc|plc|Lda|SE)"
+LEGAL_FORM = r"(?:AG|SA|S\.A\.|GmbH|Sàrl|Sarl|SARL|S\.à r\.l\.|Ltd\.?|Sagl|SpA|S\.p\.A\.|Srl|S\.r\.l\.|BV|B\.V\.|KG|AB|Oy|NV|N\.V\.|Inc\.?|LLC|SAS|AS|A/S|Plc|plc|Lda|SE)"
 ENDS_WITH_LEGAL_FORM = re.compile(r"\b" + LEGAL_FORM + r"$")
 PAYMENT_REFERENCE = re.compile(r"\d{27}|RF\d{2}[0-9A-Z]{1,21}")
 SCHEMA = object_schema({name: {"type": ["string", "null"], "description": text} for name, text in FIELDS.items()})
@@ -117,7 +126,7 @@ def extract(client: ApertusClient, invoice_text: str) -> InvoiceExtraction:
     user = f"<invoice>\n{neutralize_markers(invoice_text)}\n</invoice>"
     answer = client.json_answer(SYSTEM, user, SCHEMA, max_tokens=700)
     extraction = to_extraction(answer, invoice_text)
-    number = extraction.number or reask_number(client, clean(answer.get("number")), invoice_text)
+    number = extraction.number or reask_number(client, clean(answer.get("number")), invoice_text) or reask_column_number(client, invoice_text)
     uid = reask_uid(client, extraction.issuer.uid, invoice_text)
     uid = canonical_uid(uid) if uid and PRINTED_UID.search(uid) and digits(uid) in digits(invoice_text) else None
     currency = reask_currency(client, extraction.currency, invoice_text)
@@ -140,7 +149,32 @@ def reask_number(client: ApertusClient, rejected: str | None, invoice_text: str)
     if not near_label:
         return None
     answer = clean(client.json_answer(NUMBER_SYSTEM, lines_prompt(list(dict.fromkeys(line.strip() for line in near_label))), NUMBER_SCHEMA, max_tokens=40).get("number"))
+    return printed_number(answer, invoice_text)
+
+
+def reask_column_number(client: ApertusClient, invoice_text: str) -> str | None:
+    """Ask on the table columns headed as the invoice number, when no number survived the reads before."""
+    cells = number_column_cells(invoice_text)
+    if not cells:
+        return None
+    answer = clean(client.json_answer(NUMBER_SYSTEM, lines_prompt(cells), NUMBER_SCHEMA, max_tokens=40).get("number"))
+    return printed_number(answer, invoice_text)
+
+
+def printed_number(answer: str | None, invoice_text: str) -> str | None:
     return without_label(answer) if answer and answer in invoice_text and is_invoice_number(answer, invoice_text) else None
+
+
+def number_column_cells(invoice_text: str) -> list[str]:
+    """ "header: value" for each table column headed as the invoice number, with a digit in the cell below."""
+    pairs = []
+    for table in re.findall(r"<table\b.*?</table>", invoice_text, re.DOTALL | re.IGNORECASE):
+        rows = [[" ".join(unescape(re.sub(r"<[^>]+>|\*", " ", cell)).split()) for cell in TABLE_CELL.findall(row)]
+                for row in TABLE_ROW.findall(table)]
+        for upper, lower in pairwise(rows):
+            pairs += [f"{header}: {lower[index]}" for index, header in enumerate(upper)
+                      if NUMBER_HEADER.match(header.strip(" :")) and index < len(lower) and re.search(r"\d", lower[index])]
+    return pairs
 
 
 def reask_uid(client: ApertusClient, uid: str | None, invoice_text: str) -> str | None:
@@ -204,6 +238,7 @@ def reask_issuer_address(client: ApertusClient, invoice_text: str) -> ExtractedA
 
 
 def is_buyer_address(address: ExtractedAddress) -> bool:
+    """Elsinore's own address, Austrasse 39, 4052 Basel, printed in the buyer block of every invoice."""
     return (address.street or "").lower().startswith("austr") and address.house_number == "39" and address.zip == "4052"
 
 

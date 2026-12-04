@@ -7,9 +7,10 @@ from utils.models import InvoiceExtraction
 
 from .extraction import clean
 from .llm import IDENTITY, ApertusClient, neutralize_markers, object_schema
-from .printed import is_printed_amount, parse_amount
+from .printed import NUMBER, is_printed_amount, parse_amount
 
-MAX_VAT_RATE = 30
+MAX_VAT_RATE = 30  # above any VAT rate in Switzerland or the EU
+ROUNDING = 0.06  # a few cents of rounding; printed arithmetic errors are far larger
 TOTAL_LABEL = re.compile(r"total|totale|gesamt|summe|montant|betrag|zahlen|pagare|payer|amount due|balance due|saldo|to pay|importo", re.IGNORECASE)
 NET_LABEL = re.compile(r"excl|exkl|netto|\bnet\b(?! [àa] payer)|\bHT\b|imponibile|zwischen|sub|ohne|hors|before|esclus|\bvor\b", re.IGNORECASE)
 TOTALS_FIELDS = {
@@ -83,9 +84,30 @@ def with_totals_subtotal(extraction: InvoiceExtraction, totals: TotalsBlock, inv
     subtotal = totals.subtotal
     if subtotal is None or subtotal == extraction.subtotal or not is_printed_amount(subtotal, invoice_text):
         return extraction
-    if subtotal in (totals.total, extraction.total):
+    if subtotal in (totals.total, extraction.total) and not is_labelled_net(subtotal, invoice_text):
         return extraction
     return extraction.model_copy(update={"subtotal": subtotal})
+
+
+def with_net_total_subtotal(extraction: InvoiceExtraction, invoice_text: str) -> InvoiceExtraction:
+    """The one amount on a net-labelled line that closes the sum, when no printed VAT amount bridges our subtotal and total."""
+    subtotal, total = extraction.subtotal, extraction.total
+    if subtotal is None or total is None or closes(subtotal, total, invoice_text):
+        return extraction
+    candidates = {
+        value
+        for line in re.sub(r"<[^>]+>", " ", invoice_text).splitlines() if NET_LABEL.search(line)
+        for token in NUMBER.findall(line) if re.search(r"[.,]\d{2}$", token.strip())
+        for value in [parse_amount(token)]
+        if value and value != subtotal and 0 < total - value <= value * MAX_VAT_RATE / 100 + ROUNDING and closes(value, total, invoice_text)
+    }
+    return extraction.model_copy(update={"subtotal": candidates.pop()}) if len(candidates) == 1 else extraction
+
+
+def closes(subtotal: float, total: float, invoice_text: str) -> bool:
+    """No gap between subtotal and total, or the gap is itself printed (the VAT amount)."""
+    gap = round(total - subtotal, 2)
+    return gap == 0 or (gap > 0 and is_printed_amount(gap, invoice_text))
 
 
 def with_reported_amounts(totals: TotalsBlock, extraction: InvoiceExtraction) -> TotalsBlock:
@@ -97,12 +119,18 @@ def with_reported_amounts(totals: TotalsBlock, extraction: InvoiceExtraction) ->
 
 def is_labelled_total(amount: float, invoice_text: str) -> bool:
     """The amount is printed with a total label (Total, Totale, Gesamtbetrag) and not a net one (Imponibile)."""
+    return any(TOTAL_LABEL.search(label) and not NET_LABEL.search(label) for label in amount_labels(amount, invoice_text))
+
+
+def is_labelled_net(amount: float, invoice_text: str) -> bool:
+    """The amount is printed with a net label (Total HT, Imponibile, Netto)."""
+    return any(NET_LABEL.search(label) for label in amount_labels(amount, invoice_text))
+
+
+def amount_labels(amount: float, invoice_text: str):
+    """The label of each line printing the amount: the line itself, or the line before when it is a bare table cell."""
     lines = [line for line in invoice_text.splitlines() if line.strip()]
     for index, line in enumerate(lines):
-        if not is_printed_amount(amount, line):
-            continue
-        words = re.sub(r"<[^>]+>|CHF|EUR|Fr\.|[^A-Za-zÀ-ÿ]", "", line)
-        label = line if len(words) >= 3 or index == 0 else lines[index - 1]
-        if TOTAL_LABEL.search(label) and not NET_LABEL.search(label):
-            return True
-    return False
+        if is_printed_amount(amount, line):
+            words = re.sub(r"<[^>]+>|CHF|EUR|Fr\.|[^A-Za-zÀ-ÿ]", "", line)
+            yield line if len(words) >= 3 or index == 0 else lines[index - 1]
