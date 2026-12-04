@@ -1,0 +1,11 @@
+.git
+.venv
+.cache
+.env
+.env.*
+data
+logs
+out
+*.csv
+*.jsonl
+**/__pycache__

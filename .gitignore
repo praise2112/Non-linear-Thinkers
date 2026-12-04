@@ -34,4 +34,5 @@ build/
 .cache/
 /submission.csv
 /train_submission.csv
+/out/
 *.reasons.jsonl

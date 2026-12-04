@@ -6,6 +6,7 @@ Without --base-url it starts `vllm serve` here; invoices with an <id>.txt are sk
 import argparse
 import base64
 import io
+import shlex
 import shutil
 import subprocess
 import sys
@@ -39,6 +40,8 @@ def main():
     parser.add_argument("--base-url", help="a running OpenAI-compatible server serving the model, "
                         "e.g. http://gpu-box:8000/v1; default: start vllm serve here")
     parser.add_argument("--workers", type=int, default=8, help="invoices in flight")
+    parser.add_argument("--serve-args", default="", help="extra vllm serve arguments, which override "
+                        "SERVE_ARGS, e.g. '--gpu-memory-utilization 0.95' on a 12 GB GPU")
     args = parser.parse_args()
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
@@ -51,7 +54,7 @@ def main():
     base_url = args.base_url
     if base_url is None:
         log_path = args.out_dir.with_name(f"{args.out_dir.name}.vllm.log")
-        server = start_server(log_path)
+        server = start_server(log_path, shlex.split(args.serve_args))
         base_url = f"http://127.0.0.1:{PORT}/v1"
     try:
         failed = transcribe_all(todo, args.out_dir, base_url.rstrip("/"), args.workers)
@@ -74,12 +77,12 @@ def write_text_atomically(path: Path, text: str):
     partial.replace(path)
 
 
-def start_server(log_path: Path) -> subprocess.Popen:
+def start_server(log_path: Path, extra_args: list[str]) -> subprocess.Popen:
     vllm = shutil.which("vllm")
     if vllm is None:
         sys.exit("vllm is not on PATH: install it (see README) or pass --base-url")
     print(f"starting vllm serve {MODEL}, log in {log_path}", flush=True)
-    command = [vllm, "serve", MODEL, "--host", "127.0.0.1", "--port", str(PORT), *SERVE_ARGS]
+    command = [vllm, "serve", MODEL, "--host", "127.0.0.1", "--port", str(PORT), *SERVE_ARGS, *extra_args]
     server = subprocess.Popen(command, stdout=log_path.open("a"), stderr=subprocess.STDOUT)
     while server.poll() is None:
         try:

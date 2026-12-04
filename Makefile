@@ -1,4 +1,5 @@
-.PHONY: help uv install download-data lint format test score ocr second-ocr ocr-hf predict
+.PHONY: help uv install download-data lint format test score ocr second-ocr ocr-hf predict docker-build \
+	predict-docker
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
 GROUND_TRUTHS ?= data/train.csv
@@ -7,10 +8,17 @@ ONLY_SUBMITTED ?= false
 PDF_DIR ?= data/test
 OCR_DIR ?= .cache/ocr/test
 OCR_BASE_URL ?=
+OCR_SERVE_ARGS ?=
 SECOND_OCR_DIR ?= .cache/ocr/test_paddle
 SUBMISSION ?= submission.csv
 HF_DATASET ?=
 HF_FLAVOR ?= a100-large
+IMAGE ?= invoice-pipeline
+OUT ?= out
+CACHE ?= .cache
+MODEL_CACHE ?= $(HOME)/.cache/invoice-pipeline-models
+RECORDS ?= data/elsinore.sqlite
+ENV_FILE ?= .env
 
 help: # list the commands
 	@awk -F ':.*# ' '/^[a-z-]+:.*# /{printf "%-14s %s\n", $$1, $$2}' Makefile
@@ -39,7 +47,7 @@ score: # score your train PREDICTIONS, against train's GROUND_TRUTHS; ONLY_SUBMI
 	uv run python -m utils.score "$(PREDICTIONS)" "$(GROUND_TRUTHS)" $(if $(filter true,$(ONLY_SUBMITTED)),--only-submitted)
 
 ocr: # OCR the PDFs of PDF_DIR into OCR_DIR, with a local vLLM, or the server at OCR_BASE_URL
-	uv run python -m invoice_pipeline.ocr --pdf-dir "$(PDF_DIR)" --out-dir "$(OCR_DIR)" $(if $(OCR_BASE_URL),--base-url "$(OCR_BASE_URL)")
+	uv run python -m invoice_pipeline.ocr --pdf-dir "$(PDF_DIR)" --out-dir "$(OCR_DIR)" $(if $(OCR_BASE_URL),--base-url "$(OCR_BASE_URL)") --serve-args "$(OCR_SERVE_ARGS)"
 
 second-ocr: # OCR the PDFs of PDF_DIR into SECOND_OCR_DIR with PP-OCRv6 on CPU, to keep printed typos
 	uv run --isolated --python 3.13 --extra second-ocr python -m invoice_pipeline.second_ocr --pdf-dir "$(PDF_DIR)" --out-dir "$(SECOND_OCR_DIR)"
@@ -49,3 +57,15 @@ ocr-hf: # both OCR steps in one Hugging Face Job on a GPU (HF_FLAVOR), through t
 
 predict: ocr second-ocr # read the OCR text with Apertus and write SUBMISSION, plus its .reasons.jsonl
 	uv run python -m invoice_pipeline --text-dir "$(OCR_DIR)" --second-text-dir "$(SECOND_OCR_DIR)" --out "$(SUBMISSION)"
+
+docker-build: # build the image IMAGE: vLLM with LightOnOCR, PP-OCRv6 on the GPU, and the pipeline
+	docker build -t "$(IMAGE)" .
+
+# ENV_FILE is mounted too: python-dotenv strips quotes around a value, docker --env-file does not.
+predict-docker: docker-build # all steps in the image, on the PDFs of PDF_DIR: writes OUT/submission.csv and its .reasons.jsonl
+	mkdir -p "$(OUT)" "$(CACHE)" "$(MODEL_CACHE)"
+	docker run --rm --gpus all --ipc=host --user "$$(id -u):$$(id -g)" \
+	  --env-file "$(ENV_FILE)" -v "$(abspath $(ENV_FILE))":/app/.env:ro -e OCR_SERVE_ARGS="$(OCR_SERVE_ARGS)" \
+	  -v "$(abspath $(PDF_DIR))":/pdfs:ro -v "$(abspath $(RECORDS))":/records/elsinore.sqlite:ro \
+	  -v "$(abspath $(OUT))":/out -v "$(abspath $(CACHE))":/cache -v "$(abspath $(MODEL_CACHE))":/models \
+	  "$(IMAGE)"

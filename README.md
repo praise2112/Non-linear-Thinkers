@@ -114,6 +114,40 @@ How it works:
 
 [MODELS.md](MODELS.md) lists every model we used, with its revision, role and licence.
 
+## Run on new PDFs (one command, on-prem)
+
+One Docker image holds every step: vLLM 0.34.0 serving LightOnOCR, PP-OCRv6 on the GPU, and the
+pipeline. Point it at a folder of PDFs:
+
+```shell
+make predict-docker PDF_DIR=<folder of PDFs> OUT=<output folder>
+```
+
+It builds the image the first time, then writes `<output folder>/submission.csv` and
+`submission.reasons.jsonl` for the PDFs of that folder only. You need:
+
+- an NVIDIA GPU with 12 GB or more, its driver, and Docker with the NVIDIA container runtime;
+- `.env` as in [Run it](#run-it); it is mounted at run time, never copied into the image;
+- `data/elsinore.sqlite`, the company records (`RECORDS=<path>` to take it from elsewhere);
+- network access only to the Apertus endpoint, and on the first run to Hugging Face (LightOnOCR
+  and PP-OCRv6 weights), and for the build to Docker Hub, PyPI and PaddlePaddle's package index.
+
+The defaults fit a 16 GB GPU. On a 12 GB GPU, give vLLM more of the card and fewer requests at
+once: `OCR_SERVE_ARGS='--gpu-memory-utilization 0.95 --max-num-seqs 4'`. These arguments override
+the defaults in `src/invoice_pipeline/ocr.py`; `make ocr` takes them too.
+
+Two folders persist between runs. `MODEL_CACHE` (default `~/.cache/invoice-pipeline-models`)
+holds the weights and vLLM's compiled kernels, so they download and build once. `CACHE` (default
+`.cache`) holds the OCR texts and the saved Apertus answers, so a rerun on the same PDFs makes no
+OCR and no gateway call.
+
+Apertus can run on your own servers instead of the gateway: serve `swiss-ai/Apertus-v1.5-8B` and
+`swiss-ai/Apertus-v1.5-70B` with vLLM and set `LLM_BASE_URL` to that server.
+
+For an air-gapped machine, run the command once on a connected machine (one PDF is enough), then
+copy the image (`docker save invoice-pipeline`, `docker load` there) and the `MODEL_CACHE`
+folder across, and add `HF_HUB_OFFLINE=1` to `.env`.
+
 ## 🔧 Resources & Tools
 
 Check our resources & tools page for detailed information:
