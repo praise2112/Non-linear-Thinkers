@@ -45,12 +45,12 @@
   .seg button { border: 0; background: transparent; color: #e9dccb; padding: 4px 11px; font-size: 13px; cursor: pointer; }
   .seg button.on { background: var(--paper); color: var(--ink); font-weight: 700; }
   .seg button:disabled { cursor: wait; }
-  #arch-controls { display: flex; justify-content: center; gap: 10px 26px; flex-wrap: wrap; margin: 4px 0 10px; font-size: 13px; }
+  #arch-controls { display: flex; justify-content: center; gap: 8px 22px; flex-wrap: wrap; margin: 2px 0 8px; font-size: 12px; }
   #arch-controls .ctl { display: flex; align-items: center; gap: 8px; }
   #arch-controls .ctl:has(.seg[hidden]) { display: none; }
-  #arch-controls .ctl > span { color: var(--ink-soft); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+  #arch-controls .ctl > span { color: var(--ink-soft); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
   #arch-controls .seg { border-color: var(--ink-soft); background: var(--paper); }
-  #arch-controls .seg button { color: var(--ink); }
+  #arch-controls .seg button { color: var(--ink); padding: 2px 9px; font-size: 12px; }
   #arch-controls .seg button.on { background: var(--ink); color: var(--paper); }
 
   /* The dojo: the duel, then the pipeline it is fought with */
@@ -292,7 +292,8 @@
   #whatif[hidden], #wi-switches[hidden] { display: none; }
   body.idle #whatif { display: none; }
   .nt-row { position: absolute; top: -9px; right: 6px; display: flex; gap: 3px; z-index: 2; white-space: nowrap; }
-  .node:has(.nt + .nt) { padding-top: 20px; }
+  .nt-row.inline { position: static; margin-top: 6px; flex-wrap: wrap; justify-content: flex-start; }
+  .nt-row.inline::before { content: "switch off:"; font-size: 10px; color: var(--ink-soft); align-self: center; }
   .nt { font: 700 10px/1 var(--body); letter-spacing: 0.04em; text-transform: uppercase; border: 1.5px solid var(--pay); background: var(--paper);
         color: var(--pay-dark); border-radius: 999px; padding: 2px 6px 2px 5px; cursor: pointer; display: flex; white-space: nowrap; align-items: center; gap: 4px; }
   .nt::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--pay); }
@@ -923,7 +924,7 @@ function unavailable(name) { return pipeline === "aditya" ? (mode.teammate_unava
 function pickPipeline(name) {
   pipeline = name;
   document.querySelectorAll("#pipeline-seg button").forEach((b) => b.classList.toggle("on", b.dataset.pipeline === name));
-  $("model-seg").hidden = name === "aditya" || (mode.models || []).length < 2;
+  $("model-seg").hidden = true;
   $("decider-seg").hidden = name === "aditya" || !(mode.deciders || []).length;
   oursDiagram ||= $("pipeline").innerHTML;
   $("pipeline").innerHTML = name === "aditya" ? $("teammate-diagram").innerHTML : oursDiagram;
@@ -964,7 +965,7 @@ fetch("/mode").then((r) => r.json()).then((m) => {
     button.addEventListener("click", () => { if (!running) pickModel(name); });
     return button;
   }));
-  $("model-seg").hidden = models.length < 2;
+  $("model-seg").hidden = true;
   pickModel(models[0]);
   const pipelines = m.pipelines || [];
   $("pipeline-seg").replaceChildren(...pipelines.map(([name, label]) => {
@@ -1053,7 +1054,7 @@ function offLabels(off) { return off.map(switchLabel).join(", "); }
 // Which diagram node carries each part's on/off toggle; the hidden #wi-switches buttons keep the state.
 const TOGGLE_NODES = { second_ocr: "n-second", qr: "n-qr", totals: "n-totals", reasks: "n-reasks", records: "n-checks",
                        iban_check: "n-checks", apertus_decision: "n-decision" };
-const TOGGLE_NAMES = { records: "Records", iban_check: "Two-IBAN" };
+const TOGGLE_NAMES = { records: "company records", iban_check: "two-IBAN check" };
 
 function renderNodeToggles() {
   document.querySelectorAll("#pipeline .nt-row").forEach((row) => row.remove());
@@ -1072,6 +1073,7 @@ function renderNodeToggles() {
     toggle.toggleAttribute("data-unavailable", source.hasAttribute("data-unavailable"));
     row.append(toggle);
   });
+  document.querySelectorAll("#pipeline .nt-row").forEach((row) => row.classList.toggle("inline", row.children.length > 1));
   if (!running) Object.entries(SWITCH_NODES).forEach(([name, ids]) => {
     const off = switchedOff().includes(name);
     ids.forEach((id) => $(id)?.classList.toggle("off", off));
