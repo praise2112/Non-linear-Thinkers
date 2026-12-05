@@ -1,0 +1,186 @@
+1/3
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="background-color: #6a8e4a; color: white; padding: 10px; font-size: 24px; font-weight: bold; width: 60px; text-align: center;">IM</div>
+  <div>
+    <strong>Istituto Mendrisiotto SA</strong><br>
+    Via Campagna 5<br>
+    6830 Chiasso<br>
+    Svizzera
+  </div>
+</div>
+
+Tel. +41 68 339 63 70 &nbsp;&nbsp; E-mail contabilita@istituto-mendrisiotto.ch &nbsp;&nbsp; W www.istituto-mendrisiotto.ch
+
+---
+
+Istituto Mendrisiotto SA · Via Campagna 5 · 6830 Chiasso
+
+**Elsinore Research AG**  
+*Ufficio contabilità*  
+Austrasse 39  
+4052 Basel  
+Svizzera
+
+Chiasso, 31.05.2026
+
+## Fattura
+
+Rif. ordine PO-403346 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Numero fattura 0001/2026  
+Data ordine 28.04.2026 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Scadenza 30.06.2026
+
+Gentili Signori,
+
+Con la presente vi addebitiamo quanto segue:
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr>
+      <th>Cod. art.</th>
+      <th>Descrizione</th>
+      <th>Q.tà</th>
+      <th>Unità</th>
+      <th>Prezzo un.</th>
+      <th>Aliquota IVA</th>
+      <th>Imponibile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IST-552</td>
+      <td>Tassa d'esame certificato</td>
+      <td>40.00</td>
+      <td>pz.</td>
+      <td>180.00</td>
+      <td>0 %</td>
+      <td>7'200.-</td>
+    </tr>
+    <tr>
+      <td>IST-742</td>
+      <td>Dispensa del corso</td>
+      <td>150.00</td>
+      <td>pz.</td>
+      <td>105.00</td>
+      <td>2.6 %</td>
+      <td>15'750.-</td>
+    </tr>
+    <tr>
+      <td>IST-688</td>
+      <td>Quota corso programmazione PLC</td>
+      <td>500.00</td>
+      <td>pz.</td>
+      <td>915.00</td>
+      <td>0 %</td>
+      <td>457'500.-</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Istituto Mendrisiotto SA  
+Via Campagna 5  
+6830 Chiasso
+
+Tel. +41 68 339 63 70  
+E-mail contabilita@istituto-mendrisiotto.ch  
+W www.istituto-mendrisiotto.ch
+
+IDI: CHE-772.111.300  
+Foro competente: Chiasso.
+
+2/3
+
+## Castelletto IVA
+
+<table>
+  <thead>
+    <tr>
+      <th>Aliquota IVA</th>
+      <th>Base imponibile</th>
+      <th>Imposta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0 %</td>
+      <td>464'700.–</td>
+      <td>0.–</td>
+    </tr>
+    <tr>
+      <td>2.6 %</td>
+      <td>15'750.–</td>
+      <td>409.50</td>
+    </tr>
+  </tbody>
+</table>
+
+Totale escl. IVA  Fr. 480'450.–  
+Imposta  409.50  
+**Totale fattura**  Fr. 480'859.50
+
+Pagabile entro 30 giorni netto.
+
+Cordiali saluti
+
+---
+
+Istituto Mendrisiotto SA  
+Via Campagna 5  
+6830 Chiasso  
+
+Tel. +41 68 339 63 70  
+E-mail contabilita@istituto-mendrisiotto.ch  
+W www.istituto-mendrisiotto.ch  
+
+IDI: CHE-772.111.300  
+Foro competente: Chiasso.
+
+Ricevuta
+
+Conto / Pagabile a  
+CH13 1635 3104 0543 7785 4  
+Istituto Mendrisiotto SA  
+Via Campagna 5  
+CH-6830 Chiasso  
+
+Riferimento  
+RF84 2600 8039 4863  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       480 859.50  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+![image](image_1.png)
+
+Valuta    Importo  
+CHF       480 859.50  
+
+---
+
+Conto / Pagabile a  
+CH13 1635 3104 0543 7785 4  
+Istituto Mendrisiotto SA  
+Via Campagna 5  
+CH-6830 Chiasso  
+
+Riferimento  
+RF84 2600 8039 4863  
+
+Informazioni supplementari  
+Fattura 0001/2026  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

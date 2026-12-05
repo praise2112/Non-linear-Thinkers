@@ -1,0 +1,268 @@
+Page 1/2
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  ![image](image_1.png)
+  <div>
+    <strong>Hürlimann Connect GmbH</strong><br/>
+    Zelgstrasse 75<br/>
+    8600 Dübendorf<br/>
+    Switzerland
+  </div>
+</div>
+
+Phone 037 419 23 71 &nbsp;&nbsp; E sales@huerlimann-connect.ch &nbsp;&nbsp; Web www.huerlimann-connect.ch
+
+---
+
+**Elsinore Research AG**  
+*Finance Department*  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+## VAT Invoice
+
+**Invoice #** 2026-0019  
+**Invoice date** 16 April 2026  
+**Your order** ORD-589874  
+**Period** 1 March 2026 – 31 March 2026  
+**Client ID** K-18968  
+**Delivery no.** LS-591086
+
+Dear Sir or Madam,
+
+Thank you for your order. We invoice you as follows:
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Line</th>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>UoM</th>
+      <th>Price Fr.</th>
+      <th>VAT</th>
+      <th>Total Fr.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Business unlimited mobile plan<br/>HUR-282</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>66.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">8 April 2026 · Delivery no. LS-969229</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Business unlimited mobile plan<br/>HUR-282</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>66.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">10 April 2026 · Delivery no. LS-579634</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Business unlimited mobile plan<br/>HUR-282</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>66.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">1 April 2026 · Delivery no. LS-859839</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Business unlimited mobile plan<br/>HUR-282</td>
+      <td>2.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>132.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">2 April 2026 · Delivery no. LS-918445</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Business unlimited mobile plan<br/>HUR-282</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>66.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">31 March 2026 · Delivery no. LS-519272</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Business unlimited mobile plan<br/>HUR-282</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>66.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">2 April 2026 · Delivery no. LS-763754</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Business unlimited mobile plan<br/>HUR-282</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>198.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">29 March 2026 · Delivery no. LS-452501</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Hürlimann Connect GmbH · Zelgstrasse 75 · 8600 Dübendorf · Phone 037 419 23 71 · E sales@huerlimann-connect.ch · Web www.huerlimann-connect.ch · VAT No.: CHE-903.278.447 MWST · Place of jurisdiction: Dübendorf.
+
+Page 2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>Line</th>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>UoM</th>
+      <th>Price Fr.</th>
+      <th>VAT</th>
+      <th>Total Fr.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8</td>
+      <td>Business unlimited mobile plan<br>HUR-282</td>
+      <td>6.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>396.–</td>
+    </tr>
+    <tr>
+      <td colspan="7">10 April 2026 · Delivery no. LS-796984</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>835.–</td>
+    </tr>
+    <tr>
+      <td colspan="7">9 April 2026 · Delivery no. LS-159057</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>2'505.–</td>
+    </tr>
+    <tr>
+      <td colspan="7">30 March 2026 · Delivery no. LS-158425</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Machine IoT data SIM<br>HUR-493</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>7.40</td>
+      <td>8.1%</td>
+      <td>22.20</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="width: 45%;">
+
+**VAT breakdown**
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT</th>
+      <th>Base</th>
+      <th>VAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>4'418.20</td>
+      <td>357.87</td>
+    </tr>
+  </tbody>
+</table>
+
+
+</div>
+
+<div style="width: 45%;">
+
+<table>
+  <tbody>
+    <tr>
+      <td>Net amount</td>
+      <td>4'418.20</td>
+    </tr>
+    <tr>
+      <td>VAT</td>
+      <td>357.87</td>
+    </tr>
+    <tr>
+      <td><strong>Total incl. VAT</strong></td>
+      <td><strong>4'776.07 Fr.</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+</div>
+
+Please pay within 45 days of the invoice date.
+
+**Payment due:** 31 May 2026
+
+**Banking**
+
+**Account:** CH03 2122 9884 9457 0630 0
+
+**Remittance reference:** RF96 0856 0029 8966
+
+We appreciate your business.
+
+---
+
+Hürlimann Connect GmbH · Zelgstrasse 75 · 8600 Dübendorf · Phone 037 419 23 71 · E sales@huerlimann-connect.ch · Web www.huerlimann-connect.ch · VAT No.: CHE-903.278.447 MWST · Place of jurisdiction: Dübendorf.

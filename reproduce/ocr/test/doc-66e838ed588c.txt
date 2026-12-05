@@ -1,0 +1,94 @@
+Page 1 of 1
+
+<div align="center">
+
+![image](image_1.png)
+
+**Valsangiacomo & Moretti SA**
+
+Via Bellinzona 78  
+6780 Airolo  
+Switzerland
+
+Tel. +41 (0)40 172 23 55 · Email finance@valsangiacomo-moretti.com  
+Website www.valsangiacomo-moretti.com
+
+</div>
+
+---
+
+**Issue date** 18.10.2025  
+**Due date** 28.10.2025  
+**Date of supply** 15.10.2025  
+**Contact** H. Bernasconi
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+Customer VAT No.: CHE-030.006.295 VAT
+
+---
+
+# Invoice 0066/2025
+
+Please find below our invoice for the following:
+
+<table>
+  <tr>
+    <th>Item code</th>
+    <th>Item</th>
+    <th>Quantity</th>
+    <th>Unit cost</th>
+    <th>VAT</th>
+    <th>Line total</th>
+  </tr>
+  <tr>
+    <td>MOU-721</td>
+    <td>Cloud subscription per user</td>
+    <td>20</td>
+    <td>19.00 / seats</td>
+    <td>8.1 %</td>
+    <td>380.-</td>
+  </tr>
+  <tr>
+    <td colspan="6">03.10.2025 · Dispatch note 38349-1</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>Subtotal</td>
+    <td>CHF 380.-</td>
+  </tr>
+  <tr>
+    <td>Plus VAT 8.1 % on 380.-</td>
+    <td>30.78</td>
+  </tr>
+  <tr>
+    <td><strong>Balance due</strong></td>
+    <td><strong>CHF 410.78</strong></td>
+  </tr>
+</table>
+
+---
+
+**Payment terms:** 10 days net
+
+**Payment details**
+
+IBAN: GR61 0161 6900 8624 5731 9013 052  
+SWIFT code: FXZDGRYY  
+Payment reference: RF07 3288 0231 7504
+
+Thank you for your business.
+
+---
+
+<div align="center">
+
+Valsangiacomo & Moretti SA · Via Bellinzona 78 · 6780 Airolo · Tel. +41 (0)40 172 23 55 · Email finance@valsangiacomo-moretti.com ·  
+Website www.valsangiacomo-moretti.com · VAT No.: CHE-508.916.307 VAT · Place of jurisdiction: Airolo.
+
+</div>

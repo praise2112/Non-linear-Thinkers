@@ -1,0 +1,132 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+![image](image_1.png)
+
+**Trachsel & Zürcher AG**  
+Neugasse 112  
+3097 Liebefeld  
+Switzerland
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Phone +41 (0)37 431 05 27  
+Email office@trachsel-zuercher.ch  
+Website www.trachsel-zuercher.ch
+
+</div>
+
+</div>
+
+---
+
+Trachsel & Zürcher AG · Neugasse 112 · 3097 Liebefeld
+
+**Elsinore Research AG**  
+*Accounts Payable*  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+Liebefeld, 31.03.25
+
+# Tax Invoice
+
+Invoice no. 2025-0004
+
+Dear Sir or Madam,
+
+Ordered on 18.02.25 · Your reference ORD-163739 · Service period 01.02.25 – 28.02.25
+
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Product code</th>
+      <th>Description</th>
+      <th>Qty</th>
+      <th>Price Fr.</th>
+      <th>VAT %</th>
+      <th>Net amount Fr.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>TRA-458</td>
+      <td>Course catering</td>
+      <td>15 pcs</td>
+      <td>57.50</td>
+      <td>8.10%</td>
+      <td>862.50</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>TRA-722</td>
+      <td>In-house training day</td>
+      <td>20 days</td>
+      <td>2'650.00</td>
+      <td>0.00%</td>
+      <td>53'000.-</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="flex: 1;">
+
+**VAT summary**
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT %</th>
+      <th>Base</th>
+      <th>VAT amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.10%</td>
+      <td>862.50</td>
+      <td>69.86</td>
+    </tr>
+    <tr>
+      <td>0.00%</td>
+      <td>53'000.-</td>
+      <td>0.-</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Net total 53'862.50  
+VAT amount 69.86  
+**Total Fr. 53'932.36**
+
+</div>
+
+</div>
+
+Net 45 days  
+Due by: 15.05.25
+
+---
+
+Trachsel & Zürcher AG  
+Neugasse 112  
+3097 Liebefeld
+
+Phone +41 (0)37 431 05 27  
+Email office@trachsel-zuercher.ch  
+Website www.trachsel-zuercher.ch
+
+Account (IBAN): CH46 2105 7798 4964 8279 3  
+UID: CHE-157.551.829

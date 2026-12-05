@@ -1,0 +1,314 @@
+1/2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 10px; height: 80px; background-color: #00A651; margin-right: 10px;"></div>
+  <div style="font-size: 20px; font-weight: bold; color: #00A651;">Donau Getränke</div>
+</div>
+
+<div style="text-align: right;">
+  <div style="font-weight: bold;">Donau Getränke GmbH</div>
+  <div>Stadtstraße 14</div>
+  <div>1100 Wien</div>
+  <div>Österreich</div>
+  <div style="margin-top: 10px;">
+    <div>Telefon +43 865 116286</div>
+    <div>Mail info@donau-getraenke.at</div>
+    <div>www.donau-getraenke.at</div>
+  </div>
+</div>
+
+</div>
+
+---
+
+Donau Getränke GmbH · Stadtstraße 14 · 1100 Wien
+
+**Elsinore Research AG**
+
+Buchhaltung
+
+Austrasse 39
+
+4052 Basel
+
+Schweiz
+
+---
+
+## Rechnung
+
+Ausstellungsdatum 1. Dezember 2025 · Kundennummer 93029 · Geliefert am 29. November 2025 · Ihre Referenz 4548674305 · Beleg-Nr. 0051/2025
+
+Für die erbrachten Leistungen berechnen wir Ihnen:
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Code</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl</th>
+      <th>Stückpreis</th>
+      <th>USt.-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>112,50 kg</td>
+      <td>28,00</td>
+      <td>B</td>
+      <td>3.150,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">29. November 2025 · Lieferschein 88512-9</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>236,80 kg</td>
+      <td>28,00</td>
+      <td>B</td>
+      <td>6.630,40 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">20. November 2025 · Lieferschein 77371-5</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>48,75 kg</td>
+      <td>28,00</td>
+      <td>B</td>
+      <td>1.365,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">21. November 2025 · Lieferschein 35644-2</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>2.480,00 kg</td>
+      <td>28,00</td>
+      <td>B</td>
+      <td>69.440,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">22. November 2025 · Lieferschein 62009-1</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>DON-344</td>
+      <td>Sandwichplatte, 20 Stück</td>
+      <td>5,00 Stk</td>
+      <td>62,00</td>
+      <td>B</td>
+      <td>310,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">26. November 2025 · Lieferschein 74559-2</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>DON-344</td>
+      <td>Sandwichplatte, 20 Stück</td>
+      <td>30,00 Stk</td>
+      <td>62,00</td>
+      <td>B</td>
+      <td>1.860,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">27. November 2025 · Lieferschein 58167-4</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between; font-size: 12px;">
+
+<div>
+  Donau Getränke GmbH<br>
+  Stadtstraße 14<br>
+  1100 Wien
+</div>
+
+<div>
+  Telefon +43 865 116286<br>
+  Mail info@donau-getraenke.at<br>
+  www.donau-getraenke.at
+</div>
+
+<div>
+  Konto/IBAN:<br>
+  AT81 6740 8677 4701 2926<br>
+  BIC: OXVNATED
+</div>
+
+<div>
+  UID (CH):<br>
+  CHE-950.279.642 MWST
+</div>
+
+<div>
+  USt-IdNr.<br>
+  ATU49467241<br>
+  Firmenbuch FN<br>
+  351305F
+</div>
+
+</div>
+
+2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Code</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl</th>
+      <th>Stückpreis</th>
+      <th>USt.-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>7</td>
+      <td>DON-344</td>
+      <td>Sandwichplatte, 20 Stück</td>
+      <td>1,00 Stk</td>
+      <td>62,00</td>
+      <td>B</td>
+      <td>62,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">19. November 2025 · Lieferschein 24108-4</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>DON-344</td>
+      <td>Sandwichplatte, 20 Stück</td>
+      <td>1,00 Stk</td>
+      <td>62,00</td>
+      <td>B</td>
+      <td>62,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">22. November 2025 · Lieferschein 11388-7</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>24,00 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>1.116,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">17. November 2025 · Lieferschein 84641-7</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>42,50 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>1.976,25 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">17. November 2025 · Lieferschein 93890-7</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>6,00 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>279,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">18. November 2025 · Lieferschein 55602-5</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>3,00 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>139,50 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">23. November 2025 · Lieferschein 35709-2</td>
+    </tr>
+  </tbody>
+</table>
+
+A = USt. 8,1 %    B = USt. 2,6 %
+
+**Steuerbeträge**
+
+<table>
+  <thead>
+    <tr>
+      <th>USt.-Satz</th>
+      <th>Bemessungsgrundlage</th>
+      <th>USt.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2,6 %</td>
+      <td>82.879,40</td>
+      <td>2.154,86</td>
+    </tr>
+    <tr>
+      <td>8,1 %</td>
+      <td>3.510,75</td>
+      <td>284,37</td>
+    </tr>
+  </tbody>
+</table>
+
+Total exkl. USt. 86.390,15  
+USt. 2.439,23  
+**Summe brutto 88.829,38 €**
+
+**Fälligkeit: 21. Dezember 2025**
+
+![image](image_1.png)
+
+---
+
+Donau Getränke GmbH  
+Stadtstraße 14  
+1100 Wien  
+
+Telefon +43 865 116286  
+Mail info@donau-getraenke.at  
+www.donau-getraenke.at  
+
+Konto/IBAN:  
+AT81 6740 8677 4701 2926  
+BIC: OXVNATED  
+
+UID (CH):  
+CHE-950.279.642 MWST  
+
+USt-IdNr.  
+ATU49467241  
+Firmenbuch FN  
+351305F

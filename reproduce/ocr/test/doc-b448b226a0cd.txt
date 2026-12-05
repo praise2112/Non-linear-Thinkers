@@ -1,0 +1,102 @@
+Seite 1 von 1
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="flex: 1;">
+
+**Engineering uller S.à r.l.**  
+16, Rue de la Montagne  
+2163 Luxembourg  
+Luxemburg  
+UID: CHE-763.298.240
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Tel +352 64 00 80-7  
+E-Mail verkauf@engineering-uller-s-a.com  
+Internet www.engineering-uller-s-a.com  
+MwSt.-Nr. LU58244731  
+RCS Luxemburg B793132
+
+</div>
+
+</div>
+
+**Elsinore Research AG**  
+*Buchhaltung*  
+Austrasse 39  
+4052 Basel  
+Schweiz  
+UID Kunde: CHE-030.006.295
+
+---
+
+## Faktura
+
+**Datum:** 13/05/2026  
+**Rechnung Nr.:** 0012/2026  
+**Fälligkeit:** 12/06/2026
+
+Sachbearbeiter S. Reuter · Periode 01/04/2026 – 30/04/2026 · Lieferschein-Nr. BL861005
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Artikel</th>
+      <th>Leistung</th>
+      <th>Anz.</th>
+      <th>Einzelpreis</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>ENG-575</td>
+      <td>Übernachtung Hotel</td>
+      <td>3</td>
+      <td>175,00 / Nächte</td>
+      <td>525,00</td>
+    </tr>
+  </tbody>
+</table>
+
+**USt.-Übersicht**
+
+<table>
+  <thead>
+    <tr>
+      <th>Steuersatz</th>
+      <th>Bemessungsgrundlage</th>
+      <th>USt.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>3,8%</td>
+      <td>525,00</td>
+      <td>19,95</td>
+    </tr>
+  </tbody>
+</table>
+
+
+**Summe netto** 525,00 €  
+**USt.** 19,95  
+**Rechnungsbetrag** 544,95 €
+
+---
+
+## Kontoverbindung
+
+**Kontonummer (IBAN):** LU58 4826 7340 7974 9107  
+**SWIFT:** IJVFLURR
+
+![image](image_1.png)  
+*Bequem bezahlen per Banking-App*
+
+Sitz: Luxembourg  
+Gesellschaftskapital: 31 000 €

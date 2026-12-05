@@ -1,0 +1,146 @@
+Page 1/2
+
+Tel. +41 78 427 38 52  
+E-mail billing@mottier-mcahining.ch  
+www.mottier-mcahining.ch
+
+**Mottier Mcahining Sàrl**  
+Rue Saint-Pierre 32  
+1950 Sion  
+Switzerland
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+## Invoice
+
+**Issue date** 19.10.2025  
+**Payment due** 08.11.2025  
+**Document no.** 00112
+
+**Period** 01.09.2025 – 30.09.2025
+
+<table>
+  <thead>
+    <tr>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>Unit cost</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Milled aluminium part to drawing MOT-212<br>09.10.2025 · Delivery no. BL908281</td>
+      <td>1.00</td>
+      <td>48.00 / pc</td>
+      <td>Fr. 48.00</td>
+    </tr>
+    <tr>
+      <td>Milled aluminium part to drawing MOT-212<br>29.09.2025 · Delivery no. BL700528</td>
+      <td>30.00</td>
+      <td>48.00 / pc</td>
+      <td>Fr. 1'440.00</td>
+    </tr>
+    <tr>
+      <td>Milled aluminium part to drawing MOT-212<br>01.10.2025 · Delivery no. BL364599</td>
+      <td>4.00</td>
+      <td>48.00 / pc</td>
+      <td>Fr. 192.00</td>
+    </tr>
+  </tbody>
+</table>
+
+**VAT summary**
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT %</th>
+      <th>Base</th>
+      <th>VAT amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>1'680.00</td>
+      <td>136.08</td>
+    </tr>
+  </tbody>
+</table>
+
+
+**Net total** 1'680.00  
+**VAT amount** 136.08  
+**Invoice total** Fr. 1'816.08
+
+Payment terms: 20 days net
+
+Kind regards
+
+---
+
+Mottier Mcahining Sàrl  
+Rue Saint-Pierre 32  
+1950 Sion
+
+Tel. +41 78 427 38 52  
+E-mail billing@mottier-mcahining.ch  
+www.mottier-mcahining.ch
+
+VAT No.: CHE-464.856.000  
+Place of jurisdiction: Sion.
+
+Receipt
+
+Account / Payable to  
+CH84 1738 1373 1120 9330 4  
+Mottier Mcahining Sàrl  
+Rue Saint-Pierre 32  
+CH-1950 Sion  
+
+Reference  
+RF16 3381 8107 9144  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 1 816.08  
+
+Acceptance point
+
+---
+
+Payment part
+
+![image](image_1.png)
+
+Currency Amount  
+CHF 1 816.08
+
+---
+
+Account / Payable to  
+CH84 1738 1373 1120 9330 4  
+Mottier Mcahining Sàrl  
+Rue Saint-Pierre 32  
+CH-1950 Sion  
+
+Reference  
+RF16 3381 8107 9144  
+
+Additional information  
+Invoice 00112  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

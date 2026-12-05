@@ -1,0 +1,111 @@
+1/2
+
+Phone +41 (0)55 525 45 89  
+E invoices@mercier-rossier.ch  
+www.mercier-rossier.ch
+
+**Mercier & Rossier SA**  
+Rue du Village 134  
+2720 Tramelan  
+Switzerland
+
+---
+
+**DATE OF ISSUE** 14.08.2024  
+**PAYMENT DUE** 13.09.2024  
+**INVOICE NO** 00002
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+## VAT Invoice
+
+Dear Sir or Madam,
+
+We are pleased to invoice you for the following:
+
+ORDER DATE 23.07.2024 · ORDER NO. 983114
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>PARTICULARS</th>
+      <th>QTY</th>
+      <th>PRICE FR.</th>
+      <th>TAX RATE</th>
+      <th>TOTAL FR.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Printing plate costs<br>MER-353</td>
+      <td>1.00 lump sum</td>
+      <td>415.00</td>
+      <td>8.1 %</td>
+      <td>415.-</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Double-wall folding box 600 x 400 x 400 mm<br>MER-897</td>
+      <td>1.00 pc</td>
+      <td>2.60</td>
+      <td>8.1 %</td>
+      <td>2.60</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Edge protectors, pack of 100<br>MER-867</td>
+      <td>10.00 pc</td>
+      <td>51.00</td>
+      <td>8.1 %</td>
+      <td>510.-</td>
+    </tr>
+  </tbody>
+</table>
+
+### VAT BREAKDOWN
+
+<table>
+  <thead>
+    <tr>
+      <th>TAX RATE</th>
+      <th>TAXABLE AMOUNT</th>
+      <th>TAX</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>927.60</td>
+      <td>75.14</td>
+    </tr>
+  </tbody>
+</table>
+
+**NET AMOUNT** 927.60  
+**TAX** 75.14  
+**TOTAL** Fr. 1’002.74
+
+Please pay within 30 days of the invoice date.
+
+We appreciate your business.
+
+---
+
+Mercier & Rossier SA  
+Rue du Village 134  
+2720 Tramelan
+
+Phone +41 (0)55 525 45 89  
+E invoices@mercier-rossier.ch  
+www.mercier-rossier.ch
+
+UID: CHE-778.893.888  
+Place of jurisdiction: Tramelan.

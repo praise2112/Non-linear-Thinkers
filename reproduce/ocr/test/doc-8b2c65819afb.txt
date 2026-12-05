@@ -1,0 +1,409 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+![image](image_1.png)
+
+**Syrdall Talent S.A.**  
+136, Rue du Moulin  
+5326 Contern  
+Luxembourg
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Tel. +352 19 50 99  
+Email accounts@syrdall-talent.lu  
+www.syrdall-talent.lu
+
+</div>
+
+</div>
+
+---
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+Your VAT No.: CHE-030.006.295
+
+---
+
+# Invoice
+
+<table>
+  <tr>
+    <th>Issue date</th>
+    <th>Pay by</th>
+    <th>Invoice No</th>
+    <th>Date of supply</th>
+    <th>Account manager</th>
+  </tr>
+  <tr>
+    <td>29.01.2026</td>
+    <td>30.03.2026</td>
+    <td>2026-0001</td>
+    <td>24.01.2026</td>
+    <td>S. Steffen</td>
+  </tr>
+</table>
+
+Please find below our invoice for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>Part no.</th>
+      <th>Item</th>
+      <th>Qty</th>
+      <th>Unit</th>
+      <th>Rate</th>
+      <th>Tax rate</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SYR-349</td>
+      <td>Permanent placement fee</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>19.500,00</td>
+      <td>A</td>
+      <td>19.500,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">12.01.2026 · Delivery note BL444617</td>
+    </tr>
+    <tr>
+      <td>SYR-349</td>
+      <td>Permanent placement fee</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>19.500,00</td>
+      <td>A</td>
+      <td>19.500,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">13.01.2026 · Delivery note BL834878</td>
+    </tr>
+    <tr>
+      <td>SYR-349</td>
+      <td>Permanent placement fee</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>19.500,00</td>
+      <td>A</td>
+      <td>19.500,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">14.01.2026 · Delivery note BL572889</td>
+    </tr>
+    <tr>
+      <td>SYR-349</td>
+      <td>Permanent placement fee</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>19.500,00</td>
+      <td>A</td>
+      <td>19.500,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">16.01.2026 · Delivery note BL144953</td>
+    </tr>
+    <tr>
+      <td>SYR-349</td>
+      <td>Permanent placement fee</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>19.500,00</td>
+      <td>A</td>
+      <td>19.500,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">16.01.2026 · Delivery note BL272400</td>
+    </tr>
+    <tr>
+      <td>SYR-779</td>
+      <td>Temporary worker, mechanic</td>
+      <td>4</td>
+      <td>h</td>
+      <td>62,50</td>
+      <td>A</td>
+      <td>250,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">16.01.2026 · Delivery note BL123433</td>
+    </tr>
+    <tr>
+      <td>SYR-779</td>
+      <td>Temporary worker, mechanic</td>
+      <td>1</td>
+      <td>h</td>
+      <td>62,50</td>
+      <td>A</td>
+      <td>62,50</td>
+    </tr>
+    <tr>
+      <td colspan="7">14.01.2026 · Delivery note BL370357</td>
+    </tr>
+    <tr>
+      <td>SYR-779</td>
+      <td>Temporary worker, mechanic</td>
+      <td>4</td>
+      <td>h</td>
+      <td>62,50</td>
+      <td>A</td>
+      <td>250,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">12.01.2026 · Delivery note BL370520</td>
+    </tr>
+    <tr>
+      <td>SYR-779</td>
+      <td>Temporary worker, mechanic</td>
+      <td>160</td>
+      <td>h</td>
+      <td>62,50</td>
+      <td>A</td>
+      <td>10.000,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">18.01.2026 · Delivery note BL476422</td>
+    </tr>
+    <tr>
+      <td>SYR-779</td>
+      <td>Temporary worker, mechanic</td>
+      <td>8</td>
+      <td>h</td>
+      <td>62,50</td>
+      <td>A</td>
+      <td>500,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">19.01.2026 · Delivery note BL654109</td>
+    </tr>
+    <tr>
+      <td>SYR-779</td>
+      <td>Temporary worker, mechanic</td>
+      <td>1,5</td>
+      <td>h</td>
+      <td>62,50</td>
+      <td>A</td>
+      <td>93,75</td>
+    </tr>
+    <tr>
+      <td colspan="7">12.01.2026 · Delivery note BL134580</td>
+    </tr>
+    <tr>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>0,25</td>
+      <td>h</td>
+      <td>82,50</td>
+      <td>A</td>
+      <td>20,63</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between; font-size: 0.9em;">
+
+<div style="flex: 1;">
+
+Syrdall Talent S.A.  
+136, Rue du Moulin  
+5326 Contern
+
+</div>
+
+<div style="flex: 1;">
+
+Tel. +352 19 50 99  
+Email accounts@syrdall-talent.lu  
+www.syrdall-talent.lu
+
+</div>
+
+<div style="flex: 1;">
+
+Account (IBAN):  
+LU23 9427 8123 3947 0342  
+BIC: FZEHLUBV  
+Payment reference: RF31 9877 5762 6554
+
+</div>
+
+<div style="flex: 1;">
+
+Swiss UID:  
+CHE-542.308.392
+
+</div>
+
+<div style="flex: 1;">
+
+VAT No.  
+LU09358142  
+Trade register  
+B189213  
+Share capital EUR 31 000  
+Registered office:  
+Contern
+
+</div>
+
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Part no.</th>
+      <th>Item</th>
+      <th>Qty</th>
+      <th>Unit</th>
+      <th>Rate</th>
+      <th>Tax rate</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="7">17.01.2026 · Delivery note BL260776</td>
+    </tr>
+    <tr>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>16</td>
+      <td>h</td>
+      <td>82,50</td>
+      <td>A</td>
+      <td>1.320,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">22.01.2026 · Delivery note BL348693</td>
+    </tr>
+    <tr>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>4</td>
+      <td>h</td>
+      <td>82,50</td>
+      <td>A</td>
+      <td>330,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">22.01.2026 · Delivery note BL959746</td>
+    </tr>
+    <tr>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>1</td>
+      <td>h</td>
+      <td>82,50</td>
+      <td>A</td>
+      <td>82,50</td>
+    </tr>
+    <tr>
+      <td colspan="7">20.01.2026 · Delivery note BL683290</td>
+    </tr>
+    <tr>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>0,5</td>
+      <td>h</td>
+      <td>82,50</td>
+      <td>A</td>
+      <td>41,25</td>
+    </tr>
+    <tr>
+      <td colspan="7">22.01.2026 · Delivery note BL461526</td>
+    </tr>
+    <tr>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>0,25</td>
+      <td>h</td>
+      <td>82,50</td>
+      <td>A</td>
+      <td>20,63</td>
+    </tr>
+    <tr>
+      <td colspan="7">19.01.2026 · Delivery note BL884169</td>
+    </tr>
+  </tbody>
+</table>
+
+A = VAT 8,1 %
+
+VAT summary
+
+<table>
+  <thead>
+    <tr>
+      <th>Tax rate</th>
+      <th>Net</th>
+      <th>Tax</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1 %</td>
+      <td>110.471,26</td>
+      <td>8.948,17</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tr>
+    <td>Total before VAT</td>
+    <td>EUR 110.471,26</td>
+  </tr>
+  <tr>
+    <td>Tax</td>
+    <td>8.948,17</td>
+  </tr>
+  <tr>
+    <td>Total incl. VAT</td>
+    <td>EUR 119.419,43</td>
+  </tr>
+</table>
+
+Payable within 60 days.
+
+![image](image_1.png)
+
+Scan with your banking app
+
+Thank you for your business.
+
+---
+
+Syrdall Talent S.A.  
+136, Rue du Moulin  
+5326 Contern  
+
+Tel. +352 19 50 99  
+Email accounts@syrdall-talent.lu  
+www.syrdall-talent.lu  
+
+Account (IBAN):  
+LU23 9427 8123 3947 0342  
+BIC: FZEHLUBV  
+Payment reference: RF31 9877 5762 6554  
+
+Swiss UID:  
+CHE-542.308.392  
+
+VAT No.  
+LU09358142  
+Trade register  
+B189213  
+Share capital EUR 31 000  
+Registered office:  
+Contern

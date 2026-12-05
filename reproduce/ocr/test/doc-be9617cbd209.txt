@@ -1,0 +1,192 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Placement Schiltz S.à r.l.**
+
+133, Route de Luxembourg  
+8070 Bertrange  
+Luxembourg
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+T +352 01 36 30  
+E-mail admin@placement-schiltz.lu  
+www.placement-schiltz.lu
+
+</div>
+
+</div>
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange
+
+**Elsinore Research AG**  
+*Service comptabilité*  
+Austrasse 39  
+4052 Basel  
+Suisse
+
+**IDE CLIENT:** CHE-030.006.295 TVA
+
+---
+
+# Facture
+
+<table>
+  <tr>
+    <th>DATE DE FACTURE</th>
+    <th>PAYABLE JUSQU'AU</th>
+    <th>FACTURE N°</th>
+  </tr>
+  <tr>
+    <td>06.10.2025</td>
+    <td>26.10.2025</td>
+    <td>0039/2025</td>
+  </tr>
+</table>
+
+Nous vous remercions de votre commande et vous facturons :
+
+**LIVRÉ LE 05.10.2025 · N° DE LIVRAISON BL937147 · INTERLOCUTEUR M. Bernard**
+
+<table>
+  <thead>
+    <tr>
+      <th>LIBELLÉ</th>
+      <th>ARTICLE</th>
+      <th>QUANTITÉ</th>
+      <th>P.U.</th>
+      <th>MONTANT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Forfait de frais de montage<br><br>01.10.2025 · N° de livraison BL284671</td>
+      <td>PLA-618</td>
+      <td>15 jours</td>
+      <td>85,50</td>
+      <td>1 282,50 €</td>
+    </tr>
+    <tr>
+      <td>Forfait de frais de montage<br><br>25.09.2025 · N° de livraison BL394433</td>
+      <td>PLA-618</td>
+      <td>0,5 jours</td>
+      <td>85,50</td>
+      <td>42,75 €</td>
+    </tr>
+    <tr>
+      <td>Forfait de frais de montage<br><br>01.10.2025 · N° de livraison BL107091</td>
+      <td>PLA-618</td>
+      <td>1 jours</td>
+      <td>85,50</td>
+      <td>85,50 €</td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire aide de production</td>
+      <td>PLA-444</td>
+      <td>16 h</td>
+      <td>43,00</td>
+      <td>688,00 €</td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire électronicien<br><br>25.09.2025 · N° de livraison BL665476</td>
+      <td>PLA-693</td>
+      <td>20 h</td>
+      <td>65,50</td>
+      <td>1 310,00 €</td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire électronicien</td>
+      <td>PLA-693</td>
+      <td>2,5 h</td>
+      <td>65,50</td>
+      <td>163,75 €</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange · T +352 01 36 30 · E-mail admin@placement-schiltz.lu · www.placement-schiltz.lu · **IDE SUISSE:** CHE-167.624.861 TVA · N° TVA LU52180801 · R.C.S. Luxembourg B959414 · Siège social : Bertrange
+
+<table>
+  <thead>
+    <tr>
+      <th>LIBELLÉ</th>
+      <th>ARTICLE</th>
+      <th>QUANTITÉ</th>
+      <th>P.U.</th>
+      <th>MONTANT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>27.09.2025 · N° de livraison BL631829</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire électronicien</td>
+      <td>PLA-693</td>
+      <td>42,5 h</td>
+      <td>65,50</td>
+      <td>2 783,75 €</td>
+    </tr>
+    <tr>
+      <td>23.09.2025 · N° de livraison BL389470</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table>
+  <tr>
+    <td>MONTANT HTVA</td>
+    <td>6 356,25</td>
+  </tr>
+  <tr>
+    <td>MONTANT DE LA TVA</td>
+    <td>514,86</td>
+  </tr>
+  <tr>
+    <td>TOTAL TTC</td>
+    <td>6 871,11 €</td>
+  </tr>
+</table>
+
+**VENTILATION DE LA TVA**
+
+<table>
+  <tr>
+    <th>TAUX</th>
+    <th>MONTANT HTVA</th>
+    <th>MONTANT DE LA TVA</th>
+  </tr>
+  <tr>
+    <td>8,1%</td>
+    <td>6 356,25</td>
+    <td>514,86</td>
+  </tr>
+</table>
+
+Délai de paiement : 20 jours.
+
+Merci de virer 6 871,11 € d'ici au 26.10.2025 sur le compte LU974182276930382096.
+
+**COORDONNÉES DE PAIEMENT**
+
+**BIC:** RDMFLUWC
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange · T +352 01 36 30 · E-mail admin@placement-schiltz.lu · www.placement-schiltz.lu · **IDE SUISSE:** CHE-167.624.861 TVA · N° TVA LU52180801 · R.C.S. Luxembourg B959414 · Siège social : Bertrange

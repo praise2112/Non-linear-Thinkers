@@ -1,0 +1,160 @@
+1/2
+Pedrazzini Service Sagl
+Via Cantonale 26
+Pedrazzini Service
+6834Morbio Inferiore
+Switzerland
+Telephone +41 63 033 75 86 E-mail accounts@pedrazzini-service.ch
+www.pedrazzini-service.ch
+Elsinore Research AG
+PO NUMBER
+PO-842549
+Attn: Accounts Payable
+ORDEREDON12 January 2026
+Austrasse 39
+4052 Basel
+Switzerland
+Morbio Inferiore, 21 February 2026
+Invoice
+INVOICE NO
+PAY BY
+00051
+23 March 2026
+Dear Sir or Madam,
+UNIT
+NET
+VAT
+AMOUNT
+QTY.UOM
+PRICE
+%
+CODE
+SERVICE
+CHF
+CHF
+4
+hr
+130.00
+A
+520.00
+PED-954
+Service technician labour
+0.25
+hr
+135.00
+A
+33.75
+PED-773
+Electrician labour
+9 February 2026 - Delivery note BL934272
+0.5 hr
+135.00
+A
+67.50
+PED-773
+Electrician labour
+9 February 2026 - Delivery note BL888340
+135.00
+1 hr
+135.00
+A
+PED-773
+Electrician labour
+12 February 2026 - Delivery note BL773499
+1
+ea
+89.00
+A
+89.00
+PED-536
+Hydraulic oil HLP 46, 20 I
+1 lump sum
+325.00
+A
+325.00
+PED-507
+Emergency call-out surcharge
+17February 2026 - Delivery note BL881282
+1 lump sum
+325.00
+A
+325.00
+PED-507 Emergency call-out surcharge
+13 February 2026 - Delivery note BL511163
+1
+lump sum
+325.00
+A
+325.00
+PED-507 Emergency call-out surcharge
+UID: CHE-005.891.743 VAT
+Place of jurisdiction: Morbio Inferiore.
+Pedrazzini Service Sagt
+Telephone +41 63 033 75 86
+Via Cantonale 26
+E-mail accounts@pedrazzini-service.ch
+6834 Morbio Inferiore
+www.pedrazzini-service.ch
+
+2/2
+UNIT
+VAT
+NET
+CODE
+SERVICE
+QTY. UOM
+PRICE
+%
+AMOUNT
+CHF
+CHF
+14 February 2026 - Delivery note BL864370
+A = VAT 8.10%
+SUBTOTAL
+1'820.25
+VAT AT 8.10% ON 1'820.25
+147.44
+AMOUNT DUE
+CHF 1'967.69
+Payment terms: 30 days net
+We appreciate your business.
+Pedrazzini Service Sagt
+Telephone +41 63 033 75 86
+UID: CHE-005.891.743 VAT
+Place of jurisdiction: Morbio Inferiore.
+Via Cantonale 26
+E-mail accounts@pedrazzini-service.ch
+6834 Morbio Inferiore
+www.pedrazzini-service.ch
+Payment part
+Account / Payable to
+Receipt
+CH49 3012 6236 3619 7034 1
+Account / Payable to
+Pedrazzini Service Sagl
+CH49 3012 62363619 7034 1
+Via Cantonale 26
+Pedrazzini Service Sagl
+CH-6834 Morbio Inferiore
+Via Cantonale 26
+CH-6834 Morbio Inferiore
+Reference
+01 73110 55286 00988 54306 21062
+Reference
+01 73110 55286 00988 54306 21062
+Additional information
+Payable by
+Invoice 00051
+Elsinore Research AG
+Austrasse 39
+Payable by
+CH-4052 Basel
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount
+Currency Amount
+CHF
+1 967.69
+1 967.69
+Acceptance point

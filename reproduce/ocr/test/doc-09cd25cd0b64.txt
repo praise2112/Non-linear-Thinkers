@@ -1,0 +1,143 @@
+<div style="background-color: #8e24aa; color: white; padding: 20px;">
+
+**Spedition Alzette S.A.**
+
+51, Rue des Jardins  
+7535 Mersch  
+Luxemburg
+
+Tel +352 69 32 04 65  
+E verkauf@spedition-alzette.com  
+W www.spedition-alzette.com
+
+</div>
+
+---
+
+**Elsinore Research AG**  
+*Kreditorenbuchhaltung*  
+Austrasse 39  
+4052 Basel  
+Schweiz
+
+<div style="border: 1px solid #8e24aa; padding: 10px; margin-top: 20px;">
+
+**LEISTUNGSDATUM:** 26. November 2025  
+**AUFTRAGSDATUM:** 30. Oktober 2025  
+**SACHBEARBEITER:** R. Ries  
+**RECHNUNGSNUMMER:** 0002/2025  
+**FÄLLIGKEITSDATUM:** 29. Dezember 2025
+
+</div>
+
+Mersch, 29. November 2025
+
+---
+
+## Rechnung
+
+Vielen Dank für Ihren Auftrag. Wir berechnen Ihnen wie folgt:
+
+<table>
+  <thead>
+    <tr>
+      <th>POS.</th>
+      <th>ARTIKEL</th>
+      <th>ARTIKELBEZEICHNUNG</th>
+      <th>ANZ.</th>
+      <th>EINH.</th>
+      <th>E-PREIS</th>
+      <th>MWST-SATZ</th>
+      <th>BETRAG</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>SCH-787</td>
+      <td>Betriebsanleitung gebunden</td>
+      <td>12,00</td>
+      <td>St.</td>
+      <td>14,00</td>
+      <td>2,6%</td>
+      <td>168,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>SCH-720</td>
+      <td>Messewand 3 x 2.5 m</td>
+      <td>25,00</td>
+      <td>St.</td>
+      <td>1.150,00</td>
+      <td>8,1%</td>
+      <td>28.750,00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="width: 50%;">
+
+<table>
+  <tr>
+    <td>ZWISCHENSUMME</td>
+    <td>28.918,00 CHF</td>
+  </tr>
+  <tr>
+    <td>STEUER</td>
+    <td>2.333,12</td>
+  </tr>
+  <tr>
+    <td><strong>TOTAL INKL. MWST</strong></td>
+    <td><strong>31.251,12 CHF</strong></td>
+  </tr>
+</table>
+
+</div>
+
+<div style="width: 50%;">
+
+**MEHRWERTSTEUER**
+
+<table>
+  <thead>
+    <tr>
+      <th>MWST-SATZ</th>
+      <th>BASIS</th>
+      <th>STEUER</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2,6%</td>
+      <td>168,00</td>
+      <td>4,37</td>
+    </tr>
+    <tr>
+      <td>8,1%</td>
+      <td>28.750,00</td>
+      <td>2.328,75</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+</div>
+
+---
+
+**Zahlungsbedingungen:** 30 Tage netto
+
+**KONTOVERBINDUNG**
+
+KONTO: LU57 3738 6385 1232 9886  
+BIC: GRASLUJI  
+REFERENZ: RF67 1245 4867 9806
+
+Mit freundlichen Grüßen
+
+---
+
+Spedition Alzette S.A. · 51, Rue des Jardins · 7535 Mersch · Tel +352 69 32 04 65 · E verkauf@spedition-alzette.com · W www.spedition-alzette.com · MWST: CHE-506.453.549 · USt-IdNr. LU23312837 · Handelsregister Luxemburg B828783

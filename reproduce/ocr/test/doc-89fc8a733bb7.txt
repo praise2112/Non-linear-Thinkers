@@ -1,0 +1,151 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Énergie Bettex SA**
+
+Rue de l'Industrie 121  
+1820 Montreux  
+Suisse
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Tél. +41 53 649 26 97  
+Courriel comptabilite@energie-bettex.ch  
+Site www.energie-bettex.ch
+
+</div>
+
+</div>
+
+---
+
+**Elsinore Research AG**  
+Comptabilité fournisseurs  
+Austrasse 39  
+4052 Basel  
+Suisse  
+IDE CLIENT: CHE-030.006.295
+
+---
+
+## Facture
+
+<table>
+  <thead>
+    <tr>
+      <th>N° DE FACTURE</th>
+      <th>DATE DE COMMANDE</th>
+      <th>PÉRIODE DE PRESTATION</th>
+      <th>TRAITÉ PAR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0027/2024</td>
+      <td>18.06.24</td>
+      <td>01.05.24 – 31.05.24</td>
+      <td>R. Rey</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table>
+  <thead>
+    <tr>
+      <th>DATE DE FACTURATION</th>
+      <th>PAYABLE JUSQU'AU</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>30.06.24</td>
+      <td>10.07.24</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Madame, Monsieur,
+
+<table>
+<thead>
+<tr>
+<th>LIGNE</th>
+<th>PRESTATION</th>
+<th>CODE ARTICLE</th>
+<th>QTÉ</th>
+<th>UNITÉ DE MESURE</th>
+<th>PRIX EUR</th>
+<th>TOTAL LIGNE EUR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Journée de projet consultant<br><small>09.06.24 · N° de livraison 7354663</small></td>
+<td>CLE-454</td>
+<td>15.00</td>
+<td>j</td>
+<td>1'400.00</td>
+<td>21'000.00</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Formation des utilisateurs<br><small>17.06.24 · N° de livraison 9679526</small></td>
+<td>CLE-726</td>
+<td>2.00</td>
+<td>h</td>
+<td>165.00</td>
+<td>330.00</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Sauvegarde de données en ligne<br><small>17.06.24 · N° de livraison 4029543</small></td>
+<td>CLE-148</td>
+<td>3.00</td>
+<td>mois</td>
+<td>235.00</td>
+<td>705.00</td>
+</tr>
+</tbody>
+</table>
+
+<div style="border: 1px solid black; padding: 5px; margin-top: 10px;">
+
+<table>
+  <tr>
+    <td>SOUS-TOTAL</td>
+    <td>22'035.00</td>
+  </tr>
+  <tr>
+    <td>TVA 8.10% DE 22'035.00</td>
+    <td>1784.84</td>
+  </tr>
+  <tr>
+    <td><strong>MONTANT DÛ</strong></td>
+    <td><strong>EUR 23'819.84</strong></td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+**RELATION BANCAIRE**
+
+COMPTE: NL78 WWXL 3382 5952 57  
+CODE BIC/SWIFT: WWXLNLQL
+
+Avec nos salutations distinguées
+
+---
+
+<div style="text-align: center; font-size: 0.9em; margin-top: 50px; border-top: 1px solid #ccc; padding-top: 10px;">
+
+Énergie Bettex SA · Rue de l'Industrie 121 · 1820 Montreux · Tél. +41 53 649 26 97 · Courriel comptabilite@energie-bettex.ch · Site www.energie-bettex.ch · N° IDE: CHE-696.659.781 · For juridique : Montreux.
+
+</div>

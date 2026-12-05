@@ -1,0 +1,184 @@
+Seite 1 von 2
+
+<div style="text-align: center;">
+  ![image](image_1.png)
+  <h2>Perret Sàrl</h2>
+  <p>Fabrikstraße 43<br>5400 Hallein<br>Österreich</p>
+  <p>Tel. +43 198 665531 &nbsp; E-Mail rechnungen@perret.at &nbsp; www.perret.at</p>
+</div>
+
+<div style="display: flex; justify-content: space-between;">
+  <div>
+    <strong>Elsinore Research AG</strong><br>
+    <em>Kreditorenbuchhaltung</em><br>
+    Austrasse 39<br>
+    4052 Basel<br>
+    Schweiz<br>
+    Ihre MWST-Nr.: CHE-030.006.295
+  </div>
+  <div>
+    <table>
+      <tr><td>Lieferschein</td><td>2292602</td></tr>
+      <tr><td>Abrechnungsperiode</td><td>2026-05-01 – 2026-05-31</td></tr>
+      <tr><td>Auftragsdatum</td><td>2026-05-05</td></tr>
+    </table>
+  </div>
+</div>
+
+# Rechnung
+
+Rechnungsnummer 00039 · Ausstellungsdatum 2026-06-06 · Fälligkeitsdatum 2026-06-26
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Text</th>
+      <th>Artikelnummer</th>
+      <th>Anzahl</th>
+      <th>Preis/Einheit €</th>
+      <th>MwSt. %</th>
+      <th>Gesamt €</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Trinkwasser<br>2026-05-25 · Lieferschein 2447441</td>
+      <td>SAC-162</td>
+      <td>120 m³</td>
+      <td>1,60</td>
+      <td>2,6 %</td>
+      <td>192,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Trinkwasser<br>2026-05-26 · Lieferschein 4353562</td>
+      <td>SAC-162</td>
+      <td>120 m³</td>
+      <td>1,60</td>
+      <td>2,6 %</td>
+      <td>192,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Trinkwasser<br>2026-05-26 · Lieferschein 7625455</td>
+      <td>SAC-162</td>
+      <td>12 m³</td>
+      <td>1,60</td>
+      <td>2,6 %</td>
+      <td>19,20</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Trinkwasser<br>2026-05-21 · Lieferschein 5895022</td>
+      <td>SAC-162</td>
+      <td>18,6 m³</td>
+      <td>1,60</td>
+      <td>2,6 %</td>
+      <td>29,76</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Energie Hochtarif<br>2026-05-25 · Lieferschein 7652709</td>
+      <td>SAC-195</td>
+      <td>64100 kWh</td>
+      <td>0,305</td>
+      <td>8,1 %</td>
+      <td>19550,50</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Energie Hochtarif<br>2026-05-26 · Lieferschein 6544857</td>
+      <td>SAC-195</td>
+      <td>12500 kWh</td>
+      <td>0,305</td>
+      <td>8,1 %</td>
+      <td>3812,50</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Energie Hochtarif<br>2026-05-29 · Lieferschein 8083602</td>
+      <td>SAC-195</td>
+      <td>8420 kWh</td>
+      <td>0,305</td>
+      <td>8,1 %</td>
+      <td>2568,10</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Energie Hochtarif<br>2026-05-29 · Lieferschein 3001318</td>
+      <td>SAC-195</td>
+      <td>36800 kWh</td>
+      <td>0,305</td>
+      <td>8,1 %</td>
+      <td>11224,00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Herkunftsnachweis Ökostrom<br>2026-06-02 · Lieferschein 1971283</td>
+      <td>SAC-910</td>
+      <td>210500 kWh</td>
+      <td>0,021</td>
+      <td>8,1 %</td>
+      <td>4420,50</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Herkunftsnachweis Ökostrom<br>2026-05-28 · Lieferschein 8659872</td>
+      <td>SAC-910</td>
+      <td>3250 kWh</td>
+      <td>0,021</td>
+      <td>8,1 %</td>
+      <td>68,25</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Perret Sàrl · Fabrikstraße 43 · 5400 Hallein · Tel. +43 198 665531 · E-Mail rechnungen@perret.at · www.perret.at · UID (CH): CHE-491.853.406 · USt-IdNr. ATU71367629 · Firmenbuchnummer FN 200178K
+
+Seite 2 von 2
+
+MwSt.-Zusammenstellung
+
+<table>
+  <thead>
+    <tr>
+      <th>MwSt.</th>
+      <th>Bemessungsgrundlage</th>
+      <th>MwSt.-Betrag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2,6 %</td>
+      <td>432,96</td>
+      <td>11,26</td>
+    </tr>
+    <tr>
+      <td>8,1 %</td>
+      <td>41643,85</td>
+      <td>3373,15</td>
+    </tr>
+  </tbody>
+</table>
+
+Summe netto 42076,81  
+MwSt.-Betrag 3384,41  
+**Rechnungsbetrag 45461,22 €**
+
+Zahlungsbedingungen: 20 Tage netto
+
+**Bank**  
+Kontonummer (IBAN): AT184905274090820480  
+BIC/SWIFT: ERSNATXE
+
+![image](image_1.png)
+
+Mit freundlichen Grüßen
+
+---
+
+Perret Sàrl · Fabrikstraße 43 · 5400 Hallein · Tel. +43 198 665531 · E-Mail rechnungen@perret.at · www.perret.at · UID (CH): CHE-491.853.406 · USt-IdNr. ATU71367629 · Firmenbuchnummer FN 200178K

@@ -1,0 +1,269 @@
+1/2
+
+---
+
+**Fontana Sagl**  
+Via al Fiume 8  
+6780 Airolo  
+Svizzera  
+
+Telefono 052 495 49 84  
+E-mail ufficio@fontana.ch  
+www.fontana.ch  
+
+---
+
+Fontana Sagl · Via al Fiume 8 · 6780 Airolo
+
+**Elsinore Research AG**  
+Ufficio contabilità  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+
+Airolo, 10 novembre 2024
+
+---
+
+## Fattura 00010
+
+Scadenza pagamento 25 dicembre 2024
+
+Gentili Signori,
+
+Vi fatturiamo le seguenti prestazioni:
+
+Periodo di riferimento 1 ottobre 2024 – 31 ottobre 2024 · Codice cliente D227171 · Pratica gestita da T. Solari · DDT n. 43487-8
+
+<table>
+  <thead>
+    <tr>
+      <th>Descrizione</th>
+      <th>Quantità</th>
+      <th>Prezzo un. CHF</th>
+      <th>IVA</th>
+      <th>Importo CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Trasporto pallet<br>FON-152<br>25 ottobre 2024 · DDT n. 61401-6</td>
+      <td>2 pz</td>
+      <td>69.50</td>
+      <td>8.1%</td>
+      <td>139.-</td>
+    </tr>
+    <tr>
+      <td>Trasporto pallet<br>FON-152<br>23 ottobre 2024 · DDT n. 80537-5</td>
+      <td>4 pz</td>
+      <td>69.50</td>
+      <td>8.1%</td>
+      <td>278.-</td>
+    </tr>
+    <tr>
+      <td>Trasporto pallet<br>FON-152<br>31 ottobre 2024 · DDT n. 78263-9</td>
+      <td>50 pz</td>
+      <td>69.50</td>
+      <td>8.1%</td>
+      <td>3475.-</td>
+    </tr>
+    <tr>
+      <td>Trasporto pallet<br>FON-152<br>26 ottobre 2024 · DDT n. 51602-5</td>
+      <td>1 pz</td>
+      <td>69.50</td>
+      <td>8.1%</td>
+      <td>69.50</td>
+    </tr>
+    <tr>
+      <td>Trasporto pallet<br>FON-152<br>27 ottobre 2024 · DDT n. 69761-1</td>
+      <td>1 pz</td>
+      <td>69.50</td>
+      <td>8.1%</td>
+      <td>69.50</td>
+    </tr>
+    <tr>
+      <td>Trasporto pallet<br>FON-152<br>26 ottobre 2024 · DDT n. 37251-0</td>
+      <td>1 pz</td>
+      <td>69.50</td>
+      <td>8.1%</td>
+      <td>69.50</td>
+    </tr>
+    <tr>
+      <td>Trasporto pallet<br>FON-152<br>26 ottobre 2024 · DDT n. 38753-7</td>
+      <td>10 pz</td>
+      <td>69.50</td>
+      <td>8.1%</td>
+      <td>695.-</td>
+    </tr>
+    <tr>
+      <td>Trasporto pallet<br>FON-152<br>2 novembre 2024 · DDT n. 46492-2</td>
+      <td>2 pz</td>
+      <td>69.50</td>
+      <td>8.1%</td>
+      <td>139.-</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>3 novembre 2024 · DDT n. 94170-2</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Fontana Sagl · Via al Fiume 8 · 6780 Airolo · Telefono 052 495 49 84 · E-mail ufficio@fontana.ch · www.fontana.ch · IDI/IVA: CHE-794.515.516 IVA · Foro competente: Airolo.
+
+2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>Descrizione</th>
+      <th>Quantità</th>
+      <th>Prezzo un. CHF</th>
+      <th>IVA</th>
+      <th>Importo CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>31 ottobre 2024 · DDT n. 28951-5</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>3 novembre 2024 · DDT n. 43799-5</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>29 ottobre 2024 · DDT n. 14909-4</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>25 ottobre 2024 · DDT n. 57205-3</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>25 ottobre 2024 · DDT n. 34471-8</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>24 ottobre 2024 · DDT n. 24845-5</td>
+      <td>3 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>189.-</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>23 ottobre 2024 · DDT n. 65742-5</td>
+      <td>20 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>1260.-</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>3 novembre 2024 · DDT n. 89708-2</td>
+      <td>1000 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>63000.-</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>27 ottobre 2024 · DDT n. 91564-1</td>
+      <td>250 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>15750.-</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>2 novembre 2024 · DDT n. 79222-6</td>
+      <td>2 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>126.-</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>28 ottobre 2024 · DDT n. 83737-1</td>
+      <td>1 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>63.-</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>24 ottobre 2024 · DDT n. 17571-4</td>
+      <td>8 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>504.-</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>31 ottobre 2024 · DDT n. 38820-7</td>
+      <td>3 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>189.-</td>
+    </tr>
+    <tr>
+      <td>Consegna espressa<br>FON-694<br>26 ottobre 2024 · DDT n. 32422-0</td>
+      <td>10 pz</td>
+      <td>63.00</td>
+      <td>8.1%</td>
+      <td>630.-</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">Riepilogo IVA</th>
+      <th>Imponibile</th>
+      <th>86966.50</th>
+    </tr>
+    <tr>
+      <th>IVA</th>
+      <th>Netto</th>
+      <th>Importo IVA</th>
+      <th>Importo IVA</th>
+      <th>7044.29</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>86966.50</td>
+      <td>7044.29</td>
+      <td><strong>Totale da pagare</strong></td>
+      <td><strong>CHF 86966.50</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+**Coordinate bancarie**
+
+IBAN: CH5113803295841607489
+
+Causale: RF17 5756 1178 2399
+
+Ringraziando per la fiducia, porgiamo distinti saluti.
+
+---
+
+Fontana Sagl · Via al Fiume 8 · 6780 Airolo · Telefono 052 495 49 84 · E-mail ufficio@fontana.ch · www.fontana.ch · IDI/IVA: CHE-794.515.516 IVA · Foro competente: Airolo.

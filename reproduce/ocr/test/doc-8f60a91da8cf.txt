@@ -1,0 +1,84 @@
+<div style="display: flex; align-items: flex-start; gap: 20px;">
+  <div style="width: 10px; background-color: #2E8B57; height: 100%;"></div>
+  <div>
+    ![image](image_1.png)
+    <div>
+      <h1>Sicurezza Bernardo & Marcello Sagl</h1>
+      <p>Via Municipio 35<br>6900 Lugano<br>Svizzera</p>
+    </div>
+  </div>
+</div>
+
+<div style="text-align: right; margin-top: 20px;">
+  <p>Tel +41 77 210 00 09</p>
+  <p>Email amministrazione@sicurezza-bernardo-marcello.ch</p>
+  <p>Web www.sicurezza-bernardo-marcello.ch</p>
+</div>
+
+<div style="margin-top: 40px; display: flex; gap: 40px;">
+  <div style="flex: 1;">
+    <p>Sicurezza Bernardo & Marcello Sagl · Via Municipio 35 · 6900 Lugano</p>
+    <hr />
+    <h2>Elsinore Research AG</h2>
+    <p>Austrasse 39<br>4052 Basel<br>Svizzera</p>
+  </div>
+  <div style="flex: 1; border: 1px solid #2E8B57; padding: 10px; background-color: #f0f8f0;">
+    <table>
+      <tr><td>RIF. ORDINE</td><td>B-22388</td></tr>
+      <tr><td>PERIODO</td><td>1 gennaio 2026 – 31 gennaio 2026</td></tr>
+      <tr><td>FATTURATO</td><td>00067</td></tr>
+      <tr><td>FATTURA N.</td><td></td></tr>
+      <tr><td>DATA EMISSIONE</td><td>11 febbraio 2026</td></tr>
+      <tr><td>DATA DI SCADENZA</td><td>13 marzo 2026</td></tr>
+    </table>
+  </div>
+</div>
+
+<h1 style="color: #2E8B57; margin-top: 40px;">Fattura</h1>
+
+<p>Spettabile Ditta,</p>
+
+<table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+  <thead>
+    <tr>
+      <th style="text-align: left; padding: 5px;">COD. ART.</th>
+      <th style="text-align: left; padding: 5px;">DESCRIZIONE</th>
+      <th style="text-align: right; padding: 5px;">QUANTITÀ</th>
+      <th style="text-align: right; padding: 5px;">UNITÀ</th>
+      <th style="text-align: right; padding: 5px;">P.U.</th>
+      <th style="text-align: right; padding: 5px;">IMPONIBILE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 5px;">SIC-839</td>
+      <td style="padding: 5px;">Pulizia a fondo capannone di produzione</td>
+      <td style="text-align: right; padding: 5px;">24.60</td>
+      <td style="text-align: right; padding: 5px;">mq</td>
+      <td style="text-align: right; padding: 5px;">4.10</td>
+      <td style="text-align: right; padding: 5px;">100.86</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="text-align: right; margin-top: 20px;">
+  <table style="border-collapse: collapse; width: 100%; max-width: 400px; margin-left: auto;">
+    <tr><td style="padding: 5px;">SUBTOTALE</td><td style="padding: 5px; text-align: right;">CHF 100.86</td></tr>
+    <tr><td style="padding: 5px;">IVA 8.10% DI 100.86</td><td style="padding: 5px; text-align: right;">8.17</td></tr>
+    <tr><td style="padding: 5px; font-weight: bold;">TOTALE FATTURA</td><td style="padding: 5px; text-align: right; font-weight: bold;">CHF 109.03</td></tr>
+  </table>
+</div>
+
+<p>Condizioni di pagamento: 30 giorni netto</p>
+
+<h3>ESTREMI DI PAGAMENTO</h3>
+<p>CONTO: CH94 2198 8741 9454 8678 9</p>
+<p>CAUSALE: RF02 5334 1678 7131</p>
+
+<p>Ringraziando per la fiducia, porgiamo distinti saluti.</p>
+
+<hr />
+
+<p style="font-size: 0.8em; text-align: center; margin-top: 20px;">
+  Sicurezza Bernardo & Marcello Sagl · Via Municipio 35 · 6900 Lugano · Tel +41 77 210 00 09 · Email amministrazione@sicurezza-bernardo-marcello.ch · Web www.sicurezza-bernardo-marcello.ch · IVA: CHE-324.068.473
+</p>

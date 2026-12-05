@@ -1,0 +1,158 @@
+1/2
+
+Phone +41 (0)55 525 45 89  
+E invoices@merceir-rossier.ch  
+www.merceir-rossier.ch
+
+**Merceir & Rossier SA**  
+Rue du Village 134  
+2720 Tramelan  
+Switzerland
+
+---
+
+**DATE OF ISSUE** 14.05.2026  
+**PAYMENT DUE** 13.06.2026  
+**INVOICE NO** 00038
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+## VAT Invoice
+
+Dear Sir or Madam,
+
+We are pleased to invoice you for the following:
+
+ORDER DATE 07.05.2026 · ORDER NO. 805618
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>PARTICULARS</th>
+      <th>QTY</th>
+      <th>PRICE FR.</th>
+      <th>TAX RATE</th>
+      <th>TOTAL FR.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>New EPAL euro pallet<br>MER-245</td>
+      <td>8.00 pc</td>
+      <td>17.00</td>
+      <td>8.1 %</td>
+      <td>136.-</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Edge protectors, pack of 100<br>MER-867</td>
+      <td>500.00 pc</td>
+      <td>51.00</td>
+      <td>8.1 %</td>
+      <td>25’500.-</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Printing plate costs<br>MER-353</td>
+      <td>1.00 lump sum</td>
+      <td>415.00</td>
+      <td>8.1 %</td>
+      <td>415.-</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Double-wall folding box 600 x 400 x 400 mm<br>MER-897</td>
+      <td>25.00 pc</td>
+      <td>2.60</td>
+      <td>8.1 %</td>
+      <td>65.-</td>
+    </tr>
+  </tbody>
+</table>
+
+**VAT BREAKDOWN**
+
+<table>
+  <thead>
+    <tr>
+      <th>TAX RATE</th>
+      <th>TAXABLE AMOUNT</th>
+      <th>TAX</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>26’116.-</td>
+      <td>2’115.40</td>
+    </tr>
+  </tbody>
+</table>
+
+**NET AMOUNT** 26’116.-  
+**TAX** 2’115.40  
+**TOTAL** Fr. 28’231.40
+
+Please pay within 30 days of the invoice date.
+
+We appreciate your business.
+
+---
+
+Merceir & Rossier SA  
+Rue du Village 134  
+2720 Tramelan
+
+Phone +41 (0)55 525 45 89  
+E invoices@merceir-rossier.ch  
+www.merceir-rossier.ch
+
+UID: CHE-778.893.888  
+Place of jurisdiction: Tramelan.
+
+Receipt
+
+Account / Payable to  
+CH20 2590 9685 2869 9959 5  
+Merceir & Rossier SA  
+Rue du Village 134  
+CH-2720 Tramelan  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 28 231.40  
+
+Acceptance point
+
+---
+
+Payment part
+
+Account / Payable to  
+CH20 2590 9685 2869 9959 5  
+Merceir & Rossier SA  
+Rue du Village 134  
+CH-2720 Tramelan  
+
+Additional information  
+VAT Invoice 00038  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 28 231.40

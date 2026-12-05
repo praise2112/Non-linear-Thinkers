@@ -1,0 +1,291 @@
+Page 1/2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 80px; background-color: #333; border-radius: 5px;"></div>
+  <div>
+    <div style="background-color: #333; color: white; padding: 5px 10px; border-radius: 5px; font-weight: bold;">KW</div>
+    <div style="font-size: 18px; font-weight: bold;">Kunz Waste Management GmbH</div>
+    <div>Sägereistrasse 16</div>
+    <div>4900 Langenthal</div>
+    <div>Switzerland</div>
+  </div>
+</div>
+
+<div style="text-align: right;">
+  <div>Telephone 070 797 25 59</div>
+  <div>E-mail billing@kunz-waste-management.ch</div>
+  <div>W www.kunz-waste-management.ch</div>
+</div>
+
+</div>
+
+---
+
+**Date of supply** 12.03.2026
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+# Invoice 0008/2026
+
+**Date of issue** 18.03.2026  
+**Due date** 02.05.2026
+
+We are pleased to invoice you for the following:
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Service</th>
+      <th>Quantity</th>
+      <th>UoM</th>
+      <th>Unit cost</th>
+      <th>VAT rate</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>45</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>261.-</td>
+    </tr>
+    <tr>
+      <td>09.03.2026 · Delivery no. LS-698798</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>180</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>1'044.-</td>
+    </tr>
+    <tr>
+      <td>12.03.2026 · Delivery no. LS-360524</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>45</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>261.-</td>
+    </tr>
+    <tr>
+      <td>09.03.2026 · Delivery no. LS-644627</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>180</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>1'044.-</td>
+    </tr>
+    <tr>
+      <td>02.03.2026 · Delivery no. LS-380216</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>10 m³ container rental<br>KUN-842</td>
+      <td>3</td>
+      <td>months</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>420.-</td>
+    </tr>
+    <tr>
+      <td>02.03.2026 · Delivery no. LS-976398</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>10 m³ container rental<br>KUN-842</td>
+      <td>3</td>
+      <td>months</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>420.-</td>
+    </tr>
+    <tr>
+      <td>07.03.2026 · Delivery no. LS-388144</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>10 m³ container rental<br>KUN-842</td>
+      <td>1</td>
+      <td>months</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>140.-</td>
+    </tr>
+    <tr>
+      <td>11.03.2026 · Delivery no. LS-236418</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Window cleaning<br>KUN-743</td>
+      <td>120</td>
+      <td>h</td>
+      <td>63.50</td>
+      <td>8.1 %</td>
+      <td>7'620.-</td>
+    </tr>
+    <tr>
+      <td>09.03.2026 · Delivery no. LS-636687</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Window cleaning<br>KUN-743</td>
+      <td>3</td>
+      <td>h</td>
+      <td>63.50</td>
+      <td>8.1 %</td>
+      <td>190.50</td>
+    </tr>
+    <tr>
+      <td>07.03.2026 · Delivery no. LS-918010</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Window cleaning<br>KUN-743</td>
+      <td>4</td>
+      <td>h</td>
+      <td>63.50</td>
+      <td>8.1 %</td>
+      <td>254.-</td>
+    </tr>
+    <tr>
+      <td>09.03.2026 · Delivery no. LS-800421</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Kunz Waste Management GmbH · Sägereistrasse 16 · 4900 Langenthal · Telephone 070 797 25 59 · E-mail billing@kunz-waste-management.ch · W www.kunz-waste-management.ch ·  
+**Company UID:** CHE-044.574.950 MWST · Place of jurisdiction: Langenthal.
+
+Page 2/2
+
+<table>
+  <tr>
+    <td>Subtotal</td>
+    <td>11'654.50 Fr.</td>
+  </tr>
+  <tr>
+    <td>VAT at 8.1 % on 11'654.50</td>
+    <td>944.01</td>
+  </tr>
+  <tr>
+    <td style="background-color: #555; color: white; font-weight: bold;">Invoice total</td>
+    <td style="background-color: #555; color: white; font-weight: bold;">12'598.51 Fr.</td>
+  </tr>
+</table>
+
+---
+
+Kunz Waste Management GmbH · Sägereistrasse 16 · 4900 Langenthal · Telephone 070 797 25 59 · E-mail billing@kunz-waste-management.ch · W www.kunz-waste-management.ch ·  
+Company UID: CHE-044.574.950 MWST · Place of jurisdiction: Langenthal.
+
+---
+
+### Receipt
+
+**Account / Payable to**  
+CH19 3161 6229 6881 3856 2  
+Kunz Waste Management GmbH  
+Sägereistrasse 16  
+CH-4900 Langenthal  
+
+**Reference**  
+74 10071 05148 19801 82169 87002  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency Amount**  
+CHF 12 598.51  
+
+**Acceptance point**
+
+---
+
+### Payment part
+
+![image](image_1.png)
+
+**Account / Payable to**  
+CH19 3161 6229 6881 3856 2  
+Kunz Waste Management GmbH  
+Sägereistrasse 16  
+CH-4900 Langenthal  
+
+**Reference**  
+74 10071 05148 19801 82169 87002  
+
+**Additional information**  
+Invoice 0008/2026  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency Amount**  
+CHF 12 598.51

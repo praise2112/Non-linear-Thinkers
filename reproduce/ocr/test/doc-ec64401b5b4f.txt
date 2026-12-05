@@ -1,0 +1,246 @@
+# O'Reilly Group
+
+## O'Reilly Group Ltd
+108 High Street  
+Kilkenny R95 E1K6  
+Ireland  
+
+Phone 04 047 0720  
+Email finance@oreilly-group.ie  
+Web www.oreilly-group.ie  
+
+---
+
+**Elsinore Research AG**  
+Accounts Payable  
+Austrasse 39  
+CH-4052 Basel  
+CUSTOMER VAT NO.: CHE-030.006.295 VAT  
+
+**BILLING PERIOD:** 1 February 2026 – 28 February 2026  
+**DELIVERY NO.:** 5206481  
+**ORDERED ON:** 14 February 2026  
+**YOUR ORDER:** B-95584  
+
+Kilkenny, 19 March 2026  
+
+---
+
+## Invoice
+
+**PAYMENT DUE:** 8 April 2026  
+**INVOICE NO.:** 00131  
+
+<table>
+  <thead>
+    <tr>
+      <th>LINE</th>
+      <th>ITEM</th>
+      <th>QTY.</th>
+      <th>UNIT PRICE</th>
+      <th>VAT %</th>
+      <th>TOTAL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Black anodising<br>MOT-649</td>
+      <td>24.00 pc</td>
+      <td>5.35</td>
+      <td>8.1%</td>
+      <td>128.40</td>
+    </tr>
+    <tr>
+      <td colspan="6">2 March 2026 · Delivery no. 4470118</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Black anodising<br>MOT-649</td>
+      <td>36.00 pc</td>
+      <td>5.35</td>
+      <td>8.1%</td>
+      <td>192.60</td>
+    </tr>
+    <tr>
+      <td colspan="6">8 March 2026 · Delivery no. 2276784</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Milled aluminium part to drawing<br>MOT-212</td>
+      <td>100.00 pc</td>
+      <td>48.00</td>
+      <td>8.1%</td>
+      <td>4,800.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">1 March 2026 · Delivery no. 4482978</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Hardening and tempering<br>MOT-198</td>
+      <td>18.60 kg</td>
+      <td>3.10</td>
+      <td>8.1%</td>
+      <td>57.66</td>
+    </tr>
+    <tr>
+      <td colspan="6">11 March 2026 · Delivery no. 7337895</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Turned part to drawing<br>MOT-369</td>
+      <td>60.00 pc</td>
+      <td>14.50</td>
+      <td>8.1%</td>
+      <td>870.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">13 March 2026 · Delivery no. 1344143</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Turned part to drawing<br>MOT-369</td>
+      <td>1.00 pc</td>
+      <td>14.50</td>
+      <td>8.1%</td>
+      <td>14.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">11 March 2026 · Delivery no. 4086178</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Turned part to drawing<br>MOT-369</td>
+      <td>500.00 pc</td>
+      <td>14.50</td>
+      <td>8.1%</td>
+      <td>7,250.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">2 March 2026 · Delivery no. 5392243</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>5-axis CNC milling<br>MOT-959</td>
+      <td>1.50 hr</td>
+      <td>140.00</td>
+      <td>8.1%</td>
+      <td>210.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">11 March 2026 · Delivery no. 8646603</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+**TOTAL BEFORE VAT** Fr. 13,523.16  
+**TAX** 1,095.38  
+**AMOUNT DUE** Fr. 14,618.54  
+
+---
+
+### TAX SUMMARY
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT %</th>
+      <th>NET</th>
+      <th>TAX</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>13,523.16</td>
+      <td>1,095.38</td>
+    </tr>
+  </tbody>
+</table>
+
+
+---
+
+O'Reilly Group Ltd  
+108 High Street  
+Kilkenny R95 E1K6  
+
+Phone 04 047 0720  
+Email finance@oreilly-group.ie  
+Web www.oreilly-group.ie  
+
+VAT NO. (CH): CHE-618.624.456 VAT  
+VAT Reg. No. IE2544842E  
+Registered in Ireland No. 465920
+
+Payable within 20 days.
+
+We appreciate your business.
+
+---
+
+O'Reilly Group Ltd  
+108 High Street  
+Kilkenny R95 E1K6  
+
+Phone 04 047 0720  
+Email finance@oreilly-group.ie  
+Web www.oreilly-group.ie  
+
+VAT NO. (CH): CHE-618.624.456 VAT  
+VAT Reg. No. IE2544842E  
+Registered in Ireland No. 465920  
+
+---
+
+### Receipt
+
+**Account / Payable to**  
+CH23 1150 7193 5491 3410 3  
+O'Reilly Group Ltd  
+High Street 108  
+IE-R95 E1K6 Kilkenny  
+
+**Reference**  
+RF41 2473 9332 2735  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency** CHF  
+**Amount** 14 618.54  
+
+---
+
+### Payment part
+
+![image](image_1.png)
+
+**Account / Payable to**  
+CH23 1150 7193 5491 3410 3  
+O'Reilly Group Ltd  
+High Street 108  
+IE-R95 E1K6 Kilkenny  
+
+**Reference**  
+RF41 2473 9332 2735  
+
+**Additional information**  
+Invoice 00131  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency** CHF  
+**Amount** 14 618.54  
+
+---
+
+Acceptance point

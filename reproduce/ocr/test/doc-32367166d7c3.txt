@@ -1,0 +1,163 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Polonius Treuhand AG**
+
+Kirchgasse 128  
+3014 Bern  
+Schweiz
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Telefon +41 61 821 59 26  
+E finanzen@polonius-treuhand.ch  
+Web www.polonius-treuhand.ch
+
+</div>
+
+</div>
+
+---
+
+**Ihre Kundennummer:** 97.107  
+**Bestellnummer:** 4574113235  
+**Faktura-Nr.:** 00001  
+**Datum:** 15.02.2025
+
+**Elsinore Research AG**  
+Buchhaltung  
+Austrasse 39  
+4052 Basel  
+Schweiz
+
+---
+
+# Rechnung 00001
+
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+
+<table>
+  <thead>
+    <tr>
+      <th>Art.Nr.</th>
+      <th>Beschreibung</th>
+      <th>Menge</th>
+      <th>ME</th>
+      <th>Stückpreis</th>
+      <th>MWST-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>POL-428</td>
+      <td>Buchführung und Abschluss</td>
+      <td>2.00</td>
+      <td>Stunden</td>
+      <td>115.00</td>
+      <td>A</td>
+      <td>230.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">24.01.2025 · Lieferschein-Nr. DN 403671</td>
+    </tr>
+    <tr>
+      <td>POL-364</td>
+      <td>Spesen und Auslagen</td>
+      <td>1.00</td>
+      <td>Pauschal</td>
+      <td>110.00</td>
+      <td>A</td>
+      <td>110.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">26.01.2025 · Lieferschein-Nr. DN 871280</td>
+    </tr>
+  </tbody>
+</table>
+
+A = MWST 8.1%
+
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+
+<div style="flex: 1;">
+
+**Nettobetrag**  
+CHF 340.-
+
+**zuzüglich MWST 8.1% auf 340.-**  
+27.54
+
+**Totalbetrag**  
+CHF 367.54
+
+</div>
+
+</div>
+
+---
+
+**Zahlungskonditionen:** 20 Tage netto  
+**Fälligkeitsdatum:** 07.03.2025
+
+**Besten Dank für Ihren Auftrag.**
+
+---
+
+<div style="margin-top: 100px; border-top: 1px solid #ccc; padding-top: 10px; font-size: 0.9em;">
+
+Polonius Treuhand AG · Kirchgasse 128 · 3014 Bern · Telefon +41 61 821 59 26 · E finanzen@polonius-treuhand.ch · Web www.polonius-treuhand.ch · UID: CHE-840.361.253 MWST
+
+</div>
+
+Empfangsschein
+
+Konto / Zahlbar an  
+CH50 2600 6005 9109 9494 8  
+Polonius Treuhand AG  
+Kirchgasse 128  
+CH-3014 Bern  
+
+Referenz  
+RF91 1411 7057 8034  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 367.54  
+
+Annahmestelle
+
+---
+
+Zahlteil
+
+![image](image_1.png)
+
+Währung Betrag  
+CHF 367.54
+
+---
+
+Konto / Zahlbar an  
+CH50 2600 6005 9109 9494 8  
+Polonius Treuhand AG  
+Kirchgasse 128  
+CH-3014 Bern  
+
+Referenz  
+RF91 1411 7057 8034  
+
+Zusätzliche Informationen  
+Rechnung 00001  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

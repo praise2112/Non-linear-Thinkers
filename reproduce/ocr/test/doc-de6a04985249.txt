@@ -1,0 +1,233 @@
+T 040 459 91 13  
+E-Mail office@weber-kunststoffe.ch  
+www.weber-kunststoffe.ch  
+
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich  
+UID-Nr.: CHE-529.124.137 MWST  
+
+Elsinore Research AG  
+z.H. Finanzabteilung  
+Austrasse 39  
+CH-4052 Basel  
+
+Zürich, 21.11.25  
+
+## Rechnung
+
+<table>
+  <tr>
+    <th>Auftragsdatum</th>
+    <th>Lieferschein-Nr.</th>
+    <th>Ihr Ansprechpartner</th>
+    <th>Rechnung Nr.</th>
+  </tr>
+  <tr>
+    <td>24.10.25</td>
+    <td>64238-8</td>
+    <td>C. Stucki</td>
+    <td>00130</td>
+  </tr>
+</table>
+
+Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
+
+<table>
+  <tr>
+    <th>Art.Nr.</th>
+    <th>Leistung</th>
+    <th>Anzahl</th>
+    <th>Einh.</th>
+    <th>Einzelpreis CHF</th>
+    <th>MwSt. %</th>
+    <th>Total CHF</th>
+  </tr>
+  <tr>
+    <td>WEB-545</td>
+    <td>Rundstahl S235JR, Ø 40 mm</td>
+    <td>2.5</td>
+    <td>kg</td>
+    <td>2.30</td>
+    <td>A</td>
+    <td>5.75</td>
+  </tr>
+  <tr>
+    <td colspan="7">19.11.25 · Lieferschein-Nr. 87571-8</td>
+  </tr>
+  <tr>
+    <td>WEB-545</td>
+    <td>Rundstahl S235JR, Ø 40 mm</td>
+    <td>2'480</td>
+    <td>kg</td>
+    <td>2.30</td>
+    <td>A</td>
+    <td>5'704.-</td>
+  </tr>
+  <tr>
+    <td colspan="7">20.11.25 · Lieferschein-Nr. 68457-2</td>
+  </tr>
+  <tr>
+    <td>WEB-939</td>
+    <td>Messingstange CuZn39Pb3, Ø 20 mm</td>
+    <td>250</td>
+    <td>Meter</td>
+    <td>14.50</td>
+    <td>A</td>
+    <td>3'625.-</td>
+  </tr>
+  <tr>
+    <td colspan="7">17.11.25 · Lieferschein-Nr. 60924-4</td>
+  </tr>
+  <tr>
+    <td>WEB-939</td>
+    <td>Messingstange CuZn39Pb3, Ø 20 mm</td>
+    <td>3</td>
+    <td>Meter</td>
+    <td>14.50</td>
+    <td>A</td>
+    <td>43.50</td>
+  </tr>
+  <tr>
+    <td colspan="7">21.11.25 · Lieferschein-Nr. 45017-9</td>
+  </tr>
+  <tr>
+    <td>WEB-939</td>
+    <td>Messingstange CuZn39Pb3, Ø 20 mm</td>
+    <td>250</td>
+    <td>Meter</td>
+    <td>14.50</td>
+    <td>A</td>
+    <td>3'625.-</td>
+  </tr>
+  <tr>
+    <td colspan="7">20.11.25 · Lieferschein-Nr. 43406-1</td>
+  </tr>
+  <tr>
+    <td>WEB-756</td>
+    <td>Aluminiumplatte EN AW-5083</td>
+    <td>236.8</td>
+    <td>kg</td>
+    <td>12.50</td>
+    <td>A</td>
+    <td>2'960.-</td>
+  </tr>
+  <tr>
+    <td colspan="7">17.11.25 · Lieferschein-Nr. 12708-2</td>
+  </tr>
+  <tr>
+    <td>WEB-756</td>
+    <td>Aluminiumplatte EN AW-5083</td>
+    <td>12.5</td>
+    <td>kg</td>
+    <td>12.50</td>
+    <td>A</td>
+    <td>156.25</td>
+  </tr>
+  <tr>
+    <td colspan="7">20.11.25 · Lieferschein-Nr. 84824-2</td>
+  </tr>
+  <tr>
+    <td>WEB-963</td>
+    <td>Zuschnitt auf Mass</td>
+    <td>1</td>
+    <td>Psch.</td>
+    <td>120.00</td>
+    <td>A</td>
+    <td>120.-</td>
+  </tr>
+  <tr>
+    <td colspan="7">18.11.25 · Lieferschein-Nr. 32812-9</td>
+  </tr>
+</table>
+
+A = MwSt. 8.1 %
+
+MwSt.-Zusammenstellung
+
+<table>
+  <tr>
+    <th>MwSt. %</th>
+    <th>Netto</th>
+    <th>MwSt.-Betrag</th>
+  </tr>
+  <tr>
+    <td>8.1 %</td>
+    <td>16'239.50</td>
+    <td>1'315.40</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>Nettobetrag</td>
+    <td>16'239.50</td>
+  </tr>
+  <tr>
+    <td>MwSt.-Betrag</td>
+    <td>1'315.40</td>
+  </tr>
+  <tr>
+    <td><strong>Totalbetrag</strong></td>
+    <td><strong>CHF 17'554.90</strong></td>
+  </tr>
+</table>
+
+Zahlbar innert 30 Tagen netto.
+
+Bitte überweisen Sie CHF 17'554.90 bis 21.12.25 auf unser Konto CH57 3196 7133 1408 0516 6.
+
+Besten Dank für Ihren Auftrag.
+
+Gerichtsstand ist Zürich.
+
+---
+
+**Empfangsschein**
+
+Konto / Zahlbar an  
+CH57 3196 7133 1408 0516 6  
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich
+
+Referenz  
+02 53865 38100 29992 68832 59906
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+Währung Betrag  
+CHF 17 554.90
+
+Annahmestelle
+
+---
+
+**Zahlteil**
+
+![image](image_1.png)
+
+Währung Betrag  
+CHF 17 554.90
+
+---
+
+Konto / Zahlbar an  
+CH57 3196 7133 1408 0516 6  
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich
+
+Referenz  
+02 53865 38100 29992 68832 59906
+
+Zusätzliche Informationen  
+Rechnung 00130
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

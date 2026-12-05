@@ -1,0 +1,352 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Comunicazioni Bianchi S.n.c.**
+
+Via delle Industrie, 81  
+60121 Acona  
+Italia
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Telefono +39 07 37711604  
+E info@comunicazioni-bianchi.it  
+Sito www.comunicazioni-bianchi.it
+
+</div>
+
+</div>
+
+---
+
+**Periodo:** 1 ottobre 2024 – 31 ottobre 2024  
+**Codice cliente:** 955765
+
+Comunicazioni Bianchi S.n.c. · Via delle Industrie, 81 · 60121 Acona
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Svizzera
+
+---
+
+## Fattura
+
+**N. fattura:** 0030/2024  
+**Data fattura:** 30 novembre 2024  
+**Scadenza pagamento:** 30 dicembre 2024
+
+Vi fatturiamo le seguenti prestazioni:
+
+<table>
+  <thead>
+    <tr>
+      <th>N.</th>
+      <th>Articolo</th>
+      <th>Codice</th>
+      <th>Q.tà</th>
+      <th>U.M.</th>
+      <th>P.U. €</th>
+      <th>% IVA</th>
+      <th>Imponibile €</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Telefonia fissa SIP trunk<br>22 novembre 2024 · DDT n. BL135553</td>
+      <td>COM-301</td>
+      <td>2</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>122,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Telefonia fissa SIP trunk<br>17 novembre 2024 · DDT n. BL853386</td>
+      <td>COM-301</td>
+      <td>2</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>122,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Telefonia fissa SIP trunk<br>18 novembre 2024 · DDT n. BL990843</td>
+      <td>COM-301</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>61,00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Telefonia fissa SIP trunk<br>16 novembre 2024 · DDT n. BL820357</td>
+      <td>COM-301</td>
+      <td>12</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>732,00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Telefonia fissa SIP trunk<br>15 novembre 2024 · DDT n. BL300238</td>
+      <td>COM-301</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>61,00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Telefonia fissa SIP trunk<br>26 novembre 2024 · DDT n. BL121745</td>
+      <td>COM-301</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>61,00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Telefonia fissa SIP trunk<br>20 novembre 2024 · DDT n. BL205366</td>
+      <td>COM-301</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>61,00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Telefonia fissa SIP trunk<br>25 novembre 2024 · DDT n. BL356767</td>
+      <td>COM-301</td>
+      <td>3</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>183,00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Costi di roaming UE<br>25 novembre 2024 · DDT n. BL643943</td>
+      <td>COM-870</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>9,60</td>
+      <td>8,1%</td>
+      <td>9,60</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Costi di roaming UE<br>19 novembre 2024 · DDT n. BL425255</td>
+      <td>COM-870</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>9,60</td>
+      <td>8,1%</td>
+      <td>9,60</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+Comunicazioni Bianchi S.n.c.  
+Via delle Industrie, 81  
+60121 Acona
+
+</div>
+
+<div style="flex: 1;">
+
+Telefono +39 07 37711604  
+E info@comunicazioni-bianchi.it  
+Sito www.comunicazioni-bianchi.it
+
+</div>
+
+<div style="flex: 1;">
+
+**IBAN:** IT55R3929177006455143840928  
+**BIC:** PQUNITMY  
+**Causale:** RF49 5458 7730 5114
+
+</div>
+
+<div style="flex: 1;">
+
+**IDI svizzero:** CHE-759.980.506 IVA  
+**P.IVA:** IT18543490561  
+**REA AS-949584**  
+Sede legale: Ancona  
+Società soggetta a direzione e coordinamento.
+
+</div>
+
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>N.</th>
+      <th>Articolo</th>
+      <th>Codice</th>
+      <th>Q.tà</th>
+      <th>U.M.</th>
+      <th>P.U. €</th>
+      <th>% IVA</th>
+      <th>Imponibile €</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>11</td>
+      <td>Costi di roaming UE<br>21 novembre 2024 · DDT n. BL599656</td>
+      <td>COM-870</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>9,60</td>
+      <td>8,1%</td>
+      <td>9,60</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Costi di roaming UE<br>19 novembre 2024 · DDT n. BL332193</td>
+      <td>COM-870</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>9,60</td>
+      <td>8,1%</td>
+      <td>9,60</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Costi di roaming UE<br>26 novembre 2024 · DDT n. BL851034</td>
+      <td>COM-870</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>9,60</td>
+      <td>8,1%</td>
+      <td>9,60</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Internet in fibra ottica 10 Gbit/s<br>20 novembre 2024 · DDT n. BL738457</td>
+      <td>COM-864</td>
+      <td>3</td>
+      <td>mese/i</td>
+      <td>100,00</td>
+      <td>8,1%</td>
+      <td>300,00</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>Internet in fibra ottica 10 Gbit/s<br>16 novembre 2024 · DDT n. BL686644</td>
+      <td>COM-864</td>
+      <td>3</td>
+      <td>mese/i</td>
+      <td>100,00</td>
+      <td>8,1%</td>
+      <td>300,00</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>Costi di attivazione</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="width: 60%;">
+
+<table>
+  <tbody>
+    <tr>
+      <td>Totale netto</td>
+      <td>2.176,00</td>
+    </tr>
+    <tr>
+      <td>Imposta</td>
+      <td>176,26</td>
+    </tr>
+    <tr>
+      <td><strong>Totale documento</strong></td>
+      <td><strong>2.352,26 €</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+<div style="width: 35%;">
+
+**Riepilogo IVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>% IVA</th>
+      <th>Netto</th>
+      <th>Imposta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1%</td>
+      <td>2.176,00</td>
+      <td>176,26</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+</div>
+
+Pagabile entro 30 giorni.
+
+![image](image_1.png)
+
+Distinti saluti
+
+---
+
+Comunicazioni Bianchi S.n.c.  
+Via delle Industrie, 81  
+60121 Ancona  
+
+Telefono +39 07 37711604  
+E info@comunicazioni-bianchi.it  
+Sito www.comunicazioni-bianchi.it  
+
+**IBAN:** IT55R3929177006455143840928  
+**BIC:** PQUNITMY  
+**Causale:** RF49 5458 7730 5114  
+
+**IDI svizzero:** CHE-759.980.506 IVA  
+
+**P.IVA** IT18543490561  
+**REA AS-949584**  
+Sede legale: Ancona  
+Società soggetta a direzione e coordinamento.

@@ -1,0 +1,130 @@
+# Packaging Pagani
+
+## Packaging Pagani Sagl
+
+Via al Fiume 52  
+6926 Montagnola  
+Svizzera  
+
+T 031 516 02 06  
+Email contabilita@packaging-pagani.ch  
+W www.packaging-pagani.ch  
+
+---
+
+**Bolla n.** 4933033  
+**Periodo fatturato** 2024-02-01 – 2024-02-29  
+**Rif. ordine** 749596  
+
+Packaging Pagani Sagl · Via al Fiume 52 · 6926 Montagnola  
+
+**Elsinore Research AG**  
+Alla c.a. contabilità fornitori  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+
+---
+
+## Fattura
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Pagabile entro il</th>
+      <th>N° documento</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2024-03-19</td>
+      <td>2024-04-18</td>
+      <td>00011</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Gentili Signori,
+
+<table>
+  <thead>
+    <tr>
+      <th>Cod. art.</th>
+      <th>Articolo</th>
+      <th>Q.tà</th>
+      <th>U.M.</th>
+      <th>Prezzo un.</th>
+      <th>IVA</th>
+      <th>Importo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TEC-639</td>
+      <td>Pannello touch 10 pollici</td>
+      <td>150</td>
+      <td>pz.</td>
+      <td>485.00</td>
+      <td>8.1%</td>
+      <td>72'750.00</td>
+    </tr>
+    <tr>
+      <td>TEC-257</td>
+      <td>Modulo PLC</td>
+      <td>8</td>
+      <td>pz.</td>
+      <td>300.00</td>
+      <td>8.1%</td>
+      <td>2'400.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Riepilogo IVA
+
+<table>
+  <thead>
+    <tr>
+      <th>IVA</th>
+      <th>Imponibile</th>
+      <th>IVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>75'150.00</td>
+      <td>6'087.15</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>Subtotale</td>
+      <td>CHF 75'150.00</td>
+    </tr>
+    <tr>
+      <td>IVA</td>
+      <td>6'087.15</td>
+    </tr>
+    <tr>
+      <td><strong>Totale</strong></td>
+      <td><strong>CHF 81'237.15</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Condizioni di pagamento: 30 giorni netto
+
+Si prega di bonificare CHF 81'237.15 entro il 2024-04-18 sul conto IT09G4760440690442614855359.
+
+**Dati bancari**  
+SWIFT: JOWFITMJ
+
+---
+
+Packaging Pagani Sagl · Via al Fiume 52 · 6926 Montagnola · T 031 516 02 06 · Email contabilita@packaging-pagani.ch · W www.packaging-pagani.ch · IVA: CHE-722.289.781 IVA

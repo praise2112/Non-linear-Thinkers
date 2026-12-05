@@ -1,0 +1,180 @@
+Page 1/2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 80px; background-color: #333; border-radius: 5px;"></div>
+  <div>
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <div style="width: 40px; height: 40px; background-color: #333; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold;">KW</div>
+      <div>
+        <strong>Kunz Waste Management GmbH</strong><br>
+        Sägereistrasse 16<br>
+        4900 Lagnenthal<br>
+        Switzerland
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="text-align: right;">
+  Telephone 070 797 25 59<br>
+  E-mail billing@kunz-waste-management.ch<br>
+  W www.kunz-waste-management.ch
+</div>
+
+</div>
+
+---
+
+**Date of supply** 11.07.2025
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+# Invoice 0028/2025
+
+**Date of issue** 18.07.2025  
+**Due date** 01.09.2025
+
+We are pleased to invoice you for the following:
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr>
+      <th>Service</th>
+      <th>Quantity</th>
+      <th>UoM</th>
+      <th>Unit cost</th>
+      <th>VAT rate</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Window cleaning<br>KUN-743<br>08.07.2025 · Delivery no. LS-864911</td>
+      <td>120</td>
+      <td>h</td>
+      <td>63.50</td>
+      <td>8.1 %</td>
+      <td>7'620.-</td>
+    </tr>
+    <tr>
+      <td>Window cleaning<br>KUN-743<br>11.07.2025 · Delivery no. LS-399792</td>
+      <td>80</td>
+      <td>h</td>
+      <td>63.50</td>
+      <td>8.1 %</td>
+      <td>5'080.-</td>
+    </tr>
+    <tr>
+      <td>10 m³ container rental<br>KUN-842<br>05.07.2025 · Delivery no. LS-728795</td>
+      <td>12</td>
+      <td>months</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>1'680.-</td>
+    </tr>
+    <tr>
+      <td>10 m³ container rental<br>KUN-842<br>05.07.2025 · Delivery no. LS-793747</td>
+      <td>2</td>
+      <td>months</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>280.-</td>
+    </tr>
+    <tr>
+      <td>10 m³ container rental<br>KUN-842<br>10.07.2025 · Delivery no. LS-744080</td>
+      <td>12</td>
+      <td>months</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>1'680.-</td>
+    </tr>
+    <tr>
+      <td>10 m³ container rental<br>KUN-842<br>11.07.2025 · Delivery no. LS-318413</td>
+      <td>12</td>
+      <td>months</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>1'680.-</td>
+    </tr>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>8.5</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>49.30</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="text-align: right; margin-top: 20px;">
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+    <span>Subtotal</span>
+    <span>18'069.30 Fr.</span>
+  </div>
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+    <span>VAT at 8.1 % on 18'069.30</span>
+    <span>1'463.61</span>
+  </div>
+  <div style="display: flex; justify-content: space-between; align-items: center; background-color: #333; color: white; padding: 5px 10px; font-weight: bold;">
+    <span>Invoice total</span>
+    <span>19'532.91 Fr.</span>
+  </div>
+</div>
+
+---
+
+Kunz Waste Management GmbH · Sägereistrasse 16 · 4900 Lagnenthal · Telephone 070 797 25 59 · E-mail billing@kunz-waste-management.ch · W www.kunz-waste-management.ch ·  
+Company UID: CHE-044.574.950 MWST · Place of jurisdiction: Langenthal.
+
+Receipt
+
+Account / Payable to  
+CH19 3161 6229 6881 3856 2  
+Kunz Waste Management GmbH  
+Sägereistrasse 16  
+CH-4900 Lagnenthal  
+
+Reference  
+94 52206 74290 07135 23725 83742  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 19 532.91  
+
+Acceptance point
+
+---
+
+Payment part
+
+Account / Payable to  
+CH19 3161 6229 6881 3856 2  
+Kunz Waste Management GmbH  
+Sägereistrasse 16  
+CH-4900 Lagnenthal  
+
+Reference  
+94 52206 74290 07135 23725 83742  
+
+Additional information  
+Invoice 0028/2025  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 19 532.91

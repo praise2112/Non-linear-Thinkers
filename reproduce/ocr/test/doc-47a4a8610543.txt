@@ -1,0 +1,138 @@
+<div style="background-color: #333; color: white; padding: 20px;">
+
+**Institut Blanc SA**
+
+Avenue de France 79  
+CH-1024 Ecublens VD
+
+Tél 061 073 06 70  
+E-mail contact@institut-blanc.ch  
+W www.institut-blanc.ch
+
+</div>
+
+---
+
+Institut Blanc SA · Avenue de France 79 · 1024 Ecublens VD
+
+**Elsinore Research AG**  
+Austrasse 39  
+CH-4052 Basel
+
+N° de facture 2025-0001  
+Date 3 décembre 2025  
+À payer avant le 2 janvier 2026
+
+---
+
+## Facture
+
+Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :
+
+Votre référence ORD-707215 · Période facturée 1 novembre 2025 - 30 novembre 2025 · Commande du 22 novembre 2025 ·  
+Interlocuteur E. Rey
+
+<table>
+  <thead>
+    <tr>
+      <th>Pos.</th>
+      <th>Libellé</th>
+      <th>Qté.</th>
+      <th>P.U.</th>
+      <th>TVA</th>
+      <th>Montant</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Support de cours<br>INS-302</td>
+      <td>250.00</td>
+      <td>40.50 / pce</td>
+      <td>2.6%</td>
+      <td>CHF 10125.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Restauration pendant le cours<br>INS-446</td>
+      <td>1000.00</td>
+      <td>30.00 / pce</td>
+      <td>8.1%</td>
+      <td>CHF 30000.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Frais d'examen certificat<br>INS-273</td>
+      <td>1.00</td>
+      <td>600.00 / pce</td>
+      <td>0%</td>
+      <td>CHF 600.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="background-color: #f5f5f5; padding: 10px; margin-top: 20px;">
+
+Sous-total 40725.00  
+TVA 2.6% sur 10125.00 263.25  
+TVA 8.1% sur 30000.00 2430.00  
+TVA 0% sur 600.00 0.00  
+**Total CHF 43418.25**
+
+</div>
+
+Payable à 30 jours net.
+
+Avec nos salutations distinguées
+
+---
+
+Institut Blanc SA  
+Avenue de France 79  
+1024 Ecublens VD
+
+Tél 061 073 06 70  
+E-mail contact@institut-blanc.ch  
+W www.institut-blanc.ch
+
+N° IDE: CHE-116.965.582 TVA  
+For juridique : Ecublens VD.
+
+# Récépissé
+
+**Compte / Payable à**
+CH77 1792 0044 0393 7442 0  
+Institut Blanc SA  
+Avenue de France 79  
+CH-1024 Ecublens VD  
+
+**Payable par**
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie Montant**
+CHF 43 418.25  
+
+**Point de dépôt**
+
+---
+
+# Section paiement
+
+**Compte / Payable à**
+CH77 1792 0044 0393 7442 0  
+Institut Blanc SA  
+Avenue de France 79  
+CH-1024 Ecublens VD  
+
+**Informations supplémentaires**
+Facture 2025-0001  
+
+**Payable par**
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie Montant**
+CHF 43 418.25

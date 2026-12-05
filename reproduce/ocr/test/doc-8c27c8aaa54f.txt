@@ -1,0 +1,152 @@
+Page 1/2
+
+Tel. +41 78 427 38 52  
+E-mail billing@mottier-machining.ch  
+www.mottier-machining.ch
+
+**Mottier Machining Sàrl**  
+Rue Saint-Pierre 32  
+1950 Sion  
+Switzerland
+
+Elsinore Research AG  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+## Invoice
+
+Issue date: 19.09.2024  
+Payment due: 09.10.2024  
+Document no.: 00023
+
+Period 01.08.2024 – 31.08.2024
+
+<table>
+  <thead>
+    <tr>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>Unit cost</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Powder coating RAL 7035<br>MOT-538<br>31.08.2024 · Delivery no. BL288749</td>
+      <td>180.00</td>
+      <td>31.50 / sq m</td>
+      <td>Fr. 5'670.00</td>
+    </tr>
+    <tr>
+      <td>Powder coating RAL 7035<br>MOT-538<br>01.09.2024 · Delivery no. BL334777</td>
+      <td>80.00</td>
+      <td>31.50 / sq m</td>
+      <td>Fr. 2'520.00</td>
+    </tr>
+    <tr>
+      <td>Powder coating RAL 7035<br>MOT-538<br>05.09.2024 · Delivery no. BL316969</td>
+      <td>8.50</td>
+      <td>31.50 / sq m</td>
+      <td>Fr. 267.75</td>
+    </tr>
+    <tr>
+      <td>Hardening and tempering<br>MOT-198<br>31.08.2024 · Delivery no. BL980163</td>
+      <td>2.50</td>
+      <td>3.10 / kg</td>
+      <td>Fr. 7.75</td>
+    </tr>
+    <tr>
+      <td>Hardening and tempering<br>MOT-198<br>08.09.2024 · Delivery no. BL667175</td>
+      <td>7.25</td>
+      <td>3.10 / kg</td>
+      <td>Fr. 22.48</td>
+    </tr>
+  </tbody>
+</table>
+
+VAT summary
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT %</th>
+      <th>Base</th>
+      <th>VAT amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>8'487.98</td>
+      <td>687.53</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Net total: 8'487.98  
+VAT amount: 687.53  
+**Invoice total: Fr. 9'175.51**
+
+Payment terms: 20 days net
+
+Kind regards
+
+---
+
+Mottier Machining Sàrl  
+Rue Saint-Pierre 32  
+1950 Sion
+
+Tel. +41 78 427 38 52  
+E-mail billing@mottier-machining.ch  
+www.mottier-machining.ch
+
+VAT No.: CHE-464.856.000  
+Place of jurisdiction: Sion.
+
+Receipt
+
+Account / Payable to  
+CH84 1738 1373 1120 9330 4  
+Mottier Machining Sàrl  
+Rue Saint-Pierre 32  
+CH-1950 Sion  
+
+Reference  
+RF67 5826 4987 6362  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 9 175.51  
+
+Acceptance point
+
+---
+
+Payment part
+
+Account / Payable to  
+CH84 1738 1373 1120 9330 4  
+Mottier Machining Sàrl  
+Rue Saint-Pierre 32  
+CH-1950 Sion  
+
+Reference  
+RF67 5826 4987 6362  
+
+Additional information  
+Invoice 00023  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 9 175.51

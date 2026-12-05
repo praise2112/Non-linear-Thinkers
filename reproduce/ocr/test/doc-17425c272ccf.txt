@@ -1,0 +1,160 @@
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="background-color: #00A651; color: white; padding: 10px; font-size: 24px; font-weight: bold; text-align: center;">
+    IJ
+  </div>
+  <div>
+    <strong>Imprimerie Jjura Sàrl</strong><br>
+    Route de Lausanne 55<br>
+    CH-2800 Delémont
+  </div>
+</div>
+
+T 032 030 87 57 &nbsp;&nbsp; E-mail info@imprimerie-jjura.ch &nbsp;&nbsp; Site www.imprimerie-jjura.ch
+
+---
+
+<div style="text-align: right; margin-top: 50px;">
+  <strong>Elsinore Research AG</strong><br>
+  À l'att. de la comptabilité fournisseurs<br>
+  Austrasse 39<br>
+  CH-4052 Basel
+</div>
+
+<div style="text-align: right; margin-top: 50px;">
+  Delémont, 07.03.2025
+</div>
+
+# Facture 2025-0012
+
+<table border="1" cellpadding="5" cellspacing="0" style="width: 100%; border-collapse: collapse;">
+  <tr>
+    <td><strong>Payable jusqu'au</strong><br>21.04.2025</td>
+    <td><strong>N° facture</strong><br>2025-0012</td>
+  </tr>
+</table>
+
+**Date de commande 05.02.2025**
+
+<table border="1" cellpadding="5" cellspacing="0" style="width: 100%; border-collapse: collapse;">
+  <thead>
+    <tr>
+      <th>Réf.</th>
+      <th>Libellé</th>
+      <th>Qté.</th>
+      <th>Unité</th>
+      <th>Prix</th>
+      <th>Total ligne</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IMP-693</td>
+      <td>Cartes de visite, 500 pièces</td>
+      <td>100</td>
+      <td>pces</td>
+      <td>46.50</td>
+      <td>4'650.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">17.02.2025 · Bon de livraison 81299-7</td>
+    </tr>
+    <tr>
+      <td>IMP-353</td>
+      <td>Annonce revue spécialisée, demi-page</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>920.00</td>
+      <td>920.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">20.02.2025 · Bon de livraison 52913-0</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="5" cellspacing="0" style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+  <tr>
+    <td><strong>Total hors TVA</strong></td>
+    <td>CHF 5'570.00</td>
+  </tr>
+  <tr>
+    <td><strong>TVA à 8.1% sur 5'570.00</strong></td>
+    <td>451.17</td>
+  </tr>
+  <tr>
+    <td><strong>Montant dû</strong></td>
+    <td><strong>CHF 6'021.17</strong></td>
+  </tr>
+</table>
+
+Paiement à 45 jours date de facture.
+
+Meilleures salutations
+
+---
+
+<div style="margin-top: 100px; font-size: 12px;">
+  <div style="display: flex; justify-content: space-between;">
+    <div>
+      Imprimerie Jjura Sàrl<br>
+      Route de Lausanne 55<br>
+      2800 Delémont
+    </div>
+    <div>
+      T 032 030 87 57<br>
+      E-mail info@imprimerie-jjura.ch<br>
+      Site www.imprimerie-jjura.ch
+    </div>
+    <div>
+      <strong>IDE:</strong> CHE-056.603.067
+    </div>
+    <div>
+      For juridique : Delémont.
+    </div>
+  </div>
+</div>
+
+# Récépissé
+
+**Compte / Payable à**
+CH44 3006 9030 6647 9886 2  
+Imprimerie JJura Sàrl  
+Route de Lausanne 55  
+CH-2800 Delémont  
+
+**Référence**
+24 52371 95470 27130 86450 70153  
+
+**Payable par**
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie Montant**
+CHF 6 021.17  
+
+**Point de dépôt**
+
+---
+
+# Section paiement
+
+**Compte / Payable à**
+CH44 3006 9030 6647 9886 2  
+Imprimerie JJura Sàrl  
+Route de Lausanne 55  
+CH-2800 Delémont  
+
+**Référence**
+24 52371 95470 27130 86450 70153  
+
+**Informations supplémentaires**
+Facture 2025-0012  
+
+**Payable par**
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie Montant**
+CHF 6 021.17

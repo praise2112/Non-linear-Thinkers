@@ -1,0 +1,165 @@
+<div style="background-color: #2A5DB0; color: white; padding: 20px;">
+
+**Beffa & Nessi SA**  
+Via ai Ronchi 43  
+6963 Pregassona  
+Switzerland  
+UID/VAT: CHE-392.800.406 VAT
+
+Telephone +41 99 122 94 12  
+Email sales@beffa-nessi.ch  
+Website www.beffa-nessi.ch
+
+</div>
+
+---
+
+Beffa & Nessi SA · Via ai Ronchi 43 · 6963 Pregassona
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+YOUR VAT NO.: CHE-030.006.295 VAT
+
+Pregassona, 21.03.2025
+
+# Invoice 0012/2025
+
+<table>
+  <thead>
+    <tr>
+      <th>YOUR ORDER</th>
+      <th>CUSTOMER NUMBER</th>
+      <th>CONTACT</th>
+      <th>PAY BY</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>28888/33</td>
+      <td>D157935</td>
+      <td>W. Solari</td>
+      <td>20.05.2025</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Thank you for your order. We invoice you as follows:
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM</th>
+      <th>QUANTITY</th>
+      <th>RATE FR.</th>
+      <th>VAT %</th>
+      <th>LINE TOTAL FR.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Brown PP packing tape, 36 rolls<br>BEF-765</td>
+      <td>3</td>
+      <td>45.50 / ea</td>
+      <td>8.1%</td>
+      <td>136.50</td>
+    </tr>
+    <tr>
+      <td>VCI anti-corrosion bags, pack of 250<br>BEF-526</td>
+      <td>1000</td>
+      <td>180.00 / ea</td>
+      <td>8.1%</td>
+      <td>180000.00</td>
+    </tr>
+  </tbody>
+</table>
+
+**TAX SUMMARY**
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT %</th>
+      <th>NET AMOUNT</th>
+      <th>VAT AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>180136.50</td>
+      <td>14591.06</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>SUBTOTAL</td>
+      <td>180136.50</td>
+    </tr>
+    <tr>
+      <td>VAT AMOUNT</td>
+      <td>14591.06</td>
+    </tr>
+    <tr>
+      <td><strong>AMOUNT DUE</strong></td>
+      <td><strong>Fr. 194727.56</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Kind regards
+
+Place of jurisdiction: Pregassona.
+
+Receipt
+
+Account / Payable to  
+CH72 3125 5012 0901 2398 9  
+Beffa & Nessi SA  
+Via ai Ronchi 43  
+CH-6963 Pregassona  
+
+Reference  
+89 64892 21685 15130 15876 04984  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 194 727.56  
+
+Acceptance point  
+
+---
+
+Payment part
+
+Account / Payable to  
+CH72 3125 5012 0901 2398 9  
+Beffa & Nessi SA  
+Via ai Ronchi 43  
+CH-6963 Pregassona  
+
+Reference  
+89 64892 21685 15130 15876 04984  
+
+Additional information  
+Invoice 0012/2025  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 194 727.56  
+
+
+Note: The QR code image is not transcribed as text since it is a visual element and cannot be represented in Markdown without an image link or base64 encoding, which is outside the scope of this task. The structure and all textual content have been preserved as requested.

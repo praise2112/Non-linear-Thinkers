@@ -1,0 +1,181 @@
+# Studer Specialty Products
+
+**Studer Specialty Products AG**  
+Kasernenstrasse 130  
+CH-6460 Altdorf UR  
+
+T 023 102 88 22  
+E accounts@studer-specialty-products.ch  
+www.studer-specialty-products.ch  
+
+---
+
+**BILLING PERIOD:** 01.04.26 – 30.04.26  
+**ORDERED ON:** 10.04.26  
+**DELIVERY NO.:** LS-381559  
+
+**Elsinore Research AG**  
+Austrasse 39  
+CH-4052 Basel  
+
+Altdorf UR, 12.05.26  
+
+---
+
+## Invoice
+
+**INVOICE NO. 2026-0027 · PAY BY 11.07.26**
+
+Dear Sir or Madam,
+
+Thank you for your order. We invoice you as follows:
+
+<table>
+  <thead>
+    <tr>
+      <th>LINE</th>
+      <th>PRODUCT CODE</th>
+      <th>PARTICULARS</th>
+      <th>QTY</th>
+      <th>UNITS</th>
+      <th>RATE FR.</th>
+      <th>VAT</th>
+      <th>NET AMOUNT FR.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>STU-550</td>
+      <td>Water-miscible cutting fluid</td>
+      <td>25</td>
+      <td>litres</td>
+      <td>7.70</td>
+      <td>8.10%</td>
+      <td>192.50</td>
+    </tr>
+    <tr>
+      <td colspan="8">30.04.26 · Delivery no. LS-960620</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>STU-930</td>
+      <td>Gear oil CLP 220</td>
+      <td>60</td>
+      <td>litres</td>
+      <td>6.35</td>
+      <td>8.10%</td>
+      <td>381.–</td>
+    </tr>
+    <tr>
+      <td colspan="8">05.05.26 · Delivery no. LS-893118</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>STU-803</td>
+      <td>Nitrogen 5.0, cylinder bundle</td>
+      <td>24</td>
+      <td>units</td>
+      <td>845.00</td>
+      <td>8.10%</td>
+      <td>20280.–</td>
+    </tr>
+    <tr>
+      <td colspan="8">30.04.26 · Delivery no. LS-819859</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>STU-380</td>
+      <td>Medium-strength threadlocker, 50 ml</td>
+      <td>120</td>
+      <td>units</td>
+      <td>15.50</td>
+      <td>8.10%</td>
+      <td>1860.–</td>
+    </tr>
+    <tr>
+      <td colspan="8">04.05.26 · Delivery no. LS-990262</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>STU-646</td>
+      <td>Waste oil disposal</td>
+      <td>1</td>
+      <td>flat</td>
+      <td>51.00</td>
+      <td>8.10%</td>
+      <td>51.–</td>
+    </tr>
+    <tr>
+      <td colspan="8">09.05.26 · Delivery no. LS-523979</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tr>
+    <td>NET TOTAL</td>
+    <td>22764.50</td>
+  </tr>
+  <tr>
+    <td>PLUS VAT 8.10% ON 22764.50</td>
+    <td>1843.92</td>
+  </tr>
+  <tr>
+    <td><strong>AMOUNT DUE</strong></td>
+    <td><strong>24608.42 Fr.</strong></td>
+  </tr>
+</table>
+
+---
+
+Studer Specialty Products AG · Kasernenstrasse 130 · 6460 Altdorf UR · T 023 102 88 22 · E accounts@studer-specialty-products.ch · www.studer-specialty-products.ch · **VAT NO.:** CHE-891.847.193 VAT · Place of jurisdiction: Altdorf UR.
+
+Receipt
+
+Account / Payable to  
+CH76 3043 3743 5911 5056 5  
+Studer Specialty Products AG  
+Kasernenstrasse 130  
+CH-6460 Altdorf UR  
+
+Reference  
+72 71776 54541 89253 91077 27580  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 24 608.42  
+
+Acceptance point
+
+---
+
+Payment part
+
+![image](image_1.png)
+
+Currency Amount  
+CHF 24 608.42
+
+---
+
+Account / Payable to  
+CH76 3043 3743 5911 5056 5  
+Studer Specialty Products AG  
+Kasernenstrasse 130  
+CH-6460 Altdorf UR  
+
+Reference  
+72 71776 54541 89253 91077 27580  
+
+Additional information  
+Invoice 2026-0027  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

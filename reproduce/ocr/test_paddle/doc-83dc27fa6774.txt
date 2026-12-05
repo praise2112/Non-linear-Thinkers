@@ -1,0 +1,116 @@
+Tel+41303720034
+Gruyère Equipment SA
+Rue du Village 116
+GE
+Einvoices@gruyere-equipment.ch
+1630 Bulle
+Web www.gruyere-equipment.ch
+Switzerland
+UID/N
+Elsinore Research AG
+Accounts Payable
+Austrasse 39
+4052 Basel
+Switzerland
+Bulle, 2025-06-09
+Invoice
+Payment due 2025-06-23
+Invoice number 2025-0010
+DearSiror Madam,
+Delivery note 76992-3·Service period 2025-05-01 - 2025-05-31
+Price
+Tax
+Total
+Product
+Quantity Unit
+CHF
+rate
+CHF
+Description
+code
+175.-
+Line
+17.50
+A
+GRU-211
+10 ea
+1
+Hex bolt M10 x 40, 8.8 zinc-plated, pack of 100
+17.50
+2025-05-30· Delivery note 21585-3
+GRU-211
+1 ea
+17.50
+A
+2
+Hex bolt M10 x 40, 8.8 zinc-plated, pack of 100
+107.-
+2025-06-04 - Delivery note 24353-7
+GRU-922
+2 ea
+53.50
+A
+3
+Digital caliper 150 mm
+107.-
+2025-06-05· Delivery note 82466-2
+GRU-922
+2 ea
+53.50
+4
+Digital caliper 150 mm
+A 8'025.-
+2025-06-02· Delivery note 93590-8
+GRU-922
+150 ea
+53.50
+5
+Digital caliper 150 mm
+2025-05-25·Delivery note 55649-5
+A=VAT8.1%
+8'431.50
+VAT breakdown
+Net total
+682.95
+Taxable amount
+VAT
+VAT
+Tax rate
+CHF9'114.45
+8.1%
+8'431.50
+682.95
+Total
+Net 14 days
+
+Payment part
+Account / Payable to
+Receipt
+CH44 3049 0559 6808 0663 3
+Account / Payable to
+Gruyère Equipment SA
+CH44 3049 0559 6808 0663 3
+Rue du Village 116
+Gruyère Equipment SA
+CH-1630 Bulle
+Rue du Village 116
+CH-1630 Bulle
+Reference
+Reference
+70 18024 68451 76355 04313 29389
+70 18024 68451 76355 04313 29389
+Additional information
+Payable by
+Invoice 2025-0010
+Elsinore Research AG
+Austrasse 39
+Payable by
+CH-4052 Basel
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount
+Currency Amount
+CHF 9 114.45
+CHF9 114.45
+Acceptance point

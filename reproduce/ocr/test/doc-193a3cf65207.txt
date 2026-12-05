@@ -1,0 +1,243 @@
+1/2
+
+<div style="background-color: #444; color: white; padding: 20px;">
+
+**Rodrigues & Alves Unipessoal Lda.**
+
+Rua da Igreja, 13  
+1990-207 Lisboa  
+Portugal
+
+T +351 211 416 650  
+E-mail info@rodrigues-alves.com  
+W www.rodrigues-alves.com
+
+</div>
+
+---
+
+**INVOICE NO:** 0022/2025
+
+Rodrigues & Alves Unipessoal Lda. · Rua da Igreja, 13 · 1990-207 Lisboa
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+Lisboa, 22-12-2025
+
+## Tax Invoice
+
+Thank you for your order. We invoice you as follows:
+
+SERVICE PERIOD 01-11-2025 – 30-11-2025 · ORDERED ON 07-11-2025
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>PARTICULARS</th>
+      <th>PART NO.</th>
+      <th>QTY</th>
+      <th>UOM</th>
+      <th>RATE</th>
+      <th>AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Brass rod CuZn39Pb3, Ø 20 mm<br>03-12-2025 · Delivery note DN 309256</td>
+      <td>ROD-725</td>
+      <td>6,00</td>
+      <td>m</td>
+      <td>17,50</td>
+      <td>EUR 105,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Brass rod CuZn39Pb3, Ø 20 mm<br>06-12-2025 · Delivery note DN 283545</td>
+      <td>ROD-725</td>
+      <td>18,50</td>
+      <td>m</td>
+      <td>17,50</td>
+      <td>EUR 323,75</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>EN AW-5083 aluminium plate<br>01-12-2025 · Delivery note DN 388147</td>
+      <td>ROD-502</td>
+      <td>0,50</td>
+      <td>kg</td>
+      <td>8,05</td>
+      <td>EUR 4,03</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>EN AW-5083 aluminium plate<br>03-12-2025 · Delivery note DN 194783</td>
+      <td>ROD-502</td>
+      <td>512,30</td>
+      <td>kg</td>
+      <td>8,05</td>
+      <td>EUR 4.124,02</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>EN AW-5083 aluminium plate<br>03-12-2025 · Delivery note DN 326395</td>
+      <td>ROD-502</td>
+      <td>48,75</td>
+      <td>kg</td>
+      <td>8,05</td>
+      <td>EUR 392,44</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>EN AW-5083 aluminium plate<br>08-12-2025 · Delivery note DN 793503</td>
+      <td>ROD-502</td>
+      <td>750,00</td>
+      <td>kg</td>
+      <td>8,05</td>
+      <td>EUR 6.037,50</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Alloy surcharge<br>02-12-2025 · Delivery note DN 756441</td>
+      <td>ROD-100</td>
+      <td>1,00</td>
+      <td>flat</td>
+      <td>39,00</td>
+      <td>EUR 39,00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Alloy surcharge<br>12-12-2025 · Delivery note DN 334582</td>
+      <td>ROD-100</td>
+      <td>1,00</td>
+      <td>flat</td>
+      <td>39,00</td>
+      <td>EUR 39,00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Stainless steel sheet 1.4301, 3 mm<br>10-12-2025 · Delivery note DN 808840</td>
+      <td>ROD-920</td>
+      <td>1.250,00</td>
+      <td>kg</td>
+      <td>6,80</td>
+      <td>EUR 8.500,00</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Stainless steel sheet 1.4301, 3 mm<br>05-12-2025 · Delivery note DN 733845</td>
+      <td>ROD-920</td>
+      <td>750,00</td>
+      <td>kg</td>
+      <td>6,80</td>
+      <td>EUR 5.100,00</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Stainless steel sheet 1.4301, 3 mm</td>
+      <td>ROD-920</td>
+      <td>150,00</td>
+      <td>kg</td>
+      <td>6,80</td>
+      <td>EUR 1.020,00</td>
+    </tr>
+  </tbody>
+</table>
+
+Rodrigues & Alves Unipessoal Lda. · Rua da Igreja, 13 · 1990-207 Lisboa · T +351 211 416 650 · E-mail info@rodrigues-alves.com · W www.rodrigues-alves.com · SWISS UID: CHE-233.198.789 MWST · NIF PT207797390
+
+2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>PARTICULARS</th>
+      <th>PART NO.</th>
+      <th>QTY</th>
+      <th>UOM</th>
+      <th>RATE</th>
+      <th>AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="7">13-12-2025 · Delivery note DN 710844</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Cut to size</td>
+      <td>ROD-234</td>
+      <td>1,00</td>
+      <td>flat</td>
+      <td>105,00</td>
+      <td>EUR 105,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">01-12-2025 · Delivery note DN 465483</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Cut to size</td>
+      <td>ROD-234</td>
+      <td>1,00</td>
+      <td>flat</td>
+      <td>105,00</td>
+      <td>EUR 105,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">04-12-2025 · Delivery note DN 231306</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Cut to size</td>
+      <td>ROD-234</td>
+      <td>1,00</td>
+      <td>flat</td>
+      <td>105,00</td>
+      <td>EUR 105,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">04-12-2025 · Delivery note DN 646121</td>
+    </tr>
+  </tbody>
+</table>
+
+**VAT SUMMARY**
+
+<table>
+  <thead>
+    <tr>
+      <th>TAX RATE</th>
+      <th>BASE</th>
+      <th>VAT AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1%</td>
+      <td>25.999,74</td>
+      <td>2.105,98</td>
+    </tr>
+  </tbody>
+</table>
+
+
+**NET AMOUNT** 25.999,74  
+**VAT AMOUNT** 2.105,98  
+**INVOICE TOTAL** EUR 28.105,72
+
+DUE BY: 11-01-2026
+
+**BANKING**
+
+ACCOUNT: PT50433646783337692308526  
+SWIFT/BIC: HNJNPTQK
+
+![image](image_1.png)
+
+Rodrigues & Alves Unipessoal Lda. · Rua da Igreja, 13 · 1990-207 Lisboa · T +351 211 416 650 · E-mail info@rodrigues-alves.com · W www.rodrigues-alves.com · SWISS UID: CHE-233.198.789 MWST · NIF PT207797390

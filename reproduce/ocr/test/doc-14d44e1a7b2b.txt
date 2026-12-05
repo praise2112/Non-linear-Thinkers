@@ -1,0 +1,412 @@
+# Michiels Facility Services BV
+
+Place du Marché 94  
+1763 Granges-Paccot  
+Switzerland
+
+Phone +41 (0)13 407 26 13  
+E office@michiels-facility-services.ch  
+Web www.michiels-facility-services.ch
+
+---
+
+## Elsinore Research AG  
+Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+Your VAT No.: CHE-030.006.295
+
+Granges-Paccot, 18.02.2026
+
+---
+
+## Invoice
+
+Due date: 20.03.2026  
+Document no.: 00098
+
+We are pleased to invoice you for the following:
+
+Delivered on 14.02.2026
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Particulars</th>
+      <th>Qty</th>
+      <th>Unit</th>
+      <th>Rate</th>
+      <th>VAT %</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>6</td>
+      <td>month(s)</td>
+      <td>6.00</td>
+      <td>8.1%</td>
+      <td>36.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">02.02.2026 · Delivery note 3947975</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>2</td>
+      <td>month(s)</td>
+      <td>6.00</td>
+      <td>8.1%</td>
+      <td>12.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">05.02.2026 · Delivery note 8403302</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>3</td>
+      <td>month(s)</td>
+      <td>6.00</td>
+      <td>8.1%</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">11.02.2026 · Delivery note 3108778</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>1</td>
+      <td>month(s)</td>
+      <td>6.00</td>
+      <td>8.1%</td>
+      <td>6.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">05.02.2026 · Delivery note 6607532</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Michiels Facility Services BV  
+Place du Marché 94  
+1763 Granges-Paccot
+
+Phone +41 (0)13 407 26 13  
+E office@michiels-facility-services.ch  
+Web www.michiels-facility-services.ch
+
+Account: CH9226841251653604339  
+Company UID: CHE-887.055.177  
+Place of jurisdiction: Granges-Paccot.
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>#</th>
+      <th>Particulars</th>
+      <th>Qty</th>
+      <th>Unit</th>
+      <th>Rate</th>
+      <th>VAT %</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>5</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>3</td>
+      <td>month(s)</td>
+      <td>6.00</td>
+      <td>8.1%</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>12.02.2026 · Delivery note 6517923</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>12</td>
+      <td>month(s)</td>
+      <td>6.00</td>
+      <td>8.1%</td>
+      <td>72.00</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>03.02.2026 · Delivery note 5601389</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>1</td>
+      <td>month(s)</td>
+      <td>6.00</td>
+      <td>8.1%</td>
+      <td>6.00</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>05.02.2026 · Delivery note 5025468</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Business unlimited mobile plan<br>SHA-845</td>
+      <td>1</td>
+      <td>month(s)</td>
+      <td>68.50</td>
+      <td>8.1%</td>
+      <td>68.50</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>08.02.2026 · Delivery note 7396973</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Business unlimited mobile plan<br>SHA-845</td>
+      <td>1</td>
+      <td>month(s)</td>
+      <td>68.50</td>
+      <td>8.1%</td>
+      <td>68.50</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>12.02.2026 · Delivery note 7539154</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>260.00</td>
+      <td>8.1%</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>08.02.2026 · Delivery note 2523885</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>260.00</td>
+      <td>8.1%</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>12.02.2026 · Delivery note 6704325</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>1</td>
+      <td>month(s)</td>
+      <td>350.00</td>
+      <td>8.1%</td>
+      <td>350.00</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>05.02.2026 · Delivery note 8329449</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>3</td>
+      <td>month(s)</td>
+      <td>350.00</td>
+      <td>8.1%</td>
+      <td>1'050.00</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>02.02.2026 · Delivery note 1760614</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>2</td>
+      <td>month(s)</td>
+      <td>350.00</td>
+      <td>8.1%</td>
+      <td>700.00</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>11.02.2026 · Delivery note 3336820</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>6</td>
+      <td>month(s)</td>
+      <td>350.00</td>
+      <td>8.1%</td>
+      <td>2'100.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Michiels Facility Services BV<br>Place du Marché 94<br>1763 Granges-Paccot</p>
+
+<p>Phone +41 (0)13 407 26 13<br>E office@michiels-facility-services.ch<br>Web www.michiels-facility-services.ch</p>
+
+<p>Account: CH9226841251653604339</p>
+
+<p>Company UID: CHE-887.055.177</p>
+
+<p>Place of jurisdiction: Granges-Paccot.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Particulars</th>
+      <th>Qty</th>
+      <th>Unit</th>
+      <th>Rate</th>
+      <th>VAT %</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="7">02.02.2026 · Delivery note 1718615</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>12</td>
+      <td>month(s)</td>
+      <td>350.00</td>
+      <td>8.1%</td>
+      <td>4'200.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">11.02.2026 · Delivery note 5336865</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">VAT summary</th>
+    </tr>
+    <tr>
+      <th>VAT %</th>
+      <th>Net</th>
+      <th>VAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>9'225.00</td>
+      <td>747.23</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>Net amount</td>
+      <td>9'225.00 €</td>
+    </tr>
+    <tr>
+      <td>VAT</td>
+      <td>747.23</td>
+    </tr>
+    <tr>
+      <td>Total incl. VAT</td>
+      <td>9'972.23 €</td>
+    </tr>
+  </tbody>
+</table>
+
+Payment terms: 30 days net
+
+![image](image_1.png)
+
+We appreciate your business.
+
+---
+
+Michiels Facility Services BV  
+Place du Marché 94  
+1763 Granges-Paccot  
+
+Phone +41 (0)13 407 26 13  
+E office@michiels-facility-services.ch  
+Web www.michiels-facility-services.ch  
+
+Account: CH9226841251653604339  
+Company UID: CHE-887.055.177  
+Place of jurisdiction: Granges-Paccot.

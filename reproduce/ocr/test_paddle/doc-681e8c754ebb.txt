@@ -1,0 +1,77 @@
+T +41 85 267 76 66
+                 Hofer IT Solutions GmbH                                                                                   E-mail accounts@hofer-it-solutions.com
+                   Gewerbestrasse 117                            W www.hofer-it-solutions.com
+                 8902 Urdorf
+                     Switzerland
+
+
+
+INVOICE #           2026-0035                            Hofer IT Solutions GmbH · Gewerbestrasse 117 · 8902 Urdorf
+INVOICE DATE        17.05.2026                     Elsinore Research AG
+PAY BY               16.06.2026                    Austrasse 39
+                                             4052 BaselCUSTOMER NUMBER      21632
+                                                        Switzerland
+ORDER DATE          18.04.2026
+                                           CUSTOMER VAT NO.: CHE-030.006.295 MWST
+YOUR ORDER           B-57367
+
+Invoice
+
+Thank you for your order. We invoice you as follows:
+
+                                                                         TAX
+ LINE  CODE    SERVICE                                     QTY.    RATE         LINE TOTAL
+                                                                        RATE
+
+ 1     HOF-947  User training                               0.5 hrs  155.00  8.1%     CHF 77.50
+
+ 2     HOF-765  Level 2 support                               8 hrs  130.00  8.1%  CHF 1'040.00
+
+ 3     HOF-926  CAD workstation licence                       20 lic.  180.00  8.1%  CHF 3'600.00
+
+ 4     HOF-646  ERP base module licence                      20 lic.  305.00  8.1%  CHF 6'100.00
+
+                   TAX SUMMARY                          TOTAL EXCL. VAT              10'817.50
+                       TAX RATE   NET AMOUNT   VAT AMOUNT       VAT AMOUNT                    876.22
+                           8.1%    10'817.50       876.22
+                                         AMOUNT DUE        CHF 11'693.72
+
+
+Please pay within 30 days of the invoice date.
+
+Thank you for your business.
+
+
+
+
+
+     Hofer IT Solutions GmbH · Gewerbestrasse 117 · 8902 Urdorf · T +41 85 267 76 66 · E-mail accounts@hofer-it-solutions.com · W
+                                      www.hofer-it-solutions.com · UID: CHE-878.598.700 MWST
+
+Receipt                         Payment part                    Account / Payable to
+                                                               CH83 1695 2459 2906 4975 7
+Account / Payable to
+                                                                                  Hofer IT Solutions GmbHCH83 1695 2459 2906 4975 7
+                                                                             Gewerbestrasse 117Hofer IT Solutions GmbH
+                                                                      CH-8902 UrdorfGewerbestrasse 117
+CH-8902 Urdorf
+                                                                                   Reference
+Reference                                                           RF78 2037 9626 5348
+RF78 2037 9626 5348
+Payable by                                                                                  Additional information
+Elsinore Research AG                                                                   Invoice 2026-0035
+Austrasse 39
+                                                                                  Payable byCH-4052 Basel
+                                                                                         Elsinore Research AG
+                                                                                 Austrasse 39
+                                                                      CH-4052 Basel
+
+
+
+Currency Amount                              Currency Amount
+
+CHF    11 693.72                   CHF    11 693.72
+
+
+
+                          Acceptance point

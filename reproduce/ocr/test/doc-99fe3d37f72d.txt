@@ -1,0 +1,309 @@
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #f0f8f0; border-radius: 8px;">
+
+<div style="display: flex; align-items: center;">
+  <div style="width: 20px; height: 20px; background-color: #333; margin-right: 10px;"></div>
+  <h1 style="font-size: 24px; margin: 0;">Lee Precision</h1>
+</div>
+
+<div style="text-align: center;">
+  <h2 style="font-size: 18px; margin: 0;">Lee Precision Ltd</h2>
+  <p style="margin: 5px 0;">86 Castle Street</p>
+  <p style="margin: 5px 0;">Cork T12 P928</p>
+  <p style="margin: 5px 0;">Ireland</p>
+</div>
+
+<div style="text-align: right;">
+  <p style="margin: 5px 0;">Telephone +353 (0)13 298 4515</p>
+  <p style="margin: 5px 0;">Email finance@lee-precision.ie</p>
+  <p style="margin: 5px 0;">Website www.lee-precision.ie</p>
+</div>
+
+</div>
+
+---
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+CH-4052 Basel
+
+---
+
+## Invoice
+
+**Invoice #** 00022  
+**Date of issue** 01/04/2026
+
+Dear Sir or Madam,
+
+Please find below our invoice for the following:
+
+Your contact L Flynn · Dispatch note LS-348415
+
+<table>
+  <thead>
+    <tr>
+      <th>Particulars</th>
+      <th>Qty</th>
+      <th>UoM</th>
+      <th>Rate</th>
+      <th>VAT</th>
+      <th>Line total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Natural gas<br>CER-341<br>28/03/2026 · Dispatch note LS-427864</td>
+      <td>3,250.00</td>
+      <td>kWh</td>
+      <td>0.105</td>
+      <td>8.1%</td>
+      <td>341.25</td>
+    </tr>
+    <tr>
+      <td>Natural gas<br>CER-341<br>26/03/2026 · Dispatch note LS-811795</td>
+      <td>156,000.00</td>
+      <td>kWh</td>
+      <td>0.105</td>
+      <td>8.1%</td>
+      <td>16,380.00</td>
+    </tr>
+    <tr>
+      <td>Natural gas<br>CER-341<br>24/03/2026 · Dispatch note LS-873887</td>
+      <td>210,500.00</td>
+      <td>kWh</td>
+      <td>0.105</td>
+      <td>8.1%</td>
+      <td>22,102.50</td>
+    </tr>
+    <tr>
+      <td>Natural gas<br>CER-341<br>23/03/2026 · Dispatch note LS-531042</td>
+      <td>210,500.00</td>
+      <td>kWh</td>
+      <td>0.105</td>
+      <td>8.1%</td>
+      <td>22,102.50</td>
+    </tr>
+    <tr>
+      <td>Green electricity guarantee of origin<br>CER-492<br>29/03/2026 · Dispatch note LS-507663</td>
+      <td>1,840.00</td>
+      <td>kWh</td>
+      <td>0.00925</td>
+      <td>8.1%</td>
+      <td>17.02</td>
+    </tr>
+    <tr>
+      <td>Green electricity guarantee of origin<br>CER-492<br>29/03/2026 · Dispatch note LS-224596</td>
+      <td>48,250.00</td>
+      <td>kWh</td>
+      <td>0.00925</td>
+      <td>8.1%</td>
+      <td>446.31</td>
+    </tr>
+    <tr>
+      <td>Green electricity guarantee of origin<br>CER-492<br>22/03/2026 · Dispatch note LS-779974</td>
+      <td>48,250.00</td>
+      <td>kWh</td>
+      <td>0.00925</td>
+      <td>8.1%</td>
+      <td>446.31</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between; padding-top: 20px; border-top: 1px solid #ccc;">
+
+<div style="width: 30%;">
+  <p style="margin: 5px 0;">Lee Precision Ltd</p>
+  <p style="margin: 5px 0;">86 Castle Street</p>
+  <p style="margin: 5px 0;">Cork T12 P928</p>
+</div>
+
+<div style="width: 30%;">
+  <p style="margin: 5px 0;">Telephone +353 (0)13 298 4515</p>
+  <p style="margin: 5px 0;">Email finance@lee-precision.ie</p>
+  <p style="margin: 5px 0;">Website www.lee-precision.ie</p>
+</div>
+
+<div style="width: 30%;">
+  <p style="margin: 5px 0;">UID (CH): CHE-147.011.230</p>
+  <p style="margin: 5px 0;">VAT No. IE4417470W</p>
+  <p style="margin: 5px 0;">Company No. 555124</p>
+  <p style="margin: 5px 0;">Registered office: Cork</p>
+  <p style="margin: 5px 0;">Directors: N. Hughes</p>
+</div>
+
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Particulars</th>
+      <th>Qty</th>
+      <th>UoM</th>
+      <th>Rate</th>
+      <th>VAT</th>
+      <th>Line total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Green electricity guarantee of origin<br>CER-492<br>17/03/2026 · Dispatch note LS-908133</td>
+      <td>5,600.00</td>
+      <td>kWh</td>
+      <td>0.00925</td>
+      <td>8.1%</td>
+      <td>51.80</td>
+    </tr>
+    <tr>
+      <td>Drinking water<br>CER-381<br>28/03/2026 · Dispatch note LS-952268</td>
+      <td>410.00</td>
+      <td>m³</td>
+      <td>2.05</td>
+      <td>2.6%</td>
+      <td>840.50</td>
+    </tr>
+    <tr>
+      <td>Meter base fee<br>CER-967<br>20/03/2026 · Dispatch note LS-339407</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>18.00</td>
+      <td>8.1%</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>Meter base fee<br>CER-967<br>29/03/2026 · Dispatch note LS-963506</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>18.00</td>
+      <td>8.1%</td>
+      <td>54.00</td>
+    </tr>
+    <tr>
+      <td>Meter base fee<br>CER-967<br>26/03/2026 · Dispatch note LS-588259</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>18.00</td>
+      <td>8.1%</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>Energy, peak tariff<br>CER-803<br>29/03/2026 · Dispatch note LS-724697</td>
+      <td>156,000.00</td>
+      <td>kWh</td>
+      <td>0.20</td>
+      <td>8.1%</td>
+      <td>31,200.00</td>
+    </tr>
+    <tr>
+      <td>Energy, peak tariff<br>CER-803<br>19/03/2026 · Dispatch note LS-478309</td>
+      <td>210,500.00</td>
+      <td>kWh</td>
+      <td>0.20</td>
+      <td>8.1%</td>
+      <td>42,100.00</td>
+    </tr>
+    <tr>
+      <td>Energy, peak tariff<br>CER-803<br>20/03/2026 · Dispatch note LS-351637</td>
+      <td>64,100.00</td>
+      <td>kWh</td>
+      <td>0.20</td>
+      <td>8.1%</td>
+      <td>12,820.00</td>
+    </tr>
+    <tr>
+      <td>Energy, peak tariff<br>CER-803<br>20/03/2026 · Dispatch note LS-899615</td>
+      <td>36,800.00</td>
+      <td>kWh</td>
+      <td>0.20</td>
+      <td>8.1%</td>
+      <td>7,360.00</td>
+    </tr>
+    <tr>
+      <td>District heating<br>CER-313<br>21/03/2026 · Dispatch note LS-272102</td>
+      <td>1,840.00</td>
+      <td>kWh</td>
+      <td>0.175</td>
+      <td>8.1%</td>
+      <td>322.00</td>
+    </tr>
+    <tr>
+      <td>District heating<br>CER-313<br>26/03/2026 · Dispatch note LS-101627</td>
+      <td>64,100.00</td>
+      <td>kWh</td>
+      <td>0.175</td>
+      <td>8.1%</td>
+      <td>11,217.50</td>
+    </tr>
+    <tr>
+      <td>District heating<br>CER-313<br>25/03/2026 · Dispatch note LS-584937</td>
+      <td>156,000.00</td>
+      <td>kWh</td>
+      <td>0.175</td>
+      <td>8.1%</td>
+      <td>27,300.00</td>
+    </tr>
+    <tr>
+      <td>Total before VAT</td>
+      <td colspan="4"></td>
+      <td>Fr. 195,137.69</td>
+    </tr>
+    <tr>
+      <td>VAT 8.1% on 194,297.19</td>
+      <td colspan="4"></td>
+      <td>15,738.07</td>
+    </tr>
+    <tr>
+      <td>VAT 2.6% on 840.50</td>
+      <td colspan="4"></td>
+      <td>21.85</td>
+    </tr>
+    <tr>
+      <td><strong>Total due</strong></td>
+      <td colspan="4"></td>
+      <td><strong>Fr. 210,897.61</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Kindly remit Fr. 210,897.61 to GR61 0161 6900 8624 5731 9013 052 by 15/04/2026.
+
+**Remit to**
+
+**BIC: KSXYGRQU**
+
+Lee Precision Ltd  
+86 Castle Street  
+Cork T12 P928
+
+Telephone +353 (0)13 298 4515  
+Email finance@lee-precision.ie  
+Website www.lee-precision.ie
+
+UID (CH): CHE-147.011.230
+
+VAT No. IE4417470W  
+Company No. 555124  
+Registered office: Cork  
+Directors: N. Hughes
+
+We appreciate your business.
+
+---
+
+Lee Precision Ltd  
+86 Castle Street  
+Cork T12 P928  
+
+Telephone +353 (0)13 298 4515  
+Email finance@lee-precision.ie  
+Website www.lee-precision.ie  
+
+UID (CH): CHE-147.011.230  
+
+VAT No. IE4417470W  
+Company No. 555124  
+Registered office: Cork  
+Directors: N. Hughes

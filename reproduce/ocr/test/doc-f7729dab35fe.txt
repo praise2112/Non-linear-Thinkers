@@ -1,0 +1,128 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 10px; height: 80px; background-color: #c2185b;"></div>
+  <div style="width: 50px; height: 50px; background: linear-gradient(45deg, #c2185b, #8e24aa);"></div>
+</div>
+
+<div style="flex: 1; margin-left: 20px;">
+  **Automatisme Perret SA**  
+  Rue du Nord 120  
+  1290 Versoix  
+  Suisse
+</div>
+
+<div style="text-align: right; margin-left: 20px;">
+  Téléphone 034 374 96 25  
+  E admin@automatisme-perret.ch  
+  Site www.automatisme-perret.ch
+</div>
+
+</div>
+
+<div style="display: flex; justify-content: space-between; margin-top: 30px;">
+
+<div style="border: 2px solid #c2185b; padding: 15px; background-color: #f8e8f5; width: 45%;">
+  **N° FACTURE** 0011/2024  
+  **N° DE COMMANDE** PO-878190  
+  **RÉF. CLIENT** 40.856  
+  **À PAYER AVANT LE** 20.11.2024
+</div>
+
+<div style="width: 50%;">
+  **Elsinore Research AG**  
+  À l'att. de la comptabilité fournisseurs  
+  Austrasse 39  
+  4052 Basel  
+  Suisse
+</div>
+
+</div>
+
+<div style="text-align: right; margin-top: 30px;">
+  Versoix, 21.10.2024
+</div>
+
+# Facture
+
+<table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+  <thead>
+    <tr>
+      <th>RÉF.</th>
+      <th>DÉSIGNATION</th>
+      <th>QTÉ.</th>
+      <th>U.</th>
+      <th>PRIX UNITAIRE</th>
+      <th>TVA</th>
+      <th>MONTANT HT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AUT-325</td>
+      <td>Servomoteur 1,5 kW</td>
+      <td>48.00</td>
+      <td>pièce(s)</td>
+      <td>1'050.00</td>
+      <td>A</td>
+      <td>50'400.00</td>
+    </tr>
+    <tr>
+      <td colspan="7" style="font-size: 0.8em; padding: 5px;">08.10.2024 · Bon de livraison 20801-8</td>
+    </tr>
+  </tbody>
+</table>
+
+A = TVA 8.10%
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+
+<div style="width: 45%;">
+  **DÉTAIL TVA**
+
+  <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+    <thead>
+      <tr>
+        <th>TVA</th>
+        <th>BASE IMPOSABLE</th>
+        <th>MONTANT TVA</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>8.10%</td>
+        <td>50'400.00</td>
+        <td>4'082.40</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div style="width: 50%; border: 1px solid black; padding: 10px;">
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td>TOTAL HORS TVA</td>
+      <td>CHF 50'400.00</td>
+    </tr>
+    <tr>
+      <td>MONTANT TVA</td>
+      <td>4'082.40</td>
+    </tr>
+    <tr>
+      <td><strong>TOTAL</strong></td>
+      <td><strong>CHF 54'482.40</strong></td>
+    </tr>
+  </table>
+</div>
+
+</div>
+
+## COORDONNÉES BANCAIRES
+
+**RÉF. DE PAIEMENT:** RF96 0678 6753 5063
+
+Meilleures salutations
+
+---
+
+Automatisme Perret SA · Rue du Nord 120 · 1290 Versoix · Téléphone 034 374 96 25 · E admin@automatisme-perret.ch · Site www.automatisme-perret.ch · **IDE:** CHE-507.488.237 · For juridique : Versoix.

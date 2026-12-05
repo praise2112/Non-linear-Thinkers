@@ -1,0 +1,172 @@
+# Électricité Île-de-France
+
+## Électricité Île-de-France SNC
+
+23 Avenue Jean Jaurès  
+92100 Boulogne-Billancourt  
+France
+
+Tél. 04 35 90 92 38  
+E-mail factures@electricite-ile-de-france.fr  
+www.electricite-ile-de-france.fr
+
+---
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Suisse  
+VOTRE N° IDE: CHE-030.006.295 TVA
+
+---
+
+Boulogne-Billancourt, 30/01/2026
+
+---
+
+## Facture 0001/2026
+
+**NUMÉRO DE FACTURE**  
+0001/2026
+
+Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :
+
+**BON DE COMMANDE 57464/33 · TRAITÉ PAR F. Arnaud · LIVRÉ LE 28/01/2026**
+
+<table>
+  <thead>
+    <tr>
+      <th>LIGNE</th>
+      <th>ARTICLE</th>
+      <th>LIBELLÉ</th>
+      <th>QUANTITÉ</th>
+      <th>P.U.</th>
+      <th>% TVA</th>
+      <th>MONTANT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>ELE-913</td>
+      <td>Capteur de proximité inductif</td>
+      <td>15 pcs</td>
+      <td>58,50</td>
+      <td>8,1 %</td>
+      <td>877,50</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>ELE-320</td>
+      <td>Lecteur de codes-barres</td>
+      <td>2 pcs</td>
+      <td>235,00</td>
+      <td>8,1 %</td>
+      <td>470,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>ELE-114</td>
+      <td>Manuel technique d'entraînement</td>
+      <td>60 pcs</td>
+      <td>98,00</td>
+      <td>2,6 %</td>
+      <td>5.880,00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>ELE-486</td>
+      <td>Servomoteur 1,5 kW</td>
+      <td>24 pcs</td>
+      <td>2.100,00</td>
+      <td>8,1 %</td>
+      <td>50.400,00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>ELE-594</td>
+      <td>PC industriel</td>
+      <td>10 pcs</td>
+      <td>1.400,00</td>
+      <td>8,1 %</td>
+      <td>14.000,00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>ELE-552</td>
+      <td>Câble de commande 5 x 1,5 mm²</td>
+      <td>50 mètre(s)</td>
+      <td>3,15</td>
+      <td>8,1 %</td>
+      <td>157,50</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>TOTAL HORS TAXES</td>
+      <td>71.627,50 €</td>
+    </tr>
+    <tr>
+      <td>TVA À 8,1 % SUR 65.905,00</td>
+      <td>5.338,31</td>
+    </tr>
+    <tr>
+      <td>TVA À 2,6 % SUR 5.880,00</td>
+      <td>152,88</td>
+    </tr>
+    <tr>
+      <td><strong>TOTAL</strong></td>
+      <td><strong>77.276,19 €</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Électricité Île-de-France SNC  
+23 Avenue Jean Jaurès  
+92100 Boulogne-Billancourt
+
+Tél. 04 35 90 92 38  
+E-mail factures@electricite-ile-de-france.fr  
+www.electricite-ile-de-france.fr
+
+**N° IDE (CH):**  
+CHE-708.286.542 TVA
+
+**N° TVA intracommunautaire** FR04952361582  
+**N° SIRET** 68976904058948
+
+En cas de retard de paiement, une indemnité forfaitaire de 40 € pour frais de recouvrement sera exigée.  
+Pas d'escompte pour paiement anticipé.
+
+ÉCHÉANCE: 09/02/2026
+
+BANQUE  
+COMPTE IBAN: FR76 1144 8331 0476 4485 7902 692  
+SWIFT: ZQBSFRVO
+
+![image](image_1.png)
+
+Avec nos meilleures salutations
+
+---
+
+Électricité Île-de-France SNC  
+23 Avenue Jean Jaurès  
+92100 Boulogne-Billancourt  
+
+Tél. 04 35 90 92 38  
+E-mail factures@electricite-ile-de-france.fr  
+www.electricite-ile-de-france.fr  
+
+N° IDE (CH): CHE-708.286.542 TVA  
+
+N° TVA intracommunautaire FR04952361582  
+N° SIRET 68976904058948  
+
+En cas de retard de paiement, une indemnité forfaitaire de 40 € pour frais de recouvrement sera exigée.  
+Pas d'escompte pour paiement anticipé.

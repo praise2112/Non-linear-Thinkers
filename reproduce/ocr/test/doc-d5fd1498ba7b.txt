@@ -1,0 +1,198 @@
+Pagina 1 di 2
+
+# Moretti S.r.l.s.
+
+Via dei Mille, 94  
+48121 Ravenna  
+Italia
+
+T +39 02 41619340   E-mail ufficio@moretti.it   Sito www.moretti.it
+
+---
+
+**Data** 1 luglio 2024  
+**Pagabile entro il** 15 luglio 2024
+
+**Elsinore Research AG**  
+*Ufficio contabilità*  
+Austrasse 39  
+4052 Basel  
+Svizzera
+
+---
+
+## Fattura 2024-0004
+
+Consegnato il 27 giugno 2024 · Cod. cliente 18.683 · Ordine del 26 maggio 2024 · Documento di trasporto LS-981756
+
+<table>
+  <thead>
+    <tr>
+      <th>Descrizione</th>
+      <th>Qtà</th>
+      <th>P.U. €</th>
+      <th>% IVA</th>
+      <th>Totale €</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Scarpe antinfortunistiche S3<br>MOR-978</td>
+      <td>15 pezzi</td>
+      <td>96,00</td>
+      <td>8,1 %</td>
+      <td>1.440,00</td>
+    </tr>
+    <tr>
+      <td>Calibro digitale 150 mm<br>MOR-188</td>
+      <td>36 pezzi</td>
+      <td>135,00</td>
+      <td>8,1 %</td>
+      <td>4.860,00</td>
+    </tr>
+    <tr>
+      <td colspan="5">17 giugno 2024 · Documento di trasporto LS-203139</td>
+    </tr>
+    <tr>
+      <td>Calibro digitale 150 mm<br>MOR-188</td>
+      <td>15 pezzi</td>
+      <td>135,00</td>
+      <td>8,1 %</td>
+      <td>2.025,00</td>
+    </tr>
+    <tr>
+      <td colspan="5">20 giugno 2024 · Documento di trasporto LS-148477</td>
+    </tr>
+    <tr>
+      <td>Tappi auricolari, 200 paia<br>MOR-402</td>
+      <td>30 pezzi</td>
+      <td>58,00</td>
+      <td>8,1 %</td>
+      <td>1.740,00</td>
+    </tr>
+    <tr>
+      <td colspan="5">19 giugno 2024 · Documento di trasporto LS-338793</td>
+    </tr>
+    <tr>
+      <td>Tappi auricolari, 200 paia<br>MOR-402</td>
+      <td>24 pezzi</td>
+      <td>58,00</td>
+      <td>8,1 %</td>
+      <td>1.392,00</td>
+    </tr>
+    <tr>
+      <td colspan="5">18 giugno 2024 · Documento di trasporto LS-778574</td>
+    </tr>
+    <tr>
+      <td>Tappi auricolari, 200 paia<br>MOR-402</td>
+      <td>60 pezzi</td>
+      <td>58,00</td>
+      <td>8,1 %</td>
+      <td>3.480,00</td>
+    </tr>
+    <tr>
+      <td colspan="5">15 giugno 2024 · Documento di trasporto LS-985414</td>
+    </tr>
+    <tr>
+      <td>Inserto CNMG 120408<br>MOR-171</td>
+      <td>40 pezzi</td>
+      <td>7,55</td>
+      <td>8,1 %</td>
+      <td>302,00</td>
+    </tr>
+    <tr>
+      <td>Chiave dinamometrica 20–100 Nm<br>MOR-344</td>
+      <td>1 pezzi</td>
+      <td>105,00</td>
+      <td>8,1 %</td>
+      <td>105,00</td>
+    </tr>
+    <tr>
+      <td colspan="5">27 giugno 2024 · Documento di trasporto LS-196911</td>
+    </tr>
+    <tr>
+      <td>Chiave dinamometrica 20–100 Nm<br>MOR-344</td>
+      <td>2 pezzi</td>
+      <td>105,00</td>
+      <td>8,1 %</td>
+      <td>210,00</td>
+    </tr>
+    <tr>
+      <td colspan="5">26 giugno 2024 · Documento di trasporto LS-686830</td>
+    </tr>
+    <tr>
+      <td>Chiave dinamometrica 20–100 Nm<br>MOR-344</td>
+      <td>150 pezzi</td>
+      <td>105,00</td>
+      <td>8,1 %</td>
+      <td>15.750,00</td>
+    </tr>
+    <tr>
+      <td colspan="5">23 giugno 2024 · Documento di trasporto LS-262760</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Moretti S.r.l.s.  
+Via dei Mille, 94  
+48121 Ravenna
+
+T +39 02 41619340  
+E-mail ufficio@moretti.it  
+Sito www.moretti.it
+
+Conto: IT96 Q885 8904 0043 4085 0556 761  
+Codice BIC/SWIFT: YMZYITUA  
+Riferimento: RF78 8164 1554 8218
+
+Partita IVA IT89726390530  
+Numero REA UQ-434708  
+Società soggetta a direzione e coordinamento.
+
+Pagina 2 di 2
+
+Castelletto IVA
+
+<table>
+  <thead>
+    <tr>
+      <th>% IVA</th>
+      <th>Netto</th>
+      <th>Imposta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1 %</td>
+      <td>31.304,00</td>
+      <td>2.535,62</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Totale imponibile 31.304,00  
+Imposta 2.535,62  
+**Totale da pagare € 33.839,62**
+
+Pagamento a 14 giorni data fattura.
+
+---
+
+Moretti S.r.l.s.  
+Via dei Mille, 94  
+48121 Ravenna  
+
+T +39 02 41619340  
+E-mail ufficio@moretti.it  
+Sito www.moretti.it  
+
+Conto: IT96 Q885 8904 0043 4085 0556 761  
+Codice BIC/SWIFT: YMZYITUA  
+Riferimento: RF78 8164 1554 8218  
+
+Partita IVA IT89726390530  
+Numero REA UQ-434708  
+Società soggetta a direzione e coordinamento.

@@ -1,0 +1,324 @@
+Page 1 of 3
+
+Phone 098 771 86 95  
+Email sales@kaufmann-sons.ch  
+www.kaufmann-sons.ch
+
+Kaufmann & Sons AG  
+Mühlestrasse 40  
+3014 Bern  
+Switzerland  
+![image](image_1.png)
+
+DOCUMENT NO. 0001/2025  
+DATE OF ISSUE 26.10.2025
+
+Elsinore Research AG  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+## VAT Invoice
+
+ORDER NO. B-24607 · CUSTOMER NUMBER 913292
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM</th>
+      <th>PARTICULARS</th>
+      <th>QUANTITY</th>
+      <th>UNITS</th>
+      <th>PRICE</th>
+      <th>AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Winter tyre 215/65 R16 C<br>KAU-288<br>10.10.2025 · Dispatch note 3339262</td>
+      <td>60</td>
+      <td>ea</td>
+      <td>185.00</td>
+      <td>11'100.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Winter tyre 215/65 R16 C<br>KAU-288<br>17.10.2025 · Dispatch note 5343377</td>
+      <td>500</td>
+      <td>ea</td>
+      <td>185.00</td>
+      <td>92'500.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Winter tyre 215/65 R16 C<br>KAU-288<br>20.10.2025 · Dispatch note 4333122</td>
+      <td>500</td>
+      <td>ea</td>
+      <td>185.00</td>
+      <td>92'500.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Winter tyre 215/65 R16 C<br>KAU-288<br>17.10.2025 · Dispatch note 5920070</td>
+      <td>25</td>
+      <td>ea</td>
+      <td>185.00</td>
+      <td>4'625.00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Winter tyre 215/65 R16 C<br>KAU-288<br>22.10.2025 · Dispatch note 1473024</td>
+      <td>120</td>
+      <td>ea</td>
+      <td>185.00</td>
+      <td>22'200.00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Winter tyre 215/65 R16 C<br>KAU-288<br>22.10.2025 · Dispatch note 8231367</td>
+      <td>15</td>
+      <td>ea</td>
+      <td>185.00</td>
+      <td>2'775.00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Winter tyre 215/65 R16 C<br>KAU-288<br>19.10.2025 · Dispatch note 1835344</td>
+      <td>25</td>
+      <td>ea</td>
+      <td>185.00</td>
+      <td>4'625.00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Winter tyre 215/65 R16 C<br>KAU-288<br>16.10.2025 · Dispatch note 1893893</td>
+      <td>3</td>
+      <td>ea</td>
+      <td>185.00</td>
+      <td>555.00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Engine oil 5W-30<br>KAU-212<br>14.10.2025 · Dispatch note 2232731</td>
+      <td>25</td>
+      <td>litres</td>
+      <td>17.00</td>
+      <td>425.00</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Engine oil 5W-30<br>KAU-212<br>15.10.2025 · Dispatch note 9397892</td>
+      <td>500</td>
+      <td>litres</td>
+      <td>17.00</td>
+      <td>8'500.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Kaufmann & Sons AG  
+Mühlestrasse 40  
+3014 Bern
+
+Phone 098 771 86 95  
+Email sales@kaufmann-sons.ch  
+www.kaufmann-sons.ch
+
+VAT NO.: CHE-312.049.345
+
+Page 2 of 3
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM</th>
+      <th>PARTICULARS</th>
+      <th>QUANTITY</th>
+      <th>UNITS</th>
+      <th>PRICE</th>
+      <th>AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>11</td>
+      <td>Engine oil 5W-30<br>KAU-212<br>17.10.2025 · Dispatch note 2614703</td>
+      <td>500</td>
+      <td>litres</td>
+      <td>17.00</td>
+      <td>8'500.00</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Engine oil 5W-30<br>KAU-212<br>10.10.2025 · Dispatch note 4695907</td>
+      <td>20</td>
+      <td>litres</td>
+      <td>17.00</td>
+      <td>340.00</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Engine oil 5W-30<br>KAU-212<br>21.10.2025 · Dispatch note 1190171</td>
+      <td>20</td>
+      <td>litres</td>
+      <td>17.00</td>
+      <td>340.00</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Engine oil 5W-30<br>KAU-212<br>17.10.2025 · Dispatch note 9449511</td>
+      <td>500</td>
+      <td>litres</td>
+      <td>17.00</td>
+      <td>8'500.00</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>Tyre change and storage<br>KAU-772<br>10.10.2025 · Dispatch note 1864598</td>
+      <td>1</td>
+      <td>LS</td>
+      <td>135.00</td>
+      <td>135.00</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>Tyre change and storage<br>KAU-772<br>21.10.2025 · Dispatch note 4449381</td>
+      <td>1</td>
+      <td>LS</td>
+      <td>135.00</td>
+      <td>135.00</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>Tyre change and storage<br>KAU-772<br>15.10.2025 · Dispatch note 1169419</td>
+      <td>1</td>
+      <td>LS</td>
+      <td>135.00</td>
+      <td>135.00</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>Roadworthiness test presentation<br>KAU-414<br>17.10.2025 · Dispatch note 7148437</td>
+      <td>1</td>
+      <td>LS</td>
+      <td>86.50</td>
+      <td>86.50</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>Roadworthiness test presentation<br>KAU-414<br>20.10.2025 · Dispatch note 3036442</td>
+      <td>1</td>
+      <td>LS</td>
+      <td>86.50</td>
+      <td>86.50</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>Roadworthiness test presentation<br>KAU-414<br>12.10.2025 · Dispatch note 5877036</td>
+      <td>1</td>
+      <td>LS</td>
+      <td>86.50</td>
+      <td>86.50</td>
+    </tr>
+  </tbody>
+</table>
+
+VAT BREAKDOWN
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT RATE</th>
+      <th>NET AMOUNT</th>
+      <th>VAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>258'149.50</td>
+      <td>20'910.11</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>TOTAL BEFORE VAT</td>
+      <td>258'149.50 Fr.</td>
+    </tr>
+    <tr>
+      <td>VAT</td>
+      <td>20'910.11</td>
+    </tr>
+    <tr>
+      <td>INVOICE TOTAL</td>
+      <td>279'059.61 Fr.</td>
+    </tr>
+  </tbody>
+</table>
+
+Net 14 days
+
+Kindly remit 279'059.61 Fr. to CH62 3075 6199 7296 7113 3 by 09.11.2025.
+
+We appreciate your business.
+
+---
+
+Kaufmann & Sons AG  
+Mühlestrasse 40  
+3014 Bern
+
+Phone 098 771 86 95  
+Email sales@kaufmann-sons.ch  
+www.kaufmann-sons.ch
+
+VAT NO.: CHE-312.049.345
+
+Receipt
+
+Account / Payable to  
+CH62 3075 6199 7296 7113 3  
+Kaufmann & Sons AG  
+Mühlestrasse 40  
+CH-3014 Bern  
+
+Reference  
+96 97140 80166 12381 88846 75989  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 279 059.61  
+
+Acceptance point
+
+---
+
+Payment part
+
+Account / Payable to  
+CH62 3075 6199 7296 7113 3  
+Kaufmann & Sons AG  
+Mühlestrasse 40  
+CH-3014 Bern  
+
+Reference  
+96 97140 80166 12381 88846 75989  
+
+Additional information  
+VAT Invoice 0001/2025  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 279 059.61

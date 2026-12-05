@@ -1,0 +1,207 @@
+<div style="display: flex; justify-content: space-between; align-items: center; background-color: #333; color: white; padding: 20px;">
+
+<div style="display: flex; align-items: center;">
+  <div style="font-size: 24px; font-weight: bold; margin-right: 10px;">IJ</div>
+  <div>
+    <div style="font-size: 18px; font-weight: bold;">Industrieservice Jacoby S.à r.l.</div>
+    <div>53, Rue de l'Industrie</div>
+    <div>L-9201 Diekirch</div>
+  </div>
+</div>
+
+<div style="text-align: right;">
+  <div>Tel +352 72 96 56-2</div>
+  <div>Mail rechnungen@industrieservice-jacoby.lu</div>
+  <div>Web www.industrieservice-jacoby.lu</div>
+</div>
+
+</div>
+
+<div style="text-align: right; margin-top: 20px; font-size: 12px;">
+  Industrieservice Jacoby S.à r.l. · 53, Rue de l'Industrie · 9201 Diekirch
+</div>
+
+<div style="margin-top: 10px; font-weight: bold;">
+  Elsinore Research AG<br>
+  z.H. Finanzabteilung<br>
+  Austrasse 39<br>
+  CH-4052 Basel
+</div>
+
+<div style="text-align: right; margin-top: 30px; font-size: 14px;">
+  Diekirch, 13/09/2025
+</div>
+
+# Faktura
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+  <div>
+    <div><strong>Zahlbar bis</strong> 23/09/2025</div>
+    <div><strong>Leistungszeitraum</strong> 01/08/2025 - 31/08/2025</div>
+  </div>
+  <div>
+    <div><strong>Ihre Kundennummer</strong> C63899</div>
+    <div><strong>Beleg-Nr.</strong> 2025-0039</div>
+  </div>
+</div>
+
+<table border="1" cellpadding="5" cellspacing="0" style="width: 100%; margin-top: 20px; border-collapse: collapse;">
+  <thead>
+    <tr>
+      <th>Pos</th>
+      <th>Artikelbezeichnung</th>
+      <th>Art.Nr.</th>
+      <th>Anz.</th>
+      <th>Stückpreis</th>
+      <th>Steuersatz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Elektriker Arbeitszeit</td>
+      <td>IND-833</td>
+      <td>2,5 Stunden</td>
+      <td>90,50</td>
+      <td>8,1 %</td>
+      <td>226,25</td>
+    </tr>
+    <tr>
+      <td colspan="7">26/08/2025 · Lieferschein 9605189</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Elektriker Arbeitszeit</td>
+      <td>IND-833</td>
+      <td>0,25 Stunden</td>
+      <td>90,50</td>
+      <td>8,1 %</td>
+      <td>22,63</td>
+    </tr>
+    <tr>
+      <td colspan="7">24/08/2025 · Lieferschein 1822529</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Elektriker Arbeitszeit</td>
+      <td>IND-833</td>
+      <td>1,5 Stunden</td>
+      <td>90,50</td>
+      <td>8,1 %</td>
+      <td>135,75</td>
+    </tr>
+    <tr>
+      <td colspan="7">04/09/2025 · Lieferschein 1628418</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Kugellager 6205-2RS</td>
+      <td>IND-476</td>
+      <td>6 St.</td>
+      <td>8,25</td>
+      <td>8,1 %</td>
+      <td>49,50</td>
+    </tr>
+    <tr>
+      <td colspan="7">05/09/2025 · Lieferschein 6498990</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Kugellager 6205-2RS</td>
+      <td>IND-476</td>
+      <td>8 St.</td>
+      <td>8,25</td>
+      <td>8,1 %</td>
+      <td>66,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">01/09/2025 · Lieferschein 3925657</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Sicherheitsprüfung Krananlage</td>
+      <td>IND-387</td>
+      <td>1 Pauschal</td>
+      <td>570,00</td>
+      <td>8,1 %</td>
+      <td>570,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">02/09/2025 · Lieferschein 9316786</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Keilriemen SPZ</td>
+      <td>IND-133</td>
+      <td>3 St.</td>
+      <td>30,00</td>
+      <td>8,1 %</td>
+      <td>90,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">27/08/2025 · Lieferschein 8938871</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Keilriemen SPZ</td>
+      <td>IND-133</td>
+      <td>30 St.</td>
+      <td>30,00</td>
+      <td>8,1 %</td>
+      <td>900,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">30/08/2025 · Lieferschein 8434545</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+  <div style="width: 50%;">
+    <div style="font-weight: bold;">MwSt-Zusammenstellung</div>
+    <table border="1" cellpadding="5" cellspacing="0" style="width: 100%; border-collapse: collapse;">
+      <thead>
+        <tr>
+          <th>Steuersatz</th>
+          <th>Netto</th>
+          <th>MwSt-Betrag</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>8,1 %</td>
+          <td>2 060,13</td>
+          <td>166,87</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="width: 50%; text-align: right;">
+    <div><strong>Total exkl. MwSt</strong> 2 060,13 EUR</div>
+    <div><strong>MwSt-Betrag</strong> 166,87</div>
+    <div style="background-color: #333; color: white; padding: 5px; font-weight: bold; margin-top: 10px;">
+      <strong>Gesamtbetrag</strong> 2 227,00 EUR
+    </div>
+  </div>
+</div>
+
+<div style="margin-top: 100px; font-size: 12px; text-align: center; border-top: 1px solid #333; padding-top: 10px;">
+  Industrieservice Jacoby S.à r.l. · 53, Rue de l'Industrie · 9201 Diekirch · Tel +352 72 96 56-2 · Mail rechnungen@industrieservice-jacoby.lu · Web www.industrieservice-jacoby.lu · <strong>Unternehmens-Nr.:</strong> CHE-027.992.507 MWST · MwSt.-Nr. LU67132183 · Handelsregister Luxemburg 8150136
+</div>
+
+Zahlbar innerhalb von 10 Tagen ohne Abzug.
+
+**Bank**
+
+IBAN: LU35 7477 5976 1564 3726  
+BIC/SWIFT: WTFVLURE  
+Verwendungszweck: RF08 0210 2671 7282
+
+![image](image_1.png)
+
+Wir danken für Ihr Vertrauen.
+
+---
+
+Industrieservice Jacoby S.à r.l. · 53, Rue de l’Industrie · 9201 Diekirch · Tel +352 72 96 56-2 · Mail rechnungen@industrieservice-jacoby.lu · Web www.industrieservice-jacoby.lu · **Unternehmens-Nr.:** CHE-027.992.507 MWST · MwSt.-Nr. LU67132183 · Handelsregister Luxemburg B150136

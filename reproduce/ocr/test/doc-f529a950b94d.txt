@@ -1,0 +1,183 @@
+Seite 1/3
+
+<div style="display: flex; justify-content: space-between; align-items: center; background-color: #f0f8f0; padding: 20px; border-radius: 8px;">
+
+<div style="display: flex; align-items: center;">
+  ![image](image_1.png)
+  <div>
+    <strong>Kartonagen Tösstal AG</strong><br />
+    Uterdorfstrasse 91<br />
+    8404 Winterthur<br />
+    Schweiz<br />
+    <strong>MWST-Nr.:</strong> CHE-890.808.836 MWST
+  </div>
+</div>
+
+<div style="text-align: right;">
+  Telefon +41 (0)20 781 79 82<br />
+  E office@kartonagen-toesstal.ch<br />
+  www.kartonagen-toesstal.ch
+</div>
+
+</div>
+
+---
+
+**Leistungsdatum:** 17. März 2026
+
+Kartonagen Tösstal AG · Uterdorfstrasse 91 · 8404 Winterthur
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Schweiz
+
+---
+
+# Faktura 00086
+
+**Belegdatum:** 23. März 2026  
+**Zahlbar bis:** 6. April 2026
+
+Sehr geehrte Damen und Herren
+
+Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Nr.</th>
+      <th>Leistung</th>
+      <th>Artikelnummer</th>
+      <th>Anzahl</th>
+      <th>Einzelpreis CHF</th>
+      <th>Steuersatz</th>
+      <th>Summe CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Faltkarton 600 x 400 x 400 mm, 2-wellig</td>
+      <td>KAR-596</td>
+      <td>25</td>
+      <td>2.05 / Stück</td>
+      <td>8.1%</td>
+      <td>51.25</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Klebeband PP braun, 36 Rollen</td>
+      <td>KAR-169</td>
+      <td>3</td>
+      <td>45.50 / Stück</td>
+      <td>8.1%</td>
+      <td>136.50</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Europalette EPAL, neu</td>
+      <td>KAR-952</td>
+      <td>60</td>
+      <td>24.50 / Stück</td>
+      <td>8.1%</td>
+      <td>1470.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>VCI-Korrosionsschutzbeutel, 250 Stück</td>
+      <td>KAR-889</td>
+      <td>25</td>
+      <td>64.00 / Stück</td>
+      <td>8.1%</td>
+      <td>1600.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Seite 2/3
+
+## MWST-Zusammenstellung
+
+<table>
+  <thead>
+    <tr>
+      <th>Steuersatz</th>
+      <th>Basis</th>
+      <th>Steuersatz</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>3257.75</td>
+      <td>263.88</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>Total netto</td>
+      <td>3257.75</td>
+    </tr>
+    <tr>
+      <td>Steuersatz</td>
+      <td>263.88</td>
+    </tr>
+    <tr>
+      <td><strong>Rechnungsbetrag</strong></td>
+      <td><strong>CHF 3521.63</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Zahlbar innert 14 Tagen netto.
+
+Gerichtsstand ist Winterthur.
+
+---
+
+**Empfangsschein**
+
+Konto / Zahlbar an  
+CH16 1199 1313 8309 1607 2  
+Kartonagen Tösstal AG  
+Uterdorfstrasse 91  
+CH-8404 Winterthur  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 3 521.63  
+
+Annahmestelle
+
+---
+
+**Zahlteil**
+
+![image](image_1.png)
+
+Konto / Zahlbar an  
+CH16 1199 1313 8309 1607 2  
+Kartonagen Tösstal AG  
+Uterdorfstrasse 91  
+CH-8404 Winterthur  
+
+Zusätzliche Informationen  
+Faktura 00086  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 3 521.63
+
+---

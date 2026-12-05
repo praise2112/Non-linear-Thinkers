@@ -1,0 +1,305 @@
+# Logistique Dufour
+
+## Logistique Dufour SARL
+129 Rue Anatole France  
+F-69007 Lyon  
+
+Téléphone 03 95 31 83 00  
+Courriel factures@logistique-dufour.fr  
+Web www.logistique-dufour.fr  
+
+---
+
+**Réf. facture** 0018/2025  
+**Date de prestation** 12/08/2025  
+**BL n°** LS-510822  
+**N° de commande** 31459/37  
+**Date** 18/08/2025  
+**Payable jusqu'au** 07/09/2025  
+
+---
+
+## Elsinore Research AG  
+*Service comptabilité*  
+Austrasse 39  
+CH-4052 Basel  
+Votre n° IDE: CHE-030.006.295  
+
+---
+
+# Facture
+
+Madame, Monsieur,
+
+Nous nous permettons de vous facturer :
+
+<table>
+  <thead>
+    <tr>
+      <th>N°</th>
+      <th>Article</th>
+      <th>Désignation</th>
+      <th>Qté.</th>
+      <th>P.U.</th>
+      <th>TVA</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>LOG-598</td>
+      <td>Dédouanement<br>01/08/2025 · BL n° LS-757015</td>
+      <td>1,00 forf.</td>
+      <td>52,50</td>
+      <td>A</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>LOG-598</td>
+      <td>Dédouanement<br>05/08/2025 · BL n° LS-634688</td>
+      <td>1,00 forf.</td>
+      <td>52,50</td>
+      <td>A</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>LOG-598</td>
+      <td>Dédouanement<br>10/08/2025 · BL n° LS-194126</td>
+      <td>1,00 forf.</td>
+      <td>52,50</td>
+      <td>A</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>LOG-598</td>
+      <td>Dédouanement<br>05/08/2025 · BL n° LS-409779</td>
+      <td>1,00 forf.</td>
+      <td>52,50</td>
+      <td>A</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>LOG-598</td>
+      <td>Dédouanement<br>01/08/2025 · BL n° LS-422122</td>
+      <td>1,00 forf.</td>
+      <td>52,50</td>
+      <td>A</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>LOG-598</td>
+      <td>Dédouanement<br>04/08/2025 · BL n° LS-698088</td>
+      <td>1,00 forf.</td>
+      <td>52,50</td>
+      <td>A</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>12/08/2025 · BL n° LS-954918</td>
+      <td>1,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>31,50</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>31/07/2025 · BL n° LS-847898</td>
+      <td>24,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>756,00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>02/08/2025 · BL n° LS-609238</td>
+      <td>200,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>6 300,00</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>02/08/2025 · BL n° LS-711068</td>
+      <td>1,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>31,50</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>05/08/2025 · BL n° LS-280491</td>
+      <td>36,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>1 134,00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Logistique Dufour SARL · 129 Rue Anatole France · 69007 Lyon · Téléphone 03 95 31 83 00 · Courriel factures@logistique-dufour.fr · Web www.logistique-dufour.fr · IDE suisse: CHE-277.813.921 · N° TVA FR15474176450 · SIRET 19390968606503 · Pénalités de retard : trois fois le taux d'intérêt légal.
+
+<table>
+  <thead>
+    <tr>
+      <th>N°</th>
+      <th>Article</th>
+      <th>Désignation</th>
+      <th>Qté.</th>
+      <th>P.U.</th>
+      <th>TVA</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>01/08/2025 · BL n° LS-111300</td>
+      <td>1,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>31,50</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>06/08/2025 · BL n° LS-385981</td>
+      <td>15,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>472,50</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>06/08/2025 · BL n° LS-531241</td>
+      <td>30,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>1 800,00</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>11/08/2025 · BL n° LS-451306</td>
+      <td>1,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>60,00</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>09/08/2025 · BL n° LS-384835</td>
+      <td>2,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>120,00</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>LOG-198</td>
+      <td>Assurance transport<br>01/08/2025 · BL n° LS-926849</td>
+      <td>1,00 forf.</td>
+      <td>28,50</td>
+      <td>B</td>
+      <td>28,50</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>LOG-198</td>
+      <td>Assurance transport<br>31/07/2025 · BL n° LS-557071</td>
+      <td>1,00 forf.</td>
+      <td>28,50</td>
+      <td>B</td>
+      <td>28,50</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>LOG-198</td>
+      <td>Assurance transport<br>07/08/2025 · BL n° LS-467904</td>
+      <td>1,00 forf.</td>
+      <td>28,50</td>
+      <td>B</td>
+      <td>28,50</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>LOG-198</td>
+      <td>Assurance transport<br>04/08/2025 · BL n° LS-217525</td>
+      <td>1,00 forf.</td>
+      <td>28,50</td>
+      <td>B</td>
+      <td>28,50</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>LOG-198</td>
+      <td>Assurance transport<br>12/08/2025 · BL n° LS-840093</td>
+      <td>1,00 forf.</td>
+      <td>28,50</td>
+      <td>B</td>
+      <td>28,50</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>LOG-198</td>
+      <td>Assurance transport<br>31/07/2025 · BL n° LS-844762</td>
+      <td>1,00 forf.</td>
+      <td>28,50</td>
+      <td>B</td>
+      <td>28,50</td>
+    </tr>
+  </tbody>
+</table>
+
+A = TVA 8,1 % &nbsp;&nbsp;&nbsp; B = TVA 0 %
+
+<table>
+  <tbody>
+    <tr>
+      <td>Montant hors TVA</td>
+      <td>11 223,00 €</td>
+    </tr>
+    <tr>
+      <td>TVA 8,1 % de 11 052,00</td>
+      <td>895,21</td>
+    </tr>
+    <tr>
+      <td>TVA 0 % de 171,00</td>
+      <td>0,00</td>
+    </tr>
+    <tr>
+      <td style="background-color: #555; color: white; font-weight: bold;">Montant total</td>
+      <td style="background-color: #555; color: white; font-weight: bold;">12 118,21 €</td>
+    </tr>
+  </tbody>
+</table>
+
+Délai de paiement : 20 jours.
+
+Veuillez régler 12 118,21 € avant le 07/09/2025 sur le compte FR76 4597 9659 2954 4978 3106 697.
+
+**Coordonnées de paiement**
+
+BIC: GZJNFRGH
+
+Cordialement
+
+---
+
+Logistique Dufour SARL · 129 Rue Anatole France · 69007 Lyon · Téléphone 03 95 31 83 00 · Courriel factures@logistique-dufour.fr · Web www.logistique-dufour.fr · IDE suisse: CHE-277.813.921 · N° TVA FR15474176450 · SIRET 19390968606503 · Pénalités de retard : trois fois le taux d'intérêt légal.

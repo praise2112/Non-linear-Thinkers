@@ -1,0 +1,184 @@
+# Logistique Dufour
+
+## Logistique Dufour SARL
+129 Rue Anatole France  
+F-69007 Lyon  
+
+Téléphone 03 95 31 83 00  
+Courriel factures@logistique-dufour.fr  
+Web www.logistique-dufour.fr  
+
+---
+
+**Réf. facture** 0042/2025  
+**Date de prestation** 08/11/2025  
+**BL n°** LS-219742  
+**N° de commande** 22850/54  
+**Date** 19/11/2025  
+**Payable jusqu'au** 09/12/2025  
+
+---
+
+## Elsinore Research AG  
+Service comptabilité  
+Austrasse 39  
+CH-4052 Basel  
+Votre n° IDE: CHE-030.006.295  
+
+---
+
+# Facture
+
+Madame, Monsieur,
+
+Nous nous permettons de vous facturer :
+
+<table>
+  <thead>
+    <tr>
+      <th>N°</th>
+      <th>Article</th>
+      <th>Désignation</th>
+      <th>Qté.</th>
+      <th>P.U.</th>
+      <th>TVA</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>LOG-598</td>
+      <td>Dédouanement<br>08/11/2025 · BL n° LS-821677</td>
+      <td>1,00 forf.</td>
+      <td>52,50</td>
+      <td>A</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>LOG-598</td>
+      <td>Dédouanement<br>30/10/2025 · BL n° LS-969187</td>
+      <td>1,00 forf.</td>
+      <td>52,50</td>
+      <td>A</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>27/10/2025 · BL n° LS-444151</td>
+      <td>12,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>378,00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>LOG-164</td>
+      <td>Matériel d'emballage<br>27/10/2025 · BL n° LS-870255</td>
+      <td>1,00 pc</td>
+      <td>31,50</td>
+      <td>A</td>
+      <td>31,50</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>02/11/2025 · BL n° LS-895998</td>
+      <td>25,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>1 500,00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>08/11/2025 · BL n° LS-969173</td>
+      <td>1,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>60,00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>08/11/2025 · BL n° LS-250982</td>
+      <td>1,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>60,00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>05/11/2025 · BL n° LS-351593</td>
+      <td>40,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>2 400,00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>31/10/2025 · BL n° LS-494172</td>
+      <td>20,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>1 200,00</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>27/10/2025 · BL n° LS-611796</td>
+      <td>20,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>1 200,00</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>LOG-635</td>
+      <td>Livraison express<br>30/10/2025 · BL n° LS-655288</td>
+      <td>36,00 pc</td>
+      <td>60,00</td>
+      <td>A</td>
+      <td>2 160,00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Logistique Dufour SARL · 129 Rue Anatole France · 69007 Lyon · Téléphone 03 95 31 83 00 · Courriel factures@logistique-dufour.fr · Web www.logistique-dufour.fr · IDE suisse: CHE-277.813.921 · N° TVA FR15474176450 · SIRET 19390968606503 · Pénalités de retard : trois fois le taux d'intérêt légal.
+
+A = TVA 8,1 %
+
+<table>
+  <tr>
+    <td>Montant hors TVA</td>
+    <td>9 094,50 €</td>
+  </tr>
+  <tr>
+    <td>TVA 8,1 % de 9 094,50</td>
+    <td>736,65</td>
+  </tr>
+  <tr>
+    <td><strong>Montant total</strong></td>
+    <td><strong>9 831,15 €</strong></td>
+  </tr>
+</table>
+
+Délai de paiement : 20 jours.
+
+Veuillez régler 9 831,15 € avant le 09/12/2025 sur le compte FR76 4597 9659 2954 4978 3106 697.
+
+**Coordonnées de paiement**
+
+BIC: GZJNFRGH
+
+Cordialement
+
+---
+
+Logistique Dufour SARL · 129 Rue Anatole France · 69007 Lyon · Téléphone 03 95 31 83 00 · Courriel factures@logistique-dufour.fr · Web www.logistique-dufour.fr · IDE suisse: CHE-277.813.921 · N° TVA FR15474176450 · SIRET 19390968606503 · Pénalités de retard : trois fois le taux d'intérêt légal.

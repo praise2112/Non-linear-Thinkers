@@ -1,0 +1,215 @@
+Page 1 of 2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 80px; background-color: #333;"></div>
+  <div style="width: 40px; height: 40px; background-color: #333; position: relative;">
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: #333;"></div>
+    <div style="position: absolute; top: 10px; right: 10px; width: 0; height: 0; border-top: 10px solid transparent; border-bottom: 10px solid transparent; border-left: 10px solid #333;"></div>
+  </div>
+</div>
+
+<div style="margin-left: 20px;">
+  **Ruchet Precision Sàrl**  
+  Rue du Simplon 86  
+  2016 Cortaillod  
+  Switzerland
+</div>
+
+<div style="margin-left: auto; text-align: right;">
+  T 087 885 64 96  
+  E invoices@ruchet-precision.com  
+  W www.ruchet-precision.com
+</div>
+
+</div>
+
+---
+
+**Client ID** 90462  
+**Billing period** 01.05.2025 – 31.05.2025  
+**Handled by** R. Barras  
+**Order date** 25.05.2025  
+**Issue date** 24.06.2025  
+**Invoice no.** 0030/2025
+
+**Elsinore Research AG**  
+Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+# Tax Invoice 0030/2025
+
+We are pleased to invoice you for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>Item code</th>
+      <th>Item</th>
+      <th>Qty.</th>
+      <th>Unit</th>
+      <th>Price CHF</th>
+      <th>Tax rate</th>
+      <th>Amount CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>RUC-229</td>
+      <td>3D measurement report</td>
+      <td>1.00</td>
+      <td>LS</td>
+      <td>270.00</td>
+      <td>A</td>
+      <td>270.-</td>
+    </tr>
+    <tr>
+      <td>RUC-735</td>
+      <td>Welded frame assembly<br><small>17.06.2025 · Delivery note LS-293233</small></td>
+      <td>2.00</td>
+      <td>pc</td>
+      <td>1500.00</td>
+      <td>A</td>
+      <td>3 000.-</td>
+    </tr>
+    <tr>
+      <td>RUC-735</td>
+      <td>Welded frame assembly<br><small>15.06.2025 · Delivery note LS-546078</small></td>
+      <td>8.00</td>
+      <td>pc</td>
+      <td>1500.00</td>
+      <td>A</td>
+      <td>12 000.-</td>
+    </tr>
+    <tr>
+      <td>RUC-735</td>
+      <td>Welded frame assembly<br><small>10.06.2025 · Delivery note LS-128733</small></td>
+      <td>50.00</td>
+      <td>pc</td>
+      <td>1500.00</td>
+      <td>A</td>
+      <td>75 000.-</td>
+    </tr>
+  </tbody>
+</table>
+
+A = VAT 8.10%
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="width: 50%;">
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <td>Total excl. VAT</td>
+    <td>90 270.-</td>
+  </tr>
+  <tr>
+    <td>Tax</td>
+    <td>7 311.87</td>
+  </tr>
+  <tr>
+    <td><strong>Balance due</strong></td>
+    <td><strong>CHF 97 581.87</strong></td>
+  </tr>
+</table>
+
+</div>
+
+<div style="width: 50%;">
+
+**VAT breakdown**
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th>Tax rate</th>
+    <th>Base</th>
+    <th>Tax</th>
+  </tr>
+  <tr>
+    <td>8.10%</td>
+    <td>90 270.-</td>
+    <td>7 311.87</td>
+  </tr>
+</table>
+
+</div>
+
+</div>
+
+**Due date:** 23.08.2025
+
+---
+
+<div style="margin-top: 200px; border-top: 1px solid #333; padding-top: 10px; font-size: 12px;">
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="width: 33%;">
+  Ruchet Precision Sàrl  
+  Rue du Simplon 86  
+  2016 Cortaillod
+</div>
+
+<div style="width: 33%;">
+  T 087 885 64 96  
+  E invoices@ruchet-precision.com  
+  W www.ruchet-precision.com
+</div>
+
+<div style="width: 33%;">
+  Company UID: CHE-261.535.751  
+  Place of jurisdiction: Cortaillod.
+</div>
+
+</div>
+
+</div>
+
+Receipt
+
+Account / Payable to  
+CH40 2364 5705 3913 1866 1  
+Ruchet Precision Sàrl  
+Rue du Simplon 86  
+CH-2016 Cortaillod  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 97 581.87  
+
+Acceptance point
+
+---
+
+Payment part
+
+![image](image_1.png)
+
+Currency Amount  
+CHF 97 581.87
+
+---
+
+Account / Payable to  
+CH40 2364 5705 3913 1866 1  
+Ruchet Precision Sàrl  
+Rue du Simplon 86  
+CH-2016 Cortaillod  
+
+Additional information  
+Tax Invoice 0030/2025  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

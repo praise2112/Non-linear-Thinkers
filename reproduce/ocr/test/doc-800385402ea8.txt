@@ -1,0 +1,145 @@
+1/2
+
+Telefon +41 25 383 55 91  
+E verkauf@bodensee-strom.ch  
+Internet www.bodensee-strom.ch
+
+**Bodensee Strom AG**  
+Dorfstrasse 96  
+8590 Romanshorn  
+Schweiz
+
+---
+
+**Belegdatum:** 05.01.2026  
+**Fälligkeitsdatum:** 19.01.2026  
+**Geliefert am:** 24.12.2025  
+**Bestelldatum:** 13.12.2025  
+**Kundennummer:** 619451  
+**Ihre Bestellung:** 4558729298  
+**Rechnungs-Nr.:** 0001/2026
+
+---
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Schweiz
+
+---
+
+## Faktura
+
+<table>
+  <thead>
+    <tr>
+      <th>Nr.</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl ME</th>
+      <th>Ansatz</th>
+      <th>MwSt.</th>
+      <th>Summe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Cloud-Abonnement pro Benutzer<br>TAN-211</td>
+      <td>12 Lic.</td>
+      <td>50.00</td>
+      <td>8.1%</td>
+      <td>600.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Support Level 2<br>TAN-620</td>
+      <td>6 h</td>
+      <td>125.00</td>
+      <td>8.1%</td>
+      <td>750.00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+**Mehrwertsteuer**
+
+<table>
+  <thead>
+    <tr>
+      <th>MwSt.</th>
+      <th>Netto</th>
+      <th>Steuer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>1'350.00</td>
+      <td>109.35</td>
+    </tr>
+  </tbody>
+</table>
+
+**Total netto** 1'350.00 CHF  
+**Steuer** 109.35  
+**Rechnungsbetrag** 1'459.35 CHF
+
+---
+
+Zahlbar innert 14 Tagen netto.
+
+Wir danken Ihnen für Ihr Vertrauen.
+
+---
+
+Bodensee Strom AG  
+Dorfstrasse 96  
+8590 Romanshorn
+
+Telefon +41 25 383 55 91  
+E verkauf@bodensee-strom.ch  
+Internet www.bodensee-strom.ch
+
+UID-Nr.: CHE-035.838.541 MWST  
+Gerichtsstand ist Romanshorn.
+
+Empfangsschein
+
+Konto / Zahlbar an  
+CH78 1123 4077 0760 1545 6  
+Bodensee Strom AG  
+Dorfstrasse 96  
+CH-8590 Romanshorn  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 1 459.35  
+
+Annahmestelle
+
+---
+
+Zahlteil
+
+Konto / Zahlbar an  
+CH78 1123 4077 0760 1545 6  
+Bodensee Strom AG  
+Dorfstrasse 96  
+CH-8590 Romanshorn  
+
+Zusätzliche Informationen  
+Faktura 0001/2026  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 1 459.35

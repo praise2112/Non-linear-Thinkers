@@ -21,7 +21,7 @@ from utils.models import InvoiceExtraction
 from .checks import Records, check, check_printed_ibans, check_qr, check_sums
 from .decision import decide
 from .extraction import extract, with_reasked_iban
-from .llm import ApertusAnswerError, ApertusClient
+from .llm import ApertusAnswerError, ApertusClient, CacheMissError
 from .spelling import with_printed_spelling
 from .totals import (
     read_totals,
@@ -47,6 +47,7 @@ def main():
     parser.add_argument("--records", type=Path, default=Path("data/elsinore.sqlite"))
     parser.add_argument("--cache-dir", type=Path, default=Path(".cache/apertus"))
     parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--offline", action="store_true", help="answer from --cache-dir only, never call the gateway")
     args = parser.parse_args()
     os.environ.update({name: value for name, value in dotenv_values().items() if value})
 
@@ -55,14 +56,14 @@ def main():
             ids = [row[SubmissionColumn.ID] for row in csv.DictReader(ids_file)]
     else:
         ids = sorted(path.stem for path in args.text_dir.glob("*.txt"))
-    reader = ApertusClient(os.environ["LLM_NAME"], args.cache_dir)
+    reader = ApertusClient(os.environ["LLM_NAME"], args.cache_dir, offline=args.offline)
     records = Records(args.records)
 
     def run_or_hold(invoice_id: str) -> dict:
         """An invoice the pipeline cannot read is not paid; the error goes into its reason."""
         try:
             return run(invoice_id)
-        except (ApertusAnswerError, OpenAIError, ValueError, OSError) as error:
+        except (ApertusAnswerError, CacheMissError, OpenAIError, ValueError, OSError) as error:
             print(f"{invoice_id}: {error!r}", flush=True)
             return {"id": invoice_id, "extraction": InvoiceExtraction(), "decision": Disposition.NOT_PAY.value,
                     "apertus_reason": f"{PIPELINE_ERROR}{error!r}", "rules_fired": []}

@@ -1,0 +1,134 @@
+1/2
+
+# Pedrazzini Service Sagl
+
+Via Cantonale 26  
+6834 Morbio Inferiore  
+Switzerland
+
+Telephone +41 63 033 75 86  
+E-mail accounts@pedrazzini-service.ch  
+www.pedrazzini-service.ch
+
+---
+
+**PO NUMBER** PO-474219  
+**ORDERED ON** 13 June 2025
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+Morbio Inferiore, 21 July 2025
+
+## Invoice
+
+**PAY BY**  
+20 August 2025
+
+Dear Sir or Madam,
+
+<table>
+  <thead>
+    <tr>
+      <th>CODE</th>
+      <th>SERVICE</th>
+      <th>QTY.</th>
+      <th>UOM</th>
+      <th>UNIT PRICE CHF</th>
+      <th>VAT %</th>
+      <th>NET AMOUNT CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PED-507</td>
+      <td>Emergency call-out surcharge</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>325.00</td>
+      <td>A</td>
+      <td>325.00</td>
+    </tr>
+  </tbody>
+</table>
+
+A = VAT 8.10%
+
+<table>
+  <tbody>
+    <tr>
+      <td>SUBTOTAL</td>
+      <td>325.00</td>
+    </tr>
+    <tr>
+      <td>VAT AT 8.10% ON 325.00</td>
+      <td>26.33</td>
+    </tr>
+    <tr>
+      <td><strong>AMOUNT DUE</strong></td>
+      <td><strong>CHF 351.33</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Payment terms: 30 days net
+
+We appreciate your business.
+
+---
+
+Pedrazzini Service Sagl  
+Via Cantonale 26  
+6834 Morbio Inferiore
+
+Telephone +41 63 033 75 86  
+E-mail accounts@pedrazzini-service.ch  
+www.pedrazzini-service.ch
+
+UID: CHE-005.891.743 VAT  
+Place of jurisdiction: Morbio Inferiore.
+
+Receipt
+
+Account / Payable to  
+CH49 3012 6236 3619 7034 1  
+Pedrazzini Service Sagl  
+Via Cantonale 26  
+CH-6834 Morbio Inferiore  
+
+Reference  
+47 88269 90610 09449 68612 74469  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 351.33  
+
+Acceptance point
+
+---
+
+Payment part
+
+Account / Payable to  
+CH49 3012 6236 3619 7034 1  
+Pedrazzini Service Sagl  
+Via Cantonale 26  
+CH-6834 Morbio Inferiore  
+
+Reference  
+47 88269 90610 09449 68612 74469  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 351.33

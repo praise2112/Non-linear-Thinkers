@@ -1,0 +1,138 @@
+# Schouten CNC
+
+## Schouten CNC N.V.
+108 High Street  
+Kilkenny R95 E1K6  
+Ireland  
+
+Phone 04 047 0720  
+Email finance@schouten-cnc.ie  
+Web www.schouten-cnc.ie  
+
+---
+
+**Elsinore Research AG**  
+Accounts Payable  
+Austrasse 39  
+CH-4052 Basel  
+
+CUSTOMER VAT NO.: CHE-030.006.295 VAT  
+
+---
+
+**BILLING PERIOD:** 1 May 2025 – 31 May 2025  
+**DELIVERY NO.:** 5205692  
+**ORDERED ON:** 6 May 2025  
+**YOUR ORDER:** B-81725  
+
+---
+
+Kilkenny, 17 June 2025  
+
+---
+
+## Invoice
+
+**PAYMENT DUE:** 17 July 2025  
+**INVOICE NO.:** 2025-0045  
+
+<table>
+  <thead>
+    <tr>
+      <th>LINE</th>
+      <th>ITEM</th>
+      <th>QTY.</th>
+      <th>UNIT PRICE</th>
+      <th>VAT %</th>
+      <th>TOTAL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>CAD workstation licence<br>HOF-926</td>
+      <td>10.00 licences</td>
+      <td>180.00</td>
+      <td>8.1%</td>
+      <td>1,800.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">30 May 2025 · Delivery no. 7775498</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Level 2 support<br>HOF-765</td>
+      <td>2.00 hr</td>
+      <td>130.00</td>
+      <td>8.1%</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">8 June 2025 · Delivery no. 5512272</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>ERP base module licence<br>HOF-646</td>
+      <td>1.00 licences</td>
+      <td>305.00</td>
+      <td>8.1%</td>
+      <td>305.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">30 May 2025 · Delivery no. 2273913</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+**TOTAL BEFORE VAT** Fr. 2,365.00  
+**TAX** 191.57  
+**AMOUNT DUE** Fr. 2,556.57  
+
+---
+
+**TAX SUMMARY**
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT %</th>
+      <th>NET</th>
+      <th>TAX</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>2,365.00</td>
+      <td>191.57</td>
+    </tr>
+  </tbody>
+</table>
+
+
+---
+
+Payable within 30 days.  
+
+We appreciate your business.  
+
+---
+
+Schouten CNC N.V.  
+108 High Street  
+Kilkenny R95 E1K6  
+
+Phone 04 047 0720  
+Email finance@schouten-cnc.ie  
+Web www.schouten-cnc.ie  
+
+**ACCOUNT (IBAN):** IE04GSWV46000295076595  
+**BIC:** GSWVIEGK  
+**REMITTANCE REFERENCE:** RF83 1603 7683 5325  
+
+**VAT NO. (CH):** CHE-618.624.456 VAT  
+**VAT Reg. No.** IE2544842E  
+Registered in Ireland  
+No. 465920

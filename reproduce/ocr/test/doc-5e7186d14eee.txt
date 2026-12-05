@@ -1,0 +1,89 @@
+Telefon +49 (0)183 135593  
+E-Mail rechnungen@suttr-folien.de  
+W www.suttr-folien.de  
+
+**Suttr Folien GmbH**  
+Oberdorfstrasse 92  
+CH-2502 Biel/Bienne  
+
+---
+
+**Suttr Folien GmbH · Oberdorfstrasse 92 · 2502 Biel/Bienne**
+
+**Elsinore Research AG**  
+Austrasse 39  
+CH-4052 Basel  
+IHRE MWST-NR.: CHE-030.006.295 MWST  
+
+---
+
+**IHRE REFERENZ** ORD-163764  
+**LIEFERSCHEIN** DN 949683  
+
+---
+
+# Rechnung 0023/2026
+
+**AUSSTELLUNGSDATUM**  
+27.05.2026  
+
+<table>
+  <thead>
+    <tr>
+      <th>ARTIKEL</th>
+      <th>TEXT</th>
+      <th>MNG.</th>
+      <th>EINH.</th>
+      <th>PREIS</th>
+      <th>MWST.-SATZ</th>
+      <th>GESAMT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SUT-374</td>
+      <td>Faltkarton 600 x 400 x 400 mm, 2-wellig</td>
+      <td>2</td>
+      <td>St.</td>
+      <td>4,25</td>
+      <td>A</td>
+      <td>8,50</td>
+    </tr>
+    <tr>
+      <td colspan="7">21.05.2026 · Lieferschein DN 923201</td>
+    </tr>
+    <tr>
+      <td>SUT-574</td>
+      <td>Klebeband PP braun, 36 Rollen</td>
+      <td>30</td>
+      <td>St.</td>
+      <td>79,50</td>
+      <td>A</td>
+      <td>2.385,00</td>
+    </tr>
+    <tr>
+      <td colspan="7">16.05.2026 · Lieferschein DN 688145</td>
+    </tr>
+  </tbody>
+</table>
+
+A = MwSt. 8,1 %
+
+---
+
+**GESAMT NETTO** 2.393,50 CHF  
+**MWST. 8,1 % VON 2.393,50** 193,87  
+**RECHNUNGSBETRAG** 2.587,37 CHF  
+
+---
+
+**Zahlungsbedingungen:** 10 Tage netto  
+**FÄLLIG AM:** 06.06.2026  
+
+**BANK**  
+IBAN: DE03 8171 1309 2844 5969 07  
+SWIFT: EFSJDEHX  
+
+---
+
+Suttr Folien GmbH · Oberdorfstrasse 92 · 2502 Biel/Bienne · Telefon +49 (0)183 135593 · E-Mail rechnungen@suttr-folien.de · W www.suttr-folien.de · SCHWEIZER UID: CHE-628.443.821 MWST · Geschäftsführung: B. Möller

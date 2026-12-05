@@ -1,0 +1,171 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 100px; background-color: #333;"></div>
+  <div style="width: 60px; height: 60px; background-color: #333; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 24px;">CP</div>
+</div>
+
+<div style="text-align: left;">
+  **Communication Perret Sàrl**  
+  Grand-Rue 53  
+  CH-2800 Delémont  
+  N° IDE: CHE-964.095.031
+</div>
+
+<div style="text-align: right;">
+  Tél 060 963 55 76  
+  E factures@communication-perret.ch  
+  Site www.communication-perret.ch
+</div>
+
+</div>
+
+---
+
+Communication Perret Sàrl · Grand-Rue 53 · 2800 Delémont
+
+**Elsinore Research AG**  
+*Comptabilité fournisseurs*  
+Austrasse 39  
+CH-4052 Basel
+
+Delémont, 06.02.26
+
+# Facture
+
+<table>
+  <thead>
+    <tr>
+      <th>Numéro de facture</th>
+      <th>Date d'échéance</th>
+      <th>Date de prestation</th>
+      <th>BL n°</th>
+      <th>Code client</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0013/2026</td>
+      <td>26.02.26</td>
+      <td>06.02.26</td>
+      <td>BL527906</td>
+      <td>88.856</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table>
+  <thead>
+    <tr>
+      <th>Réf.</th>
+      <th>Désignation</th>
+      <th>Qté</th>
+      <th>Unité</th>
+      <th>Prix EUR</th>
+      <th>% TVA</th>
+      <th>Montant HT EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PLA-707</td>
+      <td>Collaborateur temporaire mécanicien</td>
+      <td>80.00</td>
+      <td>h</td>
+      <td>75.00</td>
+      <td>8.1 %</td>
+      <td>6'000.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">31.01.26 · BL n° BL293285</td>
+    </tr>
+    <tr>
+      <td>PLA-707</td>
+      <td>Collaborateur temporaire mécanicien</td>
+      <td>8.00</td>
+      <td>h</td>
+      <td>75.00</td>
+      <td>8.1 %</td>
+      <td>600.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">01.02.26 · BL n° BL457870</td>
+    </tr>
+    <tr>
+      <td>PLA-707</td>
+      <td>Collaborateur temporaire mécanicien</td>
+      <td>2.00</td>
+      <td>h</td>
+      <td>75.00</td>
+      <td>8.1 %</td>
+      <td>150.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">06.02.26 · BL n° BL984013</td>
+    </tr>
+    <tr>
+      <td>PLA-707</td>
+      <td>Collaborateur temporaire mécanicien</td>
+      <td>1.00</td>
+      <td>h</td>
+      <td>75.00</td>
+      <td>8.1 %</td>
+      <td>75.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">03.02.26 · BL n° BL240307</td>
+    </tr>
+    <tr>
+      <td>PLA-707</td>
+      <td>Collaborateur temporaire mécanicien</td>
+      <td>0.25</td>
+      <td>h</td>
+      <td>75.00</td>
+      <td>8.1 %</td>
+      <td>18.75</td>
+    </tr>
+    <tr>
+      <td colspan="7">26.01.26 · BL n° BL883155</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="width: 50%;">
+
+</div>
+
+<div style="width: 50%;">
+
+<table>
+  <tr>
+    <td>Montant net</td>
+    <td>6'843.75</td>
+  </tr>
+  <tr>
+    <td>TVA 8.1 % de 6'843.75</td>
+    <td>554.34</td>
+  </tr>
+  <tr>
+    <td><strong>Total à payer</strong></td>
+    <td><strong>EUR 7'398.09</strong></td>
+  </tr>
+</table>
+
+</div>
+
+</div>
+
+Délai de paiement : 20 jours.
+
+**Banque**  
+N° de compte (IBAN): CH92 1958 3487 4491 2596 4
+
+![image](image_1.png)  
+*Scannez pour payer*
+
+Nous vous remercions de votre confiance.
+
+For juridique : Delémont.

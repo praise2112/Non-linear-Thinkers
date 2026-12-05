@@ -1,0 +1,327 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+![image](image_1.png)
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+**Friesland Fods N.V.**  
+Europalaan 78  
+NL-8911 KH Leeuwarden  
+
+Phone 04 047 0720  
+Email finance@friesland-fods.ie  
+Web www.friesland-fods.ie
+
+</div>
+
+</div>
+
+---
+
+**Elsinore Research AG**  
+*Accounts Payable*  
+Austrasse 39  
+CH-4052 Basel  
+CUSTOMER VAT NO.: CHE-030.006.295 VAT
+
+---
+
+**BILLING PERIOD:** 1 November 2025 – 30 November 2025  
+**DELIVERY NO.:** 4745270  
+**ORDERED ON:** 24 November 2025  
+**YOUR ORDER:** B-76695
+
+---
+
+Leeuwarden, 14 December 2025
+
+---
+
+## Invoice
+
+**PAYMENT DUE:** 13 January 2026  
+**INVOICE NO.:** 00001
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>LINE</th>
+      <th>ITEM</th>
+      <th>QTY.</th>
+      <th>UNIT PRICE</th>
+      <th>VAT %</th>
+      <th>TOTAL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Gruyère cheese<br>FRI-412</td>
+      <td>512.30 kg</td>
+      <td>21.50</td>
+      <td>2.6%</td>
+      <td>11,014.45</td>
+    </tr>
+    <tr>
+      <td colspan="6">29 November 2025 · Delivery no. 2092381</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Gruyère cheese<br>FRI-412</td>
+      <td>36.40 kg</td>
+      <td>21.50</td>
+      <td>2.6%</td>
+      <td>782.60</td>
+    </tr>
+    <tr>
+      <td colspan="6">22 November 2025 · Delivery no. 6159377</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Gruyère cheese<br>FRI-412</td>
+      <td>0.50 kg</td>
+      <td>21.50</td>
+      <td>2.6%</td>
+      <td>10.75</td>
+    </tr>
+    <tr>
+      <td colspan="6">29 November 2025 · Delivery no. 7954318</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Office fruit basket<br>FRI-536</td>
+      <td>1.00 pc</td>
+      <td>59.00</td>
+      <td>2.6%</td>
+      <td>59.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">1 December 2025 · Delivery no. 7966807</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Office fruit basket<br>FRI-536</td>
+      <td>48.00 pc</td>
+      <td>59.00</td>
+      <td>2.6%</td>
+      <td>2,832.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">28 November 2025 · Delivery no. 1104548</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Office fruit basket<br>FRI-536</td>
+      <td>2.00 pc</td>
+      <td>59.00</td>
+      <td>2.6%</td>
+      <td>118.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">28 November 2025 · Delivery no. 2427972</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Croissants, pack of 50<br>FRI-198</td>
+      <td>40.00 pc</td>
+      <td>51.50</td>
+      <td>2.6%</td>
+      <td>2,060.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">27 November 2025 · Delivery no. 8371312</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Croissants, pack of 50<br>FRI-198</td>
+      <td>2.00 pc</td>
+      <td>51.50</td>
+      <td>2.6%</td>
+      <td>103.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">27 November 2025 · Delivery no. 4921385</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Croissants, pack of 50<br>FRI-198</td>
+      <td>30.00 pc</td>
+      <td>51.50</td>
+      <td>2.6%</td>
+      <td>1,545.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">20 November 2025 · Delivery no. 7065477</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Mineral water 6 x 1.5 l<br>FRI-378</td>
+      <td>3.00 pc</td>
+      <td>24.00</td>
+      <td>2.6%</td>
+      <td>72.00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+Friesland Fods N.V.  
+Europalaan 78  
+8911 KH Leeuwarden  
+
+Phone 04 047 0720  
+Email finance@friesland-fods.ie  
+Web www.friesland-fods.ie
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+**ACCOUNT (IBAN):**  
+IE04GSWV46000295076595  
+**BIC:** GSWVIEGK  
+**REMITTANCE REFERENCE:** RF31 8994 4791 2232  
+
+**VAT NO. (CH):**  
+CHE-618.624.456 VAT
+
+</div>
+
+</div>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>LINE</th>
+      <th>ITEM</th>
+      <th>QTY.</th>
+      <th>UNIT PRICE</th>
+      <th>VAT %</th>
+      <th>TOTAL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="6">22 November 2025 · Delivery no. 2354209</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Mineral water 6 x 1.5 l<br>FRI-378</td>
+      <td>120.00 pc</td>
+      <td>24.00</td>
+      <td>2.6%</td>
+      <td>2,880.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">27 November 2025 · Delivery no. 8013502</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Event service staff<br>FRI-158</td>
+      <td>0.25 hr</td>
+      <td>81.00</td>
+      <td>8.1%</td>
+      <td>20.25</td>
+    </tr>
+    <tr>
+      <td colspan="6">25 November 2025 · Delivery no. 7364854</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Event service staff<br>FRI-158</td>
+      <td>5.00 hr</td>
+      <td>81.00</td>
+      <td>8.1%</td>
+      <td>405.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">26 November 2025 · Delivery no. 4166618</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Event service staff<br>FRI-158</td>
+      <td>4.00 hr</td>
+      <td>81.00</td>
+      <td>8.1%</td>
+      <td>324.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">2 December 2025 · Delivery no. 4927871</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>Event service staff<br>FRI-158</td>
+      <td>24.00 hr</td>
+      <td>81.00</td>
+      <td>8.1%</td>
+      <td>1,944.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">25 November 2025 · Delivery no. 5186048</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>TOTAL BEFORE VAT</th>
+      <th>€ 24,170.05</th>
+      <th>TAX SUMMARY</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TAX</td>
+      <td>776.55</td>
+      <td>VAT %</td>
+      <td>NET</td>
+      <td>TAX</td>
+    </tr>
+    <tr>
+      <td>AMOUNT DUE</td>
+      <td>€ 24,946.60</td>
+      <td>2.6%</td>
+      <td>21,476.80</td>
+      <td>558.40</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>8.1%</td>
+      <td>2,693.25</td>
+      <td>218.15</td>
+    </tr>
+  </tbody>
+</table>
+
+Payable within 30 days.
+
+We appreciate your business.
+
+---
+
+Friesland Fods N.V.  
+Europalaan 78  
+8911 KH Leeuwarden  
+
+Phone 04 047 0720  
+Email finance@friesland-fods.ie  
+Web www.friesland-fods.ie  
+
+ACCOUNT (IBAN):  
+IE04GSWV46000295076595  
+BIC: GSWVIEGK  
+REMITTANCE REFERENCE: RF31 8994 4791 2232  
+
+VAT NO. (CH):  
+CHE-618.624.456 VAT

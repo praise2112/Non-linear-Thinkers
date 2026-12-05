@@ -1,0 +1,160 @@
+Pag. 1/2
+
+---
+
+**Bianchi & Zanetti SA**  
+Via San Gottardo 138  
+6807 Taverne  
+Svizzera  
+
+T +41 (0)11 876 24 95   E ufficio@bianchi-zanetti.com   Web www.bianchi-zanetti.com
+
+---
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+N. IVA cliente: CHE-030.006.295
+
+---
+
+## Fattura
+
+Num. fattura 00015 · Data documento 19 settembre 2025 · Scadenza pagamento 9 ottobre 2025
+
+Periodo fatturato 1 agosto 2025 – 31 agosto 2025 · Rif. ordine 563833 · Contatto R. Respini
+
+<table>
+  <thead>
+    <tr>
+      <th>Codice</th>
+      <th>Prestazione</th>
+      <th>Q.tà</th>
+      <th>UM</th>
+      <th>Prezzo unitario Fr.</th>
+      <th>Aliquota IVA</th>
+      <th>Importo Fr.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>BIA-400</td>
+      <td>Servomotore 1,5 kW</td>
+      <td>1</td>
+      <td>pezzi</td>
+      <td>715.00</td>
+      <td>8.1%</td>
+      <td>715.00</td>
+    </tr>
+    <tr>
+      <td>BIA-494</td>
+      <td>Pannello touch 10 pollici</td>
+      <td>2</td>
+      <td>pezzi</td>
+      <td>970.00</td>
+      <td>8.1%</td>
+      <td>1940.00</td>
+    </tr>
+    <tr>
+      <td>BIA-789</td>
+      <td>Cavo di comando 5 x 1,5 mm²</td>
+      <td>6</td>
+      <td>ml</td>
+      <td>3.35</td>
+      <td>8.1%</td>
+      <td>20.10</td>
+    </tr>
+    <tr>
+      <td>BIA-137</td>
+      <td>Letto re di codici a barre</td>
+      <td>2</td>
+      <td>pezzi</td>
+      <td>325.00</td>
+      <td>8.1%</td>
+      <td>650.00</td>
+    </tr>
+    <tr>
+      <td>BIA-117</td>
+      <td>Sensore di prossimità induttivo</td>
+      <td>60</td>
+      <td>pezzi</td>
+      <td>85.50</td>
+      <td>8.1%</td>
+      <td>5130.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">Totale escl. IVA</td>
+      <td>8455.10</td>
+    </tr>
+    <tr>
+      <td colspan="6">IVA 8.1% su 8455.10</td>
+      <td>684.86</td>
+    </tr>
+    <tr>
+      <td colspan="6">Totale IVA incl.</td>
+      <td>Fr. 9139.96</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Bianchi & Zanetti SA  
+Via San Gottardo 138  
+6807 Taverne  
+
+T +41 (0)11 876 24 95  
+E ufficio@bianchi-zanetti.com  
+Web www.bianchi-zanetti.com  
+
+ID [redacted]  
+Foro competente: Taverne.
+
+Ricevuta
+
+Conto / Pagabile a  
+CH51 3015 1131 2650 8873 4  
+Bianchi & Zanetti SA  
+Via San Gottardo 138  
+CH-6807 Taverne  
+
+Riferimento  
+00 13777 21021 83155 61803 11172  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       9 139.96  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+Conto / Pagabile a  
+CH51 3015 1131 2650 8873 4  
+Bianchi & Zanetti SA  
+Via San Gottardo 138  
+CH-6807 Taverne  
+
+Riferimento  
+00 13777 21021 83155 61803 11172  
+
+Informazioni supplementari  
+Fattura 00015  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       9 139.96  
+
+
+Note: The QR code image is not converted to text as it is a visual element and cannot be represented in Markdown without OCR or specific encoding. The rest of the content is transcribed as requested.

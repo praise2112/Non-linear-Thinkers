@@ -1,0 +1,359 @@
+T 040 459 91 13  
+E-Mail office@weber-kunststoffe.ch  
+www.weber-kunststoffe.ch  
+
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich  
+UID-Nr.: CHE-529.104.137 MWST  
+
+Elsinore Research AG  
+z.H. Finanzabteilung  
+Austrasse 39  
+CH-4052 Basel  
+
+Zürich, 29.12.24  
+
+## Rechnung
+
+<table>
+  <tr>
+    <th>Auftragsdatum</th>
+    <th>Lieferschein-Nr.</th>
+    <th>Ihr Ansprechpartner</th>
+    <th>Rechnung Nr.</th>
+  </tr>
+  <tr>
+    <td>16.12.24</td>
+    <td>44161-1</td>
+    <td>C. Stucki</td>
+    <td>00063</td>
+  </tr>
+</table>
+
+Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
+
+<table>
+  <tr>
+    <th>Art.Nr.</th>
+    <th>Leistung</th>
+    <th>Anzahl</th>
+    <th>Einh.</th>
+    <th>Einzelpreis CHF</th>
+    <th>MwSt. %</th>
+    <th>Total CHF</th>
+  </tr>
+  <tr>
+    <td>WEB-963</td>
+    <td>Zuschnitt auf Mass</td>
+    <td>1</td>
+    <td>Psch.</td>
+    <td>120.00</td>
+    <td>A</td>
+    <td>120.–</td>
+  </tr>
+  <tr>
+    <td colspan="7">08.12.24 · Lieferschein-Nr. 25755-1</td>
+  </tr>
+  <tr>
+    <td>WEB-963</td>
+    <td>Zuschnitt auf Mass</td>
+    <td>1</td>
+    <td>Psch.</td>
+    <td>120.00</td>
+    <td>A</td>
+    <td>120.–</td>
+  </tr>
+  <tr>
+    <td colspan="7">16.12.24 · Lieferschein-Nr. 80051-1</td>
+  </tr>
+  <tr>
+    <td>WEB-963</td>
+    <td>Zuschnitt auf Mass</td>
+    <td>1</td>
+    <td>Psch.</td>
+    <td>120.00</td>
+    <td>A</td>
+    <td>120.–</td>
+  </tr>
+  <tr>
+    <td colspan="7">14.12.24 · Lieferschein-Nr. 85060-1</td>
+  </tr>
+  <tr>
+    <td>WEB-254</td>
+    <td>POM-Halbzeug, Platte</td>
+    <td>1.2</td>
+    <td>kg</td>
+    <td>13.00</td>
+    <td>A</td>
+    <td>15.60</td>
+  </tr>
+  <tr>
+    <td colspan="7">07.12.24 · Lieferschein-Nr. 29625-2</td>
+  </tr>
+  <tr>
+    <td>WEB-545</td>
+    <td>Rundstahl S235JR, Ø 40 mm</td>
+    <td>236.8</td>
+    <td>kg</td>
+    <td>2.30</td>
+    <td>A</td>
+    <td>544.64</td>
+  </tr>
+  <tr>
+    <td colspan="7">08.12.24 · Lieferschein-Nr. 81333-8</td>
+  </tr>
+  <tr>
+    <td>WEB-545</td>
+    <td>Rundstahl S235JR, Ø 40 mm</td>
+    <td>36.4</td>
+    <td>kg</td>
+    <td>2.30</td>
+    <td>A</td>
+    <td>83.72</td>
+  </tr>
+  <tr>
+    <td colspan="7">14.12.24 · Lieferschein-Nr. 55379-2</td>
+  </tr>
+  <tr>
+    <td>WEB-756</td>
+    <td>Aluminiumplatte EN AW-5083</td>
+    <td>112.5</td>
+    <td>kg</td>
+    <td>12.50</td>
+    <td>A</td>
+    <td>1’406.25</td>
+  </tr>
+  <tr>
+    <td colspan="7">15.12.24 · Lieferschein-Nr. 49863-6</td>
+  </tr>
+  <tr>
+    <td>WEB-756</td>
+    <td>Aluminiumplatte EN AW-5083</td>
+    <td>4.8</td>
+    <td>kg</td>
+    <td>12.50</td>
+    <td>A</td>
+    <td>60.–</td>
+  </tr>
+  <tr>
+    <td colspan="7">08.12.24 · Lieferschein-Nr. 54006-3</td>
+  </tr>
+  <tr>
+    <td>WEB-756</td>
+    <td>Aluminiumplatte EN AW-5083</td>
+    <td>112.5</td>
+    <td>kg</td>
+    <td>12.50</td>
+    <td>A</td>
+    <td>1’406.25</td>
+  </tr>
+</table>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Art.Nr.</th>
+      <th>Leistung</th>
+      <th>Anzahl</th>
+      <th>Einh.</th>
+      <th>Einzelpreis CHF</th>
+      <th>MwSt. %</th>
+      <th>Total CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>13.12.24 · Lieferschein-Nr. 77751-0</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>WEB-756</td>
+      <td>Aluminiumplatte EN AW-5083</td>
+      <td>25</td>
+      <td>kg</td>
+      <td>12.50</td>
+      <td>A</td>
+      <td>312.50</td>
+    </tr>
+    <tr>
+      <td>16.12.24 · Lieferschein-Nr. 47892-7</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>WEB-983</td>
+      <td>Blech Edelstahl 1.4301, 3 mm</td>
+      <td>4.8</td>
+      <td>kg</td>
+      <td>7.20</td>
+      <td>A</td>
+      <td>34.56</td>
+    </tr>
+    <tr>
+      <td>12.12.24 · Lieferschein-Nr. 86660-4</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>WEB-983</td>
+      <td>Blech Edelstahl 1.4301, 3 mm</td>
+      <td>236.8</td>
+      <td>kg</td>
+      <td>7.20</td>
+      <td>A</td>
+      <td>1’704.96</td>
+    </tr>
+    <tr>
+      <td>05.12.24 · Lieferschein-Nr. 70912-2</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>WEB-983</td>
+      <td>Blech Edelstahl 1.4301, 3 mm</td>
+      <td>1’250</td>
+      <td>kg</td>
+      <td>7.20</td>
+      <td>A</td>
+      <td>9’000.–</td>
+    </tr>
+    <tr>
+      <td>12.12.24 · Lieferschein-Nr. 89319-5</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>WEB-983</td>
+      <td>Blech Edelstahl 1.4301, 3 mm</td>
+      <td>36.4</td>
+      <td>kg</td>
+      <td>7.20</td>
+      <td>A</td>
+      <td>262.08</td>
+    </tr>
+    <tr>
+      <td>14.12.24 · Lieferschein-Nr. 16174-9</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+A = MwSt. 8.1 %
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>MwSt. %</th>
+      <th>Netto</th>
+      <th>MwSt.-Betrag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>15’190.56</td>
+      <td>1’230.44</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Nettobetrag</th>
+      <td>15’190.56</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>MwSt.-Betrag</th>
+      <td>1’230.44</td>
+    </tr>
+    <tr>
+      <th>Totalbetrag</th>
+      <td>CHF 16’421.–</td>
+    </tr>
+  </tbody>
+</table>
+
+Zahlbar innert 30 Tagen netto.
+
+Bitte überweisen Sie CHF 16’421.– bis 28.01.25 auf unser Konto CH57 3196 7133 1408 0516 6.
+
+Besten Dank für Ihren Auftrag.
+
+Gerichtsstand ist Zürich.
+
+---
+
+**Empfangsschein**
+
+Konto / Zahlbar an  
+CH57 3196 7133 1408 0516 6  
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich
+
+Referenz  
+13 33637 24250 31911 85523 45666
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+Währung Betrag  
+CHF 16 421.00
+
+Annahmestelle
+
+---
+
+**Zahlteil**
+
+Konto / Zahlbar an  
+CH57 3196 7133 1408 0516 6  
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich
+
+Referenz  
+13 33637 24250 31911 85523 45666
+
+Zusätzliche Informationen  
+Rechnung 00063
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+Währung Betrag  
+CHF 16 421.00

@@ -1,0 +1,149 @@
+Page 1 sur 2
+
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #f5f5f5;">
+
+<div style="display: flex; align-items: center;">
+  ![image](image_1.png)
+  <div>
+    <strong>Clément SA</strong><br />
+    65 Avenue Foch<br />
+    74100 Annemasse<br />
+    France
+  </div>
+</div>
+
+<div style="text-align: right;">
+  T 01 65 85 93 56<br />
+  E-mail comptabilite@clement.fr<br />
+  Web www.clement.fr
+</div>
+
+</div>
+
+---
+
+Clément SA · 65 Avenue Foch · 74100 Annemasse
+
+**Elsinore Research AG**  
+*Service comptabilité*  
+Austrasse 39  
+4052 Basel  
+Suisse
+
+---
+
+# Facture
+
+<table>
+  <tr>
+    <td><strong>Date</strong><br />20/04/2026</td>
+    <td><strong>Réf. facture</strong><br />0001/2026</td>
+  </tr>
+</table>
+
+Madame, Monsieur,
+
+Commande du 26/03/2026 · N° de livraison DN 786906
+
+<table>
+  <thead>
+    <tr>
+      <th>Libellé</th>
+      <th>Qté</th>
+      <th>U.</th>
+      <th>P.U.</th>
+      <th>Montant HT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Formation des utilisateurs<br />CLE-726</td>
+      <td>0,75</td>
+      <td>hrs</td>
+      <td>165,00</td>
+      <td>€ 123,75</td>
+    </tr>
+    <tr>
+      <td>Journée de projet consultant<br />CLE-454</td>
+      <td>1</td>
+      <td>j</td>
+      <td>1 400,00</td>
+      <td>€ 1 400,00</td>
+    </tr>
+    <tr>
+      <td>Sauvegarde de données en ligne<br />CLE-148</td>
+      <td>1</td>
+      <td>mois</td>
+      <td>235,00</td>
+      <td>€ 235,00</td>
+    </tr>
+    <tr>
+      <td>Contrat de maintenance logiciel annuel<br />CLE-336</td>
+      <td>1</td>
+      <td>fft</td>
+      <td>3 000,00</td>
+      <td>€ 3 000,00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+
+<div style="width: 50%;">
+
+**Récapitulatif TVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>Taux TVA</th>
+      <th>Base HT</th>
+      <th>Montant de la TVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1%</td>
+      <td>4 758,75</td>
+      <td>385,46</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+<div style="width: 50%; background-color: #f5f5f5; padding: 10px;">
+
+**Total HT** 4 758,75  
+**Montant de la TVA** 385,46  
+**Total à payer** € 5 144,21
+
+</div>
+
+</div>
+
+---
+
+Clément SA · 65 Avenue Foch · 74100 Annemasse · T 01 65 85 93 56 · E-mail comptabilite@clement.fr · Web www.clement.fr · N° TVA suisse: CHE-049.778.276 · TVA intracom: FR42595726400 · N° SIRET 34887190618447 · SAS au capital de 250 000 €
+
+Page 2 sur 2
+
+Paiement à 10 jours date de facture.
+
+Date d'échéance: 30/04/2026
+
+Banque
+
+IBAN: FR76 7100 2993 7166 4993 8018 868
+
+BIC: HIGHFRMA
+
+![image](image_1.png)
+
+Scannez pour payer
+
+Nous vous remercions de votre confiance.
+
+---
+
+Clément SA · 65 Avenue Foch · 74100 Annemasse · T 01 65 85 93 56 · E-mail comptabilite@clement.fr · Web www.clement.fr · N° TVA suisse: CHE-049.778.276 · TVA intracom: FR42595726480 · N° SIRET 34887190618447 · SAS au capital de 250 000 €

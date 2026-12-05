@@ -1,0 +1,151 @@
+Page 1 of 2
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="flex: 1;">
+
+**Vuilleumier Digital Sàrl**
+
+Rue Saint-Pierre 102  
+2740 Moutier  
+Switzerland  
+VAT NO.: CHE-682.627.757
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Telephone 090 317 92 52  
+E-mail finance@vuilleumier-digital.ch  
+Web www.vuilleumier-digital.ch
+
+</div>
+
+</div>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+
+<div style="flex: 1; border: 1px solid #ccc; padding: 10px;">
+
+**INVOICE NO.** 0001/2026  
+**DELIVERY NOTE** BL790469  
+**CUSTOMER NO.** K-35986  
+**DATE OF SUPPLY** 22.03.2026  
+**YOUR CONTACT** S. Ducret
+
+</div>
+
+<div style="flex: 1;">
+
+**Elsinore Research AG**  
+Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+</div>
+
+</div>
+
+<div style="text-align: right; margin-top: 20px;">
+
+Moutier, 01.04.2026
+
+</div>
+
+## Tax Invoice
+
+We are pleased to invoice you for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>DESCRIPTION</th>
+      <th>QTY.</th>
+      <th>UOM</th>
+      <th>PRICE CHF</th>
+      <th>VAT</th>
+      <th>AMOUNT CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Online data backup<br>VUI-366<br>22.03.2026 · Delivery note BL570623</td>
+      <td>3.00</td>
+      <td>months</td>
+      <td>300.00</td>
+      <td>8.1%</td>
+      <td>900.00</td>
+    </tr>
+    <tr>
+      <td>Consultant project day<br>VUI-598<br>20.03.2026 · Delivery note BL664688</td>
+      <td>22.00</td>
+      <td>days</td>
+      <td>1'350.00</td>
+      <td>8.1%</td>
+      <td>29'700.00</td>
+    </tr>
+    <tr>
+      <td colspan="5" style="text-align: right;">NET TOTAL</td>
+      <td>30'600.00</td>
+    </tr>
+    <tr>
+      <td colspan="5" style="text-align: right;">VAT AT 8.1% ON 30'600.00</td>
+      <td>2'478.60</td>
+    </tr>
+  </tbody>
+</table>
+
+Payment terms: 30 days net  
+**DUE DATE:** 01.05.2026
+
+Kind regards
+
+Place of jurisdiction: Moutier.
+
+Receipt
+
+Account / Payable to  
+CH37 2256 3962 4072 4637 2  
+Vuilleumier Digital Sàrl  
+Rue Saint-Pierre 102  
+CH-2740 Moutier  
+
+Reference  
+RF59 9508 9375 3131  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF  
+
+Acceptance point  
+
+---
+
+Payment part
+
+![image](image_1.png)
+
+Account / Payable to  
+CH37 2256 3962 4072 4637 2  
+Vuilleumier Digital Sàrl  
+Rue Saint-Pierre 102  
+CH-2740 Moutier  
+
+Reference  
+RF59 9508 9375 3131  
+
+Additional information  
+Tax Invoice 0001/2026  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF

@@ -1,0 +1,294 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Roth Cartons GmbH**
+
+Fabrikstrasse 125  
+8808 Päffikon SZ  
+Switzerland
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Tel. +41 (0)35 714 21 46  
+E invoices@roth-cartons.ch  
+Web www.roth-cartons.ch
+
+</div>
+
+</div>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="flex: 1; border: 1px solid #888; padding: 10px;">
+
+Due date 17.12.2025  
+Invoice no. 00027  
+Ordered on 19.11.2025  
+Delivered on 23.11.2025  
+Handled by T. Zimmermann  
+Account no. K-60311
+
+</div>
+
+<div style="flex: 1; padding-left: 20px;">
+
+Roth Cartons GmbH · Fabrikstrasse 125 · 8808 Päffikon SZ
+
+**Elsinore Research AG**  
+Finance Department  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+</div>
+
+</div>
+
+<div style="text-align: right; margin-top: 40px;">
+
+Päffikon SZ, 03.12.2025
+
+</div>
+
+# Invoice 00027
+
+Dear Sir or Madam,
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+
+<tr>
+
+<th>Line</th>
+
+<th>Code</th>
+
+<th>Details</th>
+
+<th>Qty</th>
+
+<th>Units</th>
+
+<th>Unit cost</th>
+
+<th>VAT rate</th>
+
+<th>Net amount</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>ROT-217</td>
+
+<td>New EPAL euro pallet</td>
+
+<td>3.00</td>
+
+<td>units</td>
+
+<td>21.50</td>
+
+<td>A</td>
+
+<td>64.50 EUR</td>
+
+</tr>
+
+<tr>
+
+<td colspan="8">20.11.2025 · Dispatch note 6705063</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>ROT-431</td>
+
+<td>Edge protectors, pack of 100</td>
+
+<td>2.00</td>
+
+<td>units</td>
+
+<td>26.50</td>
+
+<td>A</td>
+
+<td>53.00 EUR</td>
+
+</tr>
+
+<tr>
+
+<td colspan="8">13.11.2025 · Dispatch note 3265297</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>ROT-900</td>
+
+<td>Custom foam insert</td>
+
+<td>12.00</td>
+
+<td>m²</td>
+
+<td>57.50</td>
+
+<td>A</td>
+
+<td>690.00 EUR</td>
+
+</tr>
+
+<tr>
+
+<td colspan="8">23.11.2025 · Dispatch note 4877697</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>ROT-209</td>
+
+<td>Brown PP packing tape, 36 rolls</td>
+
+<td>1.00</td>
+
+<td>units</td>
+
+<td>51.50</td>
+
+<td>A</td>
+
+<td>51.50 EUR</td>
+
+</tr>
+
+<tr>
+
+<td colspan="8">17.11.2025 · Dispatch note 8241424</td>
+
+</tr>
+
+</table>
+
+A = VAT 8.10%
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="flex: 1;">
+
+Total excl. VAT 859.00  
+Tax 69.58  
+**Balance due 928.58 EUR**
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+**VAT summary**
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+
+<tr>
+
+<th>VAT rate</th>
+
+<th>Base</th>
+
+<th>Tax</th>
+
+</tr>
+
+<tr>
+
+<td>8.10%</td>
+
+<td>859.00</td>
+
+<td>69.58</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<div style="margin-top: 20px; font-size: 0.9em; text-align: center;">
+
+Roth Cartons GmbH · Fabrikstrasse 125 · 8808 Päffikon SZ · Tel. +41 (0)35 714 21 46 · E invoices@roth-cartons.ch · Web www.roth-cartons.ch ·  
+Company UID: CHE-501.792.435 MWST · Place of jurisdiction: Päffikon SZ.
+
+</div>
+
+Payment terms: 14 days net
+
+Kindly remit 928.58 EUR to CH88 2798 9238 7830 1015 2 by 17.12.2025.
+
+---
+
+Roth Cartons GmbH · Fabrikstrasse 125 · 8808 Pfäffikon SZ · Tel. +41 (0)35 714 21 46 · E invoices@roth-cartons.ch · Web www.roth-cartons.ch · Company UID: CHE-501.792.435 MWST · Place of jurisdiction: Pfäffikon SZ.
+
+---
+
+### Receipt
+
+**Account / Payable to**  
+CH88 2798 9238 7830 1015 2  
+Roth Cartons GmbH  
+Fabrikstrasse 125  
+CH-8808 Pfäffikon SZ  
+
+**Reference**  
+RF40 2123 5877 8460  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency Amount**  
+EUR 928.58  
+
+**Acceptance point**
+
+---
+
+### Payment part
+
+![image](image_1.png)
+
+**Account / Payable to**  
+CH88 2798 9238 7830 1015 2  
+Roth Cartons GmbH  
+Fabrikstrasse 125  
+CH-8808 Pfäffikon SZ  
+
+**Reference**  
+RF40 2123 5877 8460  
+
+**Additional information**  
+Invoice 00027  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency Amount**  
+EUR 928.58

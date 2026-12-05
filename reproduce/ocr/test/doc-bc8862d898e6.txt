@@ -1,0 +1,287 @@
+1/2
+
+<div style="background-color: #f5f5f5; padding: 20px; border-radius: 5px;">
+
+**Riosrse umane Pagani**
+
+Via Lugano 25  
+6834 Morbio Inferiore  
+Svizzera
+
+Telefono +41 59 953 03 83  
+E amministrazione@riosrse-umane-pagani.ch  
+Sito www.riosrse-umane-pagani.ch
+
+</div>
+
+---
+
+Riosrse umane Pagani SA · Via Lugano 25 · 6834 Morbio Inferiore
+
+**Elsinore Research AG**  
+*Ufficio contabilità*  
+Austrasse 39  
+4052 Basel  
+Svizzera
+
+**CLIENTE N.:** D168862  
+**PERIODO DI RIFERIMENTO:** 01.10.2025 – 31.10.2025  
+**CONTATTO:** P. Cattaneo  
+**RIF. ORDINE:** B-19344
+
+Morbio Inferiore, 21.11.2025
+
+# Fattura 2025-0060
+
+**SCADENZA PAGAMENTO:** 20.01.2026
+
+Spettabile Ditta,
+
+Ringraziandovi per l'ordine, vi addebitiamo:
+
+<table>
+  <thead>
+    <tr>
+      <th>RIGA</th>
+      <th>RIF.</th>
+      <th>PRESTAZIONE</th>
+      <th>QTÀ</th>
+      <th>PREZZO UNITARIO</th>
+      <th>TOTALE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>08.11.2025 · Bolla n. DN 686310</td>
+      <td>1</td>
+      <td>57.00 / ore</td>
+      <td>57.-</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>13.11.2025 · Bolla n. DN 894042</td>
+      <td>120</td>
+      <td>57.00 / ore</td>
+      <td>6'840.-</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>01.11.2025 · Bolla n. DN 226892</td>
+      <td>2.5</td>
+      <td>57.00 / ore</td>
+      <td>142.50</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>04.11.2025 · Bolla n. DN 253591</td>
+      <td>42.5</td>
+      <td>57.00 / ore</td>
+      <td>2'422.50</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>01.11.2025 · Bolla n. DN 636962</td>
+      <td>0.75</td>
+      <td>57.00 / ore</td>
+      <td>42.75</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>10.11.2025 · Bolla n. DN 229534</td>
+      <td>2</td>
+      <td>57.00 / ore</td>
+      <td>114.-</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>RIS-954</td>
+      <td>Maggiorazione ore straordinarie 25 %<br>04.11.2025 · Bolla n. DN 358921</td>
+      <td>32</td>
+      <td>23.50 / ore</td>
+      <td>752.-</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>RIS-954</td>
+      <td>Maggiorazione ore straordinarie 25 %<br>03.11.2025 · Bolla n. DN 429372</td>
+      <td>8</td>
+      <td>23.50 / ore</td>
+      <td>188.-</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>RIS-954</td>
+      <td>Maggiorazione ore straordinarie 25 %</td>
+      <td>4</td>
+      <td>23.50 / ore</td>
+      <td>94.-</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Riosrse umane Pagani SA  
+Via Lugano 25  
+6834 Morbio Inferiore
+
+Telefono +41 59 953 03 83  
+E amministrazione@riosrse-umane-pagani.ch  
+Sito www.riosrse-umane-pagani.ch
+
+**IDI:** CHE-666.415.435 IVA  
+**Foro competente:** Morbio Inferiore.
+
+2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>RIGA</th>
+      <th>RIF.</th>
+      <th>PRESTAZIONE</th>
+      <th>QTÀ</th>
+      <th>PREZZO UNITARIO</th>
+      <th>TOTALE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="6">02.11.2025 · Bolla n. DN 249535</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>RIS-954</td>
+      <td>Maggiorazione ore straordinarie 25 %</td>
+      <td>5</td>
+      <td>23.50 / ore</td>
+      <td>117.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">12.11.2025 · Bolla n. DN 340806</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>RIS-954</td>
+      <td>Maggiorazione ore straordinarie 25 %</td>
+      <td>120</td>
+      <td>23.50 / ore</td>
+      <td>2'820.-</td>
+    </tr>
+    <tr>
+      <td colspan="6">04.11.2025 · Bolla n. DN 355636</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>RIS-965</td>
+      <td>Forfait spese di montaggio</td>
+      <td>10</td>
+      <td>58.00 / giorno/i</td>
+      <td>580.-</td>
+    </tr>
+    <tr>
+      <td colspan="6">02.11.2025 · Bolla n. DN 102037</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>RIS-965</td>
+      <td>Forfait spese di montaggio</td>
+      <td>15</td>
+      <td>58.00 / giorno/i</td>
+      <td>870.-</td>
+    </tr>
+    <tr>
+      <td colspan="6">05.11.2025 · Bolla n. DN 750079</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>RIS-965</td>
+      <td>Forfait spese di montaggio</td>
+      <td>5</td>
+      <td>58.00 / giorno/i</td>
+      <td>290.-</td>
+    </tr>
+    <tr>
+      <td colspan="6">02.11.2025 · Bolla n. DN 574918</td>
+    </tr>
+    <tr>
+      <td colspan="4">TOTALE NETTO</td>
+      <td colspan="2">15'330.25 EUR</td>
+    </tr>
+    <tr>
+      <td colspan="4">IVA 8.1% DI 15'330.25</td>
+      <td colspan="2">1'241.75</td>
+    </tr>
+    <tr>
+      <td colspan="4">IMPORTO TOTALE</td>
+      <td colspan="2">16'572.- EUR</td>
+    </tr>
+  </tbody>
+</table>
+
+Termine di pagamento: 60 giorni netti
+
+Cordiali saluti
+
+---
+
+Riosrse umane Pagani SA  
+Via Lugano 25  
+6834 Morbio Inferiore  
+
+Telefono +41 59 953 03 83  
+E amministrazione@riosrse-umane-pagani.ch  
+Sito www.riosrse-umane-pagani.ch  
+
+IDI: CHE-666.415.435 IVA  
+Foro competente: Morbio Inferiore.
+
+---
+
+### Ricevuta
+
+**Conto / Pagabile a**  
+CH16 2138 6626 0821 2743 4  
+Riosrse umane Pagani SA  
+Via Lugano 25  
+CH-6834 Morbio Inferiore  
+
+**Pagabile da**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Valuta** EUR  
+**Importo** 16 572.00  
+
+Punto di accettazione
+
+---
+
+### Sezione pagamento
+
+![image](image_1.png)
+
+**Conto / Pagabile a**  
+CH16 2138 6626 0821 2743 4  
+Riosrse umane Pagani SA  
+Via Lugano 25  
+CH-6834 Morbio Inferiore  
+
+**Informazioni supplementari**  
+Fattura 2025-0060  
+
+**Pagabile da**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Valuta** EUR  
+**Importo** 16 572.00

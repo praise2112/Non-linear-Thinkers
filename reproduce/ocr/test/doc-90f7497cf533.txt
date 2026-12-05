@@ -1,0 +1,245 @@
+Tel. +41 78 427 38 52  
+E-mail billing@mottier-machining.ch  
+www.mottier-machining.ch  
+
+Page 1/2
+
+**Mottier Machining Sàrl**  
+Rue Saint-Pierre 32  
+1950 Sion  
+Switzerland  
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+
+---
+
+## Invoice
+
+**Issue date** 19.06.2024  
+**Payment due** 09.07.2024  
+**Document no.** 00007  
+
+**Period** 01.05.2024 – 31.05.2024  
+
+<table>
+  <thead>
+    <tr>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>Unit cost</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Powder coating RAL 7035<br>MOT-538<br>08.06.2024 · Delivery no. BL915433</td>
+      <td>240.00</td>
+      <td>31.50 / sq m</td>
+      <td>Fr. 7'560.00</td>
+    </tr>
+    <tr>
+      <td>Powder coating RAL 7035<br>MOT-538<br>09.06.2024 · Delivery no. BL103635</td>
+      <td>365.00</td>
+      <td>31.50 / sq m</td>
+      <td>Fr. 11'497.50</td>
+    </tr>
+    <tr>
+      <td>Powder coating RAL 7035<br>MOT-538<br>09.06.2024 · Delivery no. BL196738</td>
+      <td>1'200.00</td>
+      <td>31.50 / sq m</td>
+      <td>Fr. 37'800.00</td>
+    </tr>
+    <tr>
+      <td>5-axis CNC milling<br>MOT-959</td>
+      <td>42.50</td>
+      <td>140.00 / hr</td>
+      <td>Fr. 5'950.00</td>
+    </tr>
+    <tr>
+      <td>Turned part to drawing<br>MOT-369<br>03.06.2024 · Delivery no. BL204459</td>
+      <td>30.00</td>
+      <td>14.50 / pc</td>
+      <td>Fr. 435.00</td>
+    </tr>
+    <tr>
+      <td>Turned part to drawing<br>MOT-369<br>11.06.2024 · Delivery no. BL422592</td>
+      <td>2.00</td>
+      <td>14.50 / pc</td>
+      <td>Fr. 29.00</td>
+    </tr>
+    <tr>
+      <td>Turned part to drawing<br>MOT-369<br>04.06.2024 · Delivery no. BL232172</td>
+      <td>500.00</td>
+      <td>14.50 / pc</td>
+      <td>Fr. 7'250.00</td>
+    </tr>
+    <tr>
+      <td>Wire EDM<br>MOT-685<br>09.06.2024 · Delivery no. BL254281</td>
+      <td>12.00</td>
+      <td>91.50 / hr</td>
+      <td>Fr. 1'098.00</td>
+    </tr>
+    <tr>
+      <td>Wire EDM<br>MOT-685<br>10.06.2024 · Delivery no. BL696335</td>
+      <td>32.00</td>
+      <td>91.50 / hr</td>
+      <td>Fr. 2'928.00</td>
+    </tr>
+    <tr>
+      <td>Wire EDM<br>MOT-685<br>07.06.2024 · Delivery no. BL221302</td>
+      <td>2.00</td>
+      <td>91.50 / hr</td>
+      <td>Fr. 183.00</td>
+    </tr>
+    <tr>
+      <td>Black anodising<br>MOT-649<br>03.06.2024 · Delivery no. BL100663</td>
+      <td>2.00</td>
+      <td>5.35 / pc</td>
+      <td>Fr. 10.70</td>
+    </tr>
+  </tbody>
+</table>
+
+Mottier Machining Sàrl  
+Rue Saint-Pierre 32  
+1950 Sion  
+
+Tel. +41 78 427 38 52  
+E-mail billing@mottier-machining.ch  
+www.mottier-machining.ch  
+
+VAT No.: CHE-464.856.000  
+Place of jurisdiction: Sion.
+
+Page 2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>Unit cost</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Black anodising<br>MOT-649<br>03.06.2024 · Delivery no. BL402157</td>
+      <td>6.00</td>
+      <td>5.35 / pc</td>
+      <td>Fr. 32.10</td>
+    </tr>
+    <tr>
+      <td>Black anodising<br>MOT-649<br>08.06.2024 · Delivery no. BL350958</td>
+      <td>30.00</td>
+      <td>5.35 / pc</td>
+      <td>Fr. 160.50</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">VAT summary</th>
+    </tr>
+    <tr>
+      <th>VAT %</th>
+      <th>Base</th>
+      <th>VAT amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>74'933.80</td>
+      <td>6'069.64</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>Net total</td>
+      <td>74'933.80</td>
+    </tr>
+    <tr>
+      <td>VAT amount</td>
+      <td>6'069.64</td>
+    </tr>
+    <tr>
+      <td style="background-color: #6a2c91; color: white; font-weight: bold;">Invoice total</td>
+      <td style="background-color: #6a2c91; color: white; font-weight: bold;">Fr. 81'003.44</td>
+    </tr>
+  </tbody>
+</table>
+
+Payment terms: 20 days net
+
+Kind regards
+
+---
+
+Mottier Machining Sàrl  
+Rue Saint-Pierre 32  
+1950 Sion
+
+Tel. +41 78 427 38 52  
+E-mail billing@mottier-machining.ch  
+www.mottier-machining.ch
+
+VAT No.: CHE-464.856.000  
+Place of jurisdiction: Sion.
+
+---
+
+### Receipt
+
+**Account / Payable to**  
+CH84 1738 1373 1120 9330 4  
+Mottier Machining Sàrl  
+Rue Saint-Pierre 32  
+CH-1950 Sion
+
+**Reference**  
+RF16 3405 4360 3287
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Currency Amount**  
+CHF 81 003.44
+
+**Acceptance point**
+
+---
+
+### Payment part
+
+![image](image_1.png)
+
+**Account / Payable to**  
+CH84 1738 1373 1120 9330 4  
+Mottier Machining Sàrl  
+Rue Saint-Pierre 32  
+CH-1950 Sion
+
+**Reference**  
+RF16 3405 4360 3287
+
+**Additional information**  
+Invoice 00007
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Currency Amount**  
+CHF 81 003.44

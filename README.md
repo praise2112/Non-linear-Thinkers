@@ -92,6 +92,11 @@ the pipeline still cannot read gets `not_pay`, with the error as its reason, and
 Keep `.cache/ocr/` too: the OCR also runs at temperature 0, but GPU batching can change a
 character now and then.
 
+`make reproduce` rebuilds our uploaded submission (sub-v23) byte for byte with no gateway call and
+checks its sha256. `reproduce/` holds its inputs: the two OCR texts and the QR codes of the 200 test
+invoices, and the 655 Apertus answers the run reads. It needs `data/elsinore.sqlite` from
+`make download-data`, and no GPU.
+
 How it works:
 
 1. OCR: each PDF page is rendered at 300 dpi, shrunk to 2048 px on its longest edge, and

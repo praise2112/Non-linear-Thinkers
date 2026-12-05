@@ -1,0 +1,366 @@
+Pagina 1 di 3
+
+# Telecom Bianchi
+
+## Telecom Bianchi S.p.A.
+
+Via Milano, 150  
+23900 Lecco  
+Italia
+
+Tel. +39 02 97728094  E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it
+
+---
+
+**DATA PRESTAZIONE:** 21/10/2025  
+**VS. RIFERIMENTO:** 4516631961  
+**ORDINE DEL:** 15/09/2025
+
+**Elsinore Research AG**  
+Contabilità fornitori  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+**N. IVA CLIENTE:** CHE-030.006.295 IVA
+
+---
+
+# Fattura
+
+**DATA EMISSIONE** 29/10/2025 · **DATA DI SCADENZA** 28/12/2025
+
+Gentili Signori,
+
+<table>
+  <thead>
+    <tr>
+      <th>POS.</th>
+      <th>ARTICOLO</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QUANTITÀ</th>
+      <th>UM</th>
+      <th>P.U. EUR</th>
+      <th>ALIQUOTA IVA</th>
+      <th>TOTALE EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>TEL-535</td>
+      <td>SIM dati IoT macchine</td>
+      <td>1,00</td>
+      <td>mese</td>
+      <td>4,05</td>
+      <td>A</td>
+      <td>4,05</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>16/10/2025 · Bolla n. BL869768</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>18/10/2025 · Bolla n. BL558298</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>20/10/2025 · Bolla n. BL886889</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>10/10/2025 · Bolla n. BL226683</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>19/10/2025 · Bolla n. BL573817</td>
+      <td>6,00</td>
+      <td>mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>225,00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>20/10/2025 · Bolla n. BL331299</td>
+      <td>3,00</td>
+      <td>mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>112,50</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it
+
+CONTO: IT37H9320287526839284227463  
+CODICE BIC/SWIFT: PLKLITNP
+
+N. IVA SVIZZERA: CHE-130.686.112 IVA  
+P. IVA IT17400050914  
+REA AY-645292  
+Sede legale: Lecco
+
+Pagina 2 di 3
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>POS.</th>
+      <th>ARTICOLO</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QUANTITÀ</th>
+      <th>UM</th>
+      <th>P.U. EUR</th>
+      <th>ALIQUOTA IVA</th>
+      <th>TOTALE EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>10/10/2025 · Bolla n. BL452938</td>
+      <td>1,00</td>
+      <td>mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>37,50</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>20/10/2025 · Bolla n. BL824525</td>
+      <td>2,00</td>
+      <td>mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>75,00</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>13/10/2025 · Bolla n. BL802849</td>
+      <td>12,00</td>
+      <td>mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>450,00</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>18/10/2025 · Bolla n. BL875552</td>
+      <td>6,00</td>
+      <td>mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>225,00</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>14/10/2025 · Bolla n. BL786589</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>13/10/2025 · Bolla n. BL878114</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>10/10/2025 · Bolla n. BL645563</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>12/10/2025 · Bolla n. BL812637</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>14/10/2025 · Bolla n. BL415812</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>19/10/2025 · Bolla n. BL204421</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>21/10/2025 · Bolla n. BL481776</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>21/10/2025 · Bolla n. BL572107</td>
+      <td>1,00</td>
+      <td>mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>240,00</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>21/10/2025 · Bolla n. BL168175</td>
+      <td>1,00</td>
+      <td>mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>240,00</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>19/10/2025 · Bolla n. BL986974</td>
+      <td>3,00</td>
+      <td>mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>720,00</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>17/10/2025 · Bolla n. BL328166</td>
+      <td>3,00</td>
+      <td>mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>720,00</td>
+    </tr>
+  </tbody>
+</table>
+
+A = IVA 8,1%
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco  
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it  
+
+CONTO: IT37H9320287526839284227463  
+CODICE BIC/SWIFT: PLKLITNP  
+
+N. IVA SVIZZERA: CHE-130.686.112 IVA  
+P. IVA IT17400050914  
+REA AY-645292  
+Sede legale: Lecco
+
+Pagina 3 di 3
+
+<table>
+  <tr>
+    <td>IMPONIBILE</td>
+    <td>4.514,05</td>
+  </tr>
+  <tr>
+    <td>IVA 8,1% DI 4.514,05</td>
+    <td>365,64</td>
+  </tr>
+  <tr>
+    <td style="background-color: #6a2c91; color: white; font-weight: bold;">TOTALE</td>
+    <td style="background-color: #6a2c91; color: white; font-weight: bold;">EUR 4.879,69</td>
+  </tr>
+</table>
+
+Termini di pagamento: 60 giorni netto
+
+Distinti saluti
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco  
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it  
+
+CONTO: IT37H9320287526839284227463  
+CODICE BIC/SWIFT: PLKLITNP  
+
+N. IVA SVIZZERA: CHE-130.686.112  
+IVA P. IVA IT17400050914  
+REA AY-645292  
+Sede legale: Lecco

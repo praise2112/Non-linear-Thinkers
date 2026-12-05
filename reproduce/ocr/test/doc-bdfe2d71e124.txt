@@ -1,0 +1,223 @@
+Tel. +353 (0)82 945 1276  
+Email accounts@shannon-telecom.ie  
+www.shannon-telecom.ie  
+
+<div style="display: flex; justify-content: space-between; align-items: center;">
+  <div>
+    <strong>Shannon Telecom Ltd</strong><br>
+    114 Church Street<br>
+    Limerick V94 T9PX<br>
+    Ireland
+  </div>
+  <div>
+    ![image](image_1.png)
+  </div>
+</div>
+
+Shannon Telecom Ltd · 114 Church Street · Limerick V94 T9PX
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+# Invoice 00063
+
+**Invoice number** 00063  
+**Due date** 17/08/2025  
+**Date** 18/07/2025
+
+We are pleased to invoice you for the following:
+
+Customer number C62962 · Ordered on 14/06/2025 · Your contact J. Quinn · Billing period 01/06/2025 – 30/06/2025
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>No.</th>
+      <th>Particulars</th>
+      <th>Qty.</th>
+      <th>Unit price</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Business unlimited mobile plan<br>SHA-845</td>
+      <td>1 month(s)</td>
+      <td>68.50</td>
+      <td>€ 68.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">30/06/2025 · Delivery note 6591059</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>SIP trunk landline telephony<br>SHA-341</td>
+      <td>1 month(s)</td>
+      <td>57.50</td>
+      <td>€ 57.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">29/06/2025 · Delivery note 6994818</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>SIP trunk landline telephony<br>SHA-341</td>
+      <td>1 month(s)</td>
+      <td>57.50</td>
+      <td>€ 57.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">06/07/2025 · Delivery note 1592152</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>SIP trunk landline telephony<br>SHA-341</td>
+      <td>1 month(s)</td>
+      <td>57.50</td>
+      <td>€ 57.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">30/06/2025 · Delivery note 8299107</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>SIP trunk landline telephony<br>SHA-341</td>
+      <td>1 month(s)</td>
+      <td>57.50</td>
+      <td>€ 57.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">28/06/2025 · Delivery note 9994947</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1 LS</td>
+      <td>260.00</td>
+      <td>€ 260.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">02/07/2025 · Delivery note 8743883</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1 LS</td>
+      <td>260.00</td>
+      <td>€ 260.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">01/07/2025 · Delivery note 2502678</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1 LS</td>
+      <td>260.00</td>
+      <td>€ 260.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">03/07/2025 · Delivery note 6309947</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1 LS</td>
+      <td>260.00</td>
+      <td>€ 260.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">03/07/2025 · Delivery note 3630545</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1 LS</td>
+      <td>260.00</td>
+      <td>€ 260.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">28/06/2025 · Delivery note 4425027</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1 LS</td>
+      <td>260.00</td>
+      <td>€ 260.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Shannon Telecom Ltd · 114 Church Street · Limerick V94 T9PX · Tel. +353 (0)82 945 1276 · Email accounts@shannon-telecom.ie · www.shannon-telecom.ie · UID (CH): CHE-852.984.923 MWST · VAT Reg. No. IE8329912A · Registered in Ireland No. 239918
+
+<table>
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>Particulars</th>
+      <th>Qty.</th>
+      <th>Unit price</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="5">28/06/2025 · Delivery note 4085399</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Activation fee<br>SHA-441</td>
+      <td>1 LS</td>
+      <td>260.00</td>
+      <td>€ 260.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">02/07/2025 · Delivery note 6813954</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+  <div>
+    <p>Total excl. VAT 2,118.50</p>
+    <p>VAT amount 171.60</p>
+    <p><strong>Invoice total € 2,290.10</strong></p>
+  </div>
+  <div>
+    <p><strong>Tax summary</strong></p>
+    <table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse;">
+      <thead>
+        <tr>
+          <th>VAT rate</th>
+          <th>Taxable amount</th>
+          <th>VAT amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>8.1%</td>
+          <td>2,118.50</td>
+          <td>171.60</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<p>Payment terms: 30 days net</p>
+<p>Please transfer € 2,290.10 by 17/08/2025 to account IE25 KCNO 4992 7102 2430 08.</p>
+<p><strong>Remit to</strong><br>
+BIC: KCNOIEVG</p>
+
+![image](image_1.png)
+
+<p>We appreciate your business.</p>
+
+<hr />
+
+<p>Shannon Telecom Ltd · 114 Church Street · Limerick V94 T9PX · Tel. +353 (0)82 945 1276 · Email accounts@shannon-telecom.ie · www.shannon-telecom.ie · UID (CH): CHE-852.984.923 MWST · VAT Reg. No. IE8329912A · Registered in Ireland No. 239918</p>

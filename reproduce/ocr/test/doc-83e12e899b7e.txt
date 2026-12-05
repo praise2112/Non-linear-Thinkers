@@ -1,0 +1,197 @@
+1/2
+
+<div align="center">
+
+![image](image_1.png)
+
+**Tecnica Mombelli SA**
+
+Via Bellinzona 46
+
+CH-6928 Manno
+
+Tel 012 230 81 58    E-mail info@tecnica-mombelli.com    Sito www.tecnica-mombelli.com
+
+</div>
+
+---
+
+Tecnica Mombelli SA · Via Bellinzona 46 · 6928 Manno
+
+**Elsinore Research AG**
+
+*Alla c.a. contabilità fornitori*
+
+Austrasse 39
+
+CH-4052 Basel
+
+---
+
+## Fattura
+
+**DATA EMISSIONE** 19.04.24
+
+**SCADENZA** 19.05.24
+
+**N. FATTURA** 00017
+
+Gentili Signori,
+
+PRATICA GESTITA DA T. Pedrazzini
+
+<table>
+  <thead>
+    <tr>
+      <th>RIGA</th>
+      <th>ARTICOLO</th>
+      <th>ARTICOLO</th>
+      <th>QTÀ</th>
+      <th>UNITÀ</th>
+      <th>PREZZO CHF</th>
+      <th>ALIQUOTA</th>
+      <th>TOTALE CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>TEC-455</td>
+      <td>Servomotore 1,5 kW</td>
+      <td>15</td>
+      <td>pz.</td>
+      <td>700.00</td>
+      <td>8.1%</td>
+      <td>10'500.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>TEC-639</td>
+      <td>Pannello touch 10 pollici</td>
+      <td>1'000</td>
+      <td>pz.</td>
+      <td>485.00</td>
+      <td>8.1%</td>
+      <td>485'000.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>TEC-257</td>
+      <td>Modulo PLC</td>
+      <td>30</td>
+      <td>pz.</td>
+      <td>300.00</td>
+      <td>8.1%</td>
+      <td>9'000.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>TEC-607</td>
+      <td>Manuale tecnico degli azionamenti</td>
+      <td>8</td>
+      <td>pz.</td>
+      <td>57.50</td>
+      <td>2.6%</td>
+      <td>460.00</td>
+    </tr>
+  </tbody>
+</table>
+
+**CASTelletto IVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>ALIQUOTA</th>
+      <th>IMPONIBILE</th>
+      <th>IMPOSTA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>504'500.00</td>
+      <td>40'864.50</td>
+    </tr>
+    <tr>
+      <td>2.6%</td>
+      <td>460.00</td>
+      <td>11.96</td>
+    </tr>
+  </tbody>
+</table>
+
+**SUBTOTALE** 504'960.00
+
+**IMPOSTA** 40'876.46
+
+Condizioni di pagamento: 30 giorni netto
+
+Ringraziando per la fiducia, porgiamo distinti saluti.
+
+---
+
+Tecnica Mombelli SA
+
+Via Bellinzona 46
+
+6928 Manno
+
+Tel 012 230 81 58
+
+E-mail info@tecnica-mombelli.com
+
+Sito www.tecnica-mombelli.com
+
+IDI/IVA: CHE-036.818.831 IVA
+
+Ricevuta
+
+Conto / Pagabile a  
+CH90 3166 6636 4760 7768 5  
+Tecnica Mombelli SA  
+Via Bellinzona 46  
+CH-6928 Manno  
+
+Riferimento  
+86 26089 47985 08005 34920 45075  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta   Importo  
+CHF      ┌───────┐  
+         │       │  
+         └───────┘  
+Punto di accettazione  
+
+---
+
+Sezione pagamento
+
+Conto / Pagabile a  
+CH90 3166 6636 4760 7768 5  
+Tecnica Mombelli SA  
+Via Bellinzona 46  
+CH-6928 Manno  
+
+Riferimento  
+86 26089 47985 08005 34920 45075  
+
+Informazioni supplementari  
+Fattura 00017  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta   Importo  
+CHF      ┌───────┐  
+         │       │  
+         └───────┘  
+
+
+Note: The QR code image is not transcribed as text since it is a visual element and cannot be represented in Markdown without OCR or manual transcription of its data. The layout and structure of the document are preserved as closely as possible using Markdown syntax.

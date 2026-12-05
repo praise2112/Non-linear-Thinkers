@@ -1,0 +1,208 @@
+1/3
+
+<div style="background-color: #444; color: white; padding: 20px;">
+
+**Dorsaz Talent Sàrl**
+
+Rue de l'Industrie 20  
+1202 Genève  
+Switzerland
+
+Telephone +41 41 676 36 34  
+E-mail invoices@dorsaz-talent.ch  
+Website www.dorsaz-talent.ch
+
+</div>
+
+Dorsaz Talent Sàrl · Rue de l'Industrie 20 · 1202 Genève
+
+**Elsinore Research AG**  
+*Attn: Accounts Payable*  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+# Invoice
+
+Date of issue 17.11.2025  
+Invoice number 0057/2025  
+Due by 27.11.2025
+
+Customer number 590517
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>SKU</th>
+      <th>Details</th>
+      <th>Qty</th>
+      <th>Units</th>
+      <th>Unit cost</th>
+      <th>VAT rate</th>
+      <th>Line total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>DOR-324</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>8.00</td>
+      <td>hr</td>
+      <td>84.50</td>
+      <td>8.1%</td>
+      <td>676.00</td>
+    </tr>
+    <tr>
+      <td colspan="8">12.11.2025 · Dispatch note 8072588</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>DOR-324</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>2.50</td>
+      <td>hr</td>
+      <td>84.50</td>
+      <td>8.1%</td>
+      <td>211.25</td>
+    </tr>
+    <tr>
+      <td colspan="8">12.11.2025 · Dispatch note 7243725</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>DOR-324</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>8.00</td>
+      <td>hr</td>
+      <td>84.50</td>
+      <td>8.1%</td>
+      <td>676.00</td>
+    </tr>
+    <tr>
+      <td colspan="8">15.11.2025 · Dispatch note 8214097</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>DOR-324</td>
+      <td>Temporary worker, electronics technician</td>
+      <td>12.00</td>
+      <td>hr</td>
+      <td>84.50</td>
+      <td>8.1%</td>
+      <td>1'014.00</td>
+    </tr>
+    <tr>
+      <td colspan="8">15.11.2025 · Dispatch note 1305229</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="width: 50%;">
+
+**VAT summary**
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT rate</th>
+      <th>Net amount</th>
+      <th>Tax</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>2'577.25</td>
+      <td>208.76</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+<div style="width: 50%;">
+
+Net amount CHF 2'577.25  
+Tax 208.76  
+**Total due CHF 2'786.01**
+
+</div>
+
+</div>
+
+Dorsaz Talent Sàrl  
+Rue de l'Industrie 20  
+1202 Genève
+
+Telephone +41 41 676 36 34  
+E-mail invoices@dorsaz-talent.ch  
+Website www.dorsaz-talent.ch
+
+UID/VAT: CHE-667.635.896 VAT  
+Place of jurisdiction: Genève.
+
+Kind regards
+
+2/3
+
+---
+
+Dorsaz Talent Sàrl  
+Rue de l'Industrie 20  
+1202 Genève
+
+Telephone +41 41 676 36 34  
+E-mail invoices@dorsaz-talent.ch  
+Website www.dorsaz-talent.ch
+
+UID/VAT: CHE-667.635.896 VAT  
+Place of jurisdiction: Genève.
+
+Receipt
+
+Account / Payable to  
+CH81 3173 1164 5413 6524 3  
+Dorsaz Talent Sàrl  
+Rue de l'Industrie 20  
+CH-1202 Genève  
+
+Reference  
+06 51888 65350 78925 38130 69573  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 2 786.01  
+
+Acceptance point
+
+---
+
+Payment part
+
+Account / Payable to  
+CH81 3173 1164 5413 6524 3  
+Dorsaz Talent Sàrl  
+Rue de l'Industrie 20  
+CH-1202 Genève  
+
+Reference  
+06 51888 65350 78925 38130 69573  
+
+Additional information  
+Invoice 0057/2025  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 2 786.01

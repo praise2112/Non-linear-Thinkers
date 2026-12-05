@@ -1,0 +1,254 @@
+1/2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 80px; background-color: #808080;"></div>
+  <div style="font-size: 20px; font-weight: bold;">Donau Getränke</div>
+</div>
+
+<div style="text-align: right;">
+  <div style="font-weight: bold; font-size: 16px;">Donau Getränke GmbH</div>
+  <div>Stadtstraße 14</div>
+  <div>1100 Wien</div>
+  <div>Österreich</div>
+  <div style="margin-top: 10px;">
+    <div>Telefon +43 865 116286</div>
+    <div>Mail info@donau-getraenke.at</div>
+    <div>www.donau-getraenke.at</div>
+  </div>
+</div>
+
+</div>
+
+---
+
+Donau Getränke GmbH · Stadtstraße 14 · 1100 Wien
+
+**Elsinore Research AG**
+
+*Buchhaltung*
+
+Austrasse 39
+
+4052 Basel
+
+Schweiz
+
+---
+
+# Rechnung
+
+Ausstellungsdatum 1. Juli 2025 · Kundennummer 93029 · Geliefert am 23. Juni 2025 ·
+
+Ihre Referenz 4537744407 · Beleg-Nr. 0011/2025
+
+Für die erbrachten Leistungen berechnen wir Ihnen:
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Code</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl</th>
+      <th>Stückpreis</th>
+      <th>USt.-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>6,00 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>279,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">16. Juni 2025 · Lieferschein 90166-9</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>16,00 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>744,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">15. Juni 2025 · Lieferschein 49728-8</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>4,00 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>186,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">15. Juni 2025 · Lieferschein 71969-7</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>10,00 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>465,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">11. Juni 2025 · Lieferschein 54349-3</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>DON-983</td>
+      <td>Mineralwasser 6 x 1.5 l</td>
+      <td>120,00 Stk</td>
+      <td>20,50</td>
+      <td>B</td>
+      <td>2.460,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">19. Juni 2025 · Lieferschein 44107-7</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>DON-983</td>
+      <td>Mineralwasser 6 x 1.5 l</td>
+      <td>500,00 Stk</td>
+      <td>20,50</td>
+      <td>B</td>
+      <td>10.250,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">13. Juni 2025 · Lieferschein 19643-8</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between; font-size: 12px;">
+
+<div>
+  Donau Getränke GmbH<br>
+  Stadtstraße 14<br>
+  1100 Wien
+</div>
+
+<div>
+  Telefon +43 865 116286<br>
+  Mail info@donau-getraenke.at<br>
+  www.donau-getraenke.at
+</div>
+
+<div>
+  <strong>Konto/IBAN:</strong><br>
+  AT81 6740 8677 4701 2926<br>
+  <strong>BIC:</strong> OXVNATED
+</div>
+
+<div>
+  <strong>UID (CH):</strong><br>
+  CHE-950.279.642 MWST
+</div>
+
+<div>
+  <strong>USt-IdNr.</strong><br>
+  ATU49467241<br>
+  <strong>Firmenbuch FN</strong><br>
+  351305F
+</div>
+
+</div>
+
+2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Code</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl</th>
+      <th>Stückpreis</th>
+      <th>USt.-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>7</td>
+      <td>DON-983</td>
+      <td>Mineralwasser 6 x 1.5 l</td>
+      <td>20,00 Stk</td>
+      <td>20,50</td>
+      <td>B</td>
+      <td>410,00 €</td>
+    </tr>
+  </tbody>
+</table>
+
+17. Juni 2025 · Lieferschein 33475-1
+
+A = USt. 8,1 %    B = USt. 2,6 %
+
+**Steuerbeträge**
+
+<table>
+  <thead>
+    <tr>
+      <th>USt.-Satz</th>
+      <th>Bemessungsgrundlage</th>
+      <th>USt.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1 %</td>
+      <td>1.674,00</td>
+      <td>135,59</td>
+    </tr>
+    <tr>
+      <td>2,6 %</td>
+      <td>13.120,00</td>
+      <td>341,12</td>
+    </tr>
+  </tbody>
+</table>
+
+Total exkl. USt. 14.794,00  
+USt. 476,71  
+**Summe brutto 15.270,71 €**
+
+Fälligkeit: 21. Juli 2025
+
+![image](image_1.png)
+
+---
+
+Donau Getränke GmbH  
+Stadtstraße 14  
+1100 Wien  
+
+Telefon +43 865 116286  
+Mail info@donau-getraenke.at  
+www.donau-getraenke.at  
+
+**Konto/IBAN:**  
+AT81 6740 8677 4701 2926  
+**BIC:** OXVNATED  
+
+**UID (CH):**  
+CHE-950.279.642 MWST  
+
+**USt-IdNr.**  
+ATU49467241  
+Firmenbuch FN 351305F

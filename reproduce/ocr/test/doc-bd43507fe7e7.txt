@@ -1,0 +1,308 @@
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #f5f5f5;">
+
+<div style="display: flex; align-items: center;">
+    <div style="background-color: #333; color: white; padding: 10px; font-size: 24px; font-weight: bold; margin-right: 10px;">CC</div>
+    <div>
+        <strong>Custodia Ceresio Sagl</strong><br>
+        Via Generale Guisan 66<br>
+        6815 Melide<br>
+        Svizzera
+    </div>
+</div>
+
+<div style="text-align: right;">
+    T +41 (0)74 362 75 90<br>
+    E ufficio@custodia-ceresio.ch<br>
+    www.custodia-ceresio.ch
+</div>
+
+</div>
+
+<div style="text-align: center; margin-top: 50px;">
+    <strong>Elsinore Research AG</strong><br>
+    Austrasse 39<br>
+    4052 Basel<br>
+    Svizzera
+</div>
+
+<h1 style="margin-top: 50px;">Fattura 0013/2025</h1>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+    <div>
+        <strong>DATA EMISSIONE</strong> 06.02.25<br>
+        <strong>DATA ORDINE</strong> 12.01.25
+    </div>
+    <div>
+        <strong>VS. RIFERIMENTO</strong> 56428/27<br>
+        <strong>DATA CONSEGNA</strong> 03.02.25
+    </div>
+</div>
+
+<p style="margin-top: 30px;">Spettabile Ditta,</p>
+
+<p>Vi fatturiamo le seguenti prestazioni:</p>
+
+<table border="1" cellpadding="5" cellspacing="0" style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+    <thead>
+        <tr>
+            <th>N.</th>
+            <th>ARTICOLO</th>
+            <th>Q.TÀ</th>
+            <th>PREZZO UNITARIO</th>
+            <th>IMPORTO</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Smaltimento rifiuti industriali assimilabili<br>CUS-703</td>
+            <td>1.2 t</td>
+            <td>275.00</td>
+            <td>CHF 330.00</td>
+        </tr>
+        <tr>
+            <td colspan="5">02.02.25 · Bolla n. 29205-8</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Smaltimento rifiuti industriali assimilabili<br>CUS-703</td>
+            <td>18 t</td>
+            <td>275.00</td>
+            <td>CHF 4'950.00</td>
+        </tr>
+        <tr>
+            <td colspan="5">23.01.25 · Bolla n. 22216-5</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Smaltimento rifiuti industriali assimilabili<br>CUS-703</td>
+            <td>0.85 t</td>
+            <td>275.00</td>
+            <td>CHF 233.75</td>
+        </tr>
+        <tr>
+            <td colspan="5">03.02.25 · Bolla n. 50820-3</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Servizio di sicurezza ronda notturna<br>CUS-402</td>
+            <td>0.25 h</td>
+            <td>77.00</td>
+            <td>CHF 19.25</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Pulizia a fondo capannone di produzione<br>CUS-823</td>
+            <td>8.5 mq</td>
+            <td>3.00</td>
+            <td>CHF 25.50</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Servizio invernale sgombero neve<br>CUS-226</td>
+            <td>1 a corpo</td>
+            <td>295.00</td>
+            <td>CHF 295.00</td>
+        </tr>
+        <tr>
+            <td colspan="5">23.01.25 · Bolla n. 58325-0</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Servizio invernale sgombero neve<br>CUS-226</td>
+            <td>1 a corpo</td>
+            <td>295.00</td>
+            <td>CHF 295.00</td>
+        </tr>
+        <tr>
+            <td colspan="5">03.02.25 · Bolla n. 65222-3</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>Servizio invernale sgombero neve<br>CUS-226</td>
+            <td>1 a corpo</td>
+            <td>295.00</td>
+            <td>CHF 295.00</td>
+        </tr>
+        <tr>
+            <td colspan="5">30.01.25 · Bolla n. 86380-2</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>Servizio invernale sgombero neve<br>CUS-226</td>
+            <td>1 a corpo</td>
+            <td>295.00</td>
+            <td>CHF 295.00</td>
+        </tr>
+        <tr>
+            <td colspan="5">31.01.25 · Bolla n. 60218-2</td>
+        </tr>
+    </tbody>
+</table>
+
+<div style="margin-top: 30px; display: flex; justify-content: space-between; font-size: 12px;">
+    <div>
+        Custodia Ceresio Sagl<br>
+        Via Generale Guisan 66<br>
+        6815 Melide
+    </div>
+    <div>
+        T +41 (0)74 362 75 90<br>
+        E ufficio@custodia-ceresio.ch<br>
+        www.custodia-ceresio.ch
+    </div>
+    <div>
+        IDI/IVA: CHE-201.942.489 IVA<br>
+        Foro competente: Melide.
+    </div>
+</div>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>N.</th>
+      <th>ARTICOLO</th>
+      <th>Q.TÀ</th>
+      <th>PREZZO UNITARIO</th>
+      <th>IMPORTO</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>10</td>
+      <td>Noleggio cassone 10 m³<br>CUS-579</td>
+      <td>1 mese</td>
+      <td>120.00</td>
+      <td>CHF 120.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">24.01.25 · Bolla n. 29899-3</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Noleggio cassone 10 m³<br>CUS-579</td>
+      <td>3 mese</td>
+      <td>120.00</td>
+      <td>CHF 360.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">02.02.25 · Bolla n. 66771-0</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Noleggio cassone 10 m³<br>CUS-579</td>
+      <td>1 mese</td>
+      <td>120.00</td>
+      <td>CHF 120.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">31.01.25 · Bolla n. 19343-9</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>TOTALE ESCL. IVA 7'338.50</p>
+<p>IVA 594.42</p>
+<p>TOTALE DA PAGARE CHF 7'932.92</p>
+
+<p>RIEPILOGO IVA</p>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>IVA</th>
+      <th>IMPONIBILE</th>
+      <th>IVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.10%</td>
+      <td>7'338.50</td>
+      <td>594.42</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Condizioni di pagamento: 30 giorni netto</p>
+<p>Vi preghiamo di versare CHF 7'932.92 entro il 08.03.25 sul conto CH68 3121 0602 5126 3437 1.</p>
+<p>Ringraziando per la fiducia, porgiamo distinti saluti.</p>
+
+<hr />
+
+<p>Custodia Ceresio Sagl<br>Via Generale Guisan 66<br>6815 Melide</p>
+
+<p>T +41 (0)74 362 75 90<br>E ufficio@custodia-ceresio.ch<br>www.custodia-ceresio.ch</p>
+
+<p>IDI/IVA: CHE-201.942.489 IVA</p>
+
+<p>Foro competente: Melide.</p>
+
+<hr />
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="width: 30%;">
+
+<h3>Ricevuta</h3>
+
+<p>Conto / Pagabile a<br>CH68 3121 0602 5126 3437 1<br>Custodia Ceresio Sagl<br>Via Generale Guisan 66<br>CH-6815 Melide</p>
+
+<p>Riferimento<br>72 61768 09883 47756 52124 92268</p>
+
+<p>Pagabile da<br>Elsinore Research AG<br>Austrasse 39<br>CH-4052 Basel</p>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Valuta</th>
+      <th>Importo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CHF</td>
+      <td>7 932.92</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Punto di accettazione</p>
+
+</div>
+
+<div style="width: 30%;">
+
+<h3>Sezione pagamento</h3>
+
+<p>![image](image_1.png)</p>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Valuta</th>
+      <th>Importo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CHF</td>
+      <td>7 932.92</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+<div style="width: 30%;">
+
+<p>Conto / Pagabile a<br>CH68 3121 0602 5126 3437 1<br>Custodia Ceresio Sagl<br>Via Generale Guisan 66<br>CH-6815 Melide</p>
+
+<p>Riferimento<br>72 61768 09883 47756 52124 92268</p>
+
+<p>Informazioni supplementari<br>Fattura 0013/2025</p>
+
+<p>Pagabile da<br>Elsinore Research AG<br>Austrasse 39<br>CH-4052 Basel</p>
+
+</div>
+
+</div>

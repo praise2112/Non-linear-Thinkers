@@ -1,0 +1,150 @@
+1/2
+
+<div style="background-color: #7a28d8; color: white; padding: 20px;">
+
+**Rodrigues & Alves Unipessoal Lda.**  
+Rua da Igreja, 13  
+1990-207 Lisboa  
+Portugal  
+
+T +351 211 416 650  
+E-mail info@rodrigues-alves.com  
+W www.rodrigues-alves.com
+
+</div>
+
+---
+
+**INVOICE NO:** 0001/2025
+
+Rodrigues & Alves Unipessoal Lda. · Rua da Igreja, 13 · 1990-207 Lisboa
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+Lisboa, 12-01-2025
+
+---
+
+## Tax Invoice
+
+Thank you for your order. We invoice you as follows:
+
+SERVICE PERIOD 01-12-2024 – 31-12-2024 · ORDERED ON 28-11-2024
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>PARTICULARS</th>
+      <th>PART NO.</th>
+      <th>QTY</th>
+      <th>UOM</th>
+      <th>RATE</th>
+      <th>AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Alloy surcharge<br>07-01-2025 · Delivery note DN 186024</td>
+      <td>ROD-100</td>
+      <td>1,00</td>
+      <td>flat</td>
+      <td>39,00</td>
+      <td>EUR 39,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Alloy surcharge<br>02-01-2025 · Delivery note DN 425054</td>
+      <td>ROD-100</td>
+      <td>1,00</td>
+      <td>flat</td>
+      <td>39,00</td>
+      <td>EUR 39,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Stainless steel sheet 1.4301, 3 mm<br>30-12-2024 · Delivery note DN 979430</td>
+      <td>ROD-920</td>
+      <td>48,75</td>
+      <td>kg</td>
+      <td>6,80</td>
+      <td>EUR 331,50</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Stainless steel sheet 1.4301, 3 mm<br>30-12-2024 · Delivery note DN 720112</td>
+      <td>ROD-920</td>
+      <td>1,20</td>
+      <td>kg</td>
+      <td>6,80</td>
+      <td>EUR 8,16</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Stainless steel sheet 1.4301, 3 mm<br>28-12-2024 · Delivery note DN 698624</td>
+      <td>ROD-920</td>
+      <td>7,25</td>
+      <td>kg</td>
+      <td>6,80</td>
+      <td>EUR 49,30</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Stainless steel sheet 1.4301, 3 mm<br>05-01-2025 · Delivery note DN 136607</td>
+      <td>ROD-920</td>
+      <td>75,00</td>
+      <td>kg</td>
+      <td>6,80</td>
+      <td>EUR 510,00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+**VAT SUMMARY**
+
+<table>
+  <thead>
+    <tr>
+      <th>TAX RATE</th>
+      <th>BASE</th>
+      <th>VAT AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1%</td>
+      <td>976,96</td>
+      <td>79,13</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+**NET AMOUNT** 976,96  
+**VAT AMOUNT** 79,13  
+**INVOICE TOTAL** EUR 1.056,09
+
+---
+
+Rodrigues & Alves Unipessoal Lda. · Rua da Igreja, 13 · 1990-207 Lisboa · T +351 211 416 650 · E-mail info@rodrigues-alves.com · W www.rodrigues-alves.com · SWISS UID: CHE-706.039.010 MWST · NIF PT207797390
+
+DUE BY: 01-02-2025
+
+BANKING  
+ACCOUNT: PT50433646783337692308526  
+SWIFT/BIC: HNJNPTQK
+
+![image](image_1.png)
+
+---
+
+Rodrigues & Alves Unipessoal Lda. · Rua da Igreja, 13 · 1990-207 Lisboa · T +351 211 416 650 · E-mail info@rodrigues-alves.com · W www.rodrigues-alves.com · SWISS UID: CHE-706.039.010 MWST · NIF PT207797390
+
+2/2

@@ -1,0 +1,489 @@
+1/3
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 10px; height: 80px; background-color: #00A651; border-radius: 5px;"></div>
+  <div style="font-size: 20px; font-weight: bold; color: #00A651;">Donau Getränke</div>
+</div>
+
+<div style="text-align: right;">
+  <div style="font-weight: bold; font-size: 16px;">Donau Getränke GmbH</div>
+  <div>Stadtstraße 14</div>
+  <div>1100 Wien</div>
+  <div>Österreich</div>
+  <div style="margin-top: 10px;">
+    <div>Telefon +43 865 116286</div>
+    <div>Mail info@donau-getraenke.at</div>
+    <div>www.donau-getraenke.at</div>
+  </div>
+</div>
+
+</div>
+
+---
+
+Donau Getränke GmbH · Stadtstraße 14 · 1100 Wien
+
+**Elsinore Research AG**
+
+*Buchhaltung*
+
+Austrasse 39
+
+4052 Basel
+
+Schweiz
+
+---
+
+## Rechnung
+
+**Ausstellungsdatum** 1. März 2026 · **Kundenummer** 93029 · **Geliefert am** 24. Februar 2026 ·  
+**Ihre Referenz** 4520557472 · **Beleg-Nr.** 0016/2026
+
+Für die erbrachten Leistungen berechnen wir Ihnen:
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Code</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl</th>
+      <th>Stückpreis</th>
+      <th>USt.-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>DON-652</td>
+      <td>Servicepersonal Anlass</td>
+      <td>2,00 Std.</td>
+      <td>46,50</td>
+      <td>A</td>
+      <td>93,00 €</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>DON-983</td>
+      <td>Mineralwasser 6 x 1.5 l</td>
+      <td>2,00 Stk</td>
+      <td>20,50</td>
+      <td>B</td>
+      <td>41,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">15. Februar 2026 · Lieferschein 11534-6</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>DON-983</td>
+      <td>Mineralwasser 6 x 1.5 l</td>
+      <td>200,00 Stk</td>
+      <td>20,50</td>
+      <td>B</td>
+      <td>4.100,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">18. Februar 2026 · Lieferschein 58909-6</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>DON-978</td>
+      <td>Früchtekorb Büro</td>
+      <td>5,00 Stk</td>
+      <td>35,50</td>
+      <td>B</td>
+      <td>177,50 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">17. Februar 2026 · Lieferschein 44753-4</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>DON-978</td>
+      <td>Früchtekorb Büro</td>
+      <td>1,00 Stk</td>
+      <td>35,50</td>
+      <td>B</td>
+      <td>35,50 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">24. Februar 2026 · Lieferschein 56818-6</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>DON-978</td>
+      <td>Früchtekorb Büro</td>
+      <td>120,00 Stk</td>
+      <td>35,50</td>
+      <td>B</td>
+      <td>4.260,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">15. Februar 2026 · Lieferschein 51005-6</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>18,60 kg</td>
+      <td>28,00</td>
+      <td>B</td>
+      <td>520,80 €</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between; font-size: 12px;">
+
+<div>
+  Donau Getränke GmbH<br>
+  Stadtstraße 14<br>
+  1100 Wien
+</div>
+
+<div>
+  Telefon +43 865 116286<br>
+  Mail info@donau-getraenke.at<br>
+  www.donau-getraenke.at
+</div>
+
+<div>
+  <strong>Konto/IBAN:</strong><br>
+  AT81 6740 8677 4701 2926<br>
+  <strong>BIC:</strong> OXVNATED
+</div>
+
+<div>
+  <strong>UID (CH):</strong><br>
+  CHE-950.279.642 MWST
+</div>
+
+<div>
+  <strong>USt-IdNr.</strong><br>
+  ATU49467241<br>
+  <strong>Firmenbuch FN</strong><br>
+  351305F
+</div>
+
+</div>
+
+2/3
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Code</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl</th>
+      <th>Stückpreis</th>
+      <th>USt.-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8</td>
+      <td>DON-383</td>
+      <td>Gipfeli, 50 Stück</td>
+      <td>15,00 Stk</td>
+      <td>52,00</td>
+      <td>B</td>
+      <td>780,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">12. Februar 2026 · Lieferschein 20213-1</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>DON-383</td>
+      <td>Gipfeli, 50 Stück</td>
+      <td>100,00 Stk</td>
+      <td>52,00</td>
+      <td>B</td>
+      <td>5.200,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">24. Februar 2026 · Lieferschein 94253-3</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>DON-383</td>
+      <td>Gipfeli, 50 Stück</td>
+      <td>1,00 Stk</td>
+      <td>52,00</td>
+      <td>B</td>
+      <td>52,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">24. Februar 2026 · Lieferschein 26544-5</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>DON-591</td>
+      <td>Frischgemüse Saisonmix</td>
+      <td>750,00 kg</td>
+      <td>5,20</td>
+      <td>B</td>
+      <td>3.900,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">20. Februar 2026 · Lieferschein 27398-6</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>DON-591</td>
+      <td>Frischgemüse Saisonmix</td>
+      <td>12,50 kg</td>
+      <td>5,20</td>
+      <td>B</td>
+      <td>65,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">19. Februar 2026 · Lieferschein 39230-3</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>DON-591</td>
+      <td>Frischgemüse Saisonmix</td>
+      <td>150,00 kg</td>
+      <td>5,20</td>
+      <td>B</td>
+      <td>780,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">24. Februar 2026 · Lieferschein 88527-7</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>DON-591</td>
+      <td>Frischgemüse Saisonmix</td>
+      <td>18,60 kg</td>
+      <td>5,20</td>
+      <td>B</td>
+      <td>96,72 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">21. Februar 2026 · Lieferschein 29175-9</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>DON-344</td>
+      <td>Sandwichplatte, 20 Stück</td>
+      <td>6,00 Stk</td>
+      <td>62,00</td>
+      <td>B</td>
+      <td>372,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">16. Februar 2026 · Lieferschein 30984-0</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>DON-344</td>
+      <td>Sandwichplatte, 20 Stück</td>
+      <td>8,00 Stk</td>
+      <td>62,00</td>
+      <td>B</td>
+      <td>496,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">12. Februar 2026 · Lieferschein 51766-8</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>DON-344</td>
+      <td>Sandwichplatte, 20 Stück</td>
+      <td>25,00 Stk</td>
+      <td>62,00</td>
+      <td>B</td>
+      <td>1.550,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">12. Februar 2026 · Lieferschein 78038-0</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>DON-729</td>
+      <td>Orangensaft frisch gepresst</td>
+      <td>60,00 l</td>
+      <td>5,15</td>
+      <td>B</td>
+      <td>309,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">23. Februar 2026 · Lieferschein 80115-6</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>DON-729</td>
+      <td>Orangensaft frisch gepresst</td>
+      <td>1,00 l</td>
+      <td>5,15</td>
+      <td>B</td>
+      <td>5,15 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">22. Februar 2026 · Lieferschein 60775-3</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>DON-729</td>
+      <td>Orangensaft frisch gepresst</td>
+      <td>5,00 l</td>
+      <td>5,15</td>
+      <td>B</td>
+      <td>25,75 €</td>
+    </tr>
+  </tbody>
+</table>
+
+Donau Getränke GmbH  
+Stadtstraße 14  
+1100 Wien  
+
+Telefon +43 865 116286  
+Mail info@donau-getraenke.at  
+www.donau-getraenke.at  
+
+Konto/IBAN:  
+AT81 6740 8677 4701 2926  
+BIC: OXVNATED  
+
+UID (CH):  
+CHE-950.279.642 MWST  
+
+USt-IdNr.  
+ATU49467241  
+Firmenbuch FN  
+351305F
+
+3/3
+
+<table>
+  <thead>
+    <tr>
+      <th>Position Code</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl</th>
+      <th>Stückpreis</th>
+      <th>USt.-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="6">17. Februar 2026 · Lieferschein 44723-1</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>DON-729 Orangensaft frisch gepresst</td>
+      <td>208,00 l</td>
+      <td>5,15</td>
+      <td>B</td>
+      <td>1.071,20 €</td>
+    </tr>
+    <tr>
+      <td colspan="6">16. Februar 2026 · Lieferschein 44219-4</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>DON-963 Kaffeebohnen 1 kg</td>
+      <td>48,00 Stk</td>
+      <td>28,00</td>
+      <td>B</td>
+      <td>1.344,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="6">17. Februar 2026 · Lieferschein 39544-5</td>
+    </tr>
+    <tr>
+      <td>23</td>
+      <td>DON-963 Kaffeebohnen 1 kg</td>
+      <td>6,00 Stk</td>
+      <td>28,00</td>
+      <td>B</td>
+      <td>168,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="6">24. Februar 2026 · Lieferschein 14875-0</td>
+    </tr>
+    <tr>
+      <td>24</td>
+      <td>DON-963 Kaffeebohnen 1 kg</td>
+      <td>12,00 Stk</td>
+      <td>28,00</td>
+      <td>B</td>
+      <td>336,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="6">16. Februar 2026 · Lieferschein 59614-1</td>
+    </tr>
+  </tbody>
+</table>
+
+A = USt. 8,1 %    B = USt. 2,6 %
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">Steuerbeträge</th>
+      <th rowspan="2">Total exkl. USt.</th>
+      <th rowspan="2">25.778,62</th>
+    </tr>
+    <tr>
+      <th>USt.-Satz</th>
+      <th>Bemessungsgrundlage</th>
+      <th>USt.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1 %</td>
+      <td>93,00</td>
+      <td>7,53</td>
+      <td>USt.</td>
+      <td>675,36</td>
+    </tr>
+    <tr>
+      <td>2,6 %</td>
+      <td>25.685,62</td>
+      <td>667,83</td>
+      <td>Summe brutto</td>
+      <td>26.453,98 €</td>
+    </tr>
+  </tbody>
+</table>
+
+Fälligkeit: 21. März 2026
+
+![image](image_1.png)
+
+---
+
+Donau Getränke GmbH  
+Stadtstraße 14  
+1100 Wien  
+
+Telefon +43 865 116286  
+Mail info@donau-getraenke.at  
+www.donau-getraenke.at  
+
+Konto/IBAN:  
+AT81 6740 8677 4701 2926  
+BIC: OXVNATED  
+
+UID (CH):  
+CHE-950.279.642 MWST  
+
+USt-IdNr.  
+ATU49467241  
+Firmenbuch FN  
+351305F

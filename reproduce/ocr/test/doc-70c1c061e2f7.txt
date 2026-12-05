@@ -1,0 +1,73 @@
+# Mottier & Brunier
+
+**Mottier & Brunier SA**  
+Chemin de Maillefer 107  
+1018 Lausanne  
+Switzerland  
+
+T +41 (0)33 963 25 74  
+Email billing@mottier-brunier.ch  
+W www.mottier-brunier.ch  
+
+---
+
+**Elsinore Research AG**  
+Finance Department  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+
+---
+
+## Tax Invoice
+
+PO number 78674/45 · Period 01.11.25 – 30.11.25 · Ordered on 07.11.25 · Contact S. Bettex · Invoice date 08.12.25 · Pay by 07.01.26 · Invoice # 2025-0007
+
+<table>
+  <thead>
+    <tr>
+      <th>Service</th>
+      <th>Qty.</th>
+      <th>Price</th>
+      <th>VAT rate</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Graphic design and typesetting<br>MOT-386</td>
+      <td>12 hr</td>
+      <td>99.00</td>
+      <td>8.1%</td>
+      <td>1'188.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="text-align: right; margin-top: 10px;">
+  <table>
+    <tr>
+      <td>Net total</td>
+      <td>CHF 1'188.00</td>
+    </tr>
+    <tr>
+      <td>VAT 8.1% on 1'188.00</td>
+      <td>96.23</td>
+    </tr>
+    <tr>
+      <td><strong>Invoice total</strong></td>
+      <td><strong>CHF 1'284.23</strong></td>
+    </tr>
+  </table>
+</div>
+
+Net 30 days
+
+**Payment details**  
+Bank account: CH2428318282635553843
+
+Kind regards
+
+---
+
+Mottier & Brunier SA · Chemin de Maillefer 107 · 1018 Lausanne · T +41 (0)33 963 25 74 · Email billing@mottier-brunier.ch · W www.mottier-brunier.ch · VAT No.: CHE-277.145.166 MWST

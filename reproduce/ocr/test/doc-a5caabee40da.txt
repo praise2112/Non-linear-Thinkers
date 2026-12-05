@@ -1,0 +1,233 @@
+Seite 1/2
+
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #f5f5f5; border-radius: 8px;">
+
+<div style="display: flex; align-items: center;">
+  <div style="width: 60px; height: 60px; background-color: #d35400; color: white; display: flex; justify-content: center; align-items: center; font-size: 24px; font-weight: bold; border-radius: 5px; margin-right: 15px;">
+    SW
+  </div>
+  <div>
+    <strong>Schnyder Werbetechnik GmbH</strong><br>
+    Rosenweg 131<br>
+    8610 Uster<br>
+    Schweiz
+  </div>
+</div>
+
+<div style="text-align: right;">
+  Tel. +41 87 588 60 09<br>
+  Mail kontakt@schnyder-werbetechnik.ch<br>
+  W www.schnyder-werbetechnik.ch
+</div>
+
+</div>
+
+<div style="display: flex; justify-content: space-between; margin-top: 30px;">
+
+<div style="border: 2px solid #d35400; padding: 15px; width: 45%;">
+
+<table>
+  <thead>
+    <tr>
+      <th>Leistungszeitraum</th>
+      <th>2026-01-01 – 2026-01-31</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kundennummer</td>
+      <td>C59688</td>
+    </tr>
+    <tr>
+      <td>Lieferschein-Nr.</td>
+      <td>9845893</td>
+    </tr>
+    <tr>
+      <td>Rechnungsnummer</td>
+      <td>0010/2026</td>
+    </tr>
+    <tr>
+      <td>Belegdatum</td>
+      <td>2026-02-28</td>
+    </tr>
+    <tr>
+      <td>Fälligkeitsdatum</td>
+      <td>2026-03-30</td>
+    </tr>
+  </tbody>
+</table>
+
+
+</div>
+
+<div style="width: 50%;">
+
+Schnyder Werbetechnik GmbH · Rosenweg 131 · 8610 Uster
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Schweiz  
+
+UID Kunde: CHE-030.006.295 MWST
+
+</div>
+
+</div>
+
+# Rechnung
+
+<table>
+  <thead>
+    <tr>
+      <th>Nr.</th>
+      <th>Artikelbezeichnung</th>
+      <th>Artikel</th>
+      <th>Anzahl</th>
+      <th>ME</th>
+      <th>Preis/ Einheit Fr.</th>
+      <th>Steuersatz</th>
+      <th>Gesamt Fr.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Visitenkarten, 500 Stück</td>
+      <td>SCH-169</td>
+      <td>1'000.00</td>
+      <td>Stück</td>
+      <td>47.50</td>
+      <td>8.1 %</td>
+      <td>47'500.–</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Messewand 3 x 2.5 m</td>
+      <td>SCH-720</td>
+      <td>6.00</td>
+      <td>Stück</td>
+      <td>1'150.00</td>
+      <td>8.1 %</td>
+      <td>6'900.–</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Inserat Fachzeitschrift, halbe Seite</td>
+      <td>SCH-315</td>
+      <td>1.00</td>
+      <td>PA</td>
+      <td>2'700.00</td>
+      <td>8.1 %</td>
+      <td>2'700.–</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Grafik und Satz</td>
+      <td>SCH-590</td>
+      <td>0.75</td>
+      <td>h</td>
+      <td>135.00</td>
+      <td>8.1 %</td>
+      <td>101.25</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+
+<div style="width: 50%;">
+
+**Steuerbeträge**
+
+<table>
+  <thead>
+    <tr>
+      <th>Steuersatz</th>
+      <th>Nettobetrag</th>
+      <th>MWST</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>57'201.25</td>
+      <td>4'633.30</td>
+    </tr>
+  </tbody>
+</table>
+
+
+</div>
+
+<div style="width: 50%; text-align: right;">
+
+Total exkl. MWST 57'201.25  
+MWST 4'633.30  
+**Total inkl. MWST 61'834.55 Fr.**
+
+</div>
+
+</div>
+
+Wir bitten Sie, den Betrag von 61'834.55 Fr. bis 2026-03-30 auf CH24 2634 3250 5030 1597 8 zu überweisen.
+
+Freundliche Grüsse
+
+---
+
+Schnyder Werbetechnik GmbH  
+Rosenweg 131  
+8610 Uster  
+
+Tel. +41 87 588 60 09  
+Mail kontakt@schnyder-werbetechnik.ch  
+W www.schnyder-werbetechnik.ch  
+
+UID: CHE-761.635.450 MWST  
+Gerichtsstand ist Uster.
+
+Empfangsschein
+
+Konto / Zahlbar an  
+CH24 2634 3250 5030 1597 8  
+Schnyder Werbetechnik GmbH  
+Rosenweg 131  
+CH-8610 Uster  
+
+Referenz  
+RF88 3298 2715 8100  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 61 834.55  
+
+Annahmestelle
+
+---
+
+Zahlteil
+
+Konto / Zahlbar an  
+CH24 2634 3250 5030 1597 8  
+Schnyder Werbetechnik GmbH  
+Rosenweg 131  
+CH-8610 Uster  
+
+Referenz  
+RF88 3298 2715 8100  
+
+Zusätzliche Informationen  
+Rechnung 0010/2026  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 61 834.55

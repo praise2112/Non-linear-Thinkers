@@ -1,0 +1,222 @@
+1/2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 10px; height: 80px; background-color: #00A651; border-radius: 5px;"></div>
+  <div style="font-size: 20px; font-weight: bold; color: #00A651;">Donau Getränke</div>
+</div>
+
+<div style="text-align: right;">
+  <div style="font-weight: bold;">Donau Getränke GmbH</div>
+  <div>Stadtstraße 14</div>
+  <div>1100 Wien</div>
+  <div>Österreich</div>
+  <div style="margin-top: 10px;">
+    <div>Telefon +43 865 116286</div>
+    <div>Mail info@donau-getraenke.at</div>
+    <div>www.donau-getraenke.at</div>
+  </div>
+</div>
+
+</div>
+
+---
+
+Donau Getränke GmbH · Stadtstraße 14 · 1100 Wien
+
+**Elsinore Research AG**
+
+Buchhaltung
+
+Austrasse 39
+
+4052 Basel
+
+Schweiz
+
+---
+
+## Rechnung
+
+Ausstellungsdatum 1. Januar 2026 · Kundennummer 93029 · Geliefert am 26. Dezember 2025
+
+· Ihre Referenz 4521375652
+
+Für die erbrachten Leistungen berechnen wir Ihnen:
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Code</th>
+      <th>Artikelbezeichnung</th>
+      <th>Anzahl</th>
+      <th>Stückpreis</th>
+      <th>USt.-Satz</th>
+      <th>Gesamtpreis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>DON-978</td>
+      <td>Früchtekorb Büro</td>
+      <td>100,00 Stk</td>
+      <td>35,50</td>
+      <td>A</td>
+      <td>3.550,00 €</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>DON-963</td>
+      <td>Kaffeebohnen 1 kg</td>
+      <td>2,00 Stk</td>
+      <td>28,00</td>
+      <td>A</td>
+      <td>56,00 €</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>7,25 kg</td>
+      <td>28,00</td>
+      <td>A</td>
+      <td>203,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">19. Dezember 2025 · Lieferschein 67671-4</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>2.480,00 kg</td>
+      <td>28,00</td>
+      <td>A</td>
+      <td>69.440,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">19. Dezember 2025 · Lieferschein 25365-3</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>18,60 kg</td>
+      <td>28,00</td>
+      <td>A</td>
+      <td>520,80 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">17. Dezember 2025 · Lieferschein 23273-6</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>DON-506</td>
+      <td>Gruyère AOP</td>
+      <td>1.250,00 kg</td>
+      <td>28,00</td>
+      <td>A</td>
+      <td>35.000,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="7">24. Dezember 2025 · Lieferschein 43686-4</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>DON-729</td>
+      <td>Orangensaft frisch gepresst</td>
+      <td>20,00 l</td>
+      <td>5,15</td>
+      <td>A</td>
+      <td>103,00 €</td>
+    </tr>
+  </tbody>
+</table>
+
+A = USt. 2,6 %
+
+---
+
+<div style="display: flex; justify-content: space-between; font-size: 12px;">
+
+<div>
+  Donau Getränke GmbH<br>
+  Stadtstraße 14<br>
+  1100 Wien
+</div>
+
+<div>
+  Telefon +43 865 116286<br>
+  Mail info@donau-getraenke.at<br>
+  www.donau-getraenke.at
+</div>
+
+<div>
+  Konto/IBAN:<br>
+  AT81 6740 8677 4701 2926<br>
+  BIC: OXVNATED
+</div>
+
+<div>
+  UID (CH):<br>
+  CHE-950.279.642 MMST
+</div>
+
+<div>
+  USt-IdNr.<br>
+  ATU49467241<br>
+  Firmenbuch FN<br>
+  351305F
+</div>
+
+</div>
+
+2/2
+
+## Steuerbeträge
+
+<table>
+  <tr>
+    <th>USt.-Satz</th>
+    <th>Bemessungsgrundlage</th>
+    <th>USt.</th>
+  </tr>
+  <tr>
+    <td>2,6 %</td>
+    <td>108.872,80</td>
+    <td>2.830,69</td>
+  </tr>
+</table>
+
+Total exkl. USt. 108.872,80  
+USt. 2.830,69  
+**Summe brutto 111.703,49 €**
+
+Fälligkeit: 21. Januar 2026
+
+![image](image_1.png)
+
+---
+
+Donau Getränke GmbH  
+Stadtstraße 14  
+1100 Wien  
+
+Telefon +43 865 116286  
+Mail info@donau-getraenke.at  
+www.donau-getraenke.at  
+
+Konto/IBAN:  
+AT81 6740 8677 4701 2926  
+BIC: OXVNATED  
+
+UID (CH):  
+CHE-950.279.642 MWST  
+
+USt-IdNr.  
+ATU49467241  
+Firmenbuch FN  
+351305F

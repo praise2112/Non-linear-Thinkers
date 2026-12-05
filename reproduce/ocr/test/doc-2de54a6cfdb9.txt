@@ -1,0 +1,143 @@
+Seite 1 von 2
+
+# Thurgau Technik AG
+
+Feldstrasse 136  
+CH-8580 Amriswil
+
+Tel. +41 27 984 97 34 · Mail info@thurgau-technik.ch · Internet www.thurgau-technik.ch
+
+---
+
+## Elsinore Research AG
+
+Buchhaltung  
+Austrasse 39  
+CH-4052 Basel
+
+Amriswil, 21.05.2026
+
+# Faktura 0001/2026
+
+Abrechnungsperiode 01.04.2026 – 30.04.2026 · Ihre Kundennummer 28101
+
+Sehr geehrte Damen und Herren
+
+Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
+
+<table>
+  <thead>
+    <tr>
+      <th>Nr.</th>
+      <th>Leistung</th>
+      <th>Artikelnummer</th>
+      <th>Anz.</th>
+      <th>Einzelpreis</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Netzwerk-Switch 24 Ports</td>
+      <td>THU-580</td>
+      <td>250.00 Stk.</td>
+      <td>1’050.00</td>
+      <td>CHF 262’500.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Steuerleitung 5 x 1.5 mm²</td>
+      <td>THU-854</td>
+      <td>25.00 Meter</td>
+      <td>3.80</td>
+      <td>CHF 95.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Induktiver Näherungssensor</td>
+      <td>THU-622</td>
+      <td>250.00 Stk.</td>
+      <td>100.00</td>
+      <td>CHF 25’000.00</td>
+    </tr>
+  </tbody>
+</table>
+
+MWST-Übersicht
+
+<table>
+  <thead>
+    <tr>
+      <th>MWST %</th>
+      <th>Basis</th>
+      <th>Steuer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.10%</td>
+      <td>287’595.00</td>
+      <td>23’295.20</td>
+    </tr>
+  </tbody>
+</table>
+
+Total netto 287’595.00  
+Steuer 23’295.20  
+**Total CHF 310’890.20**
+
+Bitte begleichen Sie den Betrag innert 14 Tagen.
+
+Fälligkeitsdatum: 04.06.2026
+
+Mit freundlichen Grüssen
+
+---
+
+Thurgau Technik AG · Feldstrasse 136 · 8580 Amriswil · Tel. +41 27 984 97 34 · Mail info@thurgau-technik.ch · Internet www.thurgau-technik.ch · UID-Nr.: CHE-778.082.660 MWST
+
+Empfangsschein
+
+Konto / Zahlbar an  
+CH12 3050 7456 2097 1607 2  
+Thurgau Technik AG  
+Feldstrasse 136  
+CH-8580 Amriswil  
+
+Referenz  
+97 20436 31178 74596 59337 80883  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 310 890.20  
+
+Annahmestelle
+
+---
+
+Zahlteil
+
+Konto / Zahlbar an  
+CH12 3050 7456 2097 1607 2  
+Thurgau Technik AG  
+Feldstrasse 136  
+CH-8580 Amriswil  
+
+Referenz  
+97 20436 31178 74596 59337 80883  
+
+Zusätzliche Informationen  
+Faktura 0001/2026  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 310 890.20

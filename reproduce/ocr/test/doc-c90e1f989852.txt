@@ -1,0 +1,270 @@
+1/2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Baselbiet Food Service AG**
+
+Alpenstrasse 4  
+4133 Pratteln  
+Switzerland
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+T +41 (0)45 816 85 71  
+E invoices@baselbiet-food-service.ch  
+W www.baselbiet-food-service.ch
+
+</div>
+
+</div>
+
+---
+
+Baselbiet Food Service AG · Alpenstrasse 4 · 4133 Pratteln
+
+**Elsinore Research AG**  
+*Finance Department*  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+Pratteln, 2025-01-12
+
+# Tax Invoice
+
+---
+
+**Invoice #**  
+0001/2025
+
+---
+
+Thank you for your order. We invoice you as follows:
+
+Billing period 2024-12-01 – 2024-12-31 · Order date 2024-12-15
+
+<table>
+  <thead>
+    <tr>
+      <th>Details</th>
+      <th>Qty.</th>
+      <th>UoM</th>
+      <th>Rate</th>
+      <th>VAT %</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Delivery flat fee<br>BAS-565<br>2025-01-07 · Delivery no. 54375-5</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>20.00</td>
+      <td>2.6%</td>
+      <td>20.00</td>
+    </tr>
+    <tr>
+      <td>Freshly squeezed orange juice<br>BAS-640<br>2024-12-30 · Delivery no. 25136-0</td>
+      <td>5</td>
+      <td>L</td>
+      <td>5.10</td>
+      <td>2.6%</td>
+      <td>25.50</td>
+    </tr>
+    <tr>
+      <td>Event service staff<br>BAS-330<br>2024-12-31 · Delivery no. 83905-8</td>
+      <td>4</td>
+      <td>hr</td>
+      <td>49.50</td>
+      <td>8.1%</td>
+      <td>198.00</td>
+    </tr>
+    <tr>
+      <td>Event service staff<br>BAS-330<br>2025-01-04 · Delivery no. 33366-0</td>
+      <td>0.75</td>
+      <td>hr</td>
+      <td>49.50</td>
+      <td>8.1%</td>
+      <td>37.13</td>
+    </tr>
+    <tr>
+      <td>Event service staff<br>BAS-330<br>2025-01-08 · Delivery no. 29041-8</td>
+      <td>3</td>
+      <td>hr</td>
+      <td>49.50</td>
+      <td>8.1%</td>
+      <td>148.50</td>
+    </tr>
+    <tr>
+      <td>Event service staff<br>BAS-330<br>2025-01-07 · Delivery no. 30701-6</td>
+      <td>3</td>
+      <td>hr</td>
+      <td>49.50</td>
+      <td>8.1%</td>
+      <td>148.50</td>
+    </tr>
+    <tr>
+      <td>Croissants, pack of 50<br>BAS-207</td>
+      <td>1</td>
+      <td>units</td>
+      <td>38.00</td>
+      <td>2.6%</td>
+      <td>38.00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Baselbiet Food Service AG  
+Alpenstrasse 4  
+4133 Pratteln
+
+T +41 (0)45 816 85 71  
+E invoices@baselbiet-food-service.ch  
+W www.baselbiet-food-service.ch
+
+VAT No.: CHE-602.113.724 VAT  
+Place of jurisdiction: Pratteln.
+
+2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>Details</th>
+      <th>Qty. UoM</th>
+      <th>Rate</th>
+      <th>VAT %</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2025-01-01 · Delivery no. 20315-2</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Croissants, pack of 50<br>BAS-207</td>
+      <td>1 units</td>
+      <td>38.00</td>
+      <td>2.6%</td>
+      <td>38.00</td>
+    </tr>
+    <tr>
+      <td>2024-12-29 · Delivery no. 75480-0</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Croissants, pack of 50<br>BAS-207</td>
+      <td>2 units</td>
+      <td>38.00</td>
+      <td>2.6%</td>
+      <td>76.00</td>
+    </tr>
+    <tr>
+      <td>2025-01-09 · Delivery no. 95166-1</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Sandwich platter, 20 pieces<br>BAS-293</td>
+      <td>20 units</td>
+      <td>62.50</td>
+      <td>2.6%</td>
+      <td>1'250.00</td>
+    </tr>
+    <tr>
+      <td>2025-01-03 · Delivery no. 64752-3</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Sandwich platter, 20 pieces<br>BAS-293</td>
+      <td>3 units</td>
+      <td>62.50</td>
+      <td>2.6%</td>
+      <td>187.50</td>
+    </tr>
+    <tr>
+      <td>2025-01-09 · Delivery no. 20159-1</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Gruyère cheese<br>BAS-249</td>
+      <td>750 kg</td>
+      <td>24.50</td>
+      <td>2.6%</td>
+      <td>18'375.00</td>
+    </tr>
+    <tr>
+      <td>2025-01-06 · Delivery no. 11268-7</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Gruyère cheese<br>BAS-249</td>
+      <td>4.8 kg</td>
+      <td>24.50</td>
+      <td>2.6%</td>
+      <td>117.60</td>
+    </tr>
+    <tr>
+      <td>2025-01-08 · Delivery no. 75957-4</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td colspan="4">Total before VAT</td>
+      <td>CHF 20'659.73</td>
+    </tr>
+    <tr>
+      <td colspan="4">Plus VAT 2.6% on 20'127.60</td>
+      <td>523.32</td>
+    </tr>
+    <tr>
+      <td colspan="4">Plus VAT 8.1% on 532.13</td>
+      <td>43.10</td>
+    </tr>
+    <tr>
+      <td colspan="4">Invoice total</td>
+      <td>CHF 21'226.15</td>
+    </tr>
+  </tbody>
+</table>
+
+Due date: 2025-03-13
+
+---
+
+Baselbiet Food Service AG  
+Alpenstrasse 4  
+4133 Pratteln  
+
+T +41 (0)45 816 85 71  
+E invoices@baselbiet-food-service.ch  
+W www.baselbiet-food-service.ch  
+
+VAT No.: CHE-602.113.724 VAT  
+Place of jurisdiction: Pratteln.

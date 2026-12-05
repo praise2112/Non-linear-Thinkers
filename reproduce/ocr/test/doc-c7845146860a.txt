@@ -1,0 +1,267 @@
+Page 1/2
+
+# Shannon Teelecom Ltd
+
+114 Church Street  
+Limerick V94 T9PX  
+Ireland
+
+Telephone +41 (0)94 981 61 83 · E-mail billing@shannon-teelecom.ch · www.shannon-teelecom.ch
+
+---
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+**DELIVERY NOTE** LS-127498  
+**SERVICE PERIOD** 1 July 2025 – 31 July 2025
+
+---
+
+## VAT Invoice
+
+**DATE** 18 August 2025  
+**PAYMENT DUE** 17 September 2025  
+**INVOICE NUMBER** 00067
+
+Thank you for your order. We invoice you as follows:
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM</th>
+      <th>DESCRIPTION</th>
+      <th>CODE</th>
+      <th>QUANTITY</th>
+      <th>UNIT COST EUR</th>
+      <th>NET AMOUNT EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Activation fee</td>
+      <td>SHA-441</td>
+      <td>1.00 LS</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>10 Gbit/s fibre internet</td>
+      <td>SHA-547</td>
+      <td>1.00 month(s)</td>
+      <td>350.00</td>
+      <td>350.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">10 August 2025 · Delivery note LS-104782</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>10 Gbit/s fibre internet</td>
+      <td>SHA-547</td>
+      <td>3.00 month(s)</td>
+      <td>350.00</td>
+      <td>1 050.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">15 August 2025 · Delivery note LS-919304</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Business unlimited mobile plan</td>
+      <td>SHA-845</td>
+      <td>12.00 month(s)</td>
+      <td>68.50</td>
+      <td>822.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">14 August 2025 · Delivery note LS-223203</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Business unlimited mobile plan</td>
+      <td>SHA-845</td>
+      <td>6.00 month(s)</td>
+      <td>68.50</td>
+      <td>411.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">8 August 2025 · Delivery note LS-900609</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Business unlimited mobile plan</td>
+      <td>SHA-845</td>
+      <td>2.00 month(s)</td>
+      <td>68.50</td>
+      <td>137.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">3 August 2025 · Delivery note LS-134336</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Business unlimited mobile plan</td>
+      <td>SHA-845</td>
+      <td>1.00 month(s)</td>
+      <td>68.50</td>
+      <td>68.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">11 August 2025 · Delivery note LS-924332</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Business unlimited mobile plan</td>
+      <td>SHA-845</td>
+      <td>1.00 month(s)</td>
+      <td>68.50</td>
+      <td>68.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">8 August 2025 · Delivery note LS-320048</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Business unlimited mobile plan</td>
+      <td>SHA-845</td>
+      <td>1.00 month(s)</td>
+      <td>68.50</td>
+      <td>68.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">14 August 2025 · Delivery note LS-155245</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Business unlimited mobile plan</td>
+      <td>SHA-845</td>
+      <td>1.00 month(s)</td>
+      <td>68.50</td>
+      <td>68.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">6 August 2025 · Delivery note LS-257275</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>EU roaming charges</td>
+      <td>SHA-772</td>
+      <td>1.00 LS</td>
+      <td>26.50</td>
+      <td>26.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">14 August 2025 · Delivery note LS-445495</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>EU roaming charges</td>
+      <td>SHA-772</td>
+      <td>1.00 LS</td>
+      <td>26.50</td>
+      <td>26.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">13 August 2025 · Delivery note LS-530951</td>
+    </tr>
+  </tbody>
+</table>
+
+Shannon Teelecom Ltd · 114 Church Street · Limerick V94 T9PX · Telephone +41 (0)94 981 61 83 · E-mail billing@shannon-teelecom.ch · www.shannon-teelecom.ch · **UID/VAT**: CHE-018.425.020 VAT · Place of jurisdiction: Ecublens VD.
+
+Page 2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM</th>
+      <th>DESCRIPTION</th>
+      <th>CODE</th>
+      <th>QUANTITY</th>
+      <th>UNIT COST EUR</th>
+      <th>NET AMOUNT EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>13</td>
+      <td>EU roaming charges<br>10 August 2025 · Delivery note LS-564910</td>
+      <td>SHA-772</td>
+      <td>1.00 LS</td>
+      <td>26.50</td>
+      <td>26.50</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>EU roaming charges<br>9 August 2025 · Delivery note LS-889245</td>
+      <td>SHA-772</td>
+      <td>1.00 LS</td>
+      <td>26.50</td>
+      <td>26.50</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>EU roaming charges<br>12 August 2025 · Delivery note LS-377139</td>
+      <td>SHA-772</td>
+      <td>1.00 LS</td>
+      <td>26.50</td>
+      <td>26.50</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>EU roaming charges<br>3 August 2025 · Delivery note LS-775414</td>
+      <td>SHA-772</td>
+      <td>1.00 LS</td>
+      <td>26.50</td>
+      <td>26.50</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tr>
+    <td>TOTAL EXCL. VAT</td>
+    <td>3 463.00</td>
+    <td rowspan="3">VAT BREAKDOWN</td>
+  </tr>
+  <tr>
+    <td>VAT AMOUNT</td>
+    <td>280.50</td>
+  </tr>
+  <tr>
+    <td>TOTAL INCL. VAT</td>
+    <td>EUR 3 743.50</td>
+  </tr>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT</th>
+      <th>BASE</th>
+      <th>VAT AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.10%</td>
+      <td>3 463.00</td>
+      <td>280.50</td>
+    </tr>
+  </tbody>
+</table>
+
+**REMIT TO**
+
+IBAN: CH39 2169 0862 3517 4294 1
+
+Thank you for your business.
+
+---
+
+Shannon Teelecom Ltd · 114 Church Street · Limerick V94 T9PX · Telephone +41 (0)94 981 61 83 · E-mail billing@shannon-teelecom.ch · www.shannon-teelecom.ch · UID/VAT: CHE-018.425.020 VAT · Place of jurisdiction: Ecublens VD.

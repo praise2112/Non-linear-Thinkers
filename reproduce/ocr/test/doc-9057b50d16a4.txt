@@ -1,0 +1,177 @@
+1/2
+
+<div align="center">
+
+![image](image_1.png)
+
+**Tecnica Mombelli SA**
+
+Via Bellinzoa 46
+
+CH-6928 Manno
+
+Tel 012 230 81 58   E-mail info@tecnica-mombelli.com   Sito www.tecnica-mombelli.com
+
+</div>
+
+---
+
+Tecnica Mombelli SA · Via Bellinzoa 46 · 6928 Manno
+
+**Elsinore Research AG**
+
+*Alla c.a. contabilità fornitori*
+
+Austrasse 39
+
+CH-4052 Basel
+
+---
+
+## Fattura
+
+DATA EMISSIONE 19.05.25
+
+SCADENZA 18.06.25
+
+N. FATTURA 00108
+
+Gentili Signori,
+
+PRATICA GESTITA DA T. Pedrazzini
+
+<table>
+  <thead>
+    <tr>
+      <th>RIGA</th>
+      <th>ARTICOLO</th>
+      <th>ARTICOLO</th>
+      <th>QTÀ</th>
+      <th>UNITÀ</th>
+      <th>PREZZO CHF</th>
+      <th>TOTALE CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>TEC-455</td>
+      <td>Servomotore 1,5 kW</td>
+      <td>3</td>
+      <td>pz.</td>
+      <td>700.00</td>
+      <td>2'100.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div align="center">
+
+**CASTelletto IVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>ALIQUOTA</th>
+      <th>IMPONIBILE</th>
+      <th>IMPOSTA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>2'100.00</td>
+      <td>170.10</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+<div align="right">
+
+<table>
+  <tbody>
+    <tr>
+      <td>SUBTOTALE</td>
+      <td>2'100.00</td>
+    </tr>
+    <tr>
+      <td>IMPOSTA</td>
+      <td>170.10</td>
+    </tr>
+    <tr>
+      <td>IMPORTO TOTALE</td>
+      <td>CHF 2'270.10</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+Condizioni di pagamento: 30 giorni netto
+
+Ringraziando per la fiducia, porgiamo distinti saluti.
+
+---
+
+Tecnica Mombelli SA
+
+Via Bellinzoa 46
+
+6928 Manno
+
+Tel 012 230 81 58
+
+E-mail info@tecnica-mombelli.com
+
+Sito www.tecnica-mombelli.com
+
+IDI/IVA: CHE-036.818.831 IVA
+
+Ricevuta
+
+Conto / Pagabile a  
+CH90 3166 6636 4760 7768 5  
+Tecnica Mombelli SA  
+Via Bellinzola 46  
+CH-6928 Manno  
+
+Riferimento  
+65 96492 14684 80328 38400 19092  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       2 270.10  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+![image](image_1.png)
+
+Conto / Pagabile a  
+CH90 3166 6636 4760 7768 5  
+Tecnica Mombelli SA  
+Via Bellinzola 46  
+CH-6928 Manno  
+
+Riferimento  
+65 96492 14684 80328 38400 19092  
+
+Informazioni supplementari  
+Fattura 00108  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       2 270.10

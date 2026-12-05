@@ -1,0 +1,161 @@
+# Placement Schiltz S.à r.l.
+
+133, Route de Luxembourg  
+8070 Bertrange  
+Luxembourg
+
+T +352 01 36 30  
+E-mail admin@placement-schiltz.lu  
+www.placement-schiltz.lu
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange
+
+**Elsinore Research AG**  
+*Service comptabilité*  
+Austrasse 39  
+4052 Basel  
+Suisse  
+IDE CLIENT: CHE-030.006.295 TVA
+
+---
+
+## Facture
+
+<table>
+  <tr>
+    <th>DATE DE FACTURE</th>
+    <th>PAYABLE JUSQU'AU</th>
+    <th>FACTURE N°</th>
+  </tr>
+  <tr>
+    <td>06.08.2025</td>
+    <td>26.08.2025</td>
+    <td>0025/2025</td>
+  </tr>
+</table>
+
+Nous vous remercions de votre commande et vous facturons :
+
+LIVRÉ LE 28.07.2025 · N° DE LIVRAISON BL110897 · INTERLOCUTEUR M. Bernard
+
+<table>
+  <thead>
+    <tr>
+      <th>LIBELLÉ</th>
+      <th>ARTICLE</th>
+      <th>QUANTITÉ</th>
+      <th>P.U.</th>
+      <th>MONTANT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Forfait de frais de montage<br><small>24.07.2025 · N° de livraison BL895931</small></td>
+      <td>PLA-618</td>
+      <td>1 jours</td>
+      <td>85,50</td>
+      <td>85,50 €</td>
+    </tr>
+    <tr>
+      <td>Forfait de frais de montage<br><small>26.07.2025 · N° de livraison BL840848</small></td>
+      <td>PLA-618</td>
+      <td>1 jours</td>
+      <td>85,50</td>
+      <td>85,50 €</td>
+    </tr>
+    <tr>
+      <td>Forfait de frais de montage<br><small>28.07.2025 · N° de livraison BL207562</small></td>
+      <td>PLA-618</td>
+      <td>4 jours</td>
+      <td>85,50</td>
+      <td>342,00 €</td>
+    </tr>
+    <tr>
+      <td>Forfait de frais de montage<br><small>21.07.2025 · N° de livraison BL269562</small></td>
+      <td>PLA-618</td>
+      <td>0,5 jours</td>
+      <td>85,50</td>
+      <td>42,75 €</td>
+    </tr>
+    <tr>
+      <td>Forfait de frais de montage<br><small>24.07.2025 · N° de livraison BL354394</small></td>
+      <td>PLA-618</td>
+      <td>5 jours</td>
+      <td>85,50</td>
+      <td>427,50 €</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange · T +352 01 36 30 · E-mail admin@placement-schiltz.lu · www.placement-schiltz.lu · IDE SUISSE: CHE-167.624.861 TVA · N° TVA LU52180801 · R.C.S. Luxembourg B959414 · Siège social : Bertrange
+
+<table>
+  <thead>
+    <tr>
+      <th>LIBELLÉ</th>
+      <th>ARTICLE</th>
+      <th>QUANTITÉ</th>
+      <th>P.U.</th>
+      <th>MONTANT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Collaborateur temporaire aide de production</td>
+      <td>PLA-444</td>
+      <td>20 h</td>
+      <td>43,00</td>
+      <td>860,00 €</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tr>
+    <td>MONTANT HTVA</td>
+    <td>1 843,25</td>
+  </tr>
+  <tr>
+    <td>MONTANT DE LA TVA</td>
+    <td>149,30</td>
+  </tr>
+  <tr>
+    <td>TOTAL TTC</td>
+    <td>1 992,55 €</td>
+  </tr>
+</table>
+
+**VENTILATION DE LA TVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>TAUX</th>
+      <th>MONTANT HTVA</th>
+      <th>MONTANT DE LA TVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1%</td>
+      <td>1 843,25</td>
+      <td>149,30</td>
+    </tr>
+  </tbody>
+</table>
+
+Délai de paiement : 20 jours.
+
+Merci de virer 1 992,55 € d'ici au 26.08.2025 sur le compte LU974182276930382096.
+
+**COORDONNÉES DE PAIEMENT**
+
+BIC: RDMFLUWC
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange · T +352 01 36 30 · E-mail admin@placement-schiltz.lu · www.placement-schiltz.lu · IDE SUISSE: CHE-167.624.861 TVA · N° TVA LU52180801 · R.C.S. Luxembourg B959414 · Siège social : Bertrange

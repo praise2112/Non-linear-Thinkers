@@ -1,0 +1,166 @@
+Seite 1 von 2
+
+<div style="background-color: #f0fff0; padding: 20px; border-radius: 5px;">
+
+**Personaldienstleistungen Schnyder AG**
+
+Luzernerstrasse 108  
+8902 Urdorf  
+Schweiz
+
+T +41 (0)29 577 92 96  
+Mail verkauf@personaldienstleistungen-schnyder.ch  
+W www.personaldienstleistungen-schnyder.ch
+
+</div>
+
+Periode: 2025-03-01 – 2025-03-31  
+Bestelldatum: 2025-04-13  
+Kunden-Nr.: 654269
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Schweiz  
+Ihre UID: CHE-030.006.295
+
+Urdorf, 2025-04-29
+
+# Rechnung 2025-0017
+
+Rechnungsnummer 2025-0017  
+Fällig am 2025-06-13
+
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+
+<table>
+  <thead>
+    <tr>
+      <th>Pos.</th>
+      <th>Art.-Nr.</th>
+      <th>Leistung</th>
+      <th>Mng.</th>
+      <th>Ansatz CHF</th>
+      <th>Gesamtpreis CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>PER-808</td>
+      <td>Vermittlungshonorar Festanstellung</td>
+      <td>1 PA</td>
+      <td>15'500.00</td>
+      <td>15'500.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>PER-529</td>
+      <td>Temporärmitarbeiter Elektroniker<br>2025-04-08 · Lieferung Nr. 4737742</td>
+      <td>1 h</td>
+      <td>81.50</td>
+      <td>81.50</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>PER-529</td>
+      <td>Temporärmitarbeiter Elektroniker<br>2025-04-08 · Lieferung Nr. 3880584</td>
+      <td>0.25 h</td>
+      <td>81.50</td>
+      <td>20.38</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>PER-529</td>
+      <td>Temporärmitarbeiter Elektroniker<br>2025-04-16 · Lieferung Nr. 8942824</td>
+      <td>80 h</td>
+      <td>81.50</td>
+      <td>6'520.00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>PER-529</td>
+      <td>Temporärmitarbeiter Elektroniker<br>2025-04-16 · Lieferung Nr. 7162782</td>
+      <td>8 h</td>
+      <td>81.50</td>
+      <td>652.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Total exkl. MWST 22'773.88  
+MWST 8.10% auf 22'773.88 1'844.68  
+**Totalbetrag CHF 24'618.56**
+
+Zahlbar innert 45 Tagen netto.
+
+Mit freundlichen Grüssen
+
+---
+
+Personaldienstleistungen Schnyder AG  
+Luzernerstrasse 108  
+8902 Urdorf
+
+T +41 (0)29 577 92 96  
+Mail verkauf@personaldienstleistungen-schnyder.ch  
+W www.personaldienstleistungen-schnyder.ch
+
+Gerichtsstand ist Urdorf.
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+
+<div style="width: 30%; border-right: 1px dotted #000; padding-right: 10px;">
+
+### Empfangsschein
+
+**Konto / Zahlbar an**  
+CH93 2950 0363 4512 5525 2  
+Personaldienstleistungen Schnyder AG  
+Luzernerstrasse 108  
+CH-8902 Urdorf  
+
+**Zahlbar durch**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+---
+
+**Währung**  **Betrag**  
+CHF          24 618.56  
+
+*Annahmestelle*
+
+</div>
+
+<div style="width: 30%; border-right: 1px dotted #000; padding-right: 10px;">
+
+### Zahlteil
+
+![image](image_1.png)
+
+**Währung**  **Betrag**  
+CHF          24 618.56  
+
+</div>
+
+<div style="width: 30%; padding-left: 10px;">
+
+**Konto / Zahlbar an**  
+CH93 2950 0363 4512 5525 2  
+Personaldienstleistungen Schnyder AG  
+Luzernerstrasse 108  
+CH-8902 Urdorf  
+
+**Zusätzliche Informationen**  
+Rechnung 2025-0017  
+
+**Zahlbar durch**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+</div>
+
+</div>

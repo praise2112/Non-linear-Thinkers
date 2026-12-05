@@ -1,0 +1,158 @@
+# Fiori Ofelia
+
+## Fiori Ofelia Sagl
+
+Via Stazione 71  
+6532 Castione  
+Svizzera
+
+Tel. 024 808 24 86  
+E amministrazione@fiori-ofelia.ch  
+Sito www.fiori-ofelia.ch
+
+---
+
+Fiori Ofelia Sagl · Via Stazione 71 · 6532 Castione
+
+**Elsinore Research AG**  
+Contabilità fornitori  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+N. IVA cliente: CHE-030.006.295
+
+---
+
+## Fattura 00034
+
+Data ordine 28 giugno 2025 · Vostro ordine 4560053828 · Data 20 luglio 2025 · Scadenza 19 agosto 2025
+
+<table>
+  <thead>
+    <tr>
+      <th>Riga</th>
+      <th>Descrizione</th>
+      <th>Cod. art.</th>
+      <th>Qtà</th>
+      <th>U.M.</th>
+      <th>Prezzo unitario</th>
+      <th>IVA</th>
+      <th>Totale</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Pratoline, ciotola<br>5 luglio 2025 · Documento di trasporto LS-220441</td>
+      <td>FIO-938</td>
+      <td>3</td>
+      <td>pz.</td>
+      <td>16.00</td>
+      <td>2.6%</td>
+      <td>48.-</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Ruta in vaso<br>10 luglio 2025 · Documento di trasporto LS-340655</td>
+      <td>FIO-266</td>
+      <td>1</td>
+      <td>pz.</td>
+      <td>11.00</td>
+      <td>2.6%</td>
+      <td>11.-</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Viole del pensiero, ciotola<br>28 giugno 2025 · Documento di trasporto LS-616774</td>
+      <td>FIO-597</td>
+      <td>120</td>
+      <td>pz.</td>
+      <td>13.50</td>
+      <td>2.6%</td>
+      <td>1'620.-</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Cura delle piante in sede<br>7 luglio 2025 · Documento di trasporto LS-271244</td>
+      <td>FIO-990</td>
+      <td>16</td>
+      <td>ora/e</td>
+      <td>87.00</td>
+      <td>8.1%</td>
+      <td>1'392.-</td>
+    </tr>
+  </tbody>
+</table>
+
+Totale escl. IVA CHF 3'071.-  
+IVA 2.6% su 1'679.- 43.65  
+IVA 8.1% su 1'392.- 112.75  
+**Totale fattura CHF 3'227.40**
+
+---
+
+Condizioni di pagamento: 30 giorni netto
+
+Ringraziando per la fiducia, porgiamo distinti saluti.
+
+---
+
+Fiori Ofelia Sagl  
+Via Stazione 71  
+6532 Castione
+
+Tel. 024 808 24 86  
+E amministrazione@fiori-ofelia.ch  
+Sito www.fiori-ofelia.ch
+
+IDI: CHE-339.478.259  
+Foro competente: Castione.
+
+Ricevuta
+
+Conto / Pagabile a  
+CH03 3020 9031 0067 3476 9  
+Fiori Ofelia Sagl  
+Via Stazione 71  
+CH-6532 Castione  
+
+Riferimento  
+28 32521 40233 96343 36550 95000  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       3 227.40  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+![image](image_1.png)
+
+Valuta    Importo  
+CHF       3 227.40  
+
+---
+
+Conto / Pagabile a  
+CH03 3020 9031 0067 3476 9  
+Fiori Ofelia Sagl  
+Via Stazione 71  
+CH-6532 Castione  
+
+Riferimento  
+28 32521 40233 96343 36550 95000  
+
+Informazioni supplementari  
+Fattura 00034  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

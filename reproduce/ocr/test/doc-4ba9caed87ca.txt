@@ -1,0 +1,171 @@
+# Moreau & Fils
+
+**Moreau & Fils SNC**  
+Chemin des Écoliers 5  
+CH-1950 Sion  
+N° TVA: CHE-395.252.547  
+
+Tél. +41 (0)33 005 21 64  
+E facturation@moreau-fils.ch  
+Web www.moreau-fils.ch  
+
+---
+
+**DATE DE FACTURATION** 12.03.2025  
+**N° DE COMMANDE** 967956  
+**VOTRE CONTACT** S. Blanc  
+**RÉF. FACTURE** 2025-0007  
+
+**Elsinore Research AG**  
+Austrasse 39  
+CH-4052 Basel  
+
+---
+
+## Facture
+
+Madame, Monsieur,
+
+Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :
+
+<table>
+  <thead>
+    <tr>
+      <th>PRESTATION</th>
+      <th>QTÉ.</th>
+      <th>UNITÉ</th>
+      <th>PRIX UNITAIRE CHF</th>
+      <th>TVA</th>
+      <th>TOTAL CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Service selon prescriptions du constructeur<br>BUG-354<br>25.02.2025 · BL n° DN 716645</td>
+      <td>1</td>
+      <td>fft</td>
+      <td>940.00</td>
+      <td>8.1 %</td>
+      <td>940.00</td>
+    </tr>
+    <tr>
+      <td>Service selon prescriptions du constructeur<br>BUG-354<br>23.02.2025 · BL n° DN 911469</td>
+      <td>1</td>
+      <td>fft</td>
+      <td>940.00</td>
+      <td>8.1 %</td>
+      <td>940.00</td>
+    </tr>
+    <tr>
+      <td>Main-d'œuvre mécanicien<br>BUG-371<br>28.02.2025 · BL n° DN 740905</td>
+      <td>7.5</td>
+      <td>hrs</td>
+      <td>120.00</td>
+      <td>8.1 %</td>
+      <td>900.00</td>
+    </tr>
+    <tr>
+      <td>Main-d'œuvre mécanicien<br>BUG-371<br>28.02.2025 · BL n° DN 792695</td>
+      <td>160</td>
+      <td>hrs</td>
+      <td>120.00</td>
+      <td>8.1 %</td>
+      <td>19'200.00</td>
+    </tr>
+    <tr>
+      <td>Main-d'œuvre mécanicien<br>BUG-371<br>02.03.2025 · BL n° DN 774558</td>
+      <td>6</td>
+      <td>hrs</td>
+      <td>120.00</td>
+      <td>8.1 %</td>
+      <td>720.00</td>
+    </tr>
+    <tr>
+      <td>Main-d'œuvre mécanicien<br>BUG-371<br>22.02.2025 · BL n° DN 791727</td>
+      <td>7.5</td>
+      <td>hrs</td>
+      <td>120.00</td>
+      <td>8.1 %</td>
+      <td>900.00</td>
+    </tr>
+    <tr>
+      <td>Main-d'œuvre mécanicien<br>BUG-371<br>21.02.2025 · BL n° DN 370217</td>
+      <td>8</td>
+      <td>hrs</td>
+      <td>120.00</td>
+      <td>8.1 %</td>
+      <td>960.00</td>
+    </tr>
+    <tr>
+      <td>Main-d'œuvre mécanicien<br>BUG-371<br>21.02.2025 · BL n° DN 929187</td>
+      <td>24</td>
+      <td>hrs</td>
+      <td>120.00</td>
+      <td>8.1 %</td>
+      <td>2'880.00</td>
+    </tr>
+  </tbody>
+</table>
+
+**MONTANT NET** 27'440.00  
+**TVA À 8.1 % SUR 27'440.00** 2'222.64  
+**TOTAL** CHF 29'662.64  
+
+Payable à 14 jours net.  
+**ÉCHÉANCE:** 26.03.2025
+
+Meilleures salutations
+
+For juridique : Sion.
+
+---
+
+### Récépissé
+
+**Compte / Payable à**  
+CH97 3110 7900 1788 9910 6  
+Moreau & Fils SNC  
+Chemin des Écoliers 5  
+CH-1950 Sion  
+
+**Référence**  
+97 86093 27555 12558 26046 88518  
+
+**Payable par**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie** CHF  
+**Montant** 29 662.64  
+
+*Point de dépôt*
+
+---
+
+### Section paiement
+
+**Compte / Payable à**  
+CH97 3110 7900 1788 9910 6  
+Moreau & Fils SNC  
+Chemin des Écoliers 5  
+CH-1950 Sion  
+
+**Référence**  
+97 86093 27555 12558 26046 88518  
+
+**Informations supplémentaires**  
+Facture 2025-0007  
+
+**Payable par**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie** CHF  
+**Montant** 29 662.64  
+
+![image](image_1.png)
+
+
+Note: The QR code image is represented as a placeholder since actual image data cannot be extracted or rendered in Markdown. In practice, you would replace the placeholder with the actual QR code image file or base64 data if needed.

@@ -1,0 +1,329 @@
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #f5f5f5; border-radius: 8px; margin-bottom: 20px;">
+  <div style="display: flex; align-items: center;">
+    ![image](image_1.png)
+    <div>
+      <strong>Klettgau Insurance GmbH</strong><br />
+      Allmendstrasse 80<br />
+      8212 Neuhausen am Rheinfall<br />
+      Switzerland
+    </div>
+  </div>
+  <div style="text-align: right;">
+    Tel. 063 559 0193<br />
+    E-mail finance@klettgau-insurance.ch<br />
+    Web www.klettgau-insurance.ch
+  </div>
+</div>
+
+<div style="display: flex; justify-content: space-between; margin-bottom: 40px;">
+  <div>
+    <strong>Period</strong> 01.01.2026 – 31.01.2026<br />
+    <strong>Client ID</strong> K-14627<br />
+    <strong>Account manager</strong> L. Achermann
+  </div>
+  <div>
+    <strong>Elsinore Research AG</strong><br />
+    Austrasse 39<br />
+    4052 Basel<br />
+    Switzerland
+  </div>
+</div>
+
+# VAT Invoice
+
+**Issue date** 28.02.2026 · **Pay by** 29.04.2026 · **Invoice No** 2026-0010
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Item</th>
+      <th>Product code</th>
+      <th>Item</th>
+      <th>Qty.</th>
+      <th>Rate</th>
+      <th>VAT</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>SYR-761</td>
+      <td>Temporary worker, production assistant<br>22.02.2026 · Delivery no. BL128454</td>
+      <td>3 hours</td>
+      <td>43.00</td>
+      <td>8.1%</td>
+      <td>EUR 129.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>SYR-761</td>
+      <td>Temporary worker, production assistant<br>16.02.2026 · Delivery no. BL866328</td>
+      <td>120 hours</td>
+      <td>43.00</td>
+      <td>8.1%</td>
+      <td>EUR 5'160.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>SYR-761</td>
+      <td>Temporary worker, production assistant<br>27.02.2026 · Delivery no. BL360091</td>
+      <td>8 hours</td>
+      <td>43.00</td>
+      <td>8.1%</td>
+      <td>EUR 344.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>SYR-761</td>
+      <td>Temporary worker, production assistant<br>27.02.2026 · Delivery no. BL645083</td>
+      <td>120 hours</td>
+      <td>43.00</td>
+      <td>8.1%</td>
+      <td>EUR 5'160.00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>SYR-761</td>
+      <td>Temporary worker, production assistant<br>21.02.2026 · Delivery no. BL210333</td>
+      <td>40 hours</td>
+      <td>43.00</td>
+      <td>8.1%</td>
+      <td>EUR 1'720.00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>SYR-349</td>
+      <td>Permanent placement fee<br>27.02.2026 · Delivery no. BL718070</td>
+      <td>1 lump sum</td>
+      <td>19'500.00</td>
+      <td>8.1%</td>
+      <td>EUR 19'500.00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>SYR-349</td>
+      <td>Permanent placement fee<br>20.02.2026 · Delivery no. BL501425</td>
+      <td>1 lump sum</td>
+      <td>19'500.00</td>
+      <td>8.1%</td>
+      <td>EUR 19'500.00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>SYR-349</td>
+      <td>Permanent placement fee<br>15.02.2026 · Delivery no. BL337155</td>
+      <td>1 lump sum</td>
+      <td>19'500.00</td>
+      <td>8.1%</td>
+      <td>EUR 19'500.00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician<br>21.02.2026 · Delivery no. BL721850</td>
+      <td>3 hours</td>
+      <td>82.50</td>
+      <td>8.1%</td>
+      <td>EUR 247.50</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician<br>21.02.2026 · Delivery no. BL512808</td>
+      <td>8 hours</td>
+      <td>82.50</td>
+      <td>8.1%</td>
+      <td>EUR 660.00</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician<br>25.02.2026 · Delivery no. BL782920</td>
+      <td>4 hours</td>
+      <td>82.50</td>
+      <td>8.1%</td>
+      <td>EUR 330.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px; padding-top: 20px; border-top: 1px solid #ccc;">
+  <div>
+    Klettgau Insurance GmbH<br />
+    Allmendstrasse 80<br />
+    8212 Neuhausen am Rheinfall
+  </div>
+  <div>
+    Tel. 063 559 0193<br />
+    E-mail finance@klettgau-insurance.ch<br />
+    Web www.klettgau-insurance.ch
+  </div>
+  <div>
+    <strong>Bank account:</strong> CH10 1200 9816 9957 0059 6<br />
+    <strong>Remittance reference:</strong> RF05 8687 4381 7007
+  </div>
+  <div>
+    <strong>UID:</strong> CHE-284.421.555 VAT<br />
+    <strong>Place of jurisdiction:</strong> Neuhausen am Rheinfall.
+  </div>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Product code</th>
+      <th>Item</th>
+      <th>Qty.</th>
+      <th>Rate</th>
+      <th>VAT</th>
+      <th>Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12</td>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician<br>19.02.2026 · Delivery no. BL639974</td>
+      <td>0.75 hours</td>
+      <td>82.50</td>
+      <td>8.1 %</td>
+      <td>EUR 61.88</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician<br>22.02.2026 · Delivery no. BL256658</td>
+      <td>10 hours</td>
+      <td>82.50</td>
+      <td>8.1 %</td>
+      <td>EUR 825.00</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>SYR-610</td>
+      <td>Temporary worker, electronics technician<br>25.02.2026 · Delivery no. BL100463</td>
+      <td>5 hours</td>
+      <td>82.50</td>
+      <td>8.1 %</td>
+      <td>EUR 412.50</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>SYR-881</td>
+      <td>Overtime surcharge 25 %<br>23.02.2026 · Delivery no. BL974451</td>
+      <td>160 hours</td>
+      <td>20.00</td>
+      <td>8.1 %</td>
+      <td>EUR 3'200.00</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>SYR-881</td>
+      <td>Overtime surcharge 25 %<br>23.02.2026 · Delivery no. BL998224</td>
+      <td>40 hours</td>
+      <td>20.00</td>
+      <td>8.1 %</td>
+      <td>EUR 800.00</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>SYR-881</td>
+      <td>Overtime surcharge 25 %<br>18.02.2026 · Delivery no. BL119511</td>
+      <td>1.5 hours</td>
+      <td>20.00</td>
+      <td>8.1 %</td>
+      <td>EUR 30.00</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>SYR-881</td>
+      <td>Overtime surcharge 25 %<br>21.02.2026 · Delivery no. BL616929</td>
+      <td>3 hours</td>
+      <td>20.00</td>
+      <td>8.1 %</td>
+      <td>EUR 60.00</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>SYR-881</td>
+      <td>Overtime surcharge 25 %<br>19.02.2026 · Delivery no. BL937188</td>
+      <td>8 hours</td>
+      <td>20.00</td>
+      <td>8.1 %</td>
+      <td>EUR 160.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+  <div style="width: 45%;">
+    <strong>VAT summary</strong><br>
+    <table>
+      <thead>
+        <tr>
+          <th>VAT</th>
+          <th>Net</th>
+          <th>Tax</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>8.1 %</td>
+          <td>77'799.88</td>
+          <td>6'301.79</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="width: 45%;">
+    <table>
+      <tbody>
+        <tr>
+          <td>Subtotal</td>
+          <td>77'799.88</td>
+        </tr>
+        <tr>
+          <td>Tax</td>
+          <td>6'301.79</td>
+        </tr>
+        <tr>
+          <td><strong>Amount due</strong></td>
+          <td><strong>EUR 84'101.67</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div style="margin-top: 40px; display: flex; align-items: center;">
+  ![image](image_1.png)
+  <span>Scan to pay</span>
+</div>
+
+<div style="margin-top: 200px; border-top: 1px solid #ccc; padding-top: 20px; display: flex; justify-content: space-between;">
+  <div>
+    Klettgau Insurance GmbH<br>
+    Allmendstrasse 80<br>
+    8212 Neuhausen am Rheinfall
+  </div>
+  <div>
+    Tel. 063 559 01 93<br>
+    E-mail<br>
+    finance@klettgau-insurance.ch<br>
+    Web www.klettgau-insurance.ch
+  </div>
+  <div>
+    <strong>Bank account:</strong><br>
+    CH10 1200 9816 9957 0059 6<br>
+    <strong>Remittance reference:</strong><br>
+    RF05 8687 4381 7007
+  </div>
+  <div>
+    <strong>UID:</strong><br>
+    CHE-284.421.555 VAT<br>
+    <strong>Place of jurisdiction:</strong><br>
+    Neuhausen am Rheinfall.
+  </div>
+</div>

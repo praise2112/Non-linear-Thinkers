@@ -1,0 +1,159 @@
+1/2
+
+<div style="background-color: #6a1b9a; color: white; padding: 20px;">
+
+**Vogel Befestigungstechnik GmbH**
+
+Moosstrasse 71  
+CH-4600 Olten
+
+Tel. +41 (0)53 543 98 15  
+E rechnungen@vogel-befestigungstechnik.ch  
+W www.vogel-befestigungstechnik.ch
+
+</div>
+
+**Elsinore Research AG**  
+z. Hd. Kreditorenbuchhaltung  
+Austrasse 39  
+CH-4052 Basel
+
+Ihre Referenz PO-192382  
+Kunden-Nr. 21.649  
+Sachbearbeitung M. Huber
+
+# Faktura 0045/2025
+
+Fakturadatum 21.11.25  
+Fälligkeit 21.12.25  
+Rechnungsnummer 0045/2025
+
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Artikelnummer</th>
+      <th>Bezeichnung</th>
+      <th>Mng.</th>
+      <th>Einh.</th>
+      <th>Stückpreis</th>
+      <th>Steuersatz</th>
+      <th>Gesamt</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>VOG-519</td>
+      <td>Sicherheitsschuhe S3</td>
+      <td>5</td>
+      <td>Stk</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>700.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">14.11.25 · Lieferschein 81378-5</td>
+    </tr>
+    <tr>
+      <td>VOG-519</td>
+      <td>Sicherheitsschuhe S3</td>
+      <td>36</td>
+      <td>Stk</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>5'040.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">19.11.25 · Lieferschein 46598-7</td>
+    </tr>
+    <tr>
+      <td>VOG-324</td>
+      <td>Trennscheiben 125 mm Inox, 25 Stück</td>
+      <td>250</td>
+      <td>Stk</td>
+      <td>60.50</td>
+      <td>8.1 %</td>
+      <td>15'125.00</td>
+    </tr>
+    <tr>
+      <td>VOG-977</td>
+      <td>Schnittschutzhandschuhe, Paar</td>
+      <td>4</td>
+      <td>Stk</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>23.20</td>
+    </tr>
+    <tr>
+      <td colspan="7">07.11.25 · Lieferschein 33089-2</td>
+    </tr>
+    <tr>
+      <td>VOG-977</td>
+      <td>Schnittschutzhandschuhe, Paar</td>
+      <td>12</td>
+      <td>Stk</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>69.60</td>
+    </tr>
+    <tr>
+      <td colspan="7">18.11.25 · Lieferschein 85777-1</td>
+    </tr>
+    <tr>
+      <td>VOG-977</td>
+      <td>Schnittschutzhandschuhe, Paar</td>
+      <td>48</td>
+      <td>Stk</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>278.40</td>
+    </tr>
+    <tr>
+      <td colspan="7">09.11.25 · Lieferschein 85025-5</td>
+    </tr>
+  </tbody>
+</table>
+
+Vogel Befestigungstechnik GmbH  
+Moosstrasse 71  
+4600 Olten
+
+Tel. +41 (0)53 543 98 15  
+E rechnungen@vogel-befestigungstechnik.ch  
+W www.vogel-befestigungstechnik.ch
+
+MWST-Nr.: CHE-249.058.711 MWST  
+Gerichtsstand ist Olten.
+
+2/2
+
+<table>
+  <tr>
+    <td>Total exkl. MWST</td>
+    <td>Fr. 21'236.20</td>
+  </tr>
+  <tr>
+    <td>zuzüglich MWST 8.1 % auf 21'236.20</td>
+    <td>1'720.13</td>
+  </tr>
+  <tr>
+    <td style="background-color: #6a2c91; color: white; font-weight: bold;">Rechnungsbetrag</td>
+    <td style="background-color: #6a2c91; color: white; font-weight: bold;">Fr. 22'956.33</td>
+  </tr>
+</table>
+
+Mit freundlichen Grüssen
+
+---
+
+Vogel Befestigungstechnik GmbH  
+Moosstrasse 71  
+4600 Olten  
+
+Tel. +41 (0)53 543 98 15  
+E rechnungen@vogel-befestigungstechnik.ch  
+W www.vogel-befestigungstechnik.ch  
+
+MWST-Nr.: CHE-249.058.711 MWST  
+Gerichtsstand ist Olten.

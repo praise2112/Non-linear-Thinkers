@@ -1,0 +1,204 @@
+Page 1/2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 80px; background-color: #333; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">KW</div>
+  <div>
+    <strong>Kunz Waste Management GmbH</strong><br>
+    Sägereistrasse 16<br>
+    4900 Langenthal<br>
+    Switzerland
+  </div>
+</div>
+
+<div style="text-align: right;">
+  Telephone 070 797 25 59<br>
+  E-mail billing@kunz-waste-management.ch<br>
+  W www.kunz-waste-management.ch
+</div>
+
+</div>
+
+---
+
+**Date of supply** 13.06.2025
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+# Invoice 0025/2025
+
+**Date of issue** 18.06.2025  
+**Due date** 02.08.2025
+
+We are pleased to invoice you for the following:
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Service</th>
+      <th>Quantity</th>
+      <th>UoM</th>
+      <th>Unit cost</th>
+      <th>VAT rate</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Window cleaning<br>KUN-743</td>
+      <td>8</td>
+      <td>h</td>
+      <td>63.50</td>
+      <td>8.1 %</td>
+      <td>508.-</td>
+    </tr>
+    <tr>
+      <td>10 m³ container rental<br>KUN-842</td>
+      <td>1</td>
+      <td>months</td>
+      <td>140.00</td>
+      <td>8.1 %</td>
+      <td>140.-</td>
+    </tr>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>480</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>2'784.-</td>
+    </tr>
+    <tr>
+      <td>02.06.2025 · Delivery no. LS-405138</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>80</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>464.-</td>
+    </tr>
+    <tr>
+      <td>05.06.2025 · Delivery no. LS-585474</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>45</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>261.-</td>
+    </tr>
+    <tr>
+      <td>09.06.2025 · Delivery no. LS-604402</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Deep cleaning of production hall<br>KUN-413</td>
+      <td>365</td>
+      <td>m²</td>
+      <td>5.80</td>
+      <td>8.1 %</td>
+      <td>2'117.-</td>
+    </tr>
+    <tr>
+      <td>04.06.2025 · Delivery no. LS-361963</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="text-align: right; margin-top: 20px;">
+  <div style="display: flex; justify-content: space-between; align-items: center;">
+    <div>
+      Subtotal<br>
+      VAT at 8.1 % on 6'274.-
+    </div>
+    <div>
+      6'274.- Fr.<br>
+      508.19
+    </div>
+  </div>
+  <div style="background-color: #333; color: white; padding: 5px; font-weight: bold; text-align: center;">
+    Invoice total 6'782.19 Fr.
+  </div>
+</div>
+
+---
+
+Kunz Waste Management GmbH · Sägereistrasse 16 · 4900 Langenthal · Telephone 070 797 25 59 · E-mail billing@kunz-waste-management.ch · W www.kunz-waste-management.ch ·  
+Company UID: CHE-044.574.950 MWST · Place of jurisdiction: Langenthal.
+
+Receipt
+
+Account / Payable to  
+CH19 3161 6229 6881 3856 2  
+Kunz Waste Management GmbH  
+Sägereistrasse 16  
+CH-4900 Langenthal  
+
+Reference  
+48 20417 47564 31933 15983 98662  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 6 782.19  
+
+Acceptance point
+
+---
+
+Payment part
+
+![image](image_1.png)
+
+Currency Amount  
+CHF 6 782.19
+
+---
+
+Account / Payable to  
+CH19 3161 6229 6881 3856 2  
+Kunz Waste Management GmbH  
+Sägereistrasse 16  
+CH-4900 Langenthal  
+
+Reference  
+48 20417 47564 31933 15983 98662  
+
+Additional information  
+Invoice 0025/2025  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

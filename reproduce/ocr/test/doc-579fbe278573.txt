@@ -1,0 +1,171 @@
+Page 1/2
+
+<div style="background-color: #333; color: white; padding: 20px;">
+
+**Bovet Group Sàrl**
+
+**BG** Avenue de la Poste 28  
+1950 Sion  
+Switzerland
+
+T +41 (0)47 110 97 89  
+E info@bovet-group.ch  
+www.bovet-group.ch
+
+</div>
+
+Bovet Group Sàrl · Avenue de la Poste 28 · 1950 Sion
+
+**Elsinore Research AG**  
+*Accounts Payable*  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+Sion, 19 March 2026
+
+# VAT Invoice 2026-0005
+
+Your reference 92001/86  
+Dispatch note 4377077  
+Ordered on 23 February 2026  
+Due by 29 March 2026
+
+Please find below our invoice for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Quantity</th>
+      <th>Units</th>
+      <th>Price</th>
+      <th>Line total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Business liability premium<br><small>BOV-249</small></td>
+      <td>1</td>
+      <td>flat</td>
+      <td>2'700.00</td>
+      <td>2'700.00</td>
+    </tr>
+    <tr>
+      <td>Cargo insurance premium<br><small>BOV-336</small></td>
+      <td>1</td>
+      <td>flat</td>
+      <td>355.00</td>
+      <td>355.00</td>
+    </tr>
+    <tr>
+      <td>Machinery breakdown insurance premium<br><small>BOV-584</small></td>
+      <td>1</td>
+      <td>flat</td>
+      <td>4'250.00</td>
+      <td>4'250.00</td>
+    </tr>
+  </tbody>
+</table>
+
+**Tax summary**
+
+<table>
+  <thead>
+    <tr>
+      <th>Tax rate</th>
+      <th>Net amount</th>
+      <th>VAT amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0%</td>
+      <td>7'305.00</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Subtotal CHF 7'305.00  
+VAT amount 0.00  
+**Total due CHF 7'305.00**
+
+<div style="background-color: #333; color: white; padding: 10px; margin-top: 20px;">
+
+Bovet Group Sàrl  
+Avenue de la Poste 28  
+1950 Sion
+
+T +41 (0)47 110 97 89  
+E info@bovet-group.ch  
+www.bovet-group.ch
+
+</div>
+
+Page 2/2
+
+Payable within 10 days.
+
+Kindly remit CHF 7'305.00 to CH24 3058 7844 0889 9904 2 by 29 March 2026.
+
+Kind regards
+
+---
+
+Bovet Group Sàrl  
+Avenue de la Poste 28  
+1950 Sion
+
+T +41 (0)47 110 97 89  
+E info@bovet-group.ch  
+www.bovet-group.ch
+
+---
+
+### Receipt
+
+**Account / Payable to**  
+CH24 3058 7844 0889 9904 2  
+Bovet Group Sàrl  
+Avenue de la Poste 28  
+CH-1950 Sion
+
+**Reference**  
+79 64145 67744 31294 89188 84721
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Currency Amount**  
+CHF 7 305.00
+
+**Acceptance point**
+
+---
+
+### Payment part
+
+![image](image_1.png)
+
+**Account / Payable to**  
+CH24 3058 7844 0889 9904 2  
+Bovet Group Sàrl  
+Avenue de la Poste 28  
+CH-1950 Sion
+
+**Reference**  
+79 64145 67744 31294 89188 84721
+
+**Additional information**  
+VAT Invoice 2026-0005
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Currency Amount**  
+CHF 7 305.00

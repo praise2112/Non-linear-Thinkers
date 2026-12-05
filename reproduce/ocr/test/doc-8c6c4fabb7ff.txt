@@ -1,0 +1,175 @@
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="background-color: #00A651; color: white; padding: 10px; font-size: 24px; font-weight: bold; text-align: center;">
+    IJ
+  </div>
+  <div>
+    <strong>Imprimerie Jura Sàrl</strong><br>
+    Route de Lausanne 55<br>
+    CH-2800 Delémont
+  </div>
+</div>
+
+T 032 030 87 57 &nbsp;&nbsp; E-mail info@imprimerie-jura.ch &nbsp;&nbsp; Site www.imprimerie-jura.ch
+
+---
+
+<div style="text-align: right; margin-top: 40px;">
+  <strong>Elsinore Research AG</strong><br>
+  À l'att. de la comptabilité fournisseurs<br>
+  Austrasse 39<br>
+  CH-4052 Basel
+</div>
+
+<div style="text-align: right; margin-top: 40px;">
+  Delémont, 21.09.2024
+</div>
+
+# Facture 2024-0010
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <td><strong>Payable jusqu'au</strong><br>05.11.2024</td>
+    <td><strong>N° facture</strong><br>2024-0010</td>
+  </tr>
+</table>
+
+**Date de commande 10.09.2024**
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr>
+      <th>Réf.</th>
+      <th>Libellé</th>
+      <th>Qté.</th>
+      <th>Unité</th>
+      <th>Prix</th>
+      <th>Total ligne</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IMP-710</td>
+      <td>Mur d'exposition 3 x 2,5 m</td>
+      <td>100</td>
+      <td>pces</td>
+      <td>1'100.00</td>
+      <td>110'000.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">03.09.2024 · Bon de livraison 72925-9</td>
+    </tr>
+    <tr>
+      <td>IMP-693</td>
+      <td>Cartes de visite, 500 pièces</td>
+      <td>1</td>
+      <td>pces</td>
+      <td>46.50</td>
+      <td>46.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">10.09.2024 · Bon de livraison 50310-5</td>
+    </tr>
+    <tr>
+      <td>IMP-955</td>
+      <td>Graphisme et mise en page</td>
+      <td>32</td>
+      <td>heure(s)</td>
+      <td>135.00</td>
+      <td>4'320.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">14.09.2024 · Bon de livraison 83934-2</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%; margin-top: 20px;">
+  <tr>
+    <td>Total hors TVA</td>
+    <td>CHF 114'366.50</td>
+  </tr>
+  <tr>
+    <td>TVA à 8.1% sur 114'366.50</td>
+    <td>9'263.69</td>
+  </tr>
+  <tr>
+    <td><strong>Montant dû</strong></td>
+    <td><strong>CHF 123'630.19</strong></td>
+  </tr>
+</table>
+
+Paiement à 45 jours date de facture.
+
+Meilleures salutations
+
+---
+
+<div style="display: flex; justify-content: space-between; margin-top: 100px; padding-top: 20px; border-top: 1px solid #ccc;">
+  <div>
+    Imprimerie Jura Sàrl<br>
+    Route de Lausanne 55<br>
+    2800 Delémont
+  </div>
+  <div>
+    T 032 030 87 57<br>
+    E-mail info@imprimerie-jura.ch<br>
+    Site www.imprimerie-jura.ch
+  </div>
+  <div>
+    <strong>IDE:</strong> CHE-056.603.067
+  </div>
+  <div>
+    For juridique : Delémont.
+  </div>
+</div>
+
+---
+
+**Récépissé**
+
+Compte / Payable à  
+CH44 3006 9030 6647 9886 2  
+Imprimerie Jura Sàrl  
+Route de Lausanne 55  
+CH-2800 Delémont  
+
+Référence  
+38 93490 56372 87516 53313 16131  
+
+Payable par  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Monnaie Montant  
+CHF 123 630.19  
+
+Point de dépôt
+
+---
+
+**Section paiement**
+
+![image](image_1.png)
+
+Compte / Payable à  
+CH44 3006 9030 6647 9886 2  
+Imprimerie Jura Sàrl  
+Route de Lausanne 55  
+CH-2800 Delémont  
+
+Référence  
+38 93490 56372 87516 53313 16131  
+
+Informations supplémentaires  
+Facture 2024-0010  
+
+Payable par  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Monnaie Montant  
+CHF 123 630.19  
+
+---

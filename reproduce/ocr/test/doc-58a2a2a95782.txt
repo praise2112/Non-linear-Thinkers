@@ -1,0 +1,195 @@
+Pagina 1 di 2
+
+# Telecom Bianchi
+
+## Telecom Bianchi S.p.A.
+
+Via Milano, 150  
+23900 Lecco  
+Italia
+
+Tel. +39 02 97728094  E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it
+
+---
+
+**DATA PRESTAZIONE:** 20/06/2024  
+**VS. RIFERIMENTO:** 4537190226  
+**ORDINE DEL:** 18/05/2024
+
+**Elsinore Research AG**  
+Contabilità fornitori  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+N. IVA CLIENTE: CHE-030.006.295 IVA
+
+---
+
+# Fattura
+
+**DATA EMISSIONE** 29/06/2024 · **DATA DI SCADENZA** 28/08/2024 · **NUMERO FATTURA** 00029
+
+Gentili Signori,
+
+<table>
+  <thead>
+    <tr>
+      <th>POS.</th>
+      <th>ARTICOLO</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QUANTITÀ</th>
+      <th>UM</th>
+      <th>P.U. EUR</th>
+      <th>ALIQUOTA IVA</th>
+      <th>TOTALE EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>TEL-579</td>
+      <td>Smartphone 128 GB</td>
+      <td>500,00</td>
+      <td>n.</td>
+      <td>335,00</td>
+      <td>A</td>
+      <td>167.500,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>12/06/2024 · Bolla n. BL349230</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>16/06/2024 · Bolla n. BL926001</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>14/06/2024 · Bolla n. BL761312</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>TEL-314</td>
+      <td>Costi di roaming UE<br>13/06/2024 · Bolla n. BL376367</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>115,00</td>
+      <td>A</td>
+      <td>115,00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN</td>
+      <td>3,00</td>
+      <td>mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>720,00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>18/06/2024 · Bolla n. BL531009</td>
+      <td>1,00</td>
+      <td>forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it
+
+CONTO: IT37H9320287526839284227463  
+CODICE BIC/SWIFT: PLKLITNP
+
+N. IVA SVIZZERA: CHE-130.686.112 IVA  
+P. IVA IT17400050914  
+REA AY-645292  
+Sede legale: Lecco
+
+Pagina 2 di 2
+
+<table>
+  <thead>
+    <tr>
+      <th>POS.</th>
+      <th>ARTICOLO</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QUANTITÀ UM</th>
+      <th>P.U. EUR</th>
+      <th>ALIQUOTA IVA</th>
+      <th>TOTALE EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+  </tbody>
+</table>
+
+13/06/2024 · Bolla n. BL477882
+
+A = IVA 8,1%
+
+IMPONIBILE 169.010,00
+
+IVA 8,1% DI 169.010,00 13.689,81
+
+Termini di pagamento: 60 giorni netto
+
+Distinti saluti
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco  
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it  
+
+CONTO: IT37H9320287526839284227463  
+CODICE BIC/SWIFT: PLKLITNP  
+
+N. IVA SVIZZERA: CHE-130.686.112  
+P. IVA IT17400050914  
+REA AY-645292  
+Sede legale: Lecco

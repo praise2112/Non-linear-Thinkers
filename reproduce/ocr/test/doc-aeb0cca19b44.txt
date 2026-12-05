@@ -1,0 +1,174 @@
+1/3
+
+# Rosenkranz & Güldenstern GmbH
+
+**RG**
+
+Industriestrasse 98  
+8840 Einsiedeln  
+Switzerland
+
+Phone +41 (0)56 361 82 50  
+Email office@rosenkranz-gueldenstern.com  
+www.rosenkranz-gueldenstern.com
+
+---
+
+Rosenkranz & Güldenstern GmbH · Industriestrasse 98 · 8840 Einsiedeln
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+Customer VAT No.: CHE-030.006.295
+
+---
+
+## Invoice 00011
+
+Date 15.04.26  
+Order date 11.03.26  
+Period 01.03.26 – 31.03.26
+
+Dear Sir or Madam,
+
+We are pleased to invoice you for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>Item code</th>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>Unit</th>
+      <th>Unit cost CHF</th>
+      <th>Net amount CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GIS-726</td>
+      <td>Welded frame assembly<br>23.03.26 · Delivery no. 40552-4</td>
+      <td>3.00</td>
+      <td>pcs</td>
+      <td>1'200.00</td>
+      <td>3'600.–</td>
+    </tr>
+    <tr>
+      <td>GIS-726</td>
+      <td>Welded frame assembly<br>30.03.26 · Delivery no. 29255-9</td>
+      <td>10.00</td>
+      <td>pcs</td>
+      <td>1'200.00</td>
+      <td>12'000.–</td>
+    </tr>
+    <tr>
+      <td>GIS-726</td>
+      <td>Welded frame assembly<br>29.03.26 · Delivery no. 32288-6</td>
+      <td>6.00</td>
+      <td>pcs</td>
+      <td>1'200.00</td>
+      <td>7'200.–</td>
+    </tr>
+    <tr>
+      <td>GIS-384</td>
+      <td>Milled aluminium part to drawing<br>03.04.26 · Delivery no. 87525-6</td>
+      <td>12.00</td>
+      <td>pcs</td>
+      <td>185.00</td>
+      <td>2'220.–</td>
+    </tr>
+    <tr>
+      <td>GIS-384</td>
+      <td>Milled aluminium part to drawing<br>25.03.26 · Delivery no. 63504-4</td>
+      <td>150.00</td>
+      <td>pcs</td>
+      <td>185.00</td>
+      <td>27'750.–</td>
+    </tr>
+    <tr>
+      <td colspan="5">Net total</td>
+      <td>52'770.–</td>
+    </tr>
+    <tr>
+      <td colspan="5">VAT 8.1% on 52'770.–</td>
+      <td>4'274.37</td>
+    </tr>
+    <tr>
+      <td colspan="5"><strong>Total</strong></td>
+      <td><strong>CHF 57'044.37</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Rosenkranz & Güldenstern GmbH  
+Industriestrasse 98  
+8840 Einsiedeln
+
+Phone +41 (0)56 361 82 50  
+Email office@rosenkranz-gueldenstern.com  
+www.rosenkranz-gueldenstern.com
+
+UID/VAT: CHE-479.294.772  
+Place of jurisdiction: Einsiedeln.
+
+Due by: 15.05.26
+
+2/3
+
+---
+
+Rosenkranz & Güldenstern GmbH  
+Industriestrasse 98  
+8840 Einsiedeln  
+
+Phone +41 (0)56 361 82 50  
+Email office@rosenkranz-gueldenstern.com  
+www.rosenkranz-gueldenstern.com  
+
+UID/VAT: CHE-479.294.772  
+Place of jurisdiction: Einsiedeln.
+
+Receipt
+
+Account / Payable to  
+CH28 1859 9918 3904 6366 4  
+Rosenkranz & Güldenstern GmbH  
+Industriestrasse 98  
+CH-8840 Einsiedeln  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 57 044.37  
+
+Acceptance point
+
+---
+
+Payment part
+
+![image](image_1.png)
+
+Account / Payable to  
+CH28 1859 9918 3904 6366 4  
+Rosenkranz & Güldenstern GmbH  
+Industriestrasse 98  
+CH-8840 Einsiedeln  
+
+Additional information  
+Invoice 00011  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 57 044.37

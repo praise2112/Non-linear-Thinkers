@@ -1,0 +1,152 @@
+# Christen Management AG
+
+Breitenstrasse 135  
+8004 Zürich  
+Schweiz  
+
+Unternehmens- [Redacted]
+
+T 086 093 63 35  
+E-Mail buchhaltung@christen-management.ch  
+www.christen-management.ch
+
+---
+
+Christen Management AG · Breitenstrasse 135 · 8004 Zürich
+
+**Elsinore Research AG**  
+Kreditorenbuchhaltung  
+Austrasse 39  
+4052 Basel  
+Schweiz
+
+---
+
+**Auskunft** N. Rohner  
+**Abrechnungsperiode** 01.09.2025 – 30.09.2025  
+**Lieferschein-Nr.** BL997192  
+**Auftragsdatum** 23.09.2025  
+**Datum** 13.10.2025  
+**Rechnungsnummer** 00097
+
+---
+
+## Rechnung 00097
+
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+
+<table>
+  <thead>
+    <tr>
+      <th>Nr.</th>
+      <th>Artikelbezeichnung</th>
+      <th>Code</th>
+      <th>Anzahl</th>
+      <th>Ansatz</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Gutachten Maschinensicherheit</td>
+      <td>CHR-222</td>
+      <td>1.00 pausch.</td>
+      <td>1550.00</td>
+      <td>1550.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Reisespesen</td>
+      <td>CHR-224</td>
+      <td>1.00 pausch.</td>
+      <td>63.00</td>
+      <td>63.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Mehrwertsteuer
+
+<table>
+  <thead>
+    <tr>
+      <th>MWST</th>
+      <th>Basis</th>
+      <th>MWST-Betrag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>1613.00</td>
+      <td>130.65</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Zwischentotal Fr. 1613.00  
+MWST-Betrag 130.65  
+**Total Fr. 1743.65**
+
+---
+
+Bitte begleichen Sie den Betrag innert 30 Tagen.
+
+Bitte überweisen Sie Fr. 1743.65 bis 12.11.2025 auf unser Konto CH6031768691892862795.
+
+Mit freundlichen Grüssen
+
+Gerichtsstand ist Zürich.
+
+---
+
+## Empfangsschein
+
+**Konto / Zahlbar an**  
+CH60 3176 8691 8928 6279 5  
+Christen Management AG  
+Breitenstrasse 135  
+CH-8004 Zürich
+
+**Referenz**  
+81 74763 86701 26062 41838 77204
+
+**Zahlbar durch**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Währung Betrag**  
+CHF 1 743.65
+
+---
+
+## Zahlteil
+
+![image](image_1.png)
+
+**Konto / Zahlbar an**  
+CH60 3176 8691 8928 6279 5  
+Christen Management AG  
+Breitenstrasse 135  
+CH-8004 Zürich
+
+**Referenz**  
+81 74763 86701 26062 41838 77204
+
+**Zusätzliche Informationen**  
+Rechnung 00097
+
+**Zahlbar durch**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Währung Betrag**  
+CHF 1 743.65
+
+---
+
+Annahmestelle

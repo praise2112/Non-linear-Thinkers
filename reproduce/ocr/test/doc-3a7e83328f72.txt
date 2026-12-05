@@ -1,0 +1,188 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 80px; background-color: #555;"></div>
+  <div style="width: 40px; height: 40px; background-color: #888; position: relative;">
+    <div style="width: 20px; height: 20px; background-color: #333; position: absolute; top: 5px; left: 5px;"></div>
+    <div style="width: 20px; height: 20px; background-color: #333; position: absolute; top: 15px; left: 15px; border-radius: 50%;"></div>
+  </div>
+</div>
+
+<div style="text-align: left;">
+  **Sutter Folien GmbH**  
+  Oberdorfstrasse 92  
+  2502 Biel/Bienne  
+  Schweiz
+</div>
+
+<div style="text-align: right;">
+  T +41 76 215 37 48  
+  Mail buchhaltung@sutter-folien.ch  
+  W www.sutter-folien.ch
+</div>
+
+</div>
+
+---
+
+Sutter Folien GmbH · Oberdorfstrasse 92 · 2502 Biel/Bienne
+
+**Elsinore Research AG**  
+z.H. Finanzabteilung  
+Austrasse 39  
+4052 Basel  
+Schweiz
+
+---
+
+# Rechnung
+
+<table>
+  <tr>
+    <td>Faktura-Nr.<br>0007/2024</td>
+    <td>Ihre Kundennummer<br>C74556</td>
+    <td>Auftrags-Nr.<br>4513057806</td>
+    <td>Periode<br>01.08.2024 – 31.08.2024</td>
+  </tr>
+  <tr>
+    <td colspan="4">Rechnungsdatum<br>27.09.2024</td>
+  </tr>
+</table>
+
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+
+<table>
+  <thead>
+    <tr>
+      <th>Beschreibung</th>
+      <th>Menge</th>
+      <th>Einh.</th>
+      <th>Stückpreis</th>
+      <th>Summe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Klebeband PP braun, 36 Rollen<br>SUT-574</td>
+      <td>1</td>
+      <td>St.</td>
+      <td>79.50</td>
+      <td>79.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">13.09.2024 · Lieferschein LS-189811</td>
+    </tr>
+    <tr>
+      <td>Holzkiste seefest<br>SUT-245</td>
+      <td>25</td>
+      <td>St.</td>
+      <td>330.00</td>
+      <td>8 250.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">16.09.2024 · Lieferschein LS-898799</td>
+    </tr>
+    <tr>
+      <td>Stretchfolie 500 mm x 300 m<br>SUT-297</td>
+      <td>2</td>
+      <td>St.</td>
+      <td>14.50</td>
+      <td>29.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">08.09.2024 · Lieferschein LS-920921</td>
+    </tr>
+    <tr>
+      <td>Klischeekosten Bedruckung<br>SUT-194</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>97.50</td>
+      <td>97.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">12.09.2024 · Lieferschein LS-206088</td>
+    </tr>
+    <tr>
+      <td>Schaumstoffeinlage nach Mass<br>SUT-635</td>
+      <td>365</td>
+      <td>qm</td>
+      <td>20.50</td>
+      <td>7 482.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">09.09.2024 · Lieferschein LS-592664</td>
+    </tr>
+    <tr>
+      <td>Faltkarton 600 x 400 x 400 mm, 2-wellig<br>SUT-374</td>
+      <td>8</td>
+      <td>St.</td>
+      <td>4.25</td>
+      <td>34.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">18.09.2024 · Lieferschein LS-577349</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tr>
+    <td>Zwischensumme</td>
+    <td>CHF 15 972.50</td>
+  </tr>
+  <tr>
+    <td>zuzüglich MWST 8.1% auf 15 972.50</td>
+    <td>1 293.77</td>
+  </tr>
+  <tr>
+    <td><strong>Total</strong></td>
+    <td><strong>CHF 17 266.27</strong></td>
+  </tr>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="text-align: left;">
+  Sutter Folien GmbH  
+  Oberdorfstrasse 92  
+  2502 Biel/Bienne
+</div>
+
+<div style="text-align: left;">
+  T +41 76 215 37 48  
+  Mail buchhaltung@sutter-folien.ch  
+  W www.sutter-folien.ch
+</div>
+
+<div style="text-align: left;">
+  IBAN: CH64 1724 1806 3538 6979 1  
+  UID-Nr.: CHE-933.615.466
+</div>
+
+<div style="text-align: left;">
+  Gerichtsstand ist Biel/Bienne.
+</div>
+
+</div>
+
+Zahlungsfrist: 10 Tage netto
+
+Fälligkeit: 07.10.2024
+
+Wir danken Ihnen für Ihr Vertrauen.
+
+---
+
+Sutter Folien GmbH  
+Oberdorfstrasse 92  
+2502 Biel/Bienne  
+
+T +41 76 215 37 48  
+Mail buchhaltung@sutter-folien.ch  
+W www.sutter-folien.ch  
+
+IBAN: CH64 1724 1806 3538 6979 1  
+UID-Nr.: CHE-933.615.466  
+Gerichtsstand ist Biel/Bienne.

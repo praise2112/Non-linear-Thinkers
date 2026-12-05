@@ -1,0 +1,321 @@
+Pagina 1 di 3
+
+# Telecom Bianchi
+
+## Telecom Bianchi S.p.A.
+
+Via Milano, 150  
+23900 Lecco  
+Italia
+
+Tel. +39 02 97728094  E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it
+
+---
+
+**DATA PRESTAZIONE:** 29/05/2026  
+**VS. RIFERIMENTO:** 4587639854  
+**ORDINE DEL:** 05/05/2026
+
+**Elsinore Research AG**  
+Contabilità fornitori  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+**N. IVA CLIENTE:** CHE-030.006.295 IVA
+
+---
+
+# Fattura
+
+**DATA EMISSIONE** 29/05/2026 · **DATA DI SCADENZA** 28/07/2026 · **NUMERO FATTURA** 00174
+
+Gentili Signori,
+
+<table>
+  <thead>
+    <tr>
+      <th>POS.</th>
+      <th>ARTICOLO</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QUANTITÀ UM</th>
+      <th>P.U. EUR</th>
+      <th>ALIQUOTA IVA</th>
+      <th>TOTALE EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>TEL-155</td>
+      <td>Telefonia fissa SIP trunk<br>24/05/2026 · Bolla n. BL598831</td>
+      <td>1,00 mese</td>
+      <td>130,00</td>
+      <td>A</td>
+      <td>130,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>TEL-155</td>
+      <td>Telefonia fissa SIP trunk<br>27/05/2026 · Bolla n. BL848812</td>
+      <td>2,00 mese</td>
+      <td>130,00</td>
+      <td>A</td>
+      <td>260,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>TEL-155</td>
+      <td>Telefonia fissa SIP trunk<br>29/05/2026 · Bolla n. BL892695</td>
+      <td>1,00 mese</td>
+      <td>130,00</td>
+      <td>A</td>
+      <td>130,00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>TEL-155</td>
+      <td>Telefonia fissa SIP trunk<br>23/05/2026 · Bolla n. BL357432</td>
+      <td>6,00 mese</td>
+      <td>130,00</td>
+      <td>A</td>
+      <td>780,00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>TEL-155</td>
+      <td>Telefonia fissa SIP trunk<br>22/05/2026 · Bolla n. BL543411</td>
+      <td>1,00 mese</td>
+      <td>130,00</td>
+      <td>A</td>
+      <td>130,00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it
+
+CONTO: IT37H9320287526839284227463  
+CODICE BIC/SWIFT: PLKLITNP
+
+P. IVA IT17400050914  
+REA AY-645292  
+Sede legale: Lecco
+
+Pagina 2 di 3
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>POS.</th>
+      <th>ARTICOLO</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QUANTITÀ UM</th>
+      <th>P.U. EUR</th>
+      <th>ALIQUOTA IVA</th>
+      <th>TOTALE EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>6</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>23/05/2026 · Bolla n. BL468837</td>
+      <td>2,00 mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>480,00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>27/05/2026 · Bolla n. BL113735</td>
+      <td>1,00 mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>240,00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>29/05/2026 · Bolla n. BL852834</td>
+      <td>3,00 mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>720,00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>29/05/2026 · Bolla n. BL882629</td>
+      <td>2,00 mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>480,00</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>25/05/2026 · Bolla n. BL666550</td>
+      <td>1,00 mese</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>240,00</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>26/05/2026 · Bolla n. BL969560</td>
+      <td>1,00 mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>37,50</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>19/05/2026 · Bolla n. BL242097</td>
+      <td>2,00 mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>75,00</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>TEL-593</td>
+      <td>Abbonamento mobile Business illimitato<br>26/05/2026 · Bolla n. BL437624</td>
+      <td>1,00 mese</td>
+      <td>37,50</td>
+      <td>A</td>
+      <td>37,50</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>17/05/2026 · Bolla n. BL509934</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>28/05/2026 · Bolla n. BL833492</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>23/05/2026 · Bolla n. BL810442</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>25/05/2026 · Bolla n. BL573453</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>29/05/2026 · Bolla n. BL102036</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>22/05/2026 · Bolla n. BL743795</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>28/05/2026 · Bolla n. BL830886</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>TEL-456</td>
+      <td>Costi di attivazione<br>23/05/2026 · Bolla n. BL887027</td>
+      <td>1,00 forf.</td>
+      <td>165,00</td>
+      <td>A</td>
+      <td>165,00</td>
+    </tr>
+  </tbody>
+</table>
+
+A = IVA 8,1%
+
+Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: IT37H9320287526839284227463 P. IVA IT17400050914  
+Via Milano, 150 E-mail amministrazione@telecom- CODICE BIC/SWIFT: PLKLITNP REA AY-645292  
+23900 Lecco bianchi.it Sede legale:  
+Web www.telecom-bianchi.it Lecco
+
+Pagina 3 di 3
+
+<table>
+  <tr>
+    <td>IMPONIBILE</td>
+    <td>5.060,00</td>
+  </tr>
+  <tr>
+    <td>IVA 8,1% DI 5.060,00</td>
+    <td>409,86</td>
+  </tr>
+  <tr>
+    <td style="background-color: #6a0dad; color: white; font-weight: bold;">TOTALE</td>
+    <td style="background-color: #6a0dad; color: white; font-weight: bold;">EUR 5.469,86</td>
+  </tr>
+</table>
+
+Termini di pagamento: 60 giorni netto
+
+Distinti saluti
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco  
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it  
+
+CONTO:  
+IT37H9320287526839284227463  
+CODICE BIC/SWIFT: PLKLITNP  
+
+P. IVA  
+IT17400050914  
+REA AY-645292  
+Sede legale:  
+Lecco

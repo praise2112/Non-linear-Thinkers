@@ -1,0 +1,300 @@
+Page 1 sur 2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 80px; background-color: #808080;"></div>
+  <div>
+    ![image](image_1.png)
+    <strong>Hôtels Léman SA</strong><br/>
+    Rue des Moulins 88<br/>
+    1290 Versoix<br/>
+    Suisse
+  </div>
+</div>
+
+<div style="text-align: right;">
+  Tél +41 95 009 29 03<br/>
+  Courriel info@hotels-leman.com<br/>
+  W www.hotels-leman.com
+</div>
+
+</div>
+
+---
+
+Hôtels Léman SA · Rue des Moulins 88 · 1290 Versoix
+
+**Elsinore Research AG**  
+*Comptabilité fournisseurs*  
+Austrasse 39  
+4052 Basel  
+Suisse
+
+<div style="border: 1px solid #ccc; padding: 10px; margin-top: 20px; background-color: #f5f5f5;">
+
+<table>
+  <thead>
+    <tr>
+      <th>Date de facture</th>
+      <th>07.10.2025</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>N° de livraison</td>
+      <td>LS-264403</td>
+    </tr>
+    <tr>
+      <td>Date de commande</td>
+      <td>27.08.2025</td>
+    </tr>
+    <tr>
+      <td>Date de prestation</td>
+      <td>02.10.2025</td>
+    </tr>
+    <tr>
+      <td>Réf. client</td>
+      <td>K-42514</td>
+    </tr>
+    <tr>
+      <td>N° facture</td>
+      <td>0068/2025</td>
+    </tr>
+  </tbody>
+</table>
+
+
+</div>
+
+# Facture
+
+Madame, Monsieur,
+
+Nous nous permettons de vous facturer :
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr>
+      <th>N°</th>
+      <th>Description</th>
+      <th>Qté</th>
+      <th>P.U.</th>
+      <th>Taux TVA</th>
+      <th>Montant HT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Location salle de séminaire<br/>HOT-686</td>
+      <td>20.00</td>
+      <td>380.00 / jour(s)</td>
+      <td>8.10%</td>
+      <td>EUR 7'600.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Dîner menu<br/>HOT-358</td>
+      <td>10.00</td>
+      <td>50.50 / pièce(s)</td>
+      <td>8.10%</td>
+      <td>EUR 505.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">24.09.2025 · N° de livraison LS-319812</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Dîner menu<br/>HOT-358</td>
+      <td>3.00</td>
+      <td>50.50 / pièce(s)</td>
+      <td>8.10%</td>
+      <td>EUR 151.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">25.09.2025 · N° de livraison LS-157753</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Dîner menu<br/>HOT-358</td>
+      <td>250.00</td>
+      <td>50.50 / pièce(s)</td>
+      <td>8.10%</td>
+      <td>EUR 12'625.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">28.09.2025 · N° de livraison LS-147261</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Taxe de séjour<br/>HOT-110</td>
+      <td>30.00</td>
+      <td>5.90 / pièce(s)</td>
+      <td>0.00%</td>
+      <td>EUR 177.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">01.10.2025 · N° de livraison LS-262198</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Taxe de séjour<br/>HOT-110</td>
+      <td>30.00</td>
+      <td>5.90 / pièce(s)</td>
+      <td>0.00%</td>
+      <td>EUR 177.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">26.09.2025 · N° de livraison LS-183954</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Taxe de séjour<br/>HOT-110</td>
+      <td>12.00</td>
+      <td>5.90 / pièce(s)</td>
+      <td>0.00%</td>
+      <td>EUR 70.80</td>
+    </tr>
+    <tr>
+      <td colspan="6">21.09.2025 · N° de livraison LS-954663</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Forfait séminaire par personne<br/>HOT-734</td>
+      <td>5.00</td>
+      <td>115.00 / jour(s)</td>
+      <td>8.10%</td>
+      <td>EUR 575.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">22.09.2025 · N° de livraison LS-598844</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Hôtels Léman SA · Rue des Moulins 88 · 1290 Versoix · Tél +41 95 009 29 03 · Courriel info@hotels-leman.com · W www.hotels-leman.com · N° IDE: CHE-844.252.864 TVA
+
+Page 2 sur 2
+
+<table>
+  <thead>
+    <tr>
+      <th>N°</th>
+      <th>Description</th>
+      <th>Qté</th>
+      <th>P.U.</th>
+      <th>Taux TVA</th>
+      <th>Montant HT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>9</td>
+      <td>Forfait séminaire par personne HOT-734</td>
+      <td>5.00</td>
+      <td>115.00 / jour(s)</td>
+      <td>8.10%</td>
+      <td>EUR 575.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">21.09.2025 · N° de livraison LS-937038</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Forfait séminaire par personne HOT-734</td>
+      <td>5.00</td>
+      <td>115.00 / jour(s)</td>
+      <td>8.10%</td>
+      <td>EUR 575.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">01.10.2025 · N° de livraison LS-161777</td>
+    </tr>
+  </tbody>
+</table>
+
+**Récapitulatif TVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>Taux TVA</th>
+      <th>Base imposable</th>
+      <th>TVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.10%</td>
+      <td>22'606.50</td>
+      <td>1'831.13</td>
+    </tr>
+    <tr>
+      <td>0.00%</td>
+      <td>424.80</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Total HT 23'031.30  
+TVA 1'831.13  
+**Montant total EUR 23'031.30**
+
+Date d'échéance: 17.10.2025
+
+---
+
+Hôtels Léman SA · Rue des Moulins 88 · 1290 Versoix · Tél +41 95 009 29 03 · Courriel info@hotels-leman.com · W www.hotels-leman.com · N° IDE: CHE-844.252.864 TVA
+
+---
+
+### Récépissé
+
+**Compte / Payable à**  
+CH58 3059 2499 2410 1211 1  
+Hôtels Léman SA  
+Rue des Moulins 88  
+CH-1290 Versoix  
+
+**Référence**  
+89 52909 99919 53086 52181 23223  
+
+**Payable par**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie** EUR  
+**Montant** 23 031.30  
+
+Point de dépôt
+
+---
+
+### Section paiement
+
+![image](image_1.png)
+
+**Compte / Payable à**  
+CH58 3059 2499 2410 1211 1  
+Hôtels Léman SA  
+Rue des Moulins 88  
+CH-1290 Versoix  
+
+**Référence**  
+89 52909 99919 53086 52181 23223  
+
+**Informations supplémentaires**  
+Facture 0068/2025  
+
+**Payable par**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie** EUR  
+**Montant** 23 031.30

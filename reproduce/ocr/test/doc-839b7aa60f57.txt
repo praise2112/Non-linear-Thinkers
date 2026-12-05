@@ -1,0 +1,226 @@
+Seite 1/2
+
+**Marti AG**  
+Badenerstrasse 76  
+CH-8005 Zürich  
+
+Tel. +41 (0)19 223 39 79  
+E-Mail verkauf@marti.ch  
+Web www.marti.ch  
+
+---
+
+Fakturadatum 06.02.2025  
+Faktura-Nr. 0001/2025  
+Kunden-Nr. 48441  
+Lieferdatum 25.01.2025  
+Auftrags-Nr. 434104  
+
+Marti AG · Badenerstrasse 76 · 8005 Zürich  
+
+**Elsinore Research AG**  
+Austrasse 39  
+CH-4052 Basel  
+
+---
+
+# Rechnung 0001/2025
+
+Sehr geehrte Damen und Herren
+
+<table>
+  <thead>
+    <tr>
+      <th>Pos</th>
+      <th>Art.-Nr.</th>
+      <th>Artikelbezeichnung</th>
+      <th>Mng.</th>
+      <th>Einh.</th>
+      <th>Einzelpreis</th>
+      <th>Betrag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>MAR-488</td>
+      <td>Mechaniker Arbeitszeit<br>23.01.2025 · Lieferschein LS-896329</td>
+      <td>80</td>
+      <td>Std.</td>
+      <td>145.00</td>
+      <td>11'600.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>MAR-488</td>
+      <td>Mechaniker Arbeitszeit<br>23.01.2025 · Lieferschein LS-355148</td>
+      <td>0.25</td>
+      <td>Std.</td>
+      <td>145.00</td>
+      <td>36.25</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>MAR-950</td>
+      <td>Vorführung<br>Motorfahrzeugkontrolle<br>22.01.2025 · Lieferschein LS-621655</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>MAR-950</td>
+      <td>Vorführung<br>Motorfahrzeugkontrolle<br>18.01.2025 · Lieferschein LS-262614</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>MAR-214</td>
+      <td>Winterreifen 215/65 R16 C<br>17.01.2025 · Lieferschein LS-292330</td>
+      <td>100</td>
+      <td>Stk.</td>
+      <td>210.00</td>
+      <td>21'000.00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>MAR-214</td>
+      <td>Winterreifen 215/65 R16 C<br>18.01.2025 · Lieferschein LS-926726</td>
+      <td>3</td>
+      <td>Stk.</td>
+      <td>210.00</td>
+      <td>630.00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>MAR-214</td>
+      <td>Winterreifen 215/65 R16 C<br>22.01.2025 · Lieferschein LS-595756</td>
+      <td>500</td>
+      <td>Stk.</td>
+      <td>210.00</td>
+      <td>105'000.00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>MAR-214</td>
+      <td>Winterreifen 215/65 R16 C<br>19.01.2025 · Lieferschein LS-518555</td>
+      <td>60</td>
+      <td>Stk.</td>
+      <td>210.00</td>
+      <td>12'600.00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>MAR-214</td>
+      <td>Winterreifen 215/65 R16 C<br>24.01.2025 · Lieferschein LS-997138</td>
+      <td>20</td>
+      <td>Stk.</td>
+      <td>210.00</td>
+      <td>4'200.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Mehrwertsteuer
+
+<table>
+  <thead>
+    <tr>
+      <th>MWST-Satz</th>
+      <th>Netto</th>
+      <th>Steuer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>155'245.25</td>
+      <td>12'574.87</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>Zwischensumme</td>
+      <td>155'245.25 CHF</td>
+    </tr>
+    <tr>
+      <td>Steuer</td>
+      <td>12'574.87</td>
+    </tr>
+    <tr>
+      <td><strong>Zu bezahlen</strong></td>
+      <td><strong>167'820.12 CHF</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Bitte überweisen Sie 167'820.12 CHF bis 08.03.2025 auf unser Konto CH2531916623386023055.
+
+Besten Dank für Ihren Auftrag.
+
+---
+
+Marti AG  
+Badenerstrasse 76  
+8005 Zürich  
+
+Tel. +41 (0)19 223 39 79  
+E-Mail verkauf@marti.ch  
+Web www.marti.ch  
+
+MWST-Nr.: CHE-606.157.778 MWST  
+Gerichtsstand ist Zürich.
+
+# Empfangsschein
+
+**Konto / Zahlbar an**  
+CH25 3191 6623 3860 2305 5  
+Marti AG  
+Badenerstrasse 76  
+CH-8005 Zürich  
+
+**Referenz**  
+02 69158 82401 66623 99374 32578  
+
+**Zahlbar durch**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Währung Betrag**  
+CHF 167 820.12  
+
+*Annahmestelle*
+
+---
+
+# Zahlteil
+
+![image](image_1.png)
+
+**Konto / Zahlbar an**  
+CH25 3191 6623 3860 2305 5  
+Marti AG  
+Badenerstrasse 76  
+CH-8005 Zürich  
+
+**Referenz**  
+02 69158 82401 66623 99374 32578  
+
+**Zusätzliche Informationen**  
+Rechnung 0001/2025  
+
+**Zahlbar durch**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Währung Betrag**  
+CHF 167 820.12

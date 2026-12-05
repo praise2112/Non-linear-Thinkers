@@ -1,0 +1,329 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Placement Matthey**
+
+</div>
+
+<div style="flex: 1; text-align: center;">
+
+**Placement Matthey SA**  
+Chemin des Écoliers 5  
+CH-1950 Sion  
+N° TVA: CHE-395.252.547
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Tél. +41 (0)33 005 21 64  
+E facturation@placement-matthey.ch  
+Web www.placement-matthey.ch
+
+</div>
+
+</div>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="flex: 1; background-color: #f8e8e8; padding: 10px; border: 1px solid #d35400;">
+
+**DATE DE FACTURATION** 07.01.2026  
+**N° DE COMMANDE** 584791  
+**VOTRE CONTACT** S. Blanc  
+**RÉF. FACTURE** 0001/2026
+
+</div>
+
+<div style="flex: 1; text-align: left;">
+
+**Elsinore Research AG**  
+Austrasse 39  
+CH-4052 Basel
+
+</div>
+
+</div>
+
+## Facture
+
+Madame, Monsieur,
+
+Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>PRESTATION</th>
+      <th>QTÉ.</th>
+      <th>UNITÉ</th>
+      <th>PRIX UNITAIRE EUR</th>
+      <th>TVA</th>
+      <th>TOTAL EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Taxe de séjour<br>HOT-110</td>
+      <td>36</td>
+      <td>pce</td>
+      <td>5.90</td>
+      <td>0 %</td>
+      <td>212.40</td>
+    </tr>
+    <tr>
+      <td>21.12.2025 · BL n° DN 766292</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Taxe de séjour<br>HOT-110</td>
+      <td>4</td>
+      <td>pce</td>
+      <td>5.90</td>
+      <td>0 %</td>
+      <td>23.60</td>
+    </tr>
+    <tr>
+      <td>25.12.2025 · BL n° DN 168279</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Taxe de séjour<br>HOT-110</td>
+      <td>40</td>
+      <td>pce</td>
+      <td>5.90</td>
+      <td>0 %</td>
+      <td>236.00</td>
+    </tr>
+    <tr>
+      <td>16.12.2025 · BL n° DN 783137</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Location salle de séminaire<br>HOT-686</td>
+      <td>22</td>
+      <td>jour(s)</td>
+      <td>380.00</td>
+      <td>8.1 %</td>
+      <td>8'360.00</td>
+    </tr>
+    <tr>
+      <td>19.12.2025 · BL n° DN 269143</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Location salle de séminaire<br>HOT-686</td>
+      <td>2</td>
+      <td>jour(s)</td>
+      <td>380.00</td>
+      <td>8.1 %</td>
+      <td>760.00</td>
+    </tr>
+    <tr>
+      <td>24.12.2025 · BL n° DN 707383</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Chambre simple petit-déjeuner inclus<br>HOT-919</td>
+      <td>4</td>
+      <td>nuits</td>
+      <td>260.00</td>
+      <td>3.8 %</td>
+      <td>1'040.00</td>
+    </tr>
+    <tr>
+      <td>15.12.2025 · BL n° DN 830868</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Chambre simple petit-déjeuner inclus<br>HOT-919</td>
+      <td>5</td>
+      <td>nuits</td>
+      <td>260.00</td>
+      <td>3.8 %</td>
+      <td>1'300.00</td>
+    </tr>
+    <tr>
+      <td>24.12.2025 · BL n° DN 828232</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Chambre simple petit-déjeuner inclus<br>HOT-919</td>
+      <td>2</td>
+      <td>nuits</td>
+      <td>260.00</td>
+      <td>3.8 %</td>
+      <td>520.00</td>
+    </tr>
+    <tr>
+      <td>26.12.2025 · BL n° DN 530649</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Forfait séminaire par personne<br>HOT-734</td>
+      <td>22</td>
+      <td>jour(s)</td>
+      <td>115.00</td>
+      <td>8.1 %</td>
+      <td>2'530.00</td>
+    </tr>
+    <tr>
+      <td>18.12.2025 · BL n° DN 856211</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Forfait séminaire par personne<br>HOT-734</td>
+      <td>15</td>
+      <td>jour(s)</td>
+      <td>115.00</td>
+      <td>8.1 %</td>
+      <td>1'725.00</td>
+    </tr>
+    <tr>
+      <td>27.12.2025 · BL n° DN 896757</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Forfait séminaire par personne<br>HOT-734</td>
+      <td>4</td>
+      <td>jour(s)</td>
+      <td>115.00</td>
+      <td>8.1 %</td>
+      <td>460.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th>PRESTATION</th>
+      <th>QTÉ.</th>
+      <th>UNITÉ</th>
+      <th>PRIX UNITAIRE EUR</th>
+      <th>TVA</th>
+      <th>TOTAL EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>25.12.2025 · BL n° DN 866319</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Dîner menu<br>HOT-358</td>
+      <td>30</td>
+      <td>pce</td>
+      <td>50.50</td>
+      <td>8.1 %</td>
+      <td>1'515.00</td>
+    </tr>
+  </tbody>
+</table>
+
+MONTANT NET 18'682.00  
+TVA À 0 % SUR 472.00 0.00  
+TVA À 8.1 % SUR 15'350.00 1'243.35  
+TVA À 3.8 % SUR 2'860.00 108.68  
+TOTAL EUR 20'034.03  
+
+Payable à 10 jours net.  
+ÉCHÉANCE: 17.01.2026  
+
+Meilleures salutations  
+
+For juridique : Sion.
+
+---
+
+### Récépissé
+
+**Compte / Payable à**  
+CH97 3110 7900 1788 9910 6  
+Placement Matthey SA  
+Chemin des Écoliers 5  
+CH-1950 Sion  
+
+**Référence**  
+95 60086 74666 79570 25286 23358  
+
+**Payable par**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie** EUR  
+**Montant** 20 034.03  
+
+Point de dépôt
+
+---
+
+### Section paiement
+
+**Compte / Payable à**  
+CH97 3110 7900 1788 9910 6  
+Placement Matthey SA  
+Chemin des Écoliers 5  
+CH-1950 Sion  
+
+**Référence**  
+95 60086 74666 79570 25286 23358  
+
+**Informations supplémentaires**  
+Facture 0001/2026  
+
+**Payable par**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie** EUR  
+**Montant** 20 034.03  
+
+![image](image_1.png)

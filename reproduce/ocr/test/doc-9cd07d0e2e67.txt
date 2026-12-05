@@ -1,0 +1,369 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Comunicazioni Bianchi S.n.c.**
+
+Via delle Industrie, 81  
+60121 Ancona  
+Italia
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Telefono +39 07 37711604  
+E info@comunicazioni-bianchi.it  
+Sito www.comunicazioni-bianchi.it
+
+</div>
+
+</div>
+
+---
+
+**Periodo:** 1 dicembre 2025 – 31 dicembre 2025  
+**Codice cliente:** 955765
+
+Comunicazioni Bianchi S.n.c. - Via delle Industrie, 81 - 60121 Ancona
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Svizzera
+
+---
+
+## Fattura
+
+**Data fattura:** 30 gennaio 2026  
+**Scadenza pagamento:** 1 marzo 2026
+
+Vi fatturiamo le seguenti prestazioni:
+
+<table>
+  <thead>
+    <tr>
+      <th>N.</th>
+      <th>Articolo</th>
+      <th>Codice</th>
+      <th>Q.tà</th>
+      <th>U.M.</th>
+      <th>P.U. €</th>
+      <th>% IVA</th>
+      <th>Imponibile €</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Internet in fibra ottica 10 Gbit/s<br>7 gennaio 2026 - DDT n. BL900334</td>
+      <td>COM-864</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>100,00</td>
+      <td>8,1%</td>
+      <td>100,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Internet in fibra ottica 10 Gbit/s<br>19 gennaio 2026 - DDT n. BL971323</td>
+      <td>COM-864</td>
+      <td>2</td>
+      <td>mese/i</td>
+      <td>100,00</td>
+      <td>8,1%</td>
+      <td>200,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Internet in fibra ottica 10 Gbit/s<br>11 gennaio 2026 - DDT n. BL198130</td>
+      <td>COM-864</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>100,00</td>
+      <td>8,1%</td>
+      <td>100,00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Telefonia fissa SIP trunk<br>8 gennaio 2026 - DDT n. BL950954</td>
+      <td>COM-301</td>
+      <td>2</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>122,00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Telefonia fissa SIP trunk<br>14 gennaio 2026 - DDT n. BL885657</td>
+      <td>COM-301</td>
+      <td>3</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>183,00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Telefonia fissa SIP trunk<br>17 gennaio 2026 - DDT n. BL698019</td>
+      <td>COM-301</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>61,00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Telefonia fissa SIP trunk<br>15 gennaio 2026 - DDT n. BL140206</td>
+      <td>COM-301</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>61,00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Telefonia fissa SIP trunk<br>14 gennaio 2026 - DDT n. BL284099</td>
+      <td>COM-301</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>61,00</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Telefonia fissa SIP trunk<br>11 gennaio 2026 - DDT n. BL848407</td>
+      <td>COM-301</td>
+      <td>1</td>
+      <td>mese/i</td>
+      <td>61,00</td>
+      <td>8,1%</td>
+      <td>61,00</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Costi di attivazione<br>9 gennaio 2026 - DDT n. BL654867</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Costi di attivazione</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="flex: 1;">
+
+Comunicazioni Bianchi S.n.c.  
+Via delle Industrie, 81  
+60121 Ancona
+
+</div>
+
+<div style="flex: 1;">
+
+Telefono +39 07 37711604  
+E info@comunicazioni-bianchi.it  
+Sito www.comunicazioni-bianchi.it
+
+</div>
+
+<div style="flex: 1;">
+
+**IBAN:** IT55R3929177006455143840928  
+**BIC:** PQUNITMY  
+**Causale:** RFSS 6247 6730 6939
+
+</div>
+
+<div style="flex: 1;">
+
+**IDI svizzero:** CHE-759.980.506 IVA  
+**P.IVA:** IT18543490561  
+**REA AS-949584**  
+Sede legale: Ancona  
+Società soggetta a direzione e coordinamento.
+
+</div>
+
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>N.</th>
+      <th>Articolo</th>
+      <th>Codice</th>
+      <th>Q.tà</th>
+      <th>U.M.</th>
+      <th>P.U. €</th>
+      <th>% IVA</th>
+      <th>Imponibile €</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="8">7 gennaio 2026 - DDT n. BL567048</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Costi di attivazione</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+    <tr>
+      <td colspan="8">16 gennaio 2026 - DDT n. BL868927</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Costi di attivazione</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+    <tr>
+      <td colspan="8">17 gennaio 2026 - DDT n. BL844883</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Costi di attivazione</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+    <tr>
+      <td colspan="8">11 gennaio 2026 - DDT n. BL940141</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>Costi di attivazione</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+    <tr>
+      <td colspan="8">15 gennaio 2026 - DDT n. BL291534</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>Costi di attivazione</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+    <tr>
+      <td colspan="8">13 gennaio 2026 - DDT n. BL711576</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>Costi di attivazione</td>
+      <td>COM-994</td>
+      <td>1</td>
+      <td>forfait</td>
+      <td>125,00</td>
+      <td>8,1%</td>
+      <td>125,00</td>
+    </tr>
+    <tr>
+      <td colspan="8">12 gennaio 2026 - DDT n. BL776062</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tr>
+    <td>Totale netto</td>
+    <td>1.949,00</td>
+  </tr>
+  <tr>
+    <td>Imposta</td>
+    <td>157,87</td>
+  </tr>
+  <tr>
+    <td><strong>Totale documento</strong></td>
+    <td><strong>2.106,87 €</strong></td>
+  </tr>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">Riepilogo IVA</th>
+    </tr>
+    <tr>
+      <th>% IVA</th>
+      <th>Netto</th>
+      <th>Imposta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1%</td>
+      <td>1.949,00</td>
+      <td>157,87</td>
+    </tr>
+  </tbody>
+</table>
+
+Pagabile entro 30 giorni.
+
+![image](image_1.png)
+
+Distinti saluti
+
+---
+
+Comunicazioni Bianchi S.n.c.  
+Via delle Industrie, 81  
+60121 Ancona
+
+Telefono +39 07 37711604  
+E info@comunicazioni-bianchi.it  
+Sito www.comunicazioni-bianchi.it
+
+IBAN: IT55R3929177006455143840928  
+BIC: PQUNITMY  
+Causale: RF55 6247 6730 6939
+
+IDI svizzero: CHE-759.980.506 IVA
+
+P.IVA IT18543490561  
+REA AS-949584  
+Sede legale: Ancona  
+Società soggetta a direzione e coordinamento.

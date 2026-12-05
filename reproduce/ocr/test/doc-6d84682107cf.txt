@@ -1,0 +1,232 @@
+# O'Sullivan & Fitzgerald Ltd
+
+1 Mill Street  
+Sligo F91 X2Y3  
+Ireland  
+
+Tel. +353 (0)62 879 7750  
+E-mail accounts@osullivan-fitzgerald.com  
+www.osullivan-fitzgerald.com  
+
+---
+
+**PERIOD:** 1 Nov 2024 – 30 Nov 2024  
+**ACCOUNT MANAGER:** M. O'Neill  
+
+O'Sullivan & Fitzgerald Ltd · 1 Mill Street · Sligo F91 X2Y3  
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+
+Sligo, 31 Dec 2024  
+
+---
+
+## Invoice
+
+<table>
+  <thead>
+    <tr>
+      <th>DUE BY</th>
+      <th>DOCUMENT NO.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>30 Jan 2025</td>
+      <td>00055</td>
+    </tr>
+  </tbody>
+</table>
+
+
+We are pleased to invoice you for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM</th>
+      <th>SKU</th>
+      <th>PARTICULARS</th>
+      <th>QTY.</th>
+      <th>UOM</th>
+      <th>UNIT PRICE</th>
+      <th>TAX RATE</th>
+      <th>NET AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>BRU-254</td>
+      <td>Hydraulic oil HLP 46, 20 l<br>14 Dec 2024 · Delivery no. BL511887</td>
+      <td>5</td>
+      <td>ea</td>
+      <td>84.00</td>
+      <td>A</td>
+      <td>420.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>BRU-254</td>
+      <td>Hydraulic oil HLP 46, 20 l<br>14 Dec 2024 · Delivery no. BL310225</td>
+      <td>150</td>
+      <td>ea</td>
+      <td>84.00</td>
+      <td>A</td>
+      <td>12600.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>BRU-573</td>
+      <td>Call-out charge<br>17 Dec 2024 · Delivery no. BL791162</td>
+      <td>1</td>
+      <td>flat</td>
+      <td>85.00</td>
+      <td>A</td>
+      <td>85.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>BRU-573</td>
+      <td>Call-out charge<br>24 Dec 2024 · Delivery no. BL822527</td>
+      <td>1</td>
+      <td>flat</td>
+      <td>85.00</td>
+      <td>A</td>
+      <td>85.00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>BRU-573</td>
+      <td>Call-out charge<br>15 Dec 2024 · Delivery no. BL238817</td>
+      <td>1</td>
+      <td>flat</td>
+      <td>85.00</td>
+      <td>A</td>
+      <td>85.00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>BRU-971</td>
+      <td>Emergency call-out surcharge</td>
+      <td>1</td>
+      <td>flat</td>
+      <td>315.00</td>
+      <td>A</td>
+      <td>315.00</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>BRU-233</td>
+      <td>Ball bearing 6205-2RS<br>13 Dec 2024 · Delivery no. BL759709</td>
+      <td>25</td>
+      <td>ea</td>
+      <td>31.00</td>
+      <td>A</td>
+      <td>775.00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>BRU-233</td>
+      <td>Ball bearing 6205-2RS<br>18 Dec 2024 · Delivery no. BL356433</td>
+      <td>50</td>
+      <td>ea</td>
+      <td>31.00</td>
+      <td>A</td>
+      <td>1550.00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+O'Sullivan & Fitzgerald Ltd  
+1 Mill Street  
+Sligo F91 X2Y3  
+
+Tel. +353 (0)62 879 7750  
+E-mail accounts@osullivan-fitzgerald.com  
+www.osullivan-fitzgerald.com  
+
+**IBAN:** IE84AYDB23129079811467  
+**SWIFT/BIC:** AYDBIEXA  
+
+**VAT NO. (CH):** CHE-321.507.393  
+**VAT ID:** IE7715883N  
+**CRO No.** 303893  
+**Registered office:** Sligo  
+**Directors:** L. Johnston
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM</th>
+      <th>SKU</th>
+      <th>PARTICULARS</th>
+      <th>QTY.</th>
+      <th>UOM</th>
+      <th>UNIT PRICE</th>
+      <th>TAX RATE</th>
+      <th>NET AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>9</td>
+      <td>BRU-233</td>
+      <td>Ball bearing 6205-2RS<br>21 Dec 2024 · Delivery no. BL658640</td>
+      <td>1</td>
+      <td>ea</td>
+      <td>31.00</td>
+      <td>A</td>
+      <td>31.00</td>
+    </tr>
+  </tbody>
+</table>
+
+A = VAT 8.1%
+
+<table>
+  <tbody>
+    <tr>
+      <td>NET AMOUNT</td>
+      <td>CHF 15946.00</td>
+    </tr>
+    <tr>
+      <td>PLUS VAT 8.1% ON 15946.00</td>
+      <td>1291.63</td>
+    </tr>
+    <tr>
+      <td style="background-color: #555; color: white; font-weight: bold;">TOTAL DUE</td>
+      <td style="background-color: #555; color: white; font-weight: bold;">CHF 17237.63</td>
+    </tr>
+  </tbody>
+</table>
+
+Payment terms: 30 days net
+
+Kind regards
+
+---
+
+O'Sullivan & Fitzgerald Ltd  
+1 Mill Street  
+Sligo F91 X2Y3  
+
+Tel. +353 (0)62 879 7750  
+E-mail accounts@osullivan-fitzgerald.com  
+www.osullivan-fitzgerald.com  
+
+**IBAN:** IE84AYDB23129079811467  
+**SWIFT/BIC:** AYDBIEXA  
+
+**VAT NO. (CH):** CHE-321.507.393  
+
+**VAT ID** IE7715883N  
+**CRO No.** 303893  
+Registered office: Sligo  
+Directors: L. Johnston

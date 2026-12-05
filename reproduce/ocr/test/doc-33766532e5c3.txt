@@ -1,0 +1,437 @@
+1/4
+
+**Thaer & Co. KG**
+
+TC Rittner Straße, 43  
+39100 Bozen  
+Italien
+
+Tel. +39 011 627 0607 E buchhaltung@thaer-co.it www.thaer-co.it
+
+---
+
+Fälligkeitsdatum 11/06/2026  
+Rechnungs-Nr. 00015
+
+Elsinore Research AG  
+z.H. Finanzabteilung  
+Austrasse 39  
+4052 Basel  
+Schweiz
+
+Bozen, 12/05/2026
+
+# Rechnung
+
+Für die erbrachten Leistungen berechnen wir Ihnen:
+
+Kontakt T. Kerschbaumer
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Bezeichnung</th>
+      <th>Menge</th>
+      <th>Stückpreis</th>
+      <th>MwSt %</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Mobile-Abo Business Unlimited<br>THA-574</td>
+      <td>1,00 Monat(e)</td>
+      <td>52,50</td>
+      <td>8,1%</td>
+      <td>52,50</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Glasfaser-Internet 10 Gbit/s<br>THA-906</td>
+      <td>1,00 Monat(e)</td>
+      <td>330,00</td>
+      <td>8,1%</td>
+      <td>330,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">28/04/2026 · Lieferschein-Nr. DN 837353</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Glasfaser-Internet 10 Gbit/s<br>THA-906</td>
+      <td>6,00 Monat(e)</td>
+      <td>330,00</td>
+      <td>8,1%</td>
+      <td>1.980,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">27/04/2026 · Lieferschein-Nr. DN 180237</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Glasfaser-Internet 10 Gbit/s<br>THA-906</td>
+      <td>1,00 Monat(e)</td>
+      <td>330,00</td>
+      <td>8,1%</td>
+      <td>330,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">01/05/2026 · Lieferschein-Nr. DN 849739</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Glasfaser-Internet 10 Gbit/s<br>THA-906</td>
+      <td>1,00 Monat(e)</td>
+      <td>330,00</td>
+      <td>8,1%</td>
+      <td>330,00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Thaer & Co. KG  
+Rittner Straße, 43  
+39100 Bozen
+
+Tel. +39 011 627 0607  
+E buchhaltung@thaer-co.it  
+www.thaer-co.it
+
+Unternehmens-Nr.: CHE-054.788.398  
+St.-Nr. IT71307420878  
+REA-Nr. XY-353082
+
+2/4
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Position</th>
+      <th>Bezeichnung</th>
+      <th>Menge</th>
+      <th>Stückpreis</th>
+      <th>MwSt %</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="6">03/05/2026 · Lieferschein-Nr. DN 248294</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Glasfaser-Internet 10 Gbit/s<br>THA-906</td>
+      <td>6,00 Monat(e)</td>
+      <td>330,00</td>
+      <td>8,1%</td>
+      <td>1.980,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">24/04/2026 · Lieferschein-Nr. DN 118310</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Glasfaser-Internet 10 Gbit/s<br>THA-906</td>
+      <td>1,00 Monat(e)</td>
+      <td>330,00</td>
+      <td>8,1%</td>
+      <td>330,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">26/04/2026 · Lieferschein-Nr. DN 386033</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Glasfaser-Internet 10 Gbit/s<br>THA-906</td>
+      <td>1,00 Monat(e)</td>
+      <td>330,00</td>
+      <td>8,1%</td>
+      <td>330,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">23/04/2026 · Lieferschein-Nr. DN 875922</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Glasfaser-Internet 10 Gbit/s<br>THA-906</td>
+      <td>1,00 Monat(e)</td>
+      <td>330,00</td>
+      <td>8,1%</td>
+      <td>330,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">23/04/2026 · Lieferschein-Nr. DN 302070</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Aufschaltgebühr<br>THA-601</td>
+      <td>1,00 pausch.</td>
+      <td>110,00</td>
+      <td>8,1%</td>
+      <td>110,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">25/04/2026 · Lieferschein-Nr. DN 926802</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Aufschaltgebühr<br>THA-601</td>
+      <td>1,00 pausch.</td>
+      <td>110,00</td>
+      <td>8,1%</td>
+      <td>110,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">27/04/2026 · Lieferschein-Nr. DN 759478</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Aufschaltgebühr<br>THA-601</td>
+      <td>1,00 pausch.</td>
+      <td>110,00</td>
+      <td>8,1%</td>
+      <td>110,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">30/04/2026 · Lieferschein-Nr. DN 260722</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Aufschaltgebühr<br>THA-601</td>
+      <td>1,00 pausch.</td>
+      <td>110,00</td>
+      <td>8,1%</td>
+      <td>110,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">03/05/2026 · Lieferschein-Nr. DN 967477</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Aufschaltgebühr<br>THA-601</td>
+      <td>1,00 pausch.</td>
+      <td>110,00</td>
+      <td>8,1%</td>
+      <td>110,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">21/04/2026 · Lieferschein-Nr. DN 785146</td>
+    </tr>
+  </tbody>
+</table>
+
+Thaer & Co. KG<br>
+Rittner Straße, 43<br>
+39100 Bozen
+
+Tel. +39 011 627 0607<br>
+E buchhaltung@thaer-co.it<br>
+www.thaer-co.it
+
+Unternehmens-Nr.: CHE-054.788.398<br>
+St.-Nr. IT71307420878<br>
+REA-Nr. XY-353082
+
+3/4
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Position</th>
+      <th>Bezeichnung</th>
+      <th>Menge</th>
+      <th>Stückpreis</th>
+      <th>MwSt %</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>15</td>
+      <td>Aufschaltgebühr<br>THA-601</td>
+      <td>1,00 pausch.</td>
+      <td>110,00</td>
+      <td>8,1%</td>
+      <td>110,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">27/04/2026 · Lieferschein-Nr. DN 580525</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>Aufschaltgebühr<br>THA-601</td>
+      <td>1,00 pausch.</td>
+      <td>110,00</td>
+      <td>8,1%</td>
+      <td>110,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">29/04/2026 · Lieferschein-Nr. DN 361958</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>Aufschaltgebühr<br>THA-601</td>
+      <td>1,00 pausch.</td>
+      <td>110,00</td>
+      <td>8,1%</td>
+      <td>110,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">03/05/2026 · Lieferschein-Nr. DN 384679</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>Festnetz-Telefonie SIP-Trunk<br>THA-152</td>
+      <td>3,00 Monat(e)</td>
+      <td>35,50</td>
+      <td>8,1%</td>
+      <td>106,50</td>
+    </tr>
+    <tr>
+      <td colspan="6">26/04/2026 · Lieferschein-Nr. DN 877159</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>Festnetz-Telefonie SIP-Trunk<br>THA-152</td>
+      <td>12,00 Monat(e)</td>
+      <td>35,50</td>
+      <td>8,1%</td>
+      <td>426,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">26/04/2026 · Lieferschein-Nr. DN 177503</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>Festnetz-Telefonie SIP-Trunk<br>THA-152</td>
+      <td>1,00 Monat(e)</td>
+      <td>35,50</td>
+      <td>8,1%</td>
+      <td>35,50</td>
+    </tr>
+    <tr>
+      <td colspan="6">30/04/2026 · Lieferschein-Nr. DN 215455</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>Festnetz-Telefonie SIP-Trunk<br>THA-152</td>
+      <td>6,00 Monat(e)</td>
+      <td>35,50</td>
+      <td>8,1%</td>
+      <td>213,00</td>
+    </tr>
+    <tr>
+      <td colspan="6">21/04/2026 · Lieferschein-Nr. DN 268482</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>Festnetz-Telefonie SIP-Trunk<br>THA-152</td>
+      <td>1,00 Monat(e)</td>
+      <td>35,50</td>
+      <td>8,1%</td>
+      <td>35,50</td>
+    </tr>
+    <tr>
+      <td colspan="6">25/04/2026 · Lieferschein-Nr. DN 439020</td>
+    </tr>
+    <tr>
+      <td>23</td>
+      <td>Festnetz-Telefonie SIP-Trunk<br>THA-152</td>
+      <td>1,00 Monat(e)</td>
+      <td>35,50</td>
+      <td>8,1%</td>
+      <td>35,50</td>
+    </tr>
+    <tr>
+      <td colspan="6">30/04/2026 · Lieferschein-Nr. DN 564002</td>
+    </tr>
+    <tr>
+      <td>24</td>
+      <td>Festnetz-Telefonie SIP-Trunk<br>THA-152</td>
+      <td>3,00 Monat(e)</td>
+      <td>35,50</td>
+      <td>8,1%</td>
+      <td>106,50</td>
+    </tr>
+  </tbody>
+</table>
+
+Thaer & Co. KG<br>
+Rittner Straße, 43<br>
+39100 Bozen
+
+Tel. +39 011 627 0607<br>
+E buchhaltung@thaer-co.it<br>
+www.thaer-co.it
+
+Unternehmens-Nr.: CHE-054.788.398<br>
+St.-Nr. IT71307420878<br>
+REA-Nr. XY-353082
+
+4/4
+
+<table>
+  <thead>
+    <tr>
+      <th>Position</th>
+      <th>Bezeichnung</th>
+      <th>Menge</th>
+      <th>Stückpreis</th>
+      <th>MwSt %</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="6">25/04/2026 · Lieferschein-Nr. DN 110546</td>
+    </tr>
+  </tbody>
+</table>
+
+**Steuerbeträge**
+
+<table>
+  <thead>
+    <tr>
+      <th>MwSt %</th>
+      <th>Bemessungsgrundlage</th>
+      <th>MwSt-Betrag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1%</td>
+      <td>7.831,00</td>
+      <td>634,31</td>
+    </tr>
+  </tbody>
+</table>
+
+
+**Warenwert** 7.831,00 €  
+**MwSt-Betrag** 634,31  
+**Endbetrag** 8.465,31 €
+
+**Kontoverbindung**  
+Konto/IBAN: IT70S8074573577568269889825  
+SWIFT: AEEIITMI
+
+Mit freundlichen Grüßen
+
+---
+
+Thaer & Co. KG  
+Rittner Straße, 43  
+39100 Bozen
+
+Tel. +39 011 627 0607  
+E buchhaltung@thaer-co.it  
+www.thaer-co.it
+
+Unternehmens-Nr.: CHE-054.788.398  
+St.-Nr. IT71307420878  
+REA-Nr. XY-353082

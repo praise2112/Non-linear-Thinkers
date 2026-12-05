@@ -1,0 +1,162 @@
+Seite 1 von 2
+
+---
+
+**Personaldienstleistungen Schnyder AG**  
+Luzernerstrasse 108  
+8902 Urdorf  
+Schweiz  
+
+T +41 (0)29 577 92 96  
+Mail verkauf@personaldienstleistungen-schnyder.ch  
+W www.personaldienstleistungen-schnyder.ch  
+
+---
+
+Periode: 2025-12-01 – 2025-12-31  
+Bestelldatum: 2026-01-18  
+Kunden-Nr.: 654269  
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Schweiz  
+Ihre UID: CHE-030.006.295  
+
+Urdorf, 2026-01-29  
+
+---
+
+## Rechnung 2026-0001
+
+Rechnungsnummer 2026-0001  
+Fällig am 2026-03-15  
+
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+
+<table>
+  <thead>
+    <tr>
+      <th>Pos.</th>
+      <th>Art.-Nr.</th>
+      <th>Leistung</th>
+      <th>Mng.</th>
+      <th>Ansatz CHF</th>
+      <th>Gesamtpreis CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>PER-126</td>
+      <td>Spesenpauschale Montage<br>2026-01-10 · Lieferung Nr. 9856819</td>
+      <td>1 Tage</td>
+      <td>38.50</td>
+      <td>38.50</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>PER-126</td>
+      <td>Spesenpauschale Montage<br>2026-01-14 · Lieferung Nr. 7627003</td>
+      <td>10 Tage</td>
+      <td>38.50</td>
+      <td>385.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>PER-126</td>
+      <td>Spesenpauschale Montage<br>2026-01-15 · Lieferung Nr. 2755046</td>
+      <td>20 Tage</td>
+      <td>38.50</td>
+      <td>770.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>PER-126</td>
+      <td>Spesenpauschale Montage<br>2026-01-19 · Lieferung Nr. 1491130</td>
+      <td>20 Tage</td>
+      <td>38.50</td>
+      <td>770.00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>PER-218</td>
+      <td>Überstundenzuschlag 25 %</td>
+      <td>3 h</td>
+      <td>16.00</td>
+      <td>48.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">Total exkl. MWST</td>
+      <td>2'011.50</td>
+    </tr>
+    <tr>
+      <td colspan="5">MWST 8.10% auf 2'011.50</td>
+      <td>162.93</td>
+    </tr>
+    <tr>
+      <td colspan="5" style="background-color: #444; color: white; text-align: center;">Totalbetrag</td>
+      <td style="background-color: #444; color: white; text-align: center;">CHF 2'174.43</td>
+    </tr>
+  </tbody>
+</table>
+
+Zahlbar innert 45 Tagen netto.
+
+Mit freundlichen Grüssen
+
+---
+
+Personaldienstleistungen Schnyder AG  
+Luzernerstrasse 108  
+8902 Urdorf  
+
+T +41 (0)29 577 92 96  
+Mail verkauf@personaldienstleistungen-schnyder.ch  
+W www.personaldienstleistungen-schnyder.ch  
+
+MWST-Nr.: CHE-552.764.283  
+Gerichtsstand ist Urdorf.
+
+---
+
+**Empfangsschein**
+
+Konto / Zahlbar an  
+CH93 2950 0363 4512 5525 2  
+Personaldienstleistungen Schnyder AG  
+Luzernerstrasse 108  
+CH-8902 Urdorf  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 2 174.43  
+
+Annahmestelle
+
+---
+
+**Zahlteil**
+
+Konto / Zahlbar an  
+CH93 2950 0363 4512 5525 2  
+Personaldienstleistungen Schnyder AG  
+Luzernerstrasse 108  
+CH-8902 Urdorf  
+
+Zusätzliche Informationen  
+Rechnung 2026-0001  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 2 174.43  
+
+---

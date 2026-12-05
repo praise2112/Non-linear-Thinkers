@@ -1,0 +1,133 @@
+1/2
+
+<div style="background-color: #8B8B2A; padding: 20px; color: white; display: flex; justify-content: space-between; align-items: center;">
+  <div>
+    <h2 style="margin: 0; font-size: 24px;">F</h2>
+    <h1 style="margin: 5px 0; font-size: 20px;">Fontana Sagl</h1>
+    <p style="margin: 5px 0; font-size: 14px;">Via al Fiume 8<br>6780 Airolo<br>Svizzera</p>
+  </div>
+  <div style="text-align: right;">
+    <p style="margin: 5px 0; font-size: 14px;">Telefono 052 495 49 84<br>E-mail ufficio@fontana.ch<br>www.fontana.ch</p>
+  </div>
+</div>
+
+---
+
+Fontana Sagl · Via al Fiume 8 · 6780 Airolo
+
+**Elsinore Research AG**  
+*Ufficio contabilità*  
+Austrasse 39  
+4052 Basel  
+Svizzera
+
+Airolo, 10 novembre 2025
+
+# Fattura 00097
+
+Scadenza pagamento 25 dicembre 2025
+
+Gentili Signori,
+
+Vi fatturiamo le seguenti prestazioni:
+
+Periodo di riferimento 1 ottobre 2025 – 31 ottobre 2025 · Codice cliente D227171 · Pratica gestita da T. Solari · DDT n. 34678-5
+
+<table>
+  <thead>
+    <tr>
+      <th>Descrizione</th>
+      <th>Quantità</th>
+      <th>Prezzo un. CHF</th>
+      <th>IVA</th>
+      <th>Importo CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>1 novembre 2025 · DDT n. 67003-4</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>26 ottobre 2025 · DDT n. 66727-2</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>2 novembre 2025 · DDT n. 51805-6</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>28 ottobre 2025 · DDT n. 19388-0</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>24 ottobre 2025 · DDT n. 94395-4</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+    <tr>
+      <td>Sdoganamento<br>FON-124<br>28 ottobre 2025 · DDT n. 96762-1</td>
+      <td>1 a corpo</td>
+      <td>53.50</td>
+      <td>8.1%</td>
+      <td>53.50</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">Riepilogo IVA</th>
+      <th rowspan="2">Imponibile</th>
+      <th rowspan="2">321.-</th>
+    </tr>
+    <tr>
+      <th>IVA</th>
+      <th>Netto</th>
+      <th>Importo IVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>321.-</td>
+      <td>26.-</td>
+      <td>Importo IVA</td>
+      <td>26.-</td>
+    </tr>
+    <tr>
+      <td colspan="4" style="text-align: right; font-weight: bold;">Totale da pagare</td>
+      <td style="font-weight: bold;">CHF 347.-</td>
+    </tr>
+  </tbody>
+</table>
+
+## Coordinate bancarie
+
+IBAN: CH5113803295841607489  
+Causale: RF68 1260 1773 6252
+
+---
+
+Fontana Sagl · Via al Fiume 8 · 6780 Airolo · Telefono 052 495 49 84 · E-mail ufficio@fontana.ch · www.fontana.ch · IDI/IVA: CHE-794.515.516 IVA · Foro competente: Airolo.
+
+Ringraziando per la fiducia, porgiamo distinti saluti.
+
+---
+
+Fontana Sagl · Via al Fiume 8 · 6780 Airolo · Telefono 052 495 49 84 · E-mail ufficio@fontana.ch · www.fontana.ch · IDI/IVA: CHE-794.515.516 IVA · Foro competente: Airolo.

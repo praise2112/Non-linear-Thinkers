@@ -1,0 +1,117 @@
+Page 1 of 1
+
+<div align="center">
+
+**Brunner Repairs AG**
+
+Birkenweg 16  
+CH-6060 Sarnen
+
+Phone +41 49 049 97 41 · Email invoices@brunner-repairs.ch · Website www.brunner-repairs.ch
+
+</div>
+
+---
+
+**Dispatch note** DN 161881  
+**Account manager** F. Kunz  
+**Billing period** 01.05.2026 – 31.05.2026  
+**Customer no.** D327062
+
+**Elsinore Research AG**  
+*Finance Department*  
+Austrasse 39  
+CH-4052 Basel
+
+---
+
+## VAT Invoice
+
+**Invoice number** 00177  
+**Invoice date** 30.06.2026  
+**Payment due** 30.07.2026
+
+Thank you for your order. We invoice you as follows:
+
+<table>
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>Description</th>
+      <th>Quantity</th>
+      <th>Rate</th>
+      <th>Line total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Emergency call-out surcharge<br>BRU-971<br><br>10.06.2026 · Dispatch note DN 370838</td>
+      <td>1 flat</td>
+      <td>315.00</td>
+      <td>315.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Emergency call-out surcharge<br>BRU-971<br><br>18.06.2026 · Dispatch note DN 487078</td>
+      <td>1 flat</td>
+      <td>315.00</td>
+      <td>315.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Emergency call-out surcharge<br>BRU-971<br><br>22.06.2026 · Dispatch note DN 662116</td>
+      <td>1 flat</td>
+      <td>315.00</td>
+      <td>315.00</td>
+    </tr>
+  </tbody>
+</table>
+
+**VAT breakdown**
+
+<table>
+  <thead>
+    <tr>
+      <th>VAT rate</th>
+      <th>Taxable amount</th>
+      <th>VAT amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>945.00</td>
+      <td>76.55</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>Net amount</td>
+      <td>Fr. 945.00</td>
+    </tr>
+    <tr>
+      <td>VAT amount</td>
+      <td>76.55</td>
+    </tr>
+    <tr>
+      <td style="background-color: #555; color: white; font-weight: bold;">Total</td>
+      <td style="background-color: #555; color: white; font-weight: bold;">Fr. 1'021.55</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+**Banking**
+
+IBAN: CH73 2087 1503 8563 0761 7
+
+Kind regards
+
+---
+
+Brunner Repairs AG · Birkenweg 16 · 6060 Sarnen · Phone +41 49 049 97 41 · Email invoices@brunner-repairs.ch · Website www.brunner-repairs.ch · VAT No.: CHE-795.122.289 VAT · Place of jurisdiction: Sarnen.

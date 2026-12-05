@@ -1,0 +1,251 @@
+Page 1 of 2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Wittenberg Academy AG**  
+Ahornweg 150  
+CH-3014 Bern
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Telephone +41 73 579 19 05  
+E sales@wittenberg-academy.ch  
+W www.wittenberg-academy.ch
+
+</div>
+
+</div>
+
+---
+
+**Elsinore Research AG**  
+Austrasse 39  
+CH-4052 Basel
+
+---
+
+## Invoice 00045
+
+INVOICE DATE 18.05.2025 · PAY BY 17.06.2025 · INVOICE NO 00045 · ORDER DATE 25.04.2025 ·  
+CLIENT ID D553737 · HANDLED BY C. Bachmann
+
+Please find below our invoice for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM CODE</th>
+      <th>SERVICE</th>
+      <th>QTY.</th>
+      <th>UNIT</th>
+      <th>UNIT COST</th>
+      <th>AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SHA-671</td>
+      <td>Machine IoT data SIM</td>
+      <td>12</td>
+      <td>months</td>
+      <td>6.00</td>
+      <td>72.00</td>
+    </tr>
+    <tr>
+      <td>SHA-441</td>
+      <td>Activation fee</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">01.05.2025 · Delivery note DN 436818</td>
+    </tr>
+    <tr>
+      <td>SHA-441</td>
+      <td>Activation fee</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">04.05.2025 · Delivery note DN 665668</td>
+    </tr>
+    <tr>
+      <td>SHA-441</td>
+      <td>Activation fee</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">07.05.2025 · Delivery note DN 557662</td>
+    </tr>
+    <tr>
+      <td>SHA-441</td>
+      <td>Activation fee</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">07.05.2025 · Delivery note DN 357567</td>
+    </tr>
+    <tr>
+      <td>SHA-441</td>
+      <td>Activation fee</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">09.05.2025 · Delivery note DN 671008</td>
+    </tr>
+    <tr>
+      <td>SHA-441</td>
+      <td>Activation fee</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">04.05.2025 · Delivery note DN 373249</td>
+    </tr>
+    <tr>
+      <td>SHA-441</td>
+      <td>Activation fee</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Wittenberg Academy AG · Ahornweg 150 · 3014 Bern · Telephone +41 73 579 19 05 · E sales@wittenberg-academy.ch · W www.wittenberg-academy.ch · COMPANY UID: CHE-449.930.385 · Place of jurisdiction: Bern.
+
+Page 2 of 2
+
+<table>
+  <thead>
+    <tr>
+      <th>ITEM CODE</th>
+      <th>SERVICE</th>
+      <th>QTY.</th>
+      <th>UNIT</th>
+      <th>UNIT COST</th>
+      <th>AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="6">05.05.2025 · Delivery note DN 458940</td>
+    </tr>
+    <tr>
+      <td>SHA-441</td>
+      <td>Activation fee</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>260.00</td>
+      <td>260.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">27.04.2025 · Delivery note DN 412324</td>
+    </tr>
+    <tr>
+      <td colspan="4">SUBTOTAL</td>
+      <td colspan="2">EUR 2'152.00</td>
+    </tr>
+    <tr>
+      <td colspan="4">PLUS VAT 8.1% ON 2'152.00</td>
+      <td colspan="2">174.31</td>
+    </tr>
+    <tr>
+      <td colspan="4" style="background-color: #808080; color: white; text-align: center;">AMOUNT DUE</td>
+      <td colspan="2" style="background-color: #808080; color: white; text-align: center;">EUR 2'326.31</td>
+    </tr>
+  </tbody>
+</table>
+
+Kindly remit EUR 2'326.31 to CH76 3113 3225 7224 9128 6 by 17.06.2025.
+
+Thank you for your business.
+
+---
+
+Wittenberg Academy AG · Ahornweg 150 · 3014 Bern · Telephone +41 73 579 19 05 · E sales@wittenberg-academy.ch · W www.wittenberg-academy.ch · COMPANY UID: CHE-449.930.385 · Place of jurisdiction: Bern.
+
+---
+
+<div style="display: flex; justify-content: space-between;">
+
+<div style="width: 30%;">
+
+**Receipt**
+
+Account / Payable to  
+CH76 3113 3225 7224 9128 6  
+Wittenberg Academy AG  
+Ahornweg 150  
+CH-3014 Bern
+
+Reference  
+44 85989 24453 85838 82651 17842
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+Currency Amount  
+EUR 2 326.31
+
+Acceptance point
+
+</div>
+
+<div style="width: 30%;">
+
+**Payment part**
+
+![image](image_1.png)
+
+Currency Amount  
+EUR 2 326.31
+
+</div>
+
+<div style="width: 30%;">
+
+Account / Payable to  
+CH76 3113 3225 7224 9128 6  
+Wittenberg Academy AG  
+Ahornweg 150  
+CH-3014 Bern
+
+Reference  
+44 85989 24453 85838 82651 17842
+
+Additional information  
+Invoice 00045
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+</div>
+
+</div>

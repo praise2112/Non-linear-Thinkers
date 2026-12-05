@@ -1,0 +1,607 @@
+# Lehmann
+
+Lehmann GmbH · Luzernerstrasse 61 · 8050 Zürich
+
+---
+
+**Lehmann GmbH**  
+Luzernerstrasse 61  
+8050 Zürich  
+Schweiz  
+
+Tel. +41 54 483 72 31  
+Mail office@lehmann.ch  
+Web www.lehmann.ch  
+
+---
+
+**FAKTURADATUM** 15.01.2025
+
+---
+
+**Elsinore Research AG**  
+z. Hd. Kreditorenbuchhaltung  
+Austrasse 39  
+4052 Basel  
+Schweiz  
+
+IHRE MWST-NR.: CHE-030.006.295
+
+---
+
+## Rechnung
+
+Sehr geehrte Damen und Herren
+
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+
+PERIODE 01.12.2024 – 31.12.2024 · KUNDEN-NR. K-66285 · BESTELLDATUM 01.01.2025
+
+<table>
+  <thead>
+    <tr>
+      <th>LEISTUNG</th>
+      <th>ARTIKELNUMMER</th>
+      <th>MENGE</th>
+      <th>ME</th>
+      <th>EINZELPREIS</th>
+      <th>MWST</th>
+      <th>GESAMT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Zollabfertigung</td>
+      <td>LEH-639</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>50.00</td>
+      <td>8.1 %</td>
+      <td>50.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">05.01.2025 · Lieferschein-Nr. 46494-1</td>
+    </tr>
+    <tr>
+      <td>Zollabfertigung</td>
+      <td>LEH-639</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>50.00</td>
+      <td>8.1 %</td>
+      <td>50.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">30.12.2024 · Lieferschein-Nr. 90995-3</td>
+    </tr>
+    <tr>
+      <td>Zollabfertigung</td>
+      <td>LEH-639</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>50.00</td>
+      <td>8.1 %</td>
+      <td>50.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">01.01.2025 · Lieferschein-Nr. 76897-2</td>
+    </tr>
+    <tr>
+      <td>Kurierfahrt Stadtgebiet</td>
+      <td>LEH-735</td>
+      <td>150.00</td>
+      <td>Stk.</td>
+      <td>27.50</td>
+      <td>8.1 %</td>
+      <td>4 125.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">31.12.2024 · Lieferschein-Nr. 14346-5</td>
+    </tr>
+    <tr>
+      <td>Kurierfahrt Stadtgebiet</td>
+      <td>LEH-735</td>
+      <td>50.00</td>
+      <td>Stk.</td>
+      <td>27.50</td>
+      <td>8.1 %</td>
+      <td>1 375.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">04.01.2025 · Lieferschein-Nr. 77209-6</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Lehmann GmbH  
+Luzernerstrasse 61  
+8050 Zürich  
+
+Tel. +41 54 483 72 31  
+Mail office@lehmann.ch  
+Web www.lehmann.ch  
+
+UID-NR.: CHE-245.092.086
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>LEISTUNG</th>
+      <th>ARTIKELNUMMER</th>
+      <th>MENGE</th>
+      <th>ME</th>
+      <th>EINZELPREIS</th>
+      <th>MWST</th>
+      <th>GESAMT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Avisierung und Terminzustellung</td>
+      <td>LEH-955</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>17.00</td>
+      <td>8.1 %</td>
+      <td>17.00</td>
+    </tr>
+    <tr>
+      <td>04.01.2025 · Lieferschein-Nr. 30148-0</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Avisierung und Terminzustellung</td>
+      <td>LEH-955</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>17.00</td>
+      <td>8.1 %</td>
+      <td>17.00</td>
+    </tr>
+    <tr>
+      <td>24.12.2024 · Lieferschein-Nr. 61521-4</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Treibstoffzuschlag</td>
+      <td>LEH-950</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>18.00</td>
+      <td>8.1 %</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>01.01.2025 · Lieferschein-Nr. 93133-6</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Treibstoffzuschlag</td>
+      <td>LEH-950</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>18.00</td>
+      <td>8.1 %</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>03.01.2025 · Lieferschein-Nr. 24708-9</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Treibstoffzuschlag</td>
+      <td>LEH-950</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>18.00</td>
+      <td>8.1 %</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>04.01.2025 · Lieferschein-Nr. 52415-8</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Treibstoffzuschlag</td>
+      <td>LEH-950</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>18.00</td>
+      <td>8.1 %</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>26.12.2024 · Lieferschein-Nr. 95427-8</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Treibstoffzuschlag</td>
+      <td>LEH-950</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>18.00</td>
+      <td>8.1 %</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>05.01.2025 · Lieferschein-Nr. 97817-9</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Treibstoffzuschlag</td>
+      <td>LEH-950</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>18.00</td>
+      <td>8.1 %</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>26.12.2024 · Lieferschein-Nr. 98583-3</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Treibstoffzuschlag</td>
+      <td>LEH-950</td>
+      <td>1.00</td>
+      <td>Psch.</td>
+      <td>18.00</td>
+      <td>8.1 %</td>
+      <td>18.00</td>
+    </tr>
+    <tr>
+      <td>26.12.2024 · Lieferschein-Nr. 82575-4</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Stückgutversand</td>
+      <td>LEH-271</td>
+      <td>750.00</td>
+      <td>kg</td>
+      <td>1.25</td>
+      <td>8.1 %</td>
+      <td>937.50</td>
+    </tr>
+    <tr>
+      <td>29.12.2024 · Lieferschein-Nr. 88077-0</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Stückgutversand</td>
+      <td>LEH-271</td>
+      <td>4.80</td>
+      <td>kg</td>
+      <td>1.25</td>
+      <td>8.1 %</td>
+      <td>6.00</td>
+    </tr>
+    <tr>
+      <td>28.12.2024 · Lieferschein-Nr. 49688-6</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Stückgutversand</td>
+      <td>LEH-271</td>
+      <td>0.50</td>
+      <td>kg</td>
+      <td>1.25</td>
+      <td>8.1 %</td>
+      <td>0.63</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Lehmann GmbH<br>
+Luzernerstrasse 61<br>
+8050 Zürich</p>
+
+<p>Tel. +41 54 483 72 31<br>
+Mail office@lehmann.ch<br>
+Web www.lehmann.ch</p>
+
+<p>UID-NR.: CHE-245.092.086</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>LEISTUNG</th>
+      <th>ARTIKELNUMMER</th>
+      <th>MENGE ME</th>
+      <th>EINZELPREIS</th>
+      <th>MWST</th>
+      <th>GESAMT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>04.01.2025 · Lieferschein-Nr. 60638-0</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Stückgutversand</td>
+      <td>LEH-271</td>
+      <td>75.00 kg</td>
+      <td>1.25</td>
+      <td>8.1 %</td>
+      <td>93.75</td>
+    </tr>
+    <tr>
+      <td>05.01.2025 · Lieferschein-Nr. 79176-9</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Stückgutversand</td>
+      <td>LEH-271</td>
+      <td>512.30 kg</td>
+      <td>1.25</td>
+      <td>8.1 %</td>
+      <td>640.38</td>
+    </tr>
+    <tr>
+      <td>30.12.2024 · Lieferschein-Nr. 83588-7</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Stückgutversand</td>
+      <td>LEH-271</td>
+      <td>25.00 kg</td>
+      <td>1.25</td>
+      <td>8.1 %</td>
+      <td>31.25</td>
+    </tr>
+    <tr>
+      <td>29.12.2024 · Lieferschein-Nr. 64862-4</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Stückgutversand</td>
+      <td>LEH-271</td>
+      <td>236.80 kg</td>
+      <td>1.25</td>
+      <td>8.1 %</td>
+      <td>296.00</td>
+    </tr>
+    <tr>
+      <td>03.01.2025 · Lieferschein-Nr. 37369-2</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>LSVA-Zuschlag</td>
+      <td>LEH-861</td>
+      <td>1.00 Psch.</td>
+      <td>145.00</td>
+      <td>8.1 %</td>
+      <td>145.00</td>
+    </tr>
+    <tr>
+      <td>25.12.2024 · Lieferschein-Nr. 15293-9</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>LSVA-Zuschlag</td>
+      <td>LEH-861</td>
+      <td>1.00 Psch.</td>
+      <td>145.00</td>
+      <td>8.1 %</td>
+      <td>145.00</td>
+    </tr>
+    <tr>
+      <td>01.01.2025 · Lieferschein-Nr. 52766-4</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>LSVA-Zuschlag</td>
+      <td>LEH-861</td>
+      <td>1.00 Psch.</td>
+      <td>145.00</td>
+      <td>8.1 %</td>
+      <td>145.00</td>
+    </tr>
+    <tr>
+      <td>28.12.2024 · Lieferschein-Nr. 79335-5</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>LSVA-Zuschlag</td>
+      <td>LEH-861</td>
+      <td>1.00 Psch.</td>
+      <td>145.00</td>
+      <td>8.1 %</td>
+      <td>145.00</td>
+    </tr>
+    <tr>
+      <td>05.01.2025 · Lieferschein-Nr. 17490-2</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+
+**MWST-ZUSAMMENSTELLUNG**
+
+<table>
+  <thead>
+    <tr>
+      <th>MWST</th>
+      <th>BEMESSUNGSGRUNDLAGE</th>
+      <th>STEUERBETRAG</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>8 395.51</td>
+      <td>680.04</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table>
+  <thead>
+    <tr>
+      <th>NETTOBETRAG</th>
+      <th>CHF 8 395.51</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>STEUERBETRAG</td>
+      <td>680.04</td>
+    </tr>
+    <tr>
+      <td>ZU BEZAHLEN</td>
+      <td>CHF 9 075.55</td>
+    </tr>
+  </tbody>
+</table>
+
+
+ZAHLBAR BIS: 01.03.2025
+
+---
+
+Lehmann GmbH  
+Luzernerstrasse 61  
+8050 Zürich
+
+Tel. +41 54 483 72 31  
+Mail office@lehmann.ch  
+Web www.lehmann.ch
+
+UID-NR.: CHE-245.092.086
+
+Empfangsschein
+
+Konto / Zahlbar an  
+CH22 3003 8301 5082 1128 4  
+Lehmann GmbH  
+Luzernerstrasse 61  
+CH-8050 Zürich  
+
+Referenz  
+72 77347 80382 23035 63301 10784  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 9 075.55  
+
+Annahmestelle
+
+---
+
+Zahlteil
+
+Konto / Zahlbar an  
+CH22 3003 8301 5082 1128 4  
+Lehmann GmbH  
+Luzernerstrasse 61  
+CH-8050 Zürich  
+
+Referenz  
+72 77347 80382 23035 63301 10784  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 9 075.55

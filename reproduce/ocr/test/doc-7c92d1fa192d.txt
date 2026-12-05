@@ -1,0 +1,315 @@
+<div style="background-color: #5a7a2a; color: white; padding: 20px;">
+
+**Morand & Rochat Sàrl**
+
+Avenue du Collège 135  
+3960 Sierre  
+Switzerland
+
+Phone +41 94 323 28 67  
+E invoices@morand-rochat.ch  
+www.morand-rochat.ch
+
+</div>
+
+---
+
+**Elsinore Research AG**  
+*Accounts Payable*  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+Sierre, 14.03.2025
+
+---
+
+## Invoice
+
+<table>
+  <tr>
+    <th>Delivery date</th>
+    <th>Dispatch note</th>
+    <th>Account manager</th>
+    <th>Invoice #</th>
+    <th>Pay by</th>
+  </tr>
+  <tr>
+    <td>02.03.2025</td>
+    <td>97799-0</td>
+    <td>T. Pasche</td>
+    <td>00001</td>
+    <td>13.04.2025</td>
+  </tr>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Part no.</th>
+      <th>Service</th>
+      <th>Qty</th>
+      <th>Rate CHF</th>
+      <th>VAT</th>
+      <th>Amount CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>MOR-341</td>
+      <td>Energy, off-peak tariff</td>
+      <td>87'500</td>
+      <td>0.165 / kWh</td>
+      <td>8.1%</td>
+      <td>14'437.50</td>
+    </tr>
+    <tr>
+      <td colspan="7">28.02.2025 · Dispatch note 12015-1</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>MOR-341</td>
+      <td>Energy, off-peak tariff</td>
+      <td>36'800</td>
+      <td>0.165 / kWh</td>
+      <td>8.1%</td>
+      <td>6'072.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">02.03.2025 · Dispatch note 80341-2</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>MOR-341</td>
+      <td>Energy, off-peak tariff</td>
+      <td>156'000</td>
+      <td>0.165 / kWh</td>
+      <td>8.1%</td>
+      <td>25'740.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">24.02.2025 · Dispatch note 23874-6</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>MOR-235</td>
+      <td>District heating</td>
+      <td>12'500</td>
+      <td>0.095 / kWh</td>
+      <td>8.1%</td>
+      <td>1'187.50</td>
+    </tr>
+    <tr>
+      <td colspan="7">22.02.2025 · Dispatch note 21765-8</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>MOR-235</td>
+      <td>District heating</td>
+      <td>156'000</td>
+      <td>0.095 / kWh</td>
+      <td>8.1%</td>
+      <td>14'820.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">26.02.2025 · Dispatch note 76447-9</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>MOR-235</td>
+      <td>District heating</td>
+      <td>12'500</td>
+      <td>0.095 / kWh</td>
+      <td>8.1%</td>
+      <td>1'187.50</td>
+    </tr>
+    <tr>
+      <td colspan="7">25.02.2025 · Dispatch note 84786-1</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>MOR-885</td>
+      <td>Green electricity guarantee of origin</td>
+      <td>5'600</td>
+      <td>0.0175 / kWh</td>
+      <td>8.1%</td>
+      <td>98.00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<div style="font-size: 0.9em; margin-top: 20px;">
+
+Morand & Rochat Sàrl  
+Avenue du Collège 135  
+3960 Sierre
+
+Phone +41 94 323 28 67  
+E invoices@morand-rochat.ch  
+www.morand-rochat.ch
+
+Company UID: CHE-685.994.241  
+Place of jurisdiction: Sierre.
+
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Part no.</th>
+      <th>Service</th>
+      <th>Qty</th>
+      <th>Rate CHF</th>
+      <th>VAT</th>
+      <th>Amount CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8</td>
+      <td>MOR-453</td>
+      <td>Drinking water</td>
+      <td>410</td>
+      <td>2.35 / m³</td>
+      <td>2.6%</td>
+      <td>963.50</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>MOR-197</td>
+      <td>Meter base fee</td>
+      <td>6</td>
+      <td>49.50 / months</td>
+      <td>8.1%</td>
+      <td>297.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">23.02.2025 · Dispatch note 65151-6</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>MOR-197</td>
+      <td>Meter base fee</td>
+      <td>6</td>
+      <td>49.50 / months</td>
+      <td>8.1%</td>
+      <td>297.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">20.02.2025 · Dispatch note 49456-9</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>MOR-197</td>
+      <td>Meter base fee</td>
+      <td>1</td>
+      <td>49.50 / months</td>
+      <td>8.1%</td>
+      <td>49.50</td>
+    </tr>
+    <tr>
+      <td colspan="7">18.02.2025 · Dispatch note 24726-9</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>MOR-197</td>
+      <td>Meter base fee</td>
+      <td>1</td>
+      <td>49.50 / months</td>
+      <td>8.1%</td>
+      <td>49.50</td>
+    </tr>
+    <tr>
+      <td colspan="7">24.02.2025 · Dispatch note 20364-4</td>
+    </tr>
+    <tr>
+      <td colspan="6">Total before VAT</td>
+      <td>65'199.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">VAT at 8.1% on 64'235.50</td>
+      <td>5'203.08</td>
+    </tr>
+    <tr>
+      <td colspan="6">VAT at 2.6% on 963.50</td>
+      <td>25.05</td>
+    </tr>
+    <tr>
+      <td colspan="6">Amount due</td>
+      <td>CHF 70'427.13</td>
+    </tr>
+  </tbody>
+</table>
+
+Payment terms: 30 days net
+
+Kindly remit CHF 70'427.13 to CH95 3005 9625 7620 3274 2 by 13.04.2025.
+
+Thank you for your business.
+
+---
+
+Morand & Rochat Sàrl  
+Avenue du Collège 135  
+3960 Sierre
+
+Phone +41 94 323 28 67  
+E invoices@morand-rochat.ch  
+www.morand-rochat.ch
+
+Company UID: CHE-685.994.241  
+Place of jurisdiction: Sierre.
+
+---
+
+### Receipt
+
+**Account / Payable to**  
+CH95 3005 9625 7620 3274 2  
+Morand & Rochat Sàrl  
+Avenue du Collège 135  
+CH-3960 Sierre
+
+**Reference**  
+21 81924 67461 46111 09342 08146
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Currency Amount**  
+CHF 70 427.13
+
+**Acceptance point**
+
+---
+
+### Payment part
+
+![image](image_1.png)
+
+**Account / Payable to**  
+CH95 3005 9625 7620 3274 2  
+Morand & Rochat Sàrl  
+Avenue du Collège 135  
+CH-3960 Sierre
+
+**Reference**  
+21 81924 67461 46111 09342 08146
+
+**Additional information**  
+Invoice 00001
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Currency Amount**  
+CHF 70 427.13

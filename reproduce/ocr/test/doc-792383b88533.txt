@@ -1,0 +1,274 @@
+Seite 1/3
+
+**Marti AG**  
+Badenerstrasse 76  
+CH-8005 Zürich  
+
+Tel. +41 (0)19 223 39 79  
+E-Mail verkauf@marti.ch  
+Web www.marti.ch  
+
+---
+
+Fakturadatum 10.10.2025  
+Faktura-Nr. 0025/2025  
+Kunden-Nr. 48441  
+Lieferdatum 03.10.2025  
+Auftrags-Nr. 261483  
+
+Marti AG · Badenerstrasse 76 · 8005 Zürich  
+
+**Elsinore Research AG**  
+Austrasse 39  
+CH-4052 Basel  
+
+---
+
+# Rechnung 0025/2025
+
+Sehr geehrte Damen und Herren
+
+<table>
+  <thead>
+    <tr>
+      <th>Pos</th>
+      <th>Art.-Nr.</th>
+      <th>Artikelbezeichnung</th>
+      <th>Mng.</th>
+      <th>Einh.</th>
+      <th>Einzelpreis</th>
+      <th>Betrag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>MAR-366</td>
+      <td>Diesel<br>22.09.2025 · Lieferschein LS-476601</td>
+      <td>500</td>
+      <td>Liter</td>
+      <td>1.95</td>
+      <td>975.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>MAR-366</td>
+      <td>Diesel<br>21.09.2025 · Lieferschein LS-511199</td>
+      <td>20</td>
+      <td>Liter</td>
+      <td>1.95</td>
+      <td>39.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>MAR-366</td>
+      <td>Diesel<br>03.10.2025 · Lieferschein LS-622229</td>
+      <td>60</td>
+      <td>Liter</td>
+      <td>1.95</td>
+      <td>117.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>MAR-366</td>
+      <td>Diesel<br>21.09.2025 · Lieferschein LS-998905</td>
+      <td>25</td>
+      <td>Liter</td>
+      <td>1.95</td>
+      <td>48.75</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>MAR-366</td>
+      <td>Diesel<br>28.09.2025 · Lieferschein LS-999153</td>
+      <td>60</td>
+      <td>Liter</td>
+      <td>1.95</td>
+      <td>117.00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>MAR-950</td>
+      <td>Vorführung Motorfahrzeugkontrolle<br>01.10.2025 · Lieferschein LS-738498</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>MAR-950</td>
+      <td>Vorführung Motorfahrzeugkontrolle<br>02.10.2025 · Lieferschein LS-537372</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>MAR-950</td>
+      <td>Vorführung Motorfahrzeugkontrolle<br>23.09.2025 · Lieferschein LS-671542</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>MAR-950</td>
+      <td>Vorführung Motorfahrzeugkontrolle<br>30.09.2025 · Lieferschein LS-955888</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>MAR-950</td>
+      <td>Vorführung Motorfahrzeugkontrolle<br>30.09.2025 · Lieferschein LS-292169</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>MAR-950</td>
+      <td>Vorführung Motorfahrzeugkontrolle<br>29.09.2025 · Lieferschein LS-645048</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>MAR-950</td>
+      <td>Vorführung Motorfahrzeugkontrolle<br>23.09.2025 · Lieferschein LS-211568</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>MAR-950</td>
+      <td>Vorführung Motorfahrzeugkontrolle<br>23.09.2025 · Lieferschein LS-265712</td>
+      <td>1</td>
+      <td>PA</td>
+      <td>89.50</td>
+      <td>89.50</td>
+    </tr>
+  </tbody>
+</table>
+
+Mehrwertsteuer
+
+<table>
+  <thead>
+    <tr>
+      <th>MWST-Satz</th>
+      <th>Netto</th>
+      <th>Steuer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>2'012.75</td>
+      <td>163.03</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table>
+  <tr>
+    <td>Zwischensumme</td>
+    <td>2'012.75 CHF</td>
+  </tr>
+  <tr>
+    <td>Steuer</td>
+    <td>163.03</td>
+  </tr>
+  <tr>
+    <td><strong>Zu bezahlen</strong></td>
+    <td><strong>2'175.78 CHF</strong></td>
+  </tr>
+</table>
+
+Bitte überweisen Sie 2'175.78 CHF bis 09.11.2025 auf unser Konto CH2531916623386023055.
+
+---
+
+Marti AG  
+Badenerstrasse 76  
+8005 Zürich  
+
+Tel. +41 (0)19 223 39 79  
+E-Mail verkauf@marti.ch  
+Web www.marti.ch  
+
+MWST-Nr.: CHE-606.157.778 MWST  
+Gerichtsstand ist Zürich.
+
+Seite 2/3
+
+Besten Dank für Ihren Auftrag.
+
+---
+
+Marti AG  
+Badenerstrasse 76  
+8005 Zürich  
+
+Tel. +41 (0)19 223 39 79  
+E-Mail verkauf@marti.ch  
+Web www.marti.ch  
+
+MWST-Nr.: CHE-606.157.778 MWST  
+Gerichtsstand ist Zürich.
+
+Empfangsschein
+
+Konto / Zahlbar an  
+CH25 3191 6623 3860 2305 5  
+Marti AG  
+Badenerstrasse 76  
+CH-8005 Zürich  
+
+Referenz  
+73 59141 29660 39347 77677 40093  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 2 175.78  
+
+Annahmestelle
+
+---
+
+Zahlteil
+
+Konto / Zahlbar an  
+CH25 3191 6623 3860 2305 5  
+Marti AG  
+Badenerstrasse 76  
+CH-8005 Zürich  
+
+Referenz  
+73 59141 29660 39347 77677 40093  
+
+Zusätzliche Informationen  
+Rechnung 0025/2025  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 2 175.78

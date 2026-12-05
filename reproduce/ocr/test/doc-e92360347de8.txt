@@ -1,0 +1,161 @@
+T 040 459 91 13  
+E-Mail office@weber-kunststoffe.ch  
+www.weber-kunststoffe.ch  
+
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich  
+UID-Nr.: CHE-529.104.137 MWST  
+
+Elsinore Research AG  
+z.H. Finanzabteilung  
+Austrasse 39  
+CH-4052 Basel  
+
+Zürich, 21.04.26  
+
+# Rechnung
+
+<table>
+  <tr>
+    <th>Auftragsdatum</th>
+    <th>Lieferschein-Nr.</th>
+    <th>Ihr Ansprechpartner</th>
+    <th>Rechnung Nr.</th>
+  </tr>
+  <tr>
+    <td>09.03.26</td>
+    <td>57213-2</td>
+    <td>C. Stucki</td>
+    <td>00164</td>
+  </tr>
+</table>
+
+Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
+
+<table>
+  <tr>
+    <th>Art.Nr.</th>
+    <th>Leistung</th>
+    <th>Anzahl</th>
+    <th>Einh.</th>
+    <th>Einzelpreis CHF</th>
+    <th>MwSt. %</th>
+    <th>Total CHF</th>
+  </tr>
+  <tr>
+    <td>WEB-963</td>
+    <td>Zuschnitt auf Mass</td>
+    <td>1</td>
+    <td>Psch.</td>
+    <td>120.00</td>
+    <td>A</td>
+    <td>120.-</td>
+  </tr>
+  <tr>
+    <td colspan="7">15.04.26 · Lieferschein-Nr. 71024-6</td>
+  </tr>
+  <tr>
+    <td>WEB-963</td>
+    <td>Zuschnitt auf Mass</td>
+    <td>1</td>
+    <td>Psch.</td>
+    <td>120.00</td>
+    <td>A</td>
+    <td>120.-</td>
+  </tr>
+  <tr>
+    <td colspan="7">05.04.26 · Lieferschein-Nr. 76431-2</td>
+  </tr>
+</table>
+
+A = MwSt. 8.1 %
+
+<table>
+  <tr>
+    <th colspan="3">MwSt.-Zusammenstellung</th>
+  </tr>
+  <tr>
+    <th>MwSt. %</th>
+    <th>Netto</th>
+    <th>MwSt.-Betrag</th>
+  </tr>
+  <tr>
+    <td>8.1 %</td>
+    <td>240.-</td>
+    <td>19.44</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>Nettobetrag</td>
+    <td>240.-</td>
+  </tr>
+  <tr>
+    <td>MwSt.-Betrag</td>
+    <td>19.44</td>
+  </tr>
+  <tr>
+    <td><strong>Totalbetrag</strong></td>
+    <td><strong>CHF 240.-</strong></td>
+  </tr>
+</table>
+
+Zahlbar innert 30 Tagen netto.  
+Bitte überweisen Sie CHF 240.- bis 21.05.26 auf unser Konto CH57 3196 7133 1408 0516 6.
+
+Besten Dank für Ihren Auftrag.
+
+Gerichtsstand ist Zürich.
+
+---
+
+**Empfangsschein**
+
+Konto / Zahlbar an  
+CH57 3196 7133 1408 0516 6  
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich  
+
+Referenz  
+86 34188 44130 64885 90389 58394  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 240.00  
+
+Annahmestelle
+
+---
+
+**Zahlteil**
+
+![image](image_1.png)
+
+Währung Betrag  
+CHF 240.00
+
+---
+
+**Konto / Zahlbar an**  
+CH57 3196 7133 1408 0516 6  
+Weber Kunststoffe AG  
+Thurgauerstrasse 77  
+CH-8048 Zürich  
+
+Referenz  
+86 34188 44130 64885 90389 58394  
+
+Zusätzliche Informationen  
+Rechnung 00164  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

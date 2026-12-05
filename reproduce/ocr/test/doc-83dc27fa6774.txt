@@ -1,0 +1,180 @@
+Tel. +41 30 372 00 34  
+Einvoices@gruyere-equipment.ch  
+Web www.gruyere-equipment.ch  
+
+Gruyère Equipment SA  
+Rue du Village 116  
+1630 Bulle  
+Switzerland  
+GE  
+UID/VA [redacted]
+
+Elsinore Research AG  
+Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+
+Bulle, 2025-06-09
+
+# Invoice
+
+**Payment due** 2025-06-23  
+**Invoice number** 2025-0010
+
+Dear Sir or Madam,
+
+Delivery note 76992-3 · Service period 2025-05-01 - 2025-05-31
+
+<table>
+  <thead>
+    <tr>
+      <th>Line</th>
+      <th>Description</th>
+      <th>Product code</th>
+      <th>Quantity</th>
+      <th>Unit</th>
+      <th>Price CHF</th>
+      <th>Tax rate</th>
+      <th>Total CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Hex bolt M10 x 40, 8.8 zinc-plated, pack of 100<br>2025-05-30 · Delivery note 21585-3</td>
+      <td>GRU-211</td>
+      <td>10</td>
+      <td>ea</td>
+      <td>17.50</td>
+      <td>A</td>
+      <td>175.-</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Hex bolt M10 x 40, 8.8 zinc-plated, pack of 100<br>2025-06-04 · Delivery note 24353-7</td>
+      <td>GRU-211</td>
+      <td>1</td>
+      <td>ea</td>
+      <td>17.50</td>
+      <td>A</td>
+      <td>17.50</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Digital caliper 150 mm<br>2025-06-05 · Delivery note 82466-2</td>
+      <td>GRU-922</td>
+      <td>2</td>
+      <td>ea</td>
+      <td>53.50</td>
+      <td>A</td>
+      <td>107.-</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Digital caliper 150 mm<br>2025-06-02 · Delivery note 93590-8</td>
+      <td>GRU-922</td>
+      <td>2</td>
+      <td>ea</td>
+      <td>53.50</td>
+      <td>A</td>
+      <td>107.-</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Digital caliper 150 mm<br>2025-05-25 · Delivery note 55649-5</td>
+      <td>GRU-922</td>
+      <td>150</td>
+      <td>ea</td>
+      <td>53.50</td>
+      <td>A</td>
+      <td>8'025.-</td>
+    </tr>
+  </tbody>
+</table>
+
+A = VAT 8.1 %
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">VAT breakdown</th>
+    </tr>
+    <tr>
+      <th>Tax rate</th>
+      <th>Taxable amount</th>
+      <th>VAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>8'431.50</td>
+      <td>682.95</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>Net total</td>
+      <td>8'431.50</td>
+    </tr>
+    <tr>
+      <td>VAT</td>
+      <td>682.95</td>
+    </tr>
+    <tr>
+      <td><strong>Total</strong></td>
+      <td><strong>CHF 9'114.45</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Net 14 days
+
+Receipt
+
+Account / Payable to  
+CH44 3049 0559 6808 0663 3  
+Gruyère Equipment SA  
+Rue du Village 116  
+CH-1630 Bulle  
+
+Reference  
+70 18024 68451 76355 04313 29389  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 9 114.45  
+
+Acceptance point
+
+---
+
+Payment part
+
+Account / Payable to  
+CH44 3049 0559 6808 0663 3  
+Gruyère Equipment SA  
+Rue du Village 116  
+CH-1630 Bulle  
+
+Reference  
+70 18024 68451 76355 04313 29389  
+
+Additional information  
+Invoice 2025-0010  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 9 114.45

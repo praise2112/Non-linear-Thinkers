@@ -1,0 +1,177 @@
+Pagina 1 di 3
+
+**Bianchi Locanda Sagl**
+
+Via Vignola 62  
+6743 Bodio TI  
+Svizzera
+
+T 038 775 26 81  
+E-mail ufficio@bianchi-locanda.ch  
+Web www.bianchi-locanda.ch
+
+---
+
+**Elsinore Research AG**  
+*Alla c.a. contabilità fornitori*  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+IDI cliente: CHE-030.006.295
+
+---
+
+# Fattura 00004
+
+<table>
+  <tr>
+    <th>Data ordine</th>
+    <th>Referente</th>
+    <th>Data emissione</th>
+  </tr>
+  <tr>
+    <td>05.06.2025</td>
+    <td>K. Petralli</td>
+    <td>26.06.2025</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Articolo</th>
+    <th>Descrizione articolo</th>
+    <th>Qtà</th>
+    <th>Prezzo CHF</th>
+    <th>IVA</th>
+    <th>Totale CHF</th>
+  </tr>
+  <tr>
+    <td>BIA-289</td>
+    <td>Tassa di soggiorno</td>
+    <td>1 pz.</td>
+    <td>3.80</td>
+    <td>0 %</td>
+    <td>3.80</td>
+  </tr>
+  <tr>
+    <td colspan="6">13.06.2025 · Bolla n. DN 199906</td>
+  </tr>
+  <tr>
+    <td>BIA-553</td>
+    <td>Camera doppia con colazione</td>
+    <td>1 pernott.</td>
+    <td>265.00</td>
+    <td>3.8 %</td>
+    <td>265.00</td>
+  </tr>
+  <tr>
+    <td colspan="6">14.06.2025 · Bolla n. DN 932744</td>
+  </tr>
+  <tr>
+    <td>BIA-358</td>
+    <td>Cena menù</td>
+    <td>5 pz.</td>
+    <td>79.50</td>
+    <td>8.1 %</td>
+    <td>397.50</td>
+  </tr>
+  <tr>
+    <td colspan="6">16.06.2025 · Bolla n. DN 707802</td>
+  </tr>
+  <tr>
+    <td>BIA-332</td>
+    <td>Noleggio sala seminari</td>
+    <td>2 giorni</td>
+    <td>360.00</td>
+    <td>8.1 %</td>
+    <td>720.00</td>
+  </tr>
+  <tr>
+    <td colspan="6">15.06.2025 · Bolla n. DN 527958</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>Imponibile</td>
+    <td>1’386.30</td>
+  </tr>
+  <tr>
+    <td>IVA 0 % su 3.80</td>
+    <td>0.00</td>
+  </tr>
+  <tr>
+    <td>IVA 3.8 % su 265.00</td>
+    <td>10.07</td>
+  </tr>
+  <tr>
+    <td>IVA 8.1 % su 1’117.50</td>
+    <td>90.52</td>
+  </tr>
+  <tr>
+    <td><strong>Totale fattura</strong></td>
+    <td><strong>CHF 1’486.89</strong></td>
+  </tr>
+</table>
+
+Condizioni di pagamento: 30 giorni netto  
+Scadenza pagamento: 26.07.2025
+
+---
+
+Bianchi Locanda Sagl · Via Vignola 62 · 6743 Bodio TI · T 038 775 26 81 · E-mail ufficio@bianchi-locanda.ch · Web www.bianchi-locanda.ch · IDI: CHE-006.160.300
+
+Distinti saluti
+
+Pagina 2 di 3
+
+---
+
+Bianchi Locanda Sagl · Via Vignola 62 · 6743 Bodio TI · T 038 775 26 81 · E-mail ufficio@bianchi-locanda.ch · Web www.bianchi-locanda.ch · **IDI**: CHE-006.160.300
+
+Ricevuta
+
+Conto / Pagabile a  
+CH70 1602 6114 2274 6392 4  
+Bianchi Locanda Sagl  
+Via Vignola 62  
+CH-6743 Bodio TI  
+
+Riferimento  
+RF87 5680 9674 8528  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       1 486.89  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+![image](image_1.png)
+
+Conto / Pagabile a  
+CH70 1602 6114 2274 6392 4  
+Bianchi Locanda Sagl  
+Via Vignola 62  
+CH-6743 Bodio TI  
+
+Riferimento  
+RF87 5680 9674 8528  
+
+Informazioni supplementari  
+Fattura 00004  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       1 486.89

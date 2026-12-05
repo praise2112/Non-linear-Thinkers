@@ -1,0 +1,180 @@
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="border: 2px solid black; padding: 10px; font-size: 24px; font-weight: bold;">BJ</div>
+  <div>
+    <strong>Beck Job AG</strong><br>
+    Schulstraße 75<br>
+    01067 Dresden<br>
+    Deutschland
+  </div>
+</div>
+
+Telefon 0222-185510 &nbsp;&nbsp; Mail verkauf@beck-job.de &nbsp;&nbsp; Web www.beck-job.de
+
+---
+
+**Elsinore Research AG**  
+*Buchhaltung*  
+Austrasse 39  
+4052 Basel  
+Schweiz
+
+Dresden, 13.01.2025
+
+# Rechnung 2025-0001
+
+RE.-NR. 2025-0001 · FÄLLIGKEIT 23.01.2025 · LIEFERDATUM 08.01.2025 · BESTELLDATUM 23.12.2024
+
+Vielen Dank für Ihren Auftrag. Wir berechnen Ihnen wie folgt:
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr>
+      <th>ART.NR.</th>
+      <th>ARTIKELBEZEICHNUNG</th>
+      <th>MENGE</th>
+      <th>EINHEIT</th>
+      <th>E-PREIS</th>
+      <th>SUMME</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IND-133</td>
+      <td>Keilriemen SPZ</td>
+      <td>48</td>
+      <td>Stk.</td>
+      <td>30,00</td>
+      <td>1440,00 EUR</td>
+    </tr>
+    <tr>
+      <td colspan="6">03.01.2025 · Lieferung Nr. DN 222002</td>
+    </tr>
+    <tr>
+      <td>IND-133</td>
+      <td>Keilriemen SPZ</td>
+      <td>10</td>
+      <td>Stk.</td>
+      <td>30,00</td>
+      <td>300,00 EUR</td>
+    </tr>
+    <tr>
+      <td colspan="6">04.01.2025 · Lieferung Nr. DN 553133</td>
+    </tr>
+    <tr>
+      <td>IND-387</td>
+      <td>Sicherheitsprüfung Krananlage</td>
+      <td>1</td>
+      <td>pausch.</td>
+      <td>570,00</td>
+      <td>570,00 EUR</td>
+    </tr>
+    <tr>
+      <td colspan="6">06.01.2025 · Lieferung Nr. DN 229525</td>
+    </tr>
+    <tr>
+      <td>IND-387</td>
+      <td>Sicherheitsprüfung Krananlage</td>
+      <td>1</td>
+      <td>pausch.</td>
+      <td>570,00</td>
+      <td>570,00 EUR</td>
+    </tr>
+    <tr>
+      <td colspan="6">06.01.2025 · Lieferung Nr. DN 364095</td>
+    </tr>
+    <tr>
+      <td>IND-387</td>
+      <td>Sicherheitsprüfung Krananlage</td>
+      <td>1</td>
+      <td>pausch.</td>
+      <td>570,00</td>
+      <td>570,00 EUR</td>
+    </tr>
+    <tr>
+      <td colspan="6">31.12.2024 · Lieferung Nr. DN 695006</td>
+    </tr>
+    <tr>
+      <td>IND-833</td>
+      <td>Elektriker Arbeitszeit</td>
+      <td>80</td>
+      <td>Stunden</td>
+      <td>90,50</td>
+      <td>7240,00 EUR</td>
+    </tr>
+    <tr>
+      <td colspan="6">31.12.2024 · Lieferung Nr. DN 304432</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+  <div style="width: 50%;">
+    <strong>MEHRWERTSTEUER</strong><br>
+    <table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+      <thead>
+        <tr>
+          <th>STEUERSATZ</th>
+          <th>BASIS</th>
+          <th>MWST</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>8,1%</td>
+          <td>10690,00</td>
+          <td>865,89</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="width: 50%; border: 1px solid black; padding: 10px;">
+    <strong>ZWISCHENSUMME</strong> 10690,00<br>
+    <strong>MWST</strong> 865,89<br>
+    <strong>GESAMT BRUTTO</strong> 11555,89 EUR
+  </div>
+</div>
+
+---
+
+Beck Job AG  
+Schulstraße 75  
+01067 Dresden
+
+Telefon 0222-185510  
+Mail verkauf@beck-job.de  
+Web www.beck-job.de
+
+MWST-NR. (CH): CHE-493.792.796
+
+USt-ID DE796644364  
+Handelsregister HRB 30456  
+Geschäftsführer: M. Peters
+
+Bitte zahlen Sie innerhalb von 10 Tagen.
+
+**BANKVERBINDUNG**
+
+KONTO: IE18 XLDH 9763 5595 2696 69  
+BIC: XLDHIEEU  
+REFERENZNUMMER: RF25 1905 2375 4362
+
+![image](image_1.png)  
+Bequem bezahlen per Banking-App
+
+Vielen Dank für Ihren Auftrag.
+
+---
+
+Beck Job AG  
+Schulstraße 75  
+01067 Dresden
+
+Telefon 0222-185510  
+Mail verkauf@beck-job.de  
+Web www.beck-job.de
+
+MWST-NR. (CH): CHE-493.792.796
+
+USt-ID DE796644364  
+Handelsregister HRB 30456  
+Geschäftsführer: M. Peters

@@ -1,5 +1,5 @@
 .PHONY: help uv install download-data lint format test score ocr second-ocr qr ocr-hf predict docker-build \
-	predict-docker
+	predict-docker reproduce
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
 GROUND_TRUTHS ?= data/train.csv
@@ -73,3 +73,13 @@ predict-docker: docker-build # all steps in the image, on the PDFs of PDF_DIR: w
 	  -v "$(abspath $(PDF_DIR))":/pdfs:ro -v "$(abspath $(RECORDS))":/records/elsinore.sqlite:ro \
 	  -v "$(abspath $(OUT))":/out -v "$(abspath $(CACHE))":/cache -v "$(abspath $(MODEL_CACHE))":/models \
 	  "$(IMAGE)"
+
+# LLM_NAME is part of every cache key: a .env with another LLM_NAME overrides it and every answer misses.
+reproduce: # rebuild the uploaded sub-v23 submission offline from the OCR texts and Apertus answers in reproduce/
+	rm -rf .cache/reproduce && mkdir -p .cache/reproduce
+	tar xzf reproduce/apertus.tar.gz -C .cache/reproduce
+	LLM_NAME=apertus-v1-5-8b LLM_BASE_URL=http://offline.invalid LLM_API_KEY=unused \
+	  uv run python -m invoice_pipeline --offline --text-dir reproduce/ocr/test \
+	  --second-text-dir reproduce/ocr/test_paddle --qr-dir reproduce/qr/test \
+	  --cache-dir .cache/reproduce/apertus --out .cache/reproduce/submission.csv
+	echo "58c0a511e5098a9decc1d05316ccdf9b0201154991f62a3ebe47c7aa05d6ee14  .cache/reproduce/submission.csv" | sha256sum -c

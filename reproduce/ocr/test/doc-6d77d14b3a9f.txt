@@ -1,0 +1,658 @@
+Telephone 041 326 86 40  
+Email office@chablais-cargo.ch  
+Website www.chablais-cargo.ch  
+
+**Chablais Cargo SA**  
+Rue du Simplon 19  
+1870 Monthey  
+Switzerland  
+VAT No.: CHE-238.361.612 MWST  
+
+**Elsinore Research AG**  
+Finance Department  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+
+## Invoice
+
+Document no.: 0014/2026  
+Date: 2026-04-07  
+Due date: 2026-05-07  
+Contact: W. Bugnon  
+Order no.: 428000  
+
+Dear Sir or Madam,
+
+We are pleased to invoice you for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>Details</th>
+      <th>Qty</th>
+      <th>UoM</th>
+      <th>Unit price CHF</th>
+      <th>VAT rate</th>
+      <th>Total CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Storage per pallet space and month<br>CHA-606<br>2026-03-21 · Delivery note 5230211</td>
+      <td>8</td>
+      <td>pc</td>
+      <td>31.50</td>
+      <td>8.10%</td>
+      <td>252.00</td>
+    </tr>
+    <tr>
+      <td>Storage per pallet space and month<br>CHA-606<br>2026-03-24 · Delivery note 6977652</td>
+      <td>15</td>
+      <td>pc</td>
+      <td>31.50</td>
+      <td>8.10%</td>
+      <td>472.50</td>
+    </tr>
+    <tr>
+      <td>Advance notice and scheduled delivery<br>CHA-918<br>2026-03-16 · Delivery note 1961704</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>20.00</td>
+      <td>8.10%</td>
+      <td>20.00</td>
+    </tr>
+    <tr>
+      <td>Advance notice and scheduled delivery<br>CHA-918<br>2026-03-18 · Delivery note 4069246</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>20.00</td>
+      <td>8.10%</td>
+      <td>20.00</td>
+    </tr>
+    <tr>
+      <td>Advance notice and scheduled delivery<br>CHA-918<br>2026-03-16 · Delivery note 5184964</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>20.00</td>
+      <td>8.10%</td>
+      <td>20.00</td>
+    </tr>
+    <tr>
+      <td>Advance notice and scheduled delivery<br>CHA-918<br>2026-03-24 · Delivery note 3180435</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>20.00</td>
+      <td>8.10%</td>
+      <td>20.00</td>
+    </tr>
+    <tr>
+      <td>Advance notice and scheduled delivery<br>CHA-918<br>2026-03-14 · Delivery note 6393366</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>20.00</td>
+      <td>8.10%</td>
+      <td>20.00</td>
+    </tr>
+    <tr>
+      <td>Advance notice and scheduled delivery<br>CHA-918</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>20.00</td>
+      <td>8.10%</td>
+      <td>20.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Details</th>
+      <th>Qty</th>
+      <th>UoM</th>
+      <th>Unit price CHF</th>
+      <th>VAT rate</th>
+      <th>Total CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-03-23 · Delivery note 1527206</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Advance notice and scheduled delivery<br>CHA-918</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>20.00</td>
+      <td>8.10%</td>
+      <td>20.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-22 · Delivery note 1655767</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Advance notice and scheduled delivery<br>CHA-918</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>20.00</td>
+      <td>8.10%</td>
+      <td>20.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-26 · Delivery note 8377696</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>512.3</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>238.22</td>
+    </tr>
+    <tr>
+      <td>2026-03-20 · Delivery note 4410993</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>236.8</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>110.11</td>
+    </tr>
+    <tr>
+      <td>2026-03-16 · Delivery note 4215838</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>2'480</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>1'153.20</td>
+    </tr>
+    <tr>
+      <td>2026-03-19 · Delivery note 4251903</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>48.75</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>22.67</td>
+    </tr>
+    <tr>
+      <td>2026-03-15 · Delivery note 6510064</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>1'250</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>581.25</td>
+    </tr>
+    <tr>
+      <td>2026-03-16 · Delivery note 9218114</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>1.2</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>0.56</td>
+    </tr>
+    <tr>
+      <td>2026-03-20 · Delivery note 9852758</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>400</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>186.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-25 · Delivery note 5084110</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>512.3</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>238.22</td>
+    </tr>
+    <tr>
+      <td>2026-03-26 · Delivery note 8905290</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Groupage shipment<br>CHA-997</td>
+      <td>7.25</td>
+      <td>kg</td>
+      <td>0.465</td>
+      <td>8.10%</td>
+      <td>3.37</td>
+    </tr>
+    <tr>
+      <td>2026-03-21 · Delivery note 7732598</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Pallet transport<br>CHA-311</td>
+      <td>24</td>
+      <td>pc</td>
+      <td>88.00</td>
+      <td>8.10%</td>
+      <td>2'112.00</td>
+    </tr>
+    <tr>
+      <td>Heavy vehicle fee surcharge<br>CHA-896</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>67.00</td>
+      <td>8.10%</td>
+      <td>67.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-26 · Delivery note 4130358</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Heavy vehicle fee surcharge<br>CHA-896</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>67.00</td>
+      <td>8.10%</td>
+      <td>67.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-15 · Delivery note 6509447</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Heavy vehicle fee surcharge<br>CHA-896</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>67.00</td>
+      <td>8.10%</td>
+      <td>67.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-25 · Delivery note 4882433</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Heavy vehicle fee surcharge<br>CHA-896</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>67.00</td>
+      <td>8.10%</td>
+      <td>67.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Details</th>
+      <th>Qty</th>
+      <th>UoM</th>
+      <th>Unit price CHF</th>
+      <th>VAT rate</th>
+      <th>Total CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-03-15 · Delivery note 9665773</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Heavy vehicle fee surcharge<br>CHA-896</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>67.00</td>
+      <td>8.10%</td>
+      <td>67.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-23 · Delivery note 6220438</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Heavy vehicle fee surcharge<br>CHA-896</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>67.00</td>
+      <td>8.10%</td>
+      <td>67.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-25 · Delivery note 9017767</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-19 · Delivery note 7244518</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-16 · Delivery note 8448384</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-15 · Delivery note 7354517</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-19 · Delivery note 7452634</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-17 · Delivery note 5257087</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-23 · Delivery note 1215686</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-24 · Delivery note 4100549</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-22 · Delivery note 4150464</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-16 · Delivery note 8295163</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Transport insurance<br>CHA-395</td>
+      <td>1</td>
+      <td>fixed</td>
+      <td>32.00</td>
+      <td>0.00%</td>
+      <td>32.00</td>
+    </tr>
+    <tr>
+      <td>2026-03-26 · Delivery note 6139293</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Total excl. VAT</th>
+      <th>6'252.10</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Plus VAT 8.10% on 5'932.10</td>
+      <td>480.50</td>
+    </tr>
+    <tr>
+      <td>Plus VAT 0.00% on 320.00</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td><strong>Balance due</strong></td>
+      <td><strong>6'732.60 CHF</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Payment terms: 30 days net
+
+Kindly remit 6'732.60 CHF to CH79 2780 0426 9891 8144 0 by 2026-05-07.
+
+We appreciate your business.
+
+Place of jurisdiction: Monthey.
+
+---
+
+### Receipt
+
+**Account / Payable to**  
+CH79 2780 0426 9891 8144 0  
+Chablais Cargo SA  
+Rue du Simplon 19  
+CH-1870 Monthey  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency Amount**  
+CHF 6 732.60  
+
+*Acceptance point*
+
+---
+
+### Payment part
+
+**Account / Payable to**  
+CH79 2780 0426 9891 8144 0  
+Chablais Cargo SA  
+Rue du Simplon 19  
+CH-1870 Monthey  
+
+**Additional information**  
+Invoice 0014/2026  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency Amount**  
+CHF 6 732.60  
+
+![image](image_1.png)

@@ -1,0 +1,171 @@
+Pagina 1 di 3
+
+**Bianchi Locanda Sagl**
+
+Via Vignola 62  
+6743 Bodio TI  
+Svizzera
+
+T 038 775 26 81  
+E-mail ufficio@bianchi-locanda.ch  
+Web www.bianchi-locanda.ch
+
+---
+
+**Elsinore Research AG**  
+*Alla c.a. contabilità fornitori*  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+IDI cliente: CHE-030.006.295
+
+---
+
+# Fattura 00010
+
+<table>
+  <tr>
+    <th>Data ordine</th>
+    <th>Referente</th>
+    <th>Data emissione</th>
+  </tr>
+  <tr>
+    <td>14.11.2025</td>
+    <td>K. Petralli</td>
+    <td>27.11.2025</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Articolo</th>
+    <th>Descrizione articolo</th>
+    <th>Qtà</th>
+    <th>Prezzo CHF</th>
+    <th>IVA</th>
+    <th>Totale CHF</th>
+  </tr>
+  <tr>
+    <td>BIA-358</td>
+    <td>Cena menù</td>
+    <td>30 pz.</td>
+    <td>79.50</td>
+    <td>8.1 %</td>
+    <td>2'385.00</td>
+  </tr>
+  <tr>
+    <td colspan="6">05.11.2025 · Bolla n. DN 867835</td>
+  </tr>
+  <tr>
+    <td>BIA-358</td>
+    <td>Cena menù</td>
+    <td>60 pz.</td>
+    <td>79.50</td>
+    <td>8.1 %</td>
+    <td>4'770.00</td>
+  </tr>
+  <tr>
+    <td colspan="6">09.11.2025 · Bolla n. DN 958015</td>
+  </tr>
+  <tr>
+    <td>BIA-553</td>
+    <td>Camera doppia con colazione</td>
+    <td>4 pernott.</td>
+    <td>265.00</td>
+    <td>3.8 %</td>
+    <td>1'060.00</td>
+  </tr>
+  <tr>
+    <td colspan="6">04.11.2025 · Bolla n. DN 349293</td>
+  </tr>
+  <tr>
+    <td>BIA-553</td>
+    <td>Camera doppia con colazione</td>
+    <td>4 pernott.</td>
+    <td>265.00</td>
+    <td>3.8 %</td>
+    <td>1'060.00</td>
+  </tr>
+  <tr>
+    <td colspan="6">10.11.2025 · Bolla n. DN 179851</td>
+  </tr>
+  <tr>
+    <td colspan="5">Imponibile</td>
+    <td>9'275.00</td>
+  </tr>
+  <tr>
+    <td colspan="5">IVA 8.1 % su 7'155.00</td>
+    <td>579.56</td>
+  </tr>
+  <tr>
+    <td colspan="5">IVA 3.8 % su 2'120.00</td>
+    <td>80.56</td>
+  </tr>
+  <tr>
+    <td colspan="5" style="background-color: #444; color: white; text-align: center;">Totale fattura</td>
+    <td style="background-color: #444; color: white; text-align: center;">CHF 9'935.12</td>
+  </tr>
+</table>
+
+Condizioni di pagamento: 30 giorni netto  
+**Scadenza pagamento: 27.12.2025**
+
+---
+
+Bianchi Locanda Sagl · Via Vignola 62 · 6743 Bodio TI · T 038 775 26 81 · E-mail ufficio@bianchi-locanda.ch · Web www.bianchi-locanda.ch · IDI: CHE-006.160.300
+
+Distinti saluti
+
+Pagina 2 di 3
+
+---
+
+Bianchi Locanda Sagl · Via Vignola 62 · 6743 Bodio TI · T 038 775 26 81 · E-mail ufficio@bianchi-locanda.ch · Web www.bianchi-locanda.ch · **IDI**: CHE-006.160.300
+
+Ricevuta
+
+Conto / Pagabile a  
+CH70 1602 6214 2274 6392 4  
+Bianchi Locanda Sagl  
+Via Vignola 62  
+CH-6743 Bodio TI  
+
+Riferimento  
+RF37 9115 7357 3955  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       9 935.12  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+Conto / Pagabile a  
+CH70 1602 6214 2274 6392 4  
+Bianchi Locanda Sagl  
+Via Vignola 62  
+CH-6743 Bodio TI  
+
+Riferimento  
+RF37 9115 7357 3955  
+
+Informazioni supplementari  
+Fattura 00010  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       9 935.12  
+
+
+Note: The QR code image is not transcribed as text since it is a visual element and cannot be represented in Markdown without OCR or manual transcription of its content, which is not provided. The rest of the document's text is fully transcribed above.

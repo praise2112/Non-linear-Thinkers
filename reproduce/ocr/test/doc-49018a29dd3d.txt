@@ -1,0 +1,227 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Placement Schiltz S.à r.l.**
+
+133, Route de Luxembourg  
+8070 Bertrange  
+Luxembourg
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+T +352 01 36 30  
+E-mail admin@placement-schiltz.lu  
+www.placement-schiltz.lu
+
+</div>
+
+</div>
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange
+
+**Elsinore Research AG**  
+*Service comptabilité*  
+Austrasse 39  
+4052 Basel  
+Suisse  
+IDE CLIENT: CHE-030.006.295 TVA
+
+---
+
+## Facture
+
+<table>
+  <tr>
+    <th>DATE DE FACTURE</th>
+    <th>PAYABLE JUSQU'AU</th>
+    <th>FACTURE N°</th>
+  </tr>
+  <tr>
+    <td>06.04.2024</td>
+    <td>26.04.2024</td>
+    <td>0001/2024</td>
+  </tr>
+</table>
+
+Nous vous remercions de votre commande et vous facturons :
+
+LIVRÉ LE 29.03.2024 · N° DE LIVRAISON BL724377 · INTERLOCUTEUR M. Bernard
+
+<table>
+  <thead>
+    <tr>
+      <th>LIBELLÉ</th>
+      <th>ARTICLE</th>
+      <th>QUANTITÉ</th>
+      <th>P.U.</th>
+      <th>MONTANT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Collaborateur temporaire mécanicien</td>
+      <td>PLA-707</td>
+      <td>0,25 h</td>
+      <td>75,00</td>
+      <td>18,75 €</td>
+    </tr>
+    <tr>
+      <td colspan="5">17.03.2024 · N° de livraison BL232094</td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire mécanicien</td>
+      <td>PLA-707</td>
+      <td>2 h</td>
+      <td>75,00</td>
+      <td>150,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="5">27.03.2024 · N° de livraison BL363887</td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire aide de production</td>
+      <td>PLA-444</td>
+      <td>6 h</td>
+      <td>43,00</td>
+      <td>258,00 €</td>
+    </tr>
+    <tr>
+      <td colspan="5">29.03.2024 · N° de livraison BL212084</td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire aide de production</td>
+      <td>PLA-444</td>
+      <td>2,5 h</td>
+      <td>43,00</td>
+      <td>107,50 €</td>
+    </tr>
+    <tr>
+      <td colspan="5">28.03.2024 · N° de livraison BL663709</td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire aide de production</td>
+      <td>PLA-444</td>
+      <td>120 h</td>
+      <td>43,00</td>
+      <td>5 160,00 €</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange · T +352 01 36 30 · E-mail admin@placement-schiltz.lu · www.placement-schiltz.lu · IDE SUISSE: CHE-167.624.861 TVA · N° TVA LU52180801 · R.C.S. Luxembourg B959414 · Siège social : Bertrange
+
+<table>
+  <thead>
+    <tr>
+      <th>LIBELLÉ</th>
+      <th>ARTICLE</th>
+      <th>QUANTITÉ</th>
+      <th>P.U.</th>
+      <th>MONTANT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>24.03.2024 · N° de livraison BL119228</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire aide de production</td>
+      <td>PLA-444</td>
+      <td>1 h</td>
+      <td>43,00</td>
+      <td>43,00 €</td>
+    </tr>
+    <tr>
+      <td>24.03.2024 · N° de livraison BL537695</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire aide de production</td>
+      <td>PLA-444</td>
+      <td>40 h</td>
+      <td>43,00</td>
+      <td>1 720,00 €</td>
+    </tr>
+    <tr>
+      <td>22.03.2024 · N° de livraison BL377337</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Collaborateur temporaire électronicien</td>
+      <td>PLA-693</td>
+      <td>0,25 h</td>
+      <td>65,50</td>
+      <td>16,38 €</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table>
+  <thead>
+    <tr>
+      <th>MONTANT HTVA</th>
+      <th>7 473,63</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>MONTANT DE LA TVA</td>
+      <td>605,36</td>
+    </tr>
+    <tr>
+      <td>**TOTAL TTC**</td>
+      <td>**80 789,90 €**</td>
+    </tr>
+  </tbody>
+</table>
+
+
+**VENTILATION DE LA TVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>TAUX</th>
+      <th>MONTANT HTVA</th>
+      <th>MONTANT DE LA TVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8,1%</td>
+      <td>7 473,63</td>
+      <td>605,36</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Délai de paiement : 20 jours.
+
+Merci de virer 80 789,90 € d'ici au 26.04.2024 sur le compte LU974182276930382096.
+
+**COORDONNÉES DE PAIEMENT**
+
+BIC: RDMFLUWC
+
+---
+
+Placement Schiltz S.à r.l. · 133, Route de Luxembourg · 8070 Bertrange · T +352 01 36 30 · E-mail admin@placement-schiltz.lu · www.placement-schiltz.lu · IDE SUISSE: CHE-167.624.861 TVA · N° TVA LU52180801 · R.C.S. Luxembourg B959414 · Siège social : Bertrange

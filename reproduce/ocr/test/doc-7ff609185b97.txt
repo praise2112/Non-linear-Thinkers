@@ -1,0 +1,257 @@
+Pagina 1 di 3
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 10px; height: 60px; background-color: #00A69C;"></div>
+  <div style="font-size: 24px; font-weight: bold; color: #00A69C;">Maggi</div>
+</div>
+
+<div style="text-align: left;">
+  **Maggi SA**  
+  Via della Posta 24  
+  6834 Morbio Inferiore  
+  Svizzera
+</div>
+
+<div style="text-align: right;">
+  Tel 071 289 11 95  
+  E-mail contabilita@maggi.ch  
+  Web www.maggi.ch
+</div>
+
+</div>
+
+---
+
+**DATA PRESTAZIONE** 2026-03-04  
+**CONTATTO** R. Dotta
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+**IDI CLIENTE:** CHE-030.006.295 IVA
+
+---
+
+## Fattura 0011/2026
+
+**FATTURA N.** 0011/2026  
+**DATA DOCUMENTO** 2026-03-06  
+**SCADENZA** 2026-04-05
+
+Con la presente vi addebitiamo quanto segue:
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>CODICE</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QTÀ UM</th>
+      <th>PREZZO</th>
+      <th>ALIQUOTA IVA</th>
+      <th>IMPONIBILE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CUS-823</td>
+      <td>Pulizia a fondo capannone di produzione</td>
+      <td>45.00 mq</td>
+      <td>3.00</td>
+      <td>8.1%</td>
+      <td>135.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">2026-02-20 - Documento di trasporto LS-989110</td>
+    </tr>
+    <tr>
+      <td>CUS-823</td>
+      <td>Pulizia a fondo capannone di produzione</td>
+      <td>24.60 mq</td>
+      <td>3.00</td>
+      <td>8.1%</td>
+      <td>73.80</td>
+    </tr>
+    <tr>
+      <td colspan="6">2026-03-03 - Documento di trasporto LS-699839</td>
+    </tr>
+    <tr>
+      <td>CUS-823</td>
+      <td>Pulizia a fondo capannone di produzione</td>
+      <td>45.00 mq</td>
+      <td>3.00</td>
+      <td>8.1%</td>
+      <td>135.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">2026-02-20 - Documento di trasporto LS-677923</td>
+    </tr>
+    <tr>
+      <td>CUS-402</td>
+      <td>Servizio di sicurezza ronda notturna</td>
+      <td>0.75 h</td>
+      <td>77.00</td>
+      <td>8.1%</td>
+      <td>57.75</td>
+    </tr>
+    <tr>
+      <td colspan="6">2026-02-27 - Documento di trasporto LS-382241</td>
+    </tr>
+    <tr>
+      <td>CUS-402</td>
+      <td>Servizio di sicurezza ronda notturna</td>
+      <td>42.50 h</td>
+      <td>77.00</td>
+      <td>8.1%</td>
+      <td>3272.50</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Maggi SA  
+Via della Posta 24  
+6834 Morbio Inferiore  
+Tel 071 289 11 95  
+E-mail contabilita@maggi.ch  
+Web www.maggi.ch  
+**IDI/IVA:** CHE-476.454.542 IVA  
+**Foro competente:** Morbio Inferiore.
+
+Pagina 2 di 3
+
+<table>
+  <thead>
+    <tr>
+      <th>CODICE</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QTÀ UM</th>
+      <th>PREZZO</th>
+      <th>ALIQUOTA IVA</th>
+      <th>IMPONIBILE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="6">2026-02-24 · Documento di trasporto LS-124899</td>
+    </tr>
+    <tr>
+      <td>CUS-402</td>
+      <td>Servizio di sicurezza ronda notturna</td>
+      <td>5.00 h</td>
+      <td>77.00</td>
+      <td>8.1%</td>
+      <td>385.00</td>
+    </tr>
+    <tr>
+      <td colspan="6">2026-03-04 · Documento di trasporto LS-723912</td>
+    </tr>
+    <tr>
+      <td>CUS-519</td>
+      <td>Forfait custodia</td>
+      <td>2.00 mese/i</td>
+      <td>885.00</td>
+      <td>8.1%</td>
+      <td>1770.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="3">CASTELLETTTO IVA</th>
+    </tr>
+    <tr>
+      <th>ALIQUOTA IVA</th>
+      <th>NETTO</th>
+      <th>IMPOSTA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>5829.05</td>
+      <td>472.15</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>SUBTOTALE</td>
+      <td>CHF 5829.05</td>
+    </tr>
+    <tr>
+      <td>IMPOSTA</td>
+      <td>472.15</td>
+    </tr>
+    <tr>
+      <td>TOTALE IVA INCL.</td>
+      <td>CHF 6301.20</td>
+    </tr>
+  </tbody>
+</table>
+
+Ringraziando per la fiducia, porgiamo distinti saluti.
+
+---
+
+Maggi SA  
+Tel 071 289 11 95  
+IDI/IVA: CHE-476.454.542 IVA Foro competente: Morbio Inferiore.  
+Via della Posta 24  
+E-mail contabilita@maggi.ch  
+6834 Morbio Inferiore Web www.maggi.ch
+
+Ricevuta
+
+Conto / Pagabile a  
+CH27 3013 7784 9353 2602 4  
+Maggi SA  
+Via della Posta 24  
+CH-6834 Morbio Inferiore  
+
+Riferimento  
+22 30947 72228 37079 50639 69497  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       6 301.20  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+Conto / Pagabile a  
+CH27 3013 7784 9353 2602 4  
+Maggi SA  
+Via della Posta 24  
+CH-6834 Morbio Inferiore  
+
+Riferimento  
+22 30947 72228 37079 50639 69497  
+
+Informazioni supplementari  
+Fattura 0011/2026  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       6 301.20  
+
+
+Note: The QR code image is not transcribed as text since it is a visual element and cannot be represented in Markdown without OCR or manual transcription of its content, which is not provided. The structure and all textual content surrounding the QR code have been preserved.

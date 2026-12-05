@@ -1,0 +1,183 @@
+Pagina 1 di 2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="display: flex; align-items: center; gap: 10px;">
+  <div style="width: 20px; height: 80px; background-color: #555;"></div>
+  <div style="width: 40px; height: 40px; background-color: #333; clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);"></div>
+  <div style="width: 20px; height: 20px; background-color: #555; border-radius: 50%;"></div>
+</div>
+
+<div style="flex-grow: 1; margin-left: 20px;">
+  **Ingegneria Vedeggio Sagl**  
+  Via Motta 75  
+  CH-6934 Bioggio
+</div>
+
+<div style="text-align: right; margin-left: 20px;">
+  T +41 56 759 27 38  
+  Email info@ingegneria-vedeggio.ch  
+  www.ingegneria-vedeggio.ch
+</div>
+
+</div>
+
+---
+
+**Ordine del** 31.03.2025  
+**Data** 12.05.2025
+
+**Elsinore Research AG**  
+*Contabilità fornitori*  
+Austrasse 39  
+CH-4052 Basel
+
+---
+
+# Fattura 00019
+
+<table>
+  <thead>
+    <tr>
+      <th>Pos.</th>
+      <th>Articolo</th>
+      <th>Descrizione</th>
+      <th>Qtà</th>
+      <th>Unità</th>
+      <th>Prezzo unitario CHF</th>
+      <th>% IVA</th>
+      <th>Totale CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>ING-293</td>
+      <td>Giornata di consulenza lean management</td>
+      <td>1</td>
+      <td>giorni</td>
+      <td>2'150.00</td>
+      <td>8.1 %</td>
+      <td>2'150.00</td>
+    </tr>
+  </tbody>
+</table>
+
+28.04.2025 · DDT n. LS-649608
+
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+
+<div style="width: 60%;">
+
+<table>
+  <tr>
+    <td style="background-color: #f0f8f0; padding: 5px;">Totale netto</td>
+    <td style="background-color: #f0f8f0; padding: 5px;">2'150.00</td>
+  </tr>
+  <tr>
+    <td style="background-color: #f0f8f0; padding: 5px;">IVA</td>
+    <td style="background-color: #f0f8f0; padding: 5px;">174.15</td>
+  </tr>
+  <tr>
+    <td style="background-color: #f0f8f0; padding: 5px; font-weight: bold;">Totale</td>
+    <td style="background-color: #f0f8f0; padding: 5px; font-weight: bold;">2'324.15 CHF</td>
+  </tr>
+</table>
+
+</div>
+
+<div style="width: 35%;">
+
+**Riepilogo IVA**
+
+<table>
+  <tr>
+    <th>% IVA</th>
+    <th>Netto</th>
+    <th>IVA</th>
+  </tr>
+  <tr>
+    <td>8.1 %</td>
+    <td>2'150.00</td>
+    <td>174.15</td>
+  </tr>
+</table>
+
+</div>
+
+</div>
+
+---
+
+Pagabile entro 30 giorni netto.
+
+**Data di scadenza:** 11.06.2025
+
+---
+
+<div style="margin-top: 200px; border-top: 1px solid #ccc; padding-top: 10px; display: flex; justify-content: space-between;">
+
+<div style="width: 30%;">
+  Ingegneria Vedeggio Sagl  
+  Via Motta 75  
+  6934 Bioggio
+</div>
+
+<div style="width: 30%; text-align: center;">
+  T +41 56 759 27 38  
+  Email info@ingegneria-vedeggio.ch  
+  www.ingegneria-vedeggio.ch
+</div>
+
+<div style="width: 30%; text-align: right;">
+  **IVA:** CHE-644.156.136 IVA
+</div>
+
+</div>
+
+Ricevuta
+
+Conto / Pagabile a  
+CH78 2971 0683 8646 2476 5  
+Ingegneria Vedeggio Sagl  
+Via Motta 75  
+CH-6934 Bioggio  
+
+Riferimento  
+RF21 6627 6184 9718  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       2 324.15  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+![image](image_1.png)
+
+Conto / Pagabile a  
+CH78 2971 0683 8646 2476 5  
+Ingegneria Vedeggio Sagl  
+Via Motta 75  
+CH-6934 Bioggio  
+
+Riferimento  
+RF21 6627 6184 9718  
+
+Informazioni supplementari  
+Fattura 00019  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       2 324.15

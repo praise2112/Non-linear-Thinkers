@@ -1,0 +1,266 @@
+1/2
+
+<div style="background-color: #f8f8f8; padding: 20px; border-radius: 5px;">
+
+**Risorse umane Pagani**
+
+**Risorse umane Pagani SA**  
+Via Lugano 25  
+6834 Morbio Inferiore  
+Svizzera  
+
+Telefono +41 59 953 03 83  
+E amministrazione@risorse-umane-pagani.ch  
+Sito www.risorse-umane-pagani.ch
+
+</div>
+
+---
+
+Risorse umane Pagani SA · Via Lugano 25 · 6834 Morbio Inferiore
+
+**Elsinore Research AG**  
+*Ufficio contabilità*  
+Austrasse 39  
+4052 Basel  
+Svizzera
+
+**CLIENTE N.:** D168862  
+**PERIODO DI RIFERIMENTO:** 01.09.2025 – 30.09.2025  
+**CONTATTO:** P. Cattaneo  
+**RIF. ORDINE:** B-89654
+
+Morbio Inferiore, 21.10.2025
+
+# Fattura 2025-0059
+
+**SCADENZA PAGAMENTO:** 20.12.2025
+
+Spettabile Ditta,
+
+Ringraziandovi per l'ordine, vi addebitiamo:
+
+<table>
+  <thead>
+    <tr>
+      <th>RIGA</th>
+      <th>RIF.</th>
+      <th>PRESTAZIONE</th>
+      <th>QTÀ</th>
+      <th>PREZZO UNITARIO</th>
+      <th>TOTALE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>09.10.2025 · Bolla n. DN 935642</td>
+      <td>40</td>
+      <td>57.00 / ore</td>
+      <td>2'280.-</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>10.10.2025 · Bolla n. DN 551357</td>
+      <td>42.5</td>
+      <td>57.00 / ore</td>
+      <td>2'422.50</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>07.10.2025 · Bolla n. DN 940881</td>
+      <td>12</td>
+      <td>57.00 / ore</td>
+      <td>684.-</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>02.10.2025 · Bolla n. DN 103908</td>
+      <td>6</td>
+      <td>57.00 / ore</td>
+      <td>342.-</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>14.10.2025 · Bolla n. DN 630026</td>
+      <td>2.5</td>
+      <td>57.00 / ore</td>
+      <td>142.50</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>RIS-523</td>
+      <td>Collaboratore temporaneo addetto alla produzione<br>04.10.2025 · Bolla n. DN 708753</td>
+      <td>8</td>
+      <td>57.00 / ore</td>
+      <td>456.-</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>RIS-208</td>
+      <td>Collaboratore temporaneo elettronico<br>12.10.2025 · Bolla n. DN 512874</td>
+      <td>0.25</td>
+      <td>81.50 / ore</td>
+      <td>20.38</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>RIS-208</td>
+      <td>Collaboratore temporaneo elettronico<br>14.10.2025 · Bolla n. DN 686277</td>
+      <td>80</td>
+      <td>81.50 / ore</td>
+      <td>6'520.-</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>RIS-208</td>
+      <td>Collaboratore temporaneo elettronico</td>
+      <td>6</td>
+      <td>81.50 / ore</td>
+      <td>489.-</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Risorse umane Pagani SA  
+Via Lugano 25  
+6834 Morbio Inferiore  
+
+Telefono +41 59 953 03 83  
+E amministrazione@risorse-umane-pagani.ch  
+Sito www.risorse-umane-pagani.ch  
+
+**IDI:** CHE-666.415.435 IVA  
+**Foro competente:** Morbio Inferiore.
+
+2/2
+
+<table>
+  <thead>
+    <tr>
+      <th>RIGA</th>
+      <th>RIF.</th>
+      <th>PRESTAZIONE</th>
+      <th>QTÀ</th>
+      <th>PREZZO UNITARIO</th>
+      <th>TOTALE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="6">07.10.2025 · Bolla n. DN 912610</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>RIS-208</td>
+      <td>Collaboratore temporaneo elettronico</td>
+      <td>0.25</td>
+      <td>81.50 / ore</td>
+      <td>20.38</td>
+    </tr>
+    <tr>
+      <td colspan="6">03.10.2025 · Bolla n. DN 905635</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>RIS-208</td>
+      <td>Collaboratore temporaneo elettronico</td>
+      <td>4</td>
+      <td>81.50 / ore</td>
+      <td>326.-</td>
+    </tr>
+    <tr>
+      <td colspan="6">03.10.2025 · Bolla n. DN 663226</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>RIS-208</td>
+      <td>Collaboratore temporaneo elettronico</td>
+      <td>3</td>
+      <td>81.50 / ore</td>
+      <td>244.50</td>
+    </tr>
+    <tr>
+      <td colspan="6">09.10.2025 · Bolla n. DN 558413</td>
+    </tr>
+    <tr>
+      <td colspan="5">TOTALE NETTO</td>
+      <td>13'947.26 EUR</td>
+    </tr>
+    <tr>
+      <td colspan="5">IVA 8.1% DI 13'947.26</td>
+      <td>1'129.73</td>
+    </tr>
+    <tr>
+      <td colspan="5">IMPORTO TOTALE</td>
+      <td>15'076.99 EUR</td>
+    </tr>
+  </tbody>
+</table>
+
+Termine di pagamento: 60 giorni netti
+
+Cordiali saluti
+
+---
+
+Risorse umane Pagani SA  
+Via Lugano 25  
+6834 Morbio Inferiore  
+
+Telefono +41 59 953 03 83  
+E amministrazione@risorse-umane-pagani.ch  
+Sito www.risorse-umane-pagani.ch  
+
+IDI: CHE-666.415.435 IVA  
+Foro competente: Morbio Inferiore.
+
+---
+
+### Ricevuta
+
+**Conto / Pagabile a**  
+CH16 2138 6626 0821 2743 4  
+Risorse umane Pagani SA  
+Via Lugano 25  
+CH-6834 Morbio Inferiore  
+
+**Pagabile da**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Valuta** EUR  
+**Importo** 15 076.99  
+
+**Punto di accettazione**
+
+---
+
+### Sezione pagamento
+
+**Conto / Pagabile a**  
+CH16 2138 6626 0821 2743 4  
+Risorse umane Pagani SA  
+Via Lugano 25  
+CH-6834 Morbio Inferiore  
+
+**Informazioni supplementari**  
+Fattura 2025-0059  
+
+**Pagabile da**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Valuta** EUR  
+**Importo** 15 076.99  
+
+![image](image_1.png)

@@ -1,0 +1,163 @@
+Page 1 / 2
+
+---
+
+**Ôtels Léman SA**  
+Rue des Moulins 88  
+1290 Versoix  
+Suisse  
+
+Tél 079 802 81 96  
+Courriel comptabilite@otels-leman.ch  
+Site www.otels-leman.ch  
+
+---
+
+**RÉF. CLIENT** 57.655  
+**DATE DE PRESTATION** 30.04.2025  
+**BL N°** LS-956536  
+**NUMÉRO DE FACTURE** 0032/2025  
+**DATE DE FACTURATION** 07.05.2025  
+**À PAYER AVANT LE** 17.05.2025  
+
+Ôtels Léman SA · Rue des Moulins 88 · 1290 Versoix  
+
+**Elsinore Research AG**  
+Austrasse 39  
+4052 Basel  
+Suisse  
+
+---
+
+## Facture
+
+<table>
+  <thead>
+    <tr>
+      <th>LIGNE</th>
+      <th>DESCRIPTION</th>
+      <th>RÉF.</th>
+      <th>QTÉ</th>
+      <th>PRIX UNIT. €</th>
+      <th>TVA</th>
+      <th>TOTAL LIGNE €</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Taxe de séjour</td>
+      <td>HOT-110</td>
+      <td>1.00 pièce(s)</td>
+      <td>5.90</td>
+      <td>0.00%</td>
+      <td>5.90</td>
+    </tr>
+    <tr>
+      <td colspan="7">25.04.2025 · BL n° LS-747358</td>
+    </tr>
+  </tbody>
+</table>
+
+### DÉTAIL TVA
+
+<table>
+  <thead>
+    <tr>
+      <th>TVA</th>
+      <th>BASE IMPOSABLE</th>
+      <th>MONTANT DE LA TVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0.00%</td>
+      <td>5.90</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>SOUS-TOTAL</td>
+      <td>5.90</td>
+    </tr>
+    <tr>
+      <td>MONTANT DE LA TVA</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td><strong>TOTAL À PAYER</strong></td>
+      <td><strong>5.90 €</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Conditions de paiement : 10 jours net
+
+Nous vous remercions de votre confiance.
+
+---
+
+Ôtels Léman SA  
+Rue des Moulins 88  
+1290 Versoix  
+
+Tél 079 802 81 96  
+Courriel comptabilite@otels-leman.ch  
+Site www.otels-leman.ch  
+
+**IDE/TVA:** CHE-263.443.982
+
+---
+
+**Récépissé**
+
+Compte / Payable à  
+CH79 3017 4569 3848 5739 1  
+ôfels Léman SA  
+Rue des Moulins 88  
+CH-1290 Versoix  
+
+Référence  
+29 75893 35245 83236 81812 37590  
+
+Payable par  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Monnaie Montant  
+EUR 5.90  
+
+Point de dépôt
+
+---
+
+**Section paiement**
+
+![image](image_1.png)
+
+Compte / Payable à  
+CH79 3017 4569 3848 5739 1  
+ôfels Léman SA  
+Rue des Moulins 88  
+CH-1290 Versoix  
+
+Référence  
+29 75893 35245 83236 81812 37590  
+
+Informations supplémentaires  
+Facture 0032/2025  
+
+Payable par  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Monnaie Montant  
+EUR 5.90  
+
+---

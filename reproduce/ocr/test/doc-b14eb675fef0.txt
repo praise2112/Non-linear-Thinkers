@@ -1,0 +1,181 @@
+# Arnold Revision
+
+Arnold Revision AG  
+Oberdorfstrasse 136  
+8840 Einsiedeln  
+Schweiz  
+
+Tel. 096 964 43 82  
+E-Mail rechnungen@arnold-revision.ch  
+W www.arnold-revision.ch  
+
+---
+
+Arnold Revision AG · Oberdorfstrasse 136 · 8840 Einsiedeln
+
+## Elsinore Research AG  
+z. Hd. Kreditorenbuchhaltung  
+Austrasse 39  
+4052 Basel  
+Schweiz  
+
+---
+
+# Rechnung 0005/2025
+
+<table>
+  <thead>
+    <tr>
+      <th>Beleg-Nr.</th>
+      <th>Rechnungsdatum</th>
+      <th>Fällig am</th>
+      <th>Ihre Bestellung</th>
+      <th>Kontakt</th>
+      <th>Periode</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0005/2025</td>
+      <td>10.08.25</td>
+      <td>20.08.25</td>
+      <td>26254/96</td>
+      <td>D. Graf</td>
+      <td>01.07.25 – 31.07.25</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
+
+<table>
+  <thead>
+    <tr>
+      <th>Pos.</th>
+      <th>Bezeichnung</th>
+      <th>Code</th>
+      <th>Mng.</th>
+      <th>Preis</th>
+      <th>MWST</th>
+      <th>Summe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Rechtsberatung Vertragsrecht</td>
+      <td>ARN-640</td>
+      <td>20.00</td>
+      <td>315.00 / Std.</td>
+      <td>8.1 %</td>
+      <td>CHF 6 300.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>MWST-Abrechnung Quartal</td>
+      <td>ARN-341</td>
+      <td>1.00</td>
+      <td>665.00 / Psch.</td>
+      <td>8.1 %</td>
+      <td>CHF 665.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Revisionshonorar eingeschränkte Revision</td>
+      <td>ARN-657</td>
+      <td>1.00</td>
+      <td>13 000.00 / Psch.</td>
+      <td>8.1 %</td>
+      <td>CHF 13 000.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Lohnabrechnung pro Mitarbeitende</td>
+      <td>ARN-131</td>
+      <td>1.00</td>
+      <td>28.50 / St.</td>
+      <td>8.1 %</td>
+      <td>CHF 28.50</td>
+    </tr>
+  </tbody>
+</table>
+
+Mehrwertsteuer
+
+<table>
+  <thead>
+    <tr>
+      <th>MWST</th>
+      <th>Netto</th>
+      <th>Steuerbetrag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>19 993.50</td>
+      <td>1 619.47</td>
+    </tr>
+  </tbody>
+</table>
+
+Total netto 19 965.00  
+Steuerbetrag 1 619.47  
+
+**Total** CHF 21 612.97
+
+Freundliche Grüsse
+
+---
+
+Arnold Revision AG · Oberdorfstrasse 136 · 8840 Einsiedeln · Tel. 096 964 43 82 · E-Mail rechnungen@arnold-revision.ch · W www.arnold-revision.ch · MWST-Nr.: CHE-017.290.527 · Gerichtsstand ist Einsiedeln.
+
+---
+
+**Empfangsschein**
+
+Konto / Zahlbar an  
+CH15 2423 1161 6218 0319 9  
+Arnold Revision AG  
+Oberdorfstrasse 136  
+CH-8840 Einsiedeln  
+
+Referenz  
+RF66 2105 7623 7704  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 21 612.97  
+
+Annahmestelle
+
+---
+
+**Zahlteil**
+
+Konto / Zahlbar an  
+CH15 2423 1161 6218 0319 9  
+Arnold Revision AG  
+Oberdorfstrasse 136  
+CH-8840 Einsiedeln  
+
+Referenz  
+RF66 2105 7623 7704  
+
+Zusätzliche Informationen  
+Rechnung 0005/2025  
+
+Zahlbar durch  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Währung Betrag  
+CHF 21 612.97
+
+---

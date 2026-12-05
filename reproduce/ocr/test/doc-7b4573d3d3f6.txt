@@ -1,0 +1,447 @@
+Tel. +353 (0)82 945 1276  
+Email accounts@shannon-telecom.ie  
+www.shannon-telecom.ie  
+
+Shannon Telecom Ltd  
+114 Church Street  
+Limerick V94 T9PX  
+Ireland  
+
+---
+
+Shannon Telecom Ltd · 114 Church Street · Limerick V94 T9PX  
+
+**Elsinore Research AG**  
+*Attn: Accounts Payable*  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+
+---
+
+## Invoice 00106
+
+Invoice number 00106  
+Due date 17/04/2026  
+Date 18/03/2026  
+
+We are pleased to invoice you for the following:  
+
+Customer number C62962 · Ordered on 19/02/2026 · Your contact J. Quinn · Billing period 01/02/2026 – 28/02/2026  
+
+<table>
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>Particulars</th>
+      <th>Qty.</th>
+      <th>Unit price</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>12 month(s)</td>
+      <td>350.00</td>
+      <td>€ 4,200.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">08/03/2026 · Delivery note 1229266</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>6 month(s)</td>
+      <td>350.00</td>
+      <td>€ 2,100.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">01/03/2026 · Delivery note 7010568</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>2 month(s)</td>
+      <td>350.00</td>
+      <td>€ 700.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">10/03/2026 · Delivery note 8535734</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>1 month(s)</td>
+      <td>350.00</td>
+      <td>€ 350.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">04/03/2026 · Delivery note 3175792</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>3 month(s)</td>
+      <td>350.00</td>
+      <td>€ 1,050.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">03/03/2026 · Delivery note 8869803</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>1 month(s)</td>
+      <td>350.00</td>
+      <td>€ 350.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">02/03/2026 · Delivery note 2255449</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>10 Gbit/s fibre internet<br>SHA-547</td>
+      <td>2 month(s)</td>
+      <td>350.00</td>
+      <td>€ 700.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">12/03/2026 · Delivery note 7571015</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Site-to-site VPN<br>SHA-178</td>
+      <td>1 month(s)</td>
+      <td>425.00</td>
+      <td>€ 425.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">11/03/2026 · Delivery note 2398308</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Site-to-site VPN<br>SHA-178</td>
+      <td>3 month(s)</td>
+      <td>425.00</td>
+      <td>€ 1,275.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">05/03/2026 · Delivery note 5419214</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Site-to-site VPN<br>SHA-178</td>
+      <td>1 month(s)</td>
+      <td>425.00</td>
+      <td>€ 425.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">04/03/2026 · Delivery note 7496059</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Site-to-site VPN<br>SHA-178</td>
+      <td>2 month(s)</td>
+      <td>425.00</td>
+      <td>€ 850.00</td>
+    </tr>
+  </tbody>
+</table>
+
+Shannon Telecom Ltd · 114 Church Street · Limerick V94 T9PX · Tel. +353 (0)82 945 1276 · Email accounts@shannon-telecom.ie ·  
+www.shannon-telecom.ie · UID (CH): CHE-852.984.923 MWST · VAT Reg. No. IE8329912A · Registered in Ireland No. 239918
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>No.</th>
+      <th>Particulars</th>
+      <th>Qty.</th>
+      <th>Unit price</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>06/03/2026 · Delivery note 7287901</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Site-to-site VPN<br>SHA-178</td>
+      <td>12 month(s)</td>
+      <td>425.00</td>
+      <td>€ 5,100.00</td>
+    </tr>
+    <tr>
+      <td>05/03/2026 · Delivery note 3133244</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Site-to-site VPN<br>SHA-178</td>
+      <td>1 month(s)</td>
+      <td>425.00</td>
+      <td>€ 425.00</td>
+    </tr>
+    <tr>
+      <td>28/02/2026 · Delivery note 3775957</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Site-to-site VPN<br>SHA-178</td>
+      <td>3 month(s)</td>
+      <td>425.00</td>
+      <td>€ 1,275.00</td>
+    </tr>
+    <tr>
+      <td>10/03/2026 · Delivery note 6557368</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>Site-to-site VPN<br>SHA-178</td>
+      <td>12 month(s)</td>
+      <td>425.00</td>
+      <td>€ 5,100.00</td>
+    </tr>
+    <tr>
+      <td>02/03/2026 · Delivery note 9459864</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>128 GB smartphone<br>SHA-956</td>
+      <td>20 pc</td>
+      <td>525.00</td>
+      <td>€ 10,500.00</td>
+    </tr>
+    <tr>
+      <td>03/03/2026 · Delivery note 9605938</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>128 GB smartphone<br>SHA-956</td>
+      <td>1 pc</td>
+      <td>525.00</td>
+      <td>€ 525.00</td>
+    </tr>
+    <tr>
+      <td>12/03/2026 · Delivery note 7448002</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>128 GB smartphone<br>SHA-956</td>
+      <td>500 pc</td>
+      <td>525.00</td>
+      <td>€ 262,500.00</td>
+    </tr>
+    <tr>
+      <td>12/03/2026 · Delivery note 9343829</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>128 GB smartphone<br>SHA-956</td>
+      <td>20 pc</td>
+      <td>525.00</td>
+      <td>€ 10,500.00</td>
+    </tr>
+    <tr>
+      <td>01/03/2026 · Delivery note 5443428</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>128 GB smartphone<br>SHA-956</td>
+      <td>25 pc</td>
+      <td>525.00</td>
+      <td>€ 13,125.00</td>
+    </tr>
+    <tr>
+      <td>10/03/2026 · Delivery note 9002694</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>128 GB smartphone<br>SHA-956</td>
+      <td>1 pc</td>
+      <td>525.00</td>
+      <td>€ 525.00</td>
+    </tr>
+    <tr>
+      <td>04/03/2026 · Delivery note 5684753</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>128 GB smartphone<br>SHA-956</td>
+      <td>3 pc</td>
+      <td>525.00</td>
+      <td>€ 1,575.00</td>
+    </tr>
+    <tr>
+      <td>06/03/2026 · Delivery note 4329694</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>23</td>
+      <td>128 GB smartphone<br>SHA-956</td>
+      <td>1 pc</td>
+      <td>525.00</td>
+      <td>€ 525.00</td>
+    </tr>
+    <tr>
+      <td>09/03/2026 · Delivery note 6756019</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>24</td>
+      <td>EU roaming charges<br>SHA-772</td>
+      <td>1 LS</td>
+      <td>26.50</td>
+      <td>€ 26.50</td>
+    </tr>
+    <tr>
+      <td>28/02/2026 · Delivery note 8787997</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>25</td>
+      <td>EU roaming charges<br>SHA-772</td>
+      <td>1 LS</td>
+      <td>26.50</td>
+      <td>€ 26.50</td>
+    </tr>
+    <tr>
+      <td>28/02/2026 · Delivery note 2442454</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>26</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>1 month(s)</td>
+      <td>6.00</td>
+      <td>€ 6.00</td>
+    </tr>
+    <tr>
+      <td>08/03/2026 · Delivery note 1486433</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>27</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>1 month(s)</td>
+      <td>6.00</td>
+      <td>€ 6.00</td>
+    </tr>
+    <tr>
+      <td>06/03/2026 · Delivery note 3601775</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>28</td>
+      <td>Machine IoT data SIM<br>SHA-671</td>
+      <td>1 month(s)</td>
+      <td>6.00</td>
+      <td>€ 6.00</td>
+    </tr>
+    <tr>
+      <td>06/03/2026 · Delivery note 2577672</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Shannon Telecom Ltd · 114 Church Street · Limerick V94 T9PX · Tel. +353 (0)82 945 1276 · Email accounts@shannon-telecom.ie · www.shannon-telecom.ie · UID (CH): CHE-852.984.923 MWST · VAT Reg. No. IE8329912A · Registered in Ireland No. 239918</p>
+
+Total excl. VAT 324,171.00  
+VAT amount 26,257.85  
+**Invoice total** € 350,428.85  
+
+Tax summary  
+<table>
+  <tr>
+    <th>VAT rate</th>
+    <th>Taxable amount</th>
+    <th>VAT amount</th>
+  </tr>
+  <tr>
+    <td>8.1%</td>
+    <td>324,171.00</td>
+    <td>26,257.85</td>
+  </tr>
+</table>
+
+Payment terms: 30 days net  
+Please transfer € 350,428.85 by 17/04/2026 to account IE25 KCNO 4992 7102 2430 08.  
+Remit to  
+BIC: KCNOIEVG  
+
+![image](image_1.png)  
+
+We appreciate your business.
+
+---
+
+Shannon Telecom Ltd · 114 Church Street · Limerick V94 T9PX · Tel. +353 (0)82 945 1276 · Email accounts@shannon-telecom.ie ·  
+www.shannon-telecom.ie · UID (CH): CHE-852.984.923 MWST · VAT Reg. No. IE8329912A · Registered in Ireland No. 239918

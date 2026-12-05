@@ -19,12 +19,18 @@ class ApertusAnswerError(Exception):
     """Apertus returned no parsable JSON object, with the strict schema nor without it, nor when asked again with a repair note."""
 
 
-class ApertusClient:
-    """One gateway connection; every answer is cached on disk by a hash of its request."""
+class CacheMissError(Exception):
+    """An offline client was asked a request that has no saved answer."""
 
-    def __init__(self, model: str, cache_dir: Path):
+
+class ApertusClient:
+    """One gateway connection; every answer is cached on disk by a hash of its request.
+    An offline client answers from the cache only."""
+
+    def __init__(self, model: str, cache_dir: Path, offline: bool = False):
         self.model = model
         self.cache_dir = cache_dir
+        self.offline = offline
         self.gateway_calls = 0
         self.tokens = 0
         self._count_lock = threading.Lock()
@@ -55,6 +61,8 @@ class ApertusClient:
         cached = self.cache_dir / f"{key}.json"
         if cached.exists():
             return json.loads(cached.read_text())
+        if self.offline:
+            raise CacheMissError(f"no saved answer {cached.name} and the run is offline")
 
         strict = {"type": "json_schema", "json_schema": {"name": "answer", "strict": True, "schema": schema}}
         answer, record = None, {}

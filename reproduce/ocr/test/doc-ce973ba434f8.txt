@@ -1,0 +1,309 @@
+# Recyclage Berset SA
+
+Rue de l'Industrie 149  
+CH-1003 Lausanne
+
+Tél +41 (0)38 459 19 69  
+Courriel info@recyclage-berset.ch  
+Site www.recyclage-berset.ch
+
+---
+
+Recyclage Berset SA · Rue de l'Industrie 149 · 1003 Lausanne
+
+## Elsinore Research AG  
+*Service comptabilité*  
+Austrasse 39  
+CH-4052 Basel  
+N° TVA client: CHE-030.006.295
+
+---
+
+# Facture
+
+<table>
+  <thead>
+    <tr>
+      <th>N° facture</th>
+      <th>Date de facturation</th>
+      <th>À payer avant le</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0009/2026</td>
+      <td>02.03.2026</td>
+      <td>01.05.2026</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Madame, Monsieur,
+
+Période facturée 01.02.2026 – 28.02.2026 · Réf. client K-47169 · N° de livraison 1409693 ·  
+Traité par T. Seydoux
+
+<table>
+  <thead>
+    <tr>
+      <th>Description</th>
+      <th>Réf.</th>
+      <th>Quantité</th>
+      <th>Prix unitaire CHF</th>
+      <th>Total CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nettoyage des vitres</td>
+      <td>REC-381</td>
+      <td>12.00</td>
+      <td>58.50 / hrs</td>
+      <td>702.00</td>
+    </tr>
+    <tr>
+      <td>Élimination des déchets industriels banals</td>
+      <td>REC-486</td>
+      <td>1.20</td>
+      <td>315.00 / tonne(s)</td>
+      <td>378.00</td>
+    </tr>
+    <tr>
+      <td>Nettoyage en profondeur halle de production</td>
+      <td>REC-592</td>
+      <td>12.00</td>
+      <td>6.30 / m²</td>
+      <td>75.60</td>
+    </tr>
+    <tr>
+      <td>23.02.2026 · N° de livraison 7754776</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Nettoyage en profondeur halle de production</td>
+      <td>REC-592</td>
+      <td>750.00</td>
+      <td>6.30 / m²</td>
+      <td>4'725.00</td>
+    </tr>
+    <tr>
+      <td>16.02.2026 · N° de livraison 3933683</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Nettoyage en profondeur halle de production</td>
+      <td>REC-592</td>
+      <td>750.00</td>
+      <td>6.30 / m²</td>
+      <td>4'725.00</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Recyclage Berset SA · Rue de l'Industrie 149 · 1003 Lausanne · Tél +41 (0)38 459 19 69 · Courriel info@recyclage-berset.ch  
+· Site www.recyclage-berset.ch · N° TVA: CHE-930.600.528
+
+<table>
+  <thead>
+    <tr>
+      <th>Description</th>
+      <th>Réf.</th>
+      <th>Quantité</th>
+      <th>Prix unitaire CHF</th>
+      <th>Total CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>17.02.2026 · N° de livraison 8122328</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Service de sécurité ronde de nuit</td>
+      <td>REC-293</td>
+      <td>1.50</td>
+      <td>76.50 / hrs</td>
+      <td>114.75</td>
+    </tr>
+    <tr>
+      <td>16.02.2026 · N° de livraison 9417384</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Service de sécurité ronde de nuit</td>
+      <td>REC-293</td>
+      <td>0.75</td>
+      <td>76.50 / hrs</td>
+      <td>57.38</td>
+    </tr>
+    <tr>
+      <td>20.02.2026 · N° de livraison 8881640</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Service de sécurité ronde de nuit</td>
+      <td>REC-293</td>
+      <td>2.00</td>
+      <td>76.50 / hrs</td>
+      <td>153.00</td>
+    </tr>
+    <tr>
+      <td>17.02.2026 · N° de livraison 2798303</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Service de sécurité ronde de nuit</td>
+      <td>REC-293</td>
+      <td>120.00</td>
+      <td>76.50 / hrs</td>
+      <td>9'180.00</td>
+    </tr>
+    <tr>
+      <td>24.02.2026 · N° de livraison 7879192</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Nettoyage d'entretien des bureaux</td>
+      <td>REC-955</td>
+      <td>12.00</td>
+      <td>2'200.00 / mois</td>
+      <td>26'400.00</td>
+    </tr>
+    <tr>
+      <td>24.02.2026 · N° de livraison 4296938</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Nettoyage d'entretien des bureaux</td>
+      <td>REC-955</td>
+      <td>3.00</td>
+      <td>2'200.00 / mois</td>
+      <td>6'600.00</td>
+    </tr>
+    <tr>
+      <td>18.02.2026 · N° de livraison 3817247</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Nettoyage d'entretien des bureaux</td>
+      <td>REC-955</td>
+      <td>1.00</td>
+      <td>2'200.00 / mois</td>
+      <td>2'200.00</td>
+    </tr>
+    <tr>
+      <td>20.02.2026 · N° de livraison 1260640</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Nettoyage d'entretien des bureaux</td>
+      <td>REC-955</td>
+      <td>1.00</td>
+      <td>2'200.00 / mois</td>
+      <td>2'200.00</td>
+    </tr>
+    <tr>
+      <td>20.02.2026 · N° de livraison 3416562</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td colspan="4" style="text-align: right;">Sous-total</td>
+      <td>57'510.73</td>
+    </tr>
+    <tr>
+      <td colspan="4" style="text-align: right;">TVA 8.1% sur 57'510.73</td>
+      <td>4'658.37</td>
+    </tr>
+    <tr>
+      <td colspan="4" style="text-align: right;">Total</td>
+      <td>CHF 62'169.10</td>
+    </tr>
+  </tbody>
+</table>
+
+Merci de virer CHF 62'169.10 d'ici au 01.05.2026 sur le compte CH20 3158 2498 3403 3895 6.
+
+Nous vous remercions de votre confiance.
+
+Recyclage Berset SA · Rue de l'Industrie 149 · 1003 Lausanne · Tél +41 (0)38 459 19 69 · Courriel info@recyclage-berset.ch · Site www.recyclage-berset.ch · N° TVA: CHE-930.600.528
+
+# Récépissé
+
+**Compte / Payable à**
+CH20 3158 2498 3403 3895 6  
+Recyclage Berset SA  
+Rue de l'Industrie 149  
+CH-1003 Lausanne  
+
+**Référence**
+16 35409 91226 61090 37932 92116  
+
+**Payable par**
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie Montant**
+CHF 62 169.10  
+
+**Point de dépôt**
+
+---
+
+# Section paiement
+
+**Compte / Payable à**
+CH20 3158 2498 3403 3895 6  
+Recyclage Berset SA  
+Rue de l'Industrie 149  
+CH-1003 Lausanne  
+
+**Référence**
+16 35409 91226 61090 37932 92116  
+
+**Informations supplémentaires**
+Facture 0009/2026  
+
+**Payable par**
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie Montant**
+CHF 62 169.10

@@ -1,0 +1,453 @@
+<div style="text-align: center;">
+  ![image](image_1.png)
+  <h2>Cavadini SA</h2>
+  <p>Via alla Stazione 105<br>6612 Ascona<br>Svizzera</p>
+  <p>Tel 052 846 82 05 &nbsp;&nbsp; Email ufficio@cavadini.ch &nbsp;&nbsp; W www.cavadini.ch</p>
+</div>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+  <div style="border: 1px solid #666; padding: 10px; width: 45%;">
+    <p><strong>DATA FATTURA:</strong> 06.03.2026</p>
+    <p><strong>SCADENZA:</strong> 05.04.2026</p>
+    <p><strong>PERIODO</strong> 01.02.2026 - 28.02.2026</p>
+    <p><strong>FATTURATO:</strong></p>
+    <p><strong>PRATICA GESTITA DA:</strong> N. Pagani</p>
+  </div>
+  <div style="width: 50%;">
+    <p>Cavadini SA · Via alla Stazione 105 · 6612 Ascona</p>
+    <p><strong>Elsinore Research AG</strong><br>Austrasse 39<br>4052 Basel<br>Svizzera<br>VS. IDI: CHE-030.006.295 IVA</p>
+  </div>
+</div>
+
+<h1 style="color: #663399;">Fattura 0022/2026</h1>
+
+<p>Con la presente vi addebitiamo quanto segue:</p>
+
+<table border="1" cellpadding="5" cellspacing="0" style="width: 100%; border-collapse: collapse;">
+  <thead>
+    <tr>
+      <th>COD. ART.</th>
+      <th>DESCRIZIONE</th>
+      <th>QTÀ</th>
+      <th>PREZZO UN.</th>
+      <th>IVA</th>
+      <th>IMPORTO</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CAV-169</td>
+      <td>Collegamento sedi VPN<br>10.02.2026 · Documento di trasporto 17433-7</td>
+      <td>2 mesi</td>
+      <td>275.00</td>
+      <td>8.1 %</td>
+      <td>550.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-169</td>
+      <td>Collegamento sedi VPN<br>15.02.2026 · Documento di trasporto 97664-2</td>
+      <td>3 mesi</td>
+      <td>275.00</td>
+      <td>8.1 %</td>
+      <td>825.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-169</td>
+      <td>Collegamento sedi VPN<br>18.02.2026 · Documento di trasporto 67537-4</td>
+      <td>1 mesi</td>
+      <td>275.00</td>
+      <td>8.1 %</td>
+      <td>275.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-169</td>
+      <td>Collegamento sedi VPN<br>22.02.2026 · Documento di trasporto 57295-4</td>
+      <td>1 mesi</td>
+      <td>275.00</td>
+      <td>8.1 %</td>
+      <td>275.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-169</td>
+      <td>Collegamento sedi VPN<br>22.02.2026 · Documento di trasporto 57029-5</td>
+      <td>2 mesi</td>
+      <td>275.00</td>
+      <td>8.1 %</td>
+      <td>550.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-169</td>
+      <td>Collegamento sedi VPN<br>12.02.2026 · Documento di trasporto 81889-6</td>
+      <td>6 mesi</td>
+      <td>275.00</td>
+      <td>8.1 %</td>
+      <td>1 650.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-169</td>
+      <td>Collegamento sedi VPN<br>16.02.2026 · Documento di trasporto 93922-4</td>
+      <td>6 mesi</td>
+      <td>275.00</td>
+      <td>8.1 %</td>
+      <td>1 650.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-875</td>
+      <td>Internet in fibra ottica 10 Gbit/s<br>10.02.2026 · Documento di trasporto 13068-2</td>
+      <td>3 mesi</td>
+      <td>260.00</td>
+      <td>8.1 %</td>
+      <td>780.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-875</td>
+      <td>Internet in fibra ottica 10 Gbit/s<br>20.02.2026 · Documento di trasporto 82099-8</td>
+      <td>3 mesi</td>
+      <td>260.00</td>
+      <td>8.1 %</td>
+      <td>780.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-269</td>
+      <td>Smartphone 128 GB<br>21.02.2026 · Documento di trasporto 60638-4</td>
+      <td>25 pezzi</td>
+      <td>375.00</td>
+      <td>8.1 %</td>
+      <td>9 375.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-269</td>
+      <td>Smartphone 128 GB<br>17.02.2026 · Documento di trasporto 10957-5</td>
+      <td>6 pezzi</td>
+      <td>375.00</td>
+      <td>8.1 %</td>
+      <td>2 250.- CHF</td>
+    </tr>
+    <tr>
+      <td>CAV-269</td>
+      <td>Smartphone 128 GB</td>
+      <td>150 pezzi</td>
+      <td>375.00</td>
+      <td>8.1 %</td>
+      <td>56 250.- CHF</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px; font-size: 0.9em;">
+  <div>
+    <p>Cavadini SA<br>Via alla Stazione 105<br>6612 Ascona</p>
+  </div>
+  <div>
+    <p>Tel 052 846 82 05<br>Email ufficio@cavadini.ch<br>W www.cavadini.ch</p>
+  </div>
+  <div>
+    <p>IVA: CHE-242.794.631 IVA</p>
+  </div>
+  <div>
+    <p>Foro competente: Ascona.</p>
+  </div>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>COD. ART.</th>
+      <th>DESCRIZIONE</th>
+      <th>QTÀ</th>
+      <th>PREZZO UN.</th>
+      <th>IVA</th>
+      <th>IMPORTO</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>15.02.2026 · Documento di trasporto 66525-8</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-269</td>
+      <td>Smartphone 128 GB</td>
+      <td>12 pezzi</td>
+      <td>375.00</td>
+      <td>8.1 %</td>
+      <td>4 500.– CHF</td>
+    </tr>
+    <tr>
+      <td>17.02.2026 · Documento di trasporto 34633-5</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-876</td>
+      <td>Costi di roaming UE</td>
+      <td>1 a corpo</td>
+      <td>7.95</td>
+      <td>8.1 %</td>
+      <td>7.95 CHF</td>
+    </tr>
+    <tr>
+      <td>14.02.2026 · Documento di trasporto 28443-5</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-876</td>
+      <td>Costi di roaming UE</td>
+      <td>1 a corpo</td>
+      <td>7.95</td>
+      <td>8.1 %</td>
+      <td>7.95 CHF</td>
+    </tr>
+    <tr>
+      <td>16.02.2026 · Documento di trasporto 44052-2</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-876</td>
+      <td>Costi di roaming UE</td>
+      <td>1 a corpo</td>
+      <td>7.95</td>
+      <td>8.1 %</td>
+      <td>7.95 CHF</td>
+    </tr>
+    <tr>
+      <td>22.02.2026 · Documento di trasporto 73067-0</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-876</td>
+      <td>Costi di roaming UE</td>
+      <td>1 a corpo</td>
+      <td>7.95</td>
+      <td>8.1 %</td>
+      <td>7.95 CHF</td>
+    </tr>
+    <tr>
+      <td>16.02.2026 · Documento di trasporto 62913-5</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-876</td>
+      <td>Costi di roaming UE</td>
+      <td>1 a corpo</td>
+      <td>7.95</td>
+      <td>8.1 %</td>
+      <td>7.95 CHF</td>
+    </tr>
+    <tr>
+      <td>11.02.2026 · Documento di trasporto 92056-9</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-876</td>
+      <td>Costi di roaming UE</td>
+      <td>1 a corpo</td>
+      <td>7.95</td>
+      <td>8.1 %</td>
+      <td>7.95 CHF</td>
+    </tr>
+    <tr>
+      <td>19.02.2026 · Documento di trasporto 76457-4</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-126</td>
+      <td>SIM dati IoT macchine</td>
+      <td>1 mesi</td>
+      <td>7.40</td>
+      <td>8.1 %</td>
+      <td>7.40 CHF</td>
+    </tr>
+    <tr>
+      <td>12.02.2026 · Documento di trasporto 39481-2</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-126</td>
+      <td>SIM dati IoT macchine</td>
+      <td>6 mesi</td>
+      <td>7.40</td>
+      <td>8.1 %</td>
+      <td>44.40 CHF</td>
+    </tr>
+    <tr>
+      <td>21.02.2026 · Documento di trasporto 44779-7</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-126</td>
+      <td>SIM dati IoT macchine</td>
+      <td>2 mesi</td>
+      <td>7.40</td>
+      <td>8.1 %</td>
+      <td>14.80 CHF</td>
+    </tr>
+    <tr>
+      <td>21.02.2026 · Documento di trasporto 47983-2</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CAV-126</td>
+      <td>SIM dati IoT macchine</td>
+      <td>1 mesi</td>
+      <td>7.40</td>
+      <td>8.1 %</td>
+      <td>7.40 CHF</td>
+    </tr>
+    <tr>
+      <td>15.02.2026 · Documento di trasporto 75250-7</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+
+**DETTAGLIO IVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>IVA</th>
+      <th>BASE IMPONIBILE</th>
+      <th>IVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1 %</td>
+      <td>79 831.70</td>
+      <td>6 466.37</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table>
+  <thead>
+    <tr>
+      <th>IMPONIBILE</th>
+      <th>79 831.70</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IVA</td>
+      <td>6 466.37</td>
+    </tr>
+    <tr>
+      <td>**TOTALE IVA INCL.**</td>
+      <td>**86 298.07 CHF**</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Termine di pagamento: 30 giorni netti
+
+---
+
+Cavadini SA  
+Via alla Stazione 105  
+6612 Ascona
+
+Tel 052 846 82 05  
+Email ufficio@cavadini.ch  
+W www.cavadini.ch
+
+IVA: CHE-242.794.631 IVA  
+Foro competente: Ascona.
+
+Ricevuta
+
+Conto / Pagabile a  
+CH79 1243 6487 5078 1352 8  
+Cavadini SA  
+Via alla Stazione 105  
+CH-6612 Ascona  
+
+Riferimento  
+RF07 3787 6383 0181  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       86 298.07  
+
+Punto di accettazione
+
+---
+
+Sezione pagamento
+
+Conto / Pagabile a  
+CH79 1243 6487 5078 1352 8  
+Cavadini SA  
+Via alla Stazione 105  
+CH-6612 Ascona  
+
+Riferimento  
+RF07 3787 6383 0181  
+
+Informazioni supplementari  
+Fattura 0022/2026  
+
+Pagabile da  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Valuta    Importo  
+CHF       86 298.07  
+
+
+Note: The QR code image is not converted to text as it is a visual element and cannot be represented in Markdown without OCR or specific encoding. The rest of the content is transcribed as requested.

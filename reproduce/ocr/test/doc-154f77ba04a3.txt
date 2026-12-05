@@ -1,0 +1,480 @@
+Page 1/3
+
+# Hürlimann Connect GmbH
+
+Zelgstrasse 75  
+8600 Dübendorf  
+Switzerland
+
+Phone 037 419 23 71   E sales@huerlimann-connect.ch   Web www.huerlimann-connect.ch
+
+---
+
+## Elsinore Research AG
+
+Finance Department  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+---
+
+# VAT Invoice
+
+**Invoice #** 2024-0001  
+**Invoice date** 16 June 2024  
+**Your order** ORD-767553  
+**Period** 1 May 2024 – 31 May 2024  
+**Client ID** K-18968  
+**Delivery no.** LS-633897
+
+Dear Sir or Madam,
+
+Thank you for your order. We invoice you as follows:
+
+<table>
+  <thead>
+    <tr>
+      <th>Line</th>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>UoM</th>
+      <th>Price Fr.</th>
+      <th>VAT</th>
+      <th>Total Fr.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Business unlimited mobile plan<br>HUR-282</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>198.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">10 June 2024 · Delivery no. LS-100951</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Business unlimited mobile plan<br>HUR-282</td>
+      <td>2.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>132.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">4 June 2024 · Delivery no. LS-175793</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Business unlimited mobile plan<br>HUR-282</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>198.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">4 June 2024 · Delivery no. LS-397955</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Business unlimited mobile plan<br>HUR-282</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>66.00</td>
+      <td>8.1%</td>
+      <td>66.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">7 June 2024 · Delivery no. LS-111956</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>12.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>10'020.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">7 June 2024 · Delivery no. LS-292854</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>835.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">10 June 2024 · Delivery no. LS-101903</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>6.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>5'010.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">2 June 2024 · Delivery no. LS-991372</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Hürlimann Connect GmbH · Zelgstrasse 75 · 8600 Dübendorf · Phone 037 419 23 71 · E sales@huerlimann-connect.ch · Web www.huerlimann-connect.ch · VAT No.: CHE-903.278.447 MWST · Place of jurisdiction: Dübendorf.
+
+Page 2/3
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Line</th>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>UoM</th>
+      <th>Price Fr.</th>
+      <th>VAT</th>
+      <th>Total Fr.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>12.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>10'020.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">10 June 2024 · Delivery no. LS-741760</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>835.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">3 June 2024 · Delivery no. LS-778481</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>2'505.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">12 June 2024 · Delivery no. LS-297400</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Site-to-site VPN<br>HUR-140</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>835.00</td>
+      <td>8.1%</td>
+      <td>2'505.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">11 June 2024 · Delivery no. LS-779798</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>128 GB smartphone<br>HUR-695</td>
+      <td>60.00</td>
+      <td>pcs</td>
+      <td>675.00</td>
+      <td>8.1%</td>
+      <td>40'500.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">5 June 2024 · Delivery no. LS-412747</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>128 GB smartphone<br>HUR-695</td>
+      <td>2.00</td>
+      <td>pcs</td>
+      <td>675.00</td>
+      <td>8.1%</td>
+      <td>1'350.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">2 June 2024 · Delivery no. LS-141305</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>128 GB smartphone<br>HUR-695</td>
+      <td>1'000.00</td>
+      <td>pcs</td>
+      <td>675.00</td>
+      <td>8.1%</td>
+      <td>675'000.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">3 June 2024 · Delivery no. LS-391649</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>128 GB smartphone<br>HUR-695</td>
+      <td>48.00</td>
+      <td>pcs</td>
+      <td>675.00</td>
+      <td>8.1%</td>
+      <td>32'400.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">14 June 2024 · Delivery no. LS-883440</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>128 GB smartphone<br>HUR-695</td>
+      <td>36.00</td>
+      <td>pcs</td>
+      <td>675.00</td>
+      <td>8.1%</td>
+      <td>24'300.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">5 June 2024 · Delivery no. LS-349754</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>10 Gbit/s fibre internet<br>HUR-811</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>270.00</td>
+      <td>8.1%</td>
+      <td>270.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">11 June 2024 · Delivery no. LS-447043</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>10 Gbit/s fibre internet<br>HUR-811</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>270.00</td>
+      <td>8.1%</td>
+      <td>810.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">2 June 2024 · Delivery no. LS-501738</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>10 Gbit/s fibre internet<br>HUR-811</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>270.00</td>
+      <td>8.1%</td>
+      <td>270.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">3 June 2024 · Delivery no. LS-923962</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>10 Gbit/s fibre internet<br>HUR-811</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>270.00</td>
+      <td>8.1%</td>
+      <td>270.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">13 June 2024 · Delivery no. LS-351764</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>10 Gbit/s fibre internet<br>HUR-811</td>
+      <td>6.00</td>
+      <td>mo.</td>
+      <td>270.00</td>
+      <td>8.1%</td>
+      <td>1'620.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">4 June 2024 · Delivery no. LS-216266</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>10 Gbit/s fibre internet<br>HUR-811</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>270.00</td>
+      <td>8.1%</td>
+      <td>810.-</td>
+    </tr>
+    <tr>
+      <td colspan="7">7 June 2024 · Delivery no. LS-709910</td>
+    </tr>
+    <tr>
+      <td>23</td>
+      <td>Machine IoT data SIM<br>HUR-493</td>
+      <td>12.00</td>
+      <td>mo.</td>
+      <td>7.40</td>
+      <td>8.1%</td>
+      <td>88.80</td>
+    </tr>
+    <tr>
+      <td colspan="7">11 June 2024 · Delivery no. LS-205278</td>
+    </tr>
+  </tbody>
+</table>
+
+Hürlimann Connect GmbH · Zelgstrasse 75 · 8600 Dübendorf · Phone 037 419 23 71 · E sales@huerlimann-connect.ch · Web www.huerlimann-connect.ch · VAT No.: CHE-903.278.447 MWST · Place of jurisdiction: Dübendorf.
+
+Page 3/3
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Line</th>
+      <th>Details</th>
+      <th>Quantity</th>
+      <th>UoM</th>
+      <th>Price Fr.</th>
+      <th>VAT</th>
+      <th>Total Fr.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>24</td>
+      <td>Machine IoT data SIM<br>HUR-493</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>7.40</td>
+      <td>8.1%</td>
+      <td>22.20</td>
+    </tr>
+    <tr>
+      <td colspan="7">13 June 2024 · Delivery no. LS-857532</td>
+    </tr>
+    <tr>
+      <td>25</td>
+      <td>Machine IoT data SIM<br>HUR-493</td>
+      <td>2.00</td>
+      <td>mo.</td>
+      <td>7.40</td>
+      <td>8.1%</td>
+      <td>14.80</td>
+    </tr>
+    <tr>
+      <td colspan="7">11 June 2024 · Delivery no. LS-779668</td>
+    </tr>
+    <tr>
+      <td>26</td>
+      <td>Machine IoT data SIM<br>HUR-493</td>
+      <td>1.00</td>
+      <td>mo.</td>
+      <td>7.40</td>
+      <td>8.1%</td>
+      <td>7.40</td>
+    </tr>
+    <tr>
+      <td colspan="7">5 June 2024 · Delivery no. LS-154033</td>
+    </tr>
+    <tr>
+      <td>27</td>
+      <td>Machine IoT data SIM<br>HUR-493</td>
+      <td>3.00</td>
+      <td>mo.</td>
+      <td>7.40</td>
+      <td>8.1%</td>
+      <td>22.20</td>
+    </tr>
+    <tr>
+      <td colspan="7">14 June 2024 · Delivery no. LS-445002</td>
+    </tr>
+    <tr>
+      <td>28</td>
+      <td>Machine IoT data SIM<br>HUR-493</td>
+      <td>12.00</td>
+      <td>mo.</td>
+      <td>7.40</td>
+      <td>8.1%</td>
+      <td>88.80</td>
+    </tr>
+    <tr>
+      <td colspan="7">4 June 2024 · Delivery no. LS-324870</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th colspan="3">VAT breakdown</th>
+    </tr>
+    <tr style="text-align: right;">
+      <th>VAT</th>
+      <th>Base</th>
+      <th>VAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.1%</td>
+      <td>810'168.20</td>
+      <td>65'623.62</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Net amount</th>
+      <td>810'168.20</td>
+    </tr>
+    <tr style="text-align: right;">
+      <th>VAT</th>
+      <td>65'623.62</td>
+    </tr>
+    <tr style="text-align: right;">
+      <th>Total incl. VAT</th>
+      <td>875'791.82 Fr.</td>
+    </tr>
+  </thead>
+</table>
+
+Please pay within 45 days of the invoice date.
+
+**Payment due:** 31 July 2024
+
+**Banking**
+
+**Account:** CH03 2122 9884 9457 0630 0
+
+**Remittance reference:** RF38 4168 1535 9581
+
+We appreciate your business.
+
+---
+
+Hürlimann Connect GmbH · Zelgstrasse 75 · 8600 Dübendorf · Phone 037 419 23 71 · E sales@huerlimann-connect.ch · Web www.huerlimann-connect.ch · VAT No.: CHE-903.278.447 MWST · Place of jurisdiction: Dübendorf.

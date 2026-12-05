@@ -1,0 +1,181 @@
+Page 1 sur 2
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+**Hôtels Léman SA**  
+Rue des Moulins 88  
+1290 Versoix  
+Suisse
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Tél +41 95 009 29 03  
+Courriel info@hotels-leman.com  
+W www.hotels-leman.com
+
+</div>
+
+</div>
+
+---
+
+Hôtels Léman SA · Rue des Moulins 88 · 1290 Versoix
+
+**Elsinore Research AG**  
+*Comptabilité fournisseurs*  
+Austrasse 39  
+4052 Basel  
+Suisse
+
+<div style="border: 1px solid #008080; padding: 10px; margin-top: 20px;">
+
+<table>
+  <thead>
+    <tr>
+      <th>Date de facture</th>
+      <th>07.09.2025</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>N° de livraison</td>
+      <td>LS-754799</td>
+    </tr>
+    <tr>
+      <td>Date de commande</td>
+      <td>03.08.2025</td>
+    </tr>
+    <tr>
+      <td>Date de prestation</td>
+      <td>07.09.2025</td>
+    </tr>
+    <tr>
+      <td>Réf. client</td>
+      <td>K-42514</td>
+    </tr>
+    <tr>
+      <td>N° facture</td>
+      <td>0057/2025</td>
+    </tr>
+  </tbody>
+</table>
+
+
+</div>
+
+## Facture
+
+Madame, Monsieur,
+
+Nous nous permettons de vous facturer :
+
+<table>
+  <thead>
+    <tr>
+      <th>N°</th>
+      <th>Description</th>
+      <th>Qté</th>
+      <th>P.U.</th>
+      <th>Montant HT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Dîner menu<br>HOT-358</td>
+      <td>10.00</td>
+      <td>50.50 / pièce(s)</td>
+      <td>EUR 505.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="flex: 1;">
+
+**Récapitulatif TVA**
+
+<table>
+  <thead>
+    <tr>
+      <th>Taux TVA</th>
+      <th>Base imposable</th>
+      <th>TVA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8.10%</td>
+      <td>505.00</td>
+      <td>40.91</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+Total HT 505.00  
+TVA 40.91  
+**Montant total EUR 505.00**
+
+</div>
+
+</div>
+
+**Date d'échéance: 17.09.2025**
+
+---
+
+Hôtels Léman SA · Rue des Moulins 88 · 1290 Versoix · Tél +41 95 009 29 03 · Courriel info@hotels-leman.com · W www.hotels-leman.com · N° IDE: CHE-844.252.864 TVA
+
+# Récépissé
+
+**Compte / Payable à**
+CH58 3059 2499 2410 1211 1  
+Hôtels Léman SA  
+Rue des Moulins 88  
+CH-1290 Versoix  
+
+**Référence**
+77 37542 25211 90256 82623 40124  
+
+**Payable par**
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie Montant**
+EUR 505.00  
+
+**Point de dépôt**
+
+---
+
+# Section paiement
+
+**Compte / Payable à**
+CH58 3059 2499 2410 1211 1  
+Hôtels Léman SA  
+Rue des Moulins 88  
+CH-1290 Versoix  
+
+**Référence**
+77 37542 25211 90256 82623 40124  
+
+**Informations supplémentaires**
+Facture 0057/2025  
+
+**Payable par**
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Monnaie Montant**
+EUR 505.00

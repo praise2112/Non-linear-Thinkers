@@ -1,0 +1,113 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+  <div style="flex: 1;">
+    <h2>Golay & Junod SA</h2>
+    <p>Avenue des Alppes 143<br>3960 Sierre<br>Suisse<br>TVA: CHE-609.170.930</p>
+  </div>
+  <div style="flex: 1; text-align: right;">
+    <p>T +41 (0)10 537 90 97<br>Courriel admin@golay-junod.com<br>Web www.golay-junod.com</p>
+  </div>
+</div>
+
+<div style="display: flex; justify-content: space-between; margin-top: 30px;">
+  <div style="flex: 1;">
+    <p><strong>Date de prestation</strong> 2025-01-19</p>
+    <p><strong>Commande du</strong> 2025-01-21</p>
+    <p><strong>N° de livraison</strong> BL239141</p>
+  </div>
+  <div style="flex: 1; text-align: right;">
+    <p>Golay & Junod SA · Avenue des Alppes 143 · 3960 Sierre</p>
+    <p><strong>Elsinore Research AG</strong><br><em>Comptabilité fournisseurs</em><br>Austrasse 39<br>4052 Basel<br>Suisse</p>
+  </div>
+</div>
+
+<h1>Facture</h1>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+  <div style="flex: 1;">
+    <p><strong>Date de facturation</strong> 2025-01-28</p>
+    <p><strong>Date d'échéance</strong> 2025-02-17</p>
+  </div>
+  <div style="flex: 1; text-align: right;">
+    <p><strong>Facture n°</strong> 00010</p>
+  </div>
+</div>
+
+<p>Madame, Monsieur,</p>
+
+<p>Nous vous remercions de votre commande et vous facturons :</p>
+
+<table border="1" cellpadding="5" cellspacing="0" style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+  <thead>
+    <tr>
+      <th>Prestation</th>
+      <th>Qté</th>
+      <th>Prix unit.</th>
+      <th>Taux</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PC industriel<br>GOL-413</td>
+      <td>1 pc</td>
+      <td>1'000.00</td>
+      <td>8.1%</td>
+      <td>1'000.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">2025-01-15 · N° de livraison BL868570</td>
+    </tr>
+    <tr>
+      <td>Écran tactile 10 pouces<br>GOL-899</td>
+      <td>1 pc</td>
+      <td>540.00</td>
+      <td>8.1%</td>
+      <td>540.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">2025-01-18 · N° de livraison BL445500</td>
+    </tr>
+    <tr>
+      <td>Alimentation 24 V CC, 10 A<br>GOL-449</td>
+      <td>15 pc</td>
+      <td>165.00</td>
+      <td>8.1%</td>
+      <td>2'475.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">2025-01-13 · N° de livraison BL442150</td>
+    </tr>
+    <tr>
+      <td>Lecteur de codes-barres<br>GOL-488</td>
+      <td>1 pc</td>
+      <td>305.00</td>
+      <td>8.1%</td>
+      <td>305.00</td>
+    </tr>
+    <tr>
+      <td colspan="5">2025-01-16 · N° de livraison BL540956</td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="display: flex; justify-content: space-between; margin-top: 20px;">
+  <div style="flex: 1;">
+    <p><strong>Montant net</strong> 4'320.00 CHF</p>
+    <p><strong>TVA 8.1% sur 4'320.00</strong> 349.92</p>
+  </div>
+  <div style="flex: 1; text-align: right;">
+    <div style="background-color: #8B4513; color: white; padding: 5px; font-weight: bold;">
+      <strong>Total TTC</strong> 4'669.92 CHF
+    </div>
+  </div>
+</div>
+
+Paiement à 20 jours date de facture.
+
+**Coordonnées de paiement**
+
+**N° de compte (IBAN):** CH73 2308 7508 5737 9589 1
+
+Nous vous remercions de votre confiance.
+
+*For juridique : Sierre.*

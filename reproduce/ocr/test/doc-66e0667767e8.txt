@@ -1,0 +1,218 @@
+<div style="background-color: #1a9d9d; color: white; padding: 20px;">
+
+**Vogel Befestiugngstechnik GmbH**  
+Moosstrasse 71  
+CH-4600 Olten  
+
+T 058 014 37 18  
+E office@vogel-befestiugngstechnik.ch  
+W www.vogel-befestiugngstechnik.ch
+
+</div>
+
+---
+
+**Abrechnungsperiode** 01.12.2025 – 31.12.2025  
+**Lieferung Nr.** LS-982494
+
+Vogel Befestiugngstechnik GmbH · Moosstrasse 71 · 4600 Olten
+
+**Elsinore Research AG**  
+z. Hd. Kreditorenbuchhaltung  
+Austrasse 39  
+CH-4052 Basel
+
+---
+
+## Rechnung
+
+**Rechnung Nr.** 0001/2026  
+**Datum** 21.01.2026  
+**Fällig am** 20.02.2026
+
+Sehr geehrte Damen und Herren
+
+Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
+
+<table>
+  <thead>
+    <tr>
+      <th>Pos.</th>
+      <th>Beschreibung</th>
+      <th>Art.Nr.</th>
+      <th>Menge</th>
+      <th>Einheit</th>
+      <th>Ansatz</th>
+      <th>Steuersatz</th>
+      <th>Summe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Gehörschutzstöpsel, VOG-369 200 Paar<br><em>04.01.2026 · Lieferung Nr. LS-100224</em></td>
+      <td></td>
+      <td>48</td>
+      <td>Stk.</td>
+      <td>36.00</td>
+      <td>A</td>
+      <td>Fr. 1 728.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Gehörschutzstöpsel, VOG-369 200 Paar<br><em>10.01.2026 · Lieferung Nr. LS-289523</em></td>
+      <td></td>
+      <td>4</td>
+      <td>Stk.</td>
+      <td>36.00</td>
+      <td>A</td>
+      <td>Fr. 144.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Gehörschutzstöpsel, VOG-369 200 Paar<br><em>01.01.2026 · Lieferung Nr. LS-651843</em></td>
+      <td></td>
+      <td>1 000</td>
+      <td>Stk.</td>
+      <td>36.00</td>
+      <td>A</td>
+      <td>Fr. 36 000.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Trennscheiben 125 mm Inox, 25 Stück<br><em>09.01.2026 · Lieferung Nr. LS-160030</em></td>
+      <td>VOG-324</td>
+      <td>25</td>
+      <td>Stk.</td>
+      <td>60.50</td>
+      <td>A</td>
+      <td>Fr. 1 512.50</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Trennscheiben 125 mm Inox, 25 Stück<br><em>13.01.2026 · Lieferung Nr. LS-917582</em></td>
+      <td>VOG-324</td>
+      <td>100</td>
+      <td>Stk.</td>
+      <td>60.50</td>
+      <td>A</td>
+      <td>Fr. 6 050.00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Trennscheiben 125 mm Inox, 25 Stück</td>
+      <td>VOG-324</td>
+      <td>3</td>
+      <td>Stk.</td>
+      <td>60.50</td>
+      <td>A</td>
+      <td>Fr. 181.50</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Vogel Befestiugngstechnik GmbH · Moosstrasse 71 · 4600 Olten · T 058 014 37 18 · E office@vogel-befestiugngstechnik.ch · W www.vogel-befestiugngstechnik.ch · MWST-Nr.: CHE-041.081.622 MWST · Gerichtsstand ist Mels.
+
+Pos. Beschreibung Art.Nr. Menge Einheit Ansatz Steuersatz Summe
+
+03.01.2026 · Lieferung Nr. LS-240763
+
+A = MwSt. 8.10%
+
+MwSt.-Zusammenstellung
+
+<table>
+  <tr>
+    <th>Steuersatz</th>
+    <th>Nettobetrag</th>
+    <th>MwSt.</th>
+  </tr>
+  <tr>
+    <td>8.10%</td>
+    <td>45 616.00</td>
+    <td>3 694.90</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>Total netto</td>
+    <td>45 616.00</td>
+  </tr>
+  <tr>
+    <td>MwSt.</td>
+    <td>3 694.90</td>
+  </tr>
+  <tr>
+    <td><strong>Total</strong></td>
+    <td><strong>Fr. 49 310.90</strong></td>
+  </tr>
+</table>
+
+Wir bitten Sie, den Betrag von Fr. 49 310.90 bis 20.02.2026 auf CH53 3144 1108 1502 0452 8 zu überweisen.
+
+Wir danken Ihnen für Ihr Vertrauen.
+
+---
+
+Vogel Befestigungstechnik GmbH · Moosstrasse 71 · 4600 Olten · T 058 014 37 18 · E office@vogel-befestigungstechnik.ch · W www.vogel-befestigungstechnik.ch · MWST-Nr.: CHE-041.081.622 MWST · Gerichtsstand ist Mels.
+
+---
+
+### Empfangsschein
+
+**Konto / Zahlbar an**
+
+CH53 3144 1108 1502 0452 8  
+Vogel Befestigungstechnik GmbH  
+Moosstrasse 71  
+CH-4600 Olten
+
+**Referenz**
+
+42 67027 17785 51649 66283 24458
+
+**Zahlbar durch**
+
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Währung Betrag**
+
+CHF 49 310.90
+
+Annahmestelle
+
+---
+
+### Zahlteil
+
+![image](image_1.png)
+
+**Konto / Zahlbar an**
+
+CH53 3144 1108 1502 0452 8  
+Vogel Befestigungstechnik GmbH  
+Moosstrasse 71  
+CH-4600 Olten
+
+**Referenz**
+
+42 67027 17785 51649 66283 24458
+
+**Zusätzliche Informationen**
+
+Rechnung 0001/2026
+
+**Zahlbar durch**
+
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Währung Betrag**
+
+CHF 49 310.90

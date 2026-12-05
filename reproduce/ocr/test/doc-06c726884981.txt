@@ -1,0 +1,212 @@
+1/2
+
+# Pedrazzini Service Sgl
+
+Via Cantonale 26  
+6834 Morbio Inferiore  
+Switzerland
+
+Telephone +41 63 033 75 86   E-mail accounts@pedrazzini-service.ch   www.pedrazzini-service.ch
+
+---
+
+**PO NUMBER** PO-913728  
+**ORDERED ON** 16 March 2026
+
+**Elsinore Research AG**  
+Attn: Accounts Payable  
+Austrasse 39  
+4052 Basel  
+Switzerland
+
+Morbio Inferiore, 21 April 2026
+
+## Invoice
+
+**INVOICE NO** 00068  
+**PAY BY** 21 May 2026
+
+Dear Sir or Madam,
+
+<table>
+  <thead>
+    <tr>
+      <th>CODE</th>
+      <th>SERVICE</th>
+      <th>QTY.</th>
+      <th>UOM</th>
+      <th>UNIT PRICE CHF</th>
+      <th>VAT %</th>
+      <th>NET AMOUNT CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PED-272</td>
+      <td>SPZ V-belt</td>
+      <td>150</td>
+      <td>ea</td>
+      <td>21.00</td>
+      <td>A</td>
+      <td>3'150.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">15 April 2026 · Delivery note BL854452</td>
+    </tr>
+    <tr>
+      <td>PED-272</td>
+      <td>SPZ V-belt</td>
+      <td>50</td>
+      <td>ea</td>
+      <td>21.00</td>
+      <td>A</td>
+      <td>1'050.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">11 April 2026 · Delivery note BL824671</td>
+    </tr>
+    <tr>
+      <td>PED-272</td>
+      <td>SPZ V-belt</td>
+      <td>25</td>
+      <td>ea</td>
+      <td>21.00</td>
+      <td>A</td>
+      <td>525.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">9 April 2026 · Delivery note BL499830</td>
+    </tr>
+    <tr>
+      <td>PED-536</td>
+      <td>Hydraulic oil HLP 46, 20 l</td>
+      <td>500</td>
+      <td>ea</td>
+      <td>89.00</td>
+      <td>A</td>
+      <td>44'500.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">6 April 2026 · Delivery note BL447641</td>
+    </tr>
+    <tr>
+      <td>PED-536</td>
+      <td>Hydraulic oil HLP 46, 20 l</td>
+      <td>15</td>
+      <td>ea</td>
+      <td>89.00</td>
+      <td>A</td>
+      <td>1'335.00</td>
+    </tr>
+    <tr>
+      <td colspan="7">4 April 2026 · Delivery note BL214719</td>
+    </tr>
+    <tr>
+      <td>PED-507</td>
+      <td>Emergency call-out surcharge</td>
+      <td>1</td>
+      <td>lump sum</td>
+      <td>325.00</td>
+      <td>A</td>
+      <td>325.00</td>
+    </tr>
+  </tbody>
+</table>
+
+A = VAT 8.10%
+
+---
+
+Pedrazzini Service Sgl  
+Via Cantonale 26  
+6834 Morbio Inferiore
+
+Telephone +41 63 033 75 86  
+E-mail accounts@pedrazzini-service.ch  
+www.pedrazzini-service.ch
+
+UID: CHE-005.891.743 VAT  
+Place of jurisdiction: Morbio Inferiore.
+
+2/2
+
+<table>
+  <tr>
+    <td>SUBTOTAL</td>
+    <td>50'885.00</td>
+  </tr>
+  <tr>
+    <td>VAT AT 8.10% ON 50'885.00</td>
+    <td>4'121.69</td>
+  </tr>
+  <tr>
+    <td>AMOUNT DUE</td>
+    <td>CHF 55'006.69</td>
+  </tr>
+</table>
+
+Payment terms: 30 days net
+
+We appreciate your business.
+
+---
+
+Pedrazzini Service Sgl  
+Via Cantonale 26  
+6834 Morbio Inferiore  
+
+Telephone +41 63 033 75 86  
+E-mail accounts@pedrazzini-service.ch  
+www.pedrazzini-service.ch  
+
+UID: CHE-005.891.743 VAT  
+Place of jurisdiction: Morbio Inferiore.
+
+---
+
+### Receipt
+
+**Account / Payable to**  
+CH49 3012 6236 3619 7034 1  
+Pedrazzini Service Sgl  
+Via Cantonale 26  
+CH-6834 Morbio Inferiore  
+
+**Reference**  
+37 89154 04061 54784 67357 88792  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency Amount**  
+CHF 55 006.69  
+
+**Acceptance point**
+
+---
+
+### Payment part
+
+![image](image_1.png)
+
+**Account / Payable to**  
+CH49 3012 6236 3619 7034 1  
+Pedrazzini Service Sgl  
+Via Cantonale 26  
+CH-6834 Morbio Inferiore  
+
+**Reference**  
+37 89154 04061 54784 67357 88792  
+
+**Additional information**  
+Invoice 00068  
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+**Currency Amount**  
+CHF 55 006.69

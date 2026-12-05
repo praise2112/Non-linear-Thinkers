@@ -1,0 +1,148 @@
+Page 1 of 2
+
+# Mousetrap Software
+
+**Mousetrap Software GmbH**  
+Baslerstrasse 99  
+6343 Rotkreuz  
+Switzerland  
+
+Telephone +41 (0)91 353 11 20  
+E accounts@mousetrap-software.ch  
+www.mousetrap-software.ch  
+
+---
+
+## Elsinore Research AG  
+*Finance Department*  
+Austrasse 39  
+4052 Basel  
+Switzerland  
+
+---
+
+# Invoice 0057/2025
+
+<table>
+  <thead>
+    <tr>
+      <th>Invoice #</th>
+      <th>Period</th>
+      <th>Date of issue</th>
+      <th>Pay by</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0057/2025</td>
+      <td>2025-08-01 – 2025-08-31</td>
+      <td>2025-09-18</td>
+      <td>2025-09-28</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Dear Sir or Madam,
+
+Please find below our invoice for the following:
+
+<table>
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>Code</th>
+      <th>Service</th>
+      <th>Quantity</th>
+      <th>Price CHF</th>
+      <th>VAT rate</th>
+      <th>Net amount CHF</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>MOU-837</td>
+      <td>ERP base module licence</td>
+      <td>50</td>
+      <td>115.00 / lic.</td>
+      <td>8.1 %</td>
+      <td>5'750.–</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>MOU-639</td>
+      <td>Consultant project day</td>
+      <td>4</td>
+      <td>1'800.00 / d</td>
+      <td>8.1 %</td>
+      <td>7'200.–</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>MOU-593</td>
+      <td>MES production control module licence</td>
+      <td>30</td>
+      <td>270.00 / lic.</td>
+      <td>8.1 %</td>
+      <td>8'100.–</td>
+    </tr>
+  </tbody>
+</table>
+
+Total excl. VAT 21'050.–  
+VAT 8.1 % on 21'050.– 1'705.05  
+**Total due 22'755.05 CHF**
+
+Kind regards
+
+Place of jurisdiction: Rotkreuz.
+
+Receipt
+
+Account / Payable to  
+CH42 1371 5931 8987 5728 0  
+Mousetrap Software GmbH  
+Baslerstrasse 99  
+CH-6343 Rotkreuz  
+
+Reference  
+RF11 8631 1234 0861  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel  
+
+Currency Amount  
+CHF 22 755.05  
+
+Acceptance point
+
+---
+
+Payment part
+
+![image](image_1.png)
+
+Currency Amount  
+CHF 22 755.05
+
+---
+
+Account / Payable to  
+CH42 1371 5931 8987 5728 0  
+Mousetrap Software GmbH  
+Baslerstrasse 99  
+CH-6343 Rotkreuz  
+
+Reference  
+RF11 8631 1234 0861  
+
+Additional information  
+Invoice 0057/2025  
+
+Payable by  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel

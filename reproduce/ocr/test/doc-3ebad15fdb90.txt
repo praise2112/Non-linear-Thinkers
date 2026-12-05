@@ -1,0 +1,162 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-start;">
+
+<div style="flex: 1;">
+
+![image](image_1.png)
+
+**Baselbiet Films AG**  
+Feldstrasse 43  
+CH-4133 Pratteln
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+T 046 853 43 95  
+E-mail sales@baselbiet-films.ch  
+W www.baselbiet-films.ch
+
+</div>
+
+</div>
+
+---
+
+**INVOICE NUMBER** 00001
+
+**Elsinore Research AG**  
+Accounts Payable  
+Austrasse 39  
+CH-4052 Basel  
+CUSTOMER VAT NO.: CHE-030.006.295
+
+---
+
+Pratteln, 25.05.26
+
+---
+
+## Tax Invoice
+
+ACCOUNT MANAGER N. Aebi · DELIVERY DATE 16.05.26 · CUSTOMER NO. 94.681
+
+<table>
+  <thead>
+    <tr>
+      <th>DESCRIPTION</th>
+      <th>QTY.</th>
+      <th>UNITS</th>
+      <th>UNIT PRICE</th>
+      <th>AMOUNT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Stretch film 500 mm x 300 m<br>BAS-633<br>09.05.26 · Dispatch note DN 388494</td>
+      <td>1</td>
+      <td>pcs</td>
+      <td>19.00</td>
+      <td>19.00</td>
+    </tr>
+  </tbody>
+</table>
+
+TOTAL BEFORE VAT 19.00 CHF  
+PLUS VAT 8.1% ON 19.00 1.54  
+**TOTAL DUE** 20.54 CHF
+
+DUE BY: 24.06.26
+
+Thank you for your business.
+
+---
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="flex: 1;">
+
+Baselbiet Films AG  
+Feldstrasse 43  
+4133 Pratteln
+
+</div>
+
+<div style="flex: 1; text-align: center;">
+
+T 046 853 43 95  
+E-mail sales@baselbiet-films.ch  
+W www.baselbiet-films.ch
+
+</div>
+
+<div style="flex: 1; text-align: right;">
+
+UID: CHE-080.476.390  
+Place of jurisdiction: Pratteln.
+
+</div>
+
+</div>
+
+---
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
+
+<div style="flex: 1;">
+
+### Receipt
+
+**Account / Payable to**  
+CH17 3059 5523 6689 6957 8  
+Baselbiet Films AG  
+Feldstrasse 43  
+CH-4133 Pratteln
+
+**Reference**  
+54 09571 09351 83452 41533 02368
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+**Currency Amount**  
+CHF 20.54
+
+**Acceptance point**
+
+</div>
+
+<div style="flex: 1; text-align: center;">
+
+### Payment part
+
+![image](image_2.png)
+
+**Currency Amount**  
+CHF 20.54
+
+</div>
+
+<div style="flex: 1;">
+
+**Account / Payable to**  
+CH17 3059 5523 6689 6957 8  
+Baselbiet Films AG  
+Feldstrasse 43  
+CH-4133 Pratteln
+
+**Reference**  
+54 09571 09351 83452 41533 02368
+
+**Additional information**  
+Tax Invoice 00001
+
+**Payable by**  
+Elsinore Research AG  
+Austrasse 39  
+CH-4052 Basel
+
+</div>
+
+</div>

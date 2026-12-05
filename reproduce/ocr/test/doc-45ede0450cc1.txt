@@ -1,0 +1,236 @@
+Pagina 1 di 2
+
+# Telecom Bianchi
+
+## Telecom Bianchi S.p.A.
+
+Via Milano, 150  
+23900 Lecco  
+Italia
+
+Tel. +39 02 97728094  E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it
+
+---
+
+**DATA PRESTAZIONE:** 16/08/2024  
+**VS. RIFERIMENTO:** 4593794055  
+**ORDINE DEL:** 07/08/2024
+
+**Elsinore Research AG**  
+Contabilità fornitori  
+Austrasse 39  
+4052 Basel  
+Svizzera  
+**N. IVA CLIENTE:** CHE-030.006.295 IVA
+
+---
+
+# Fattura
+
+**DATA EMISSIONE** 16/08/2024 · **DATA DI SCADENZA** 15/10/2024 · **NUMERO FATTURA** 00036
+
+Gentili Signori,
+
+<table>
+  <thead>
+    <tr>
+      <th>POS.</th>
+      <th>ARTICOLO</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QUANTITÀ</th>
+      <th>UM</th>
+      <th>P.U. EUR</th>
+      <th>ALIQUOTA IVA</th>
+      <th>TOTALE EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>09/08/2024 · Bolla n. BL364832</td>
+      <td>3,00</td>
+      <td>mesi</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>720,00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>05/08/2024 · Bolla n. BL863313</td>
+      <td>1,00</td>
+      <td>mesi</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>240,00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>15/08/2024 · Bolla n. BL418415</td>
+      <td>1,00</td>
+      <td>mesi</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>240,00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>TEL-718</td>
+      <td>Collegamento sedi VPN<br>12/08/2024 · Bolla n. BL765038</td>
+      <td>2,00</td>
+      <td>mesi</td>
+      <td>240,00</td>
+      <td>A</td>
+      <td>480,00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>TEL-535</td>
+      <td>SIM dati IoT macchine<br>16/08/2024 · Bolla n. BL269549</td>
+      <td>1,00</td>
+      <td>mesi</td>
+      <td>4,05</td>
+      <td>A</td>
+      <td>4,05</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>TEL-535</td>
+      <td>SIM dati IoT macchine<br>10/08/2024 · Bolla n. BL261821</td>
+      <td>1,00</td>
+      <td>mesi</td>
+      <td>4,05</td>
+      <td>A</td>
+      <td>4,05</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>TEL-535</td>
+      <td>SIM dati IoT macchine<br>06/08/2024 · Bolla n. BL780983</td>
+      <td>3,00</td>
+      <td>mesi</td>
+      <td>4,05</td>
+      <td>A</td>
+      <td>12,15</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it
+
+**CONTO:** IT37H9320287526839284227463  
+**CODICE BIC/SWIFT:** PLKLITNP
+
+**N. IVA SVIZZERA:** CHE-130.686.112 IVA  
+**P. IVA** IT17400050914  
+**REA** AY-645292  
+**Sede legale:** Lecco
+
+Pagina 2 di 2
+
+<table>
+  <thead>
+    <tr>
+      <th>POS.</th>
+      <th>ARTICOLO</th>
+      <th>DESCRIZIONE ARTICOLO</th>
+      <th>QUANTITÀ UM</th>
+      <th>P.U. EUR</th>
+      <th>ALIQUOTA IVA</th>
+      <th>TOTALE EUR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8</td>
+      <td>TEL-535</td>
+      <td>SIM dati IoT macchine<br>06/08/2024 · Bolla n. BL704006</td>
+      <td>1,00 mese</td>
+      <td>4,05</td>
+      <td>A</td>
+      <td>4,05</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>TEL-535</td>
+      <td>SIM dati IoT macchine<br>13/08/2024 · Bolla n. BL480355</td>
+      <td>2,00 mese</td>
+      <td>4,05</td>
+      <td>A</td>
+      <td>8,10</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>TEL-535</td>
+      <td>SIM dati IoT macchine<br>05/08/2024 · Bolla n. BL668006</td>
+      <td>3,00 mese</td>
+      <td>4,05</td>
+      <td>A</td>
+      <td>12,15</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>TEL-155</td>
+      <td>Telefonia fissa SIP trunk</td>
+      <td>3,00 mese</td>
+      <td>130,00</td>
+      <td>A</td>
+      <td>390,00</td>
+    </tr>
+  </tbody>
+</table>
+
+A = IVA 8,1%
+
+<table>
+  <thead>
+    <tr>
+      <th>IMPONIBILE</th>
+      <th>2.114,55</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IVA 8,1% DI 2.114,55</td>
+      <td>171,28</td>
+    </tr>
+    <tr>
+      <td>**TOTALE**</td>
+      <td>**EUR 2.285,83**</td>
+    </tr>
+  </tbody>
+</table>
+
+
+Termini di pagamento: 60 giorni netto
+
+Distinti saluti
+
+---
+
+Telecom Bianchi S.p.A.  
+Via Milano, 150  
+23900 Lecco  
+
+Tel. +39 02 97728094  
+E-mail amministrazione@telecom-bianchi.it  
+Web www.telecom-bianchi.it  
+
+CONTO: IT37H9320287526839284227463  
+CODICE BIC/SWIFT: PLKLITNP  
+
+N. IVA SVIZZERA: CHE-130.686.112  
+P. IVA IT17400050914  
+REA AY-645292  
+Sede legale: Lecco
