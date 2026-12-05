@@ -32,6 +32,8 @@ you read times how well you decide.
 
 ## Run it
 
+See [Run the invoice pipeline](RUN_PIPELINE.md) for setup, cached evidence, and local output paths.
+
 You need:
 
 - the data in `data/` (`make install download-data`, see [Getting started](#getting-started));
@@ -66,8 +68,9 @@ public dataset, uploads only this checkout's `src/` and the PDFs, and keeps the 
 
 ```shell
 make ocr-hf HF_DATASET=<you>/<private dataset>   # one A100 job; both texts land in .cache/ocr/
-make predict                                     # both texts exist, so no OCR runs again
 ```
+
+Then [run predictions from existing evidence](RUN_PIPELINE.md#run-predictions-from-existing-ocr-and-qr-evidence).
 
 The Hugging Face job installs GPU-enabled PaddlePaddle while LightOnOCR runs, then starts PP-OCRv6 concurrently on the same GPU. LightOnOCR targets 65% GPU memory and PP-OCRv6 uses one worker.
 
