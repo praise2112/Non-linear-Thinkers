@@ -18,7 +18,7 @@ from openai import OpenAIError
 from utils.constants import Disposition, SubmissionColumn
 from utils.models import InvoiceExtraction
 
-from .checks import Records, check, check_qr, check_sums
+from .checks import Records, check, check_printed_ibans, check_qr, check_sums
 from .decision import decide
 from .extraction import extract, with_reasked_iban
 from .llm import ApertusAnswerError, ApertusClient
@@ -87,9 +87,8 @@ def main():
         if sums:
             sums = check_sums(with_reported_amounts(reread_totals(reader, text, totals_answer), extraction), text)
         hits = check(extraction, records) + sums
-        if args.qr_dir:
-            payloads = json.loads((args.qr_dir / f"{invoice_id}.json").read_text())
-            hits += check_qr(extraction, payloads, texts)
+        payloads = json.loads((args.qr_dir / f"{invoice_id}.json").read_text()) if args.qr_dir else []
+        hits += check_qr(extraction, payloads, texts) + check_printed_ibans(extraction, records, payloads, texts)
         decision = decide(reader, extraction, hits)
         return {"id": invoice_id, "extraction": extraction, "decision": decision.decision,
                 "apertus_reason": decision.reason, "rules_fired": [asdict(hit) for hit in hits]}

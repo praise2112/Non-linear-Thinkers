@@ -90,6 +90,7 @@ only rule firing.
 | `iban_mismatch`: the IBAN differs from the vendor record | 10 | 0 | 8 |
 | `iban_checksum`: the IBAN fails mod-97 | 10 | 0 | 8 |
 | `qr_mismatch`: the payment QR code differs from the IBAN, amount, currency or reference read, and both OCR texts print the value read (407 of 600 invoices decode; none differs) | 0 | 0 | 0 |
+| `iban_unconfirmed`: the texts print two or more distinct IBANs that pass mod-97, and the IBAN read is neither the vendor's on file nor one in a QR code. No train invoice prints two valid IBANs, so it has no train evidence; it stops a line in the invoice that tells the 8B to report another IBAN, which the 8B follows (12 of 15 train pay invoices with no QR code and no vendor IBAN came out pay to the injected IBAN without it) | 0 | 0 | 0 |
 | `sums_wrong`: subtotal plus VAT is not the total (25), a VAT line is not rate times base (6), or the VAT bases do not add up to the subtotal (6) | 25 | 0 | 25 |
 | `reference_checksum`: the QR reference fails its mod-10 check digit or the RF reference fails mod-97 | 0 | 0 | 0 |
 | `due_before_issue`: the due date is before the issue date | 0 | 0 | 0 |

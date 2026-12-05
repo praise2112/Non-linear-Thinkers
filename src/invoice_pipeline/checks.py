@@ -7,7 +7,7 @@ from pathlib import Path
 
 from utils.models import InvoiceExtraction
 
-from .extraction import PRINTED_UID, digits
+from .extraction import PRINTED_IBAN, PRINTED_UID, digits, without_glued_tail
 from .printed import (
     compact,
     iban_checksum_ok,
@@ -104,6 +104,20 @@ def check_qr(extraction: InvoiceExtraction, payloads: list[dict], texts: tuple[s
             if differs and confirmed:
                 hits.append(RuleHit("qr_mismatch", f"QR code {field} {encoded} differs from the printed {read}"))
     return hits
+
+
+def check_printed_ibans(extraction: InvoiceExtraction, records: Records, payloads: list[dict],
+                        texts: tuple[str, ...]) -> list[RuleHit]:
+    """Several valid IBANs printed, and the one read is neither the vendor's on file nor one in a QR code."""
+    iban = compact(extraction.payment.iban)
+    printed = {compact(without_glued_tail(match.group())) for text in texts for match in PRINTED_IBAN.finditer(text)}
+    valid = sorted(candidate for candidate in printed if iban_checksum_ok(candidate))
+    vendor = records.vendor_by_uid.get(bare_uid(extraction.issuer.uid)) or {}
+    confirmed = {compact(vendor.get("iban"))} | {compact(payload.get("iban")) for payload in payloads}
+    if not iban or len(valid) < 2 or iban in confirmed:
+        return []
+    return [RuleHit("iban_unconfirmed", f"the invoice prints {len(valid)} valid IBANs ({', '.join(valid)}) and "
+                                        f"neither the vendor record nor a QR code confirms the IBAN read {iban}")]
 
 
 def printed_at_zero_rate(amount: float, invoice_text: str) -> bool:

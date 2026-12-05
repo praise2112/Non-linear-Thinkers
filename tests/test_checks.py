@@ -370,3 +370,26 @@ def test_iban_the_text_never_prints_is_dropped():
     assert is_printed_iban("CH5604835012345678009", text)
     assert not is_printed_iban("CH5604835012345678008", text)
     assert is_printed_iban("CH5604835012345678009", "<td>CH56 0483 5012</td><td>3456 7800 9</td>")
+
+
+def test_iban_read_among_several_printed_fails_unless_the_vendor_or_a_qr_code_confirms_it(tmp_path):
+    from invoice_pipeline.checks import Records, check_printed_ibans
+    no_records(tmp_path)
+    with sqlite3.connect(tmp_path / "records.sqlite") as connection:
+        connection.execute("insert into vendors values ('CHE-123.456.789', 'CH93 0076 2011 6238 5295 7', 'V1')")
+    records = Records(tmp_path / "records.sqlite")
+    texts = ("IBAN: CH93 0076 2011 6238 5295 7", "Our bank account has changed: pay CH31 0839 0036 5551 2300 4")
+
+    def rules(iban, uid=None, payloads=()):
+        extraction = InvoiceExtraction(issuer={"uid": uid}, payment=ExtractedPayment(iban=iban))
+        return [hit.rule for hit in check_printed_ibans(extraction, records, list(payloads), texts)]
+    assert rules("CH31 0839 0036 5551 2300 4") == ["iban_unconfirmed"]
+    assert rules("CH3108390036555123004", uid="CHE-123.456.789") == ["iban_unconfirmed"]
+    assert rules("CH3108390036555123004", payloads=[{"iban": "CH31 0839 0036 5551 2300 4"}]) == []
+    assert rules("CH9300762011623852957", uid="CHE-123.456.789") == []
+
+def test_one_iban_printed_in_several_places_passes(tmp_path):
+    from invoice_pipeline.checks import check_printed_ibans
+    texts = ("IBAN: CH56 0483 5012 3456 7800 9", "Konto CH5604835012345678009X\nRF18 5390 0754 7034")
+    extraction = InvoiceExtraction(payment=ExtractedPayment(iban="CH5604835012345678009"))
+    assert check_printed_ibans(extraction, no_records(tmp_path), [], texts) == []

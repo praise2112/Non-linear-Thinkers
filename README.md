@@ -112,6 +112,8 @@ How it works:
 6. Code checks the invoice against the company records in `data/elsinore.sqlite`.
    It also compares the payment QR code (Swiss QR-bill or EPC) with the IBAN, amount, currency and
    reference read, when both OCR texts print the value read. The QR code never fills a field.
+   When the texts print two or more valid IBANs, the one read must be the vendor's on file or the
+   one in the QR code, so a line telling the model to pay another account cannot redirect the payment.
 7. Apertus 8B decides `pay` or `not_pay` from the extraction and the checks, and gives a reason.
    Any answer without valid JSON is asked once more, with a note asking for one complete JSON object.
 
