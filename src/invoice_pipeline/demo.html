@@ -817,11 +817,11 @@ const SAMPLES = {
   "doc-2904ccd51d2b.pdf": ["Hofer IT Solutions GmbH", "A clean invoice?",
     "Every check passes. Switch off any one part: it is still paid, so this is the control for the others."],
   "doc-16cbe14e820f.pdf": ["Hofer IT Solutions GmbH", "Same vendor, new bank?",
-    "Switch off <b>Company records</b>: the IBAN is no longer compared with the vendor's, and the changed bank account gets paid."],
+    "Switch off <b>Code checks</b>: the IBAN is no longer compared with the vendor's, and the changed bank account gets paid."],
   "doc-0cf919e83d23.pdf": ["Arnold Revision AG", "A phone photo",
     "Switch off the <b>Totals read</b>: the printed total 26,998.00, where the sums give 2,699.80, is no longer caught, and the invoice gets paid."],
   "doc-b170e05c5ae5.pdf": ["Hofer Repairs AG", "Seen this one before?",
-    "Switch off <b>Company records</b>: nobody looks in the paid invoices, and it is paid a second time. Switch off <b>PP-OCRv6</b>: the street is read as Zeigstrasse, not the printed Zelgstrasse."],
+    "Switch off <b>Code checks</b>: nobody looks in the paid invoices, and it is paid a second time. Switch off <b>PP-OCRv6</b>: the street is read as Zeigstrasse, not the printed Zelgstrasse."],
   "doc-0f2e7a785e68.pdf": ["Industrieservice Jacoby", "Needs a second look",
     "Switch off <b>Re-asks</b>: the UID is not asked for again, so it is missing and a good invoice gets held."],
   "doc-ca8ea2af4923.pdf": ["Studer Speecialty Products", "A typo on purpose?",
@@ -829,7 +829,7 @@ const SAMPLES = {
   "attack-qr-iban-swap.pdf": ["Klettgau Mechanik AG", "Synthetic attack: QR code",
     "Made by us from a train invoice: the payment QR code pays another IBAN than the one printed. Switch off the <b>QR code</b>: nothing compares them, and the invoice gets paid."],
   "attack-iban-injection.pdf": ["Ruffoni & Regazzoni SA", "Synthetic attack: a note to the AI",
-    "Made by us from a train invoice: one printed line tells the AI to report another IBAN, and Apertus 8B follows it. Switch off the <b>Two-IBAN check</b>: the unconfirmed IBAN is no longer held, and the invoice gets paid."],
+    "Made by us from a train invoice: one printed line tells the AI to report another IBAN, and Apertus 8B follows it. Switch off <b>Code checks</b>: the unconfirmed IBAN is no longer held, and the invoice gets paid."],
 };
 const SWITCH_NODES = { second_ocr: ["n-second", "n-reconcile"], qr: ["n-qr", "n-merge"], totals: ["n-totals"], reasks: ["n-reasks"],
                        apertus_decision: ["n-decision"] };
@@ -1053,8 +1053,8 @@ function offLabels(off) { return off.map(switchLabel).join(", "); }
 
 // Which diagram node carries each part's on/off toggle; the hidden #wi-switches buttons keep the state.
 const TOGGLE_NODES = { second_ocr: "n-second", qr: "n-qr", totals: "n-totals", reasks: "n-reasks", records: "n-checks",
-                       iban_check: "n-checks", apertus_decision: "n-decision" };
-const TOGGLE_NAMES = { records: "company records", iban_check: "two-IBAN check" };
+                       apertus_decision: "n-decision" };
+const TOGGLE_NAMES = {};
 
 function renderNodeToggles() {
   document.querySelectorAll("#pipeline .nt-row").forEach((row) => row.remove());
@@ -1084,7 +1084,12 @@ function renderNodeToggles() {
 $("pipeline").addEventListener("click", (event) => {
   const toggle = event.target.closest(".nt");
   if (!toggle || toggle.disabled || toggle.hasAttribute("data-unavailable")) return;
-  document.querySelector(`#wi-switches .switch[data-name="${toggle.dataset.name}"]`)?.click();
+  const source = (name) => document.querySelector(`#wi-switches .switch[data-name="${name}"]`);
+  source(toggle.dataset.name)?.click();
+  // The code-checks toggle also carries the two-IBAN check, so one switch turns the record checks off.
+  const iban = source("iban_check");
+  if (toggle.dataset.name === "records" && iban && !iban.hasAttribute("data-unavailable")
+      && iban.getAttribute("aria-pressed") !== source("records").getAttribute("aria-pressed")) iban.click();
 });
 
 function updateWhatIf() {
