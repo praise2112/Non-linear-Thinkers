@@ -222,7 +222,7 @@ exact-match scorer). We never fine-tuned. Train served for prompt and rule work 
 
 1. **Score before looking.** The unseen 201 scored 0.9761 (extraction 0.9904 x classification
    0.9855) before anyone read an error. Our first Kaggle upload scored 0.97540, close to it.
-2. **Fix error types, not invoices.** Each fix is a general rule with a unit test. 145 tests pass.
+2. **Fix error types, not invoices.** Each fix is a general rule with a unit test. 148 tests pass.
 3. **Rescore all 400 and diff per invoice** field by field and decision by decision, each
    change marked fixed, broken or still wrong. A fix that breaks any invoice is narrowed or
    dropped. The first "total needs a total label" fix nulled 2 true totals and was narrowed to the
@@ -346,8 +346,9 @@ stops all 15, flags 0 of 168 pay invoices on five train OCR runs, and changes no
 
 ## 6. Reproducibility
 
-- **Commit.** Branch `praise/deploy` at `a9e56dd`: the sub-v23 answers plus speed changes only.
-  Submitted CSVs come from tags `sub-v22` (`22240f8`) and `sub-v23` (`ff4dec6`).
+- **Commit.** Branch `praise/final` at `de1f60a`; the commits after it change documents only. It gives
+  the sub-v23 answers, plus speed changes and the `iban_unconfirmed` check, which changes no train or
+  test answer. Submitted CSVs come from tags `sub-v22` (`22240f8`) and `sub-v23` (`ff4dec6`).
 - **Pinned.** LightOnOCR revision `b71010f0`, image `vllm/vllm-openai:v0.34.0`, paddleocr 3.7.0,
   paddlepaddle 3.2.2, zxing-cpp 3.2.1, every Python package in `uv.lock`. Apertus by served name
   (`apertus-v1-5-8b`); the Hub revision is listed above.
@@ -356,17 +357,19 @@ stops all 15, flags 0 of 168 pay invoices on five train OCR runs, and changes no
   saved too. A rerun with the gateway switched off reproduced the test CSV byte for byte with 0
   gateway calls, and the replay of all 400 train invoices reproduces our train output exactly. No
   random seeds are involved.
-- **Caches.** OCR texts and answers are not in the repository: a fresh clone reruns OCR (see section 5)
-  and calls Apertus about 3.3 times per invoice.
+- **Caches.** The OCR texts, QR codes and Apertus answers of the uploaded run ship in `reproduce/`:
+  `make reproduce` rebuilds the sub-v23 CSV byte for byte offline, with 0 gateway calls, and checks
+  its sha256. A run on new PDFs reruns OCR (see section 5) and calls Apertus about 3.3 times per invoice.
 - **Commands,** from the repository root:
 
 ```shell
 make install download-data           # uv environment, Kaggle data into data/
+make reproduce                       # sub-v23 byte for byte, offline, from reproduce/
 make predict                         # ocr, second-ocr, qr, then Apertus: submission.csv + .reasons.jsonl
 make score PREDICTIONS=train_submission.csv ONLY_SUBMITTED=true
 make ocr-hf HF_DATASET=<you>/<private dataset>   # both OCR steps in one Hugging Face Job (H200)
 make predict-docker PDF_DIR=<folder> OUT=<folder> # every step in one image, on-prem
-make test lint                       # 145 tests, ruff clean
+make test lint                       # 148 tests, ruff clean
 ```
 
 - **Hardware.** OCR on one NVIDIA GPU: Hugging Face Jobs A100 and H200 during development; 16 GB is
