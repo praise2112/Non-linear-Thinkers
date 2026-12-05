@@ -56,8 +56,8 @@ second-ocr: # OCR the PDFs of PDF_DIR into SECOND_OCR_DIR with PP-OCRv6 on CPU, 
 qr: # decode the payment QR code of each PDF of PDF_DIR into QR_DIR, a check on the printed fields
 	uv run python -m invoice_pipeline.qr_bill --pdf-dir "$(PDF_DIR)" --out-dir "$(QR_DIR)"
 
-ocr-hf: # both OCR steps in one Hugging Face Job on a GPU (HF_FLAVOR), through the private dataset HF_DATASET
-	bash src/invoice_pipeline/ocr_hf.sh "$(HF_DATASET)" "$(PDF_DIR)" "$(OCR_DIR)" "$(SECOND_OCR_DIR)" "$(HF_FLAVOR)"
+ocr-hf: # both OCR steps and the QR codes in one Hugging Face Job on a GPU (HF_FLAVOR), through the private dataset HF_DATASET
+	bash src/invoice_pipeline/ocr_hf.sh "$(HF_DATASET)" "$(PDF_DIR)" "$(OCR_DIR)" "$(SECOND_OCR_DIR)" "$(QR_DIR)" "$(HF_FLAVOR)"
 
 predict: ocr second-ocr qr # read the OCR text with Apertus and write SUBMISSION, plus its .reasons.jsonl
 	uv run python -m invoice_pipeline --text-dir "$(OCR_DIR)" --second-text-dir "$(SECOND_OCR_DIR)" --qr-dir "$(QR_DIR)" --out "$(SUBMISSION)"

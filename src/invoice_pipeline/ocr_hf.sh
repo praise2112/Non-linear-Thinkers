@@ -1,8 +1,8 @@
 #!/bin/bash
-# Usage: ocr_hf.sh <private HF dataset> <pdf dir> <ocr dir> <second ocr dir> [flavor]
-# Runs both OCR steps of this checkout in one Hugging Face Job on one GPU, then downloads the texts.
+# Usage: ocr_hf.sh <private HF dataset> <pdf dir> <ocr dir> <second ocr dir> <qr dir> [flavor]
+# Runs both OCR steps and the QR decoding of this checkout in one Hugging Face Job on one GPU, then downloads them.
 set -euo pipefail
-DATASET=$1 PDF_DIR=$2 OCR_DIR=$3 SECOND_OCR_DIR=$4 FLAVOR=${5:-h200}
+DATASET=$1 PDF_DIR=$2 OCR_DIR=$3 SECOND_OCR_DIR=$4 QR_DIR=$5 FLAVOR=${6:-h200}
 NAME=$(basename "$OCR_DIR")-$(date +%Y%m%d-%H%M%S)
 
 private() { hf datasets info "$DATASET" --format json | python3 -c 'import json, sys; sys.exit(not json.load(sys.stdin)["private"])'; }
@@ -21,8 +21,9 @@ echo "job $JOB: OCR of $PDF_DIR on $FLAVOR"
 hf jobs wait "$JOB"
 
 hf download "$DATASET" --repo-type dataset --include "jobs/$NAME/out/*" --local-dir "$STAGE" --format quiet >/dev/null
-mkdir -p "$OCR_DIR" "$SECOND_OCR_DIR"
+mkdir -p "$OCR_DIR" "$SECOND_OCR_DIR" "$QR_DIR"
 cp "$STAGE/jobs/$NAME/out/ocr/"*.txt "$OCR_DIR/"
 cp "$STAGE/jobs/$NAME/out/second_ocr/"*.txt "$SECOND_OCR_DIR/"
+cp "$STAGE/jobs/$NAME/out/qr/"*.json "$QR_DIR/"
 cat "$STAGE/jobs/$NAME/out/timings.txt"
 private || { echo "$DATASET became public: make it private now" >&2; exit 1; }

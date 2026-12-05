@@ -70,8 +70,8 @@ dataset repo, then run both OCR steps there and read the texts locally. The scri
 public dataset, uploads only this checkout's `src/` and the PDFs, and keeps the Apertus key here:
 
 ```shell
-make ocr-hf HF_DATASET=<you>/<private dataset>   # one H200 job; both texts land in .cache/ocr/
-make predict                                     # both texts exist, so no OCR runs again
+make ocr-hf HF_DATASET=<you>/<private dataset>   # one H200 job; both texts land in .cache/ocr/, the QR codes in .cache/qr/
+make predict                                     # both texts and the QR codes exist, so nothing runs again
 ```
 
 To OCR on another machine, serve the model there and pass its address:
