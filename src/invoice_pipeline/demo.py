@@ -101,14 +101,14 @@ SWITCHES = {
     "apertus_decision": ("Apertus decision", "code decides instead: not_pay if any check failed, else pay, with no sentence"),
 }
 # The teammate pipeline (src/qr_pipeline) runs instead of ours when the page asks for it, with its own model.
-PIPELINES = {"ours": "Ours: Apertus 8B", "aditya": "Aditya's: one Apertus 70B call"}
+PIPELINES = {"ours": "8B pipeline (main submission)", "aditya": "70B pipeline (second submission)"}
 DECIDERS = {"explain_holds": "Code decides, Apertus explains holds", "apertus": "Apertus decides (as submitted)"}
 TEAMMATE_MODEL = "apertus-v1-5-70b-thinking"
 TEAMMATE_REREAD = "Copy only the requested fields"
 TEAMMATE_UNAVAILABLE = {
-    "totals": "his pipeline reads the totals in its one extract call; there is no separate totals read",
-    "iban_check": "his pipeline has no two-IBAN check",
-    "apertus_decision": "his pipeline already decides in code",
+    "totals": "the 70B pipeline reads the totals in its one extract call; there is no separate totals read",
+    "iban_check": "the 70B pipeline has no two-IBAN check",
+    "apertus_decision": "the 70B pipeline already decides in code",
 }
 RECORD_RULES = frozenset({"uid_unknown", "already_paid", "blacklisted", "iban_mismatch"})
 REASK_SYSTEMS = frozenset({

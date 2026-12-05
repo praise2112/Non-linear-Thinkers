@@ -919,7 +919,7 @@ function renderRuntime() {
   requestAnimationFrame(drawWires);
 }
 
-function unavailable(name) { return pipeline === "aditya" ? (mode.teammate_unavailable || {})[name] : undefined; }
+function unavailable(name) { return pipeline === "aditya" ? (mode.teammate_unavailable || {})[name]?.replace(/^his pipeline/, "the 70B pipeline") : undefined; }
 
 function pickPipeline(name) {
   pipeline = name;
@@ -969,7 +969,7 @@ fetch("/mode").then((r) => r.json()).then((m) => {
   pickModel(models[0]);
   const pipelines = m.pipelines || [];
   $("pipeline-seg").replaceChildren(...pipelines.map(([name, label]) => {
-    const button = el("button", "", label);
+    const button = el("button", "", PIPELINE_LABELS[name] || label);
     button.type = "button";
     button.dataset.pipeline = name;
     button.addEventListener("click", () => { if (!running) pickPipeline(name); });
@@ -1055,6 +1055,7 @@ function offLabels(off) { return off.map(switchLabel).join(", "); }
 const TOGGLE_NODES = { second_ocr: "n-second", qr: "n-qr", totals: "n-totals", reasks: "n-reasks", records: "n-checks",
                        apertus_decision: "n-decision" };
 const TOGGLE_NAMES = {};
+const PIPELINE_LABELS = { ours: "8B pipeline (main submission)", aditya: "70B pipeline (second submission)" };
 
 function renderNodeToggles() {
   document.querySelectorAll("#pipeline .nt-row").forEach((row) => row.remove());
