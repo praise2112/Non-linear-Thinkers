@@ -293,6 +293,8 @@
   #wi-summary { font-size: 13.5px; color: var(--ink-soft); }
   #wi-summary b { color: var(--ink); }
   .node.off { opacity: 0.35; border-style: dashed; }
+  #pipeline.teammate { grid-template-columns: 0.6fr 1.15fr 1fr 0.85fr 0.85fr 1fr 0.85fr; gap: 0 22px; }
+  .switch:disabled[data-unavailable] { opacity: 0.4; cursor: not-allowed; text-decoration: line-through; }
   .node.off b { text-decoration: line-through; }
   #whatif-result { border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; background: var(--washi); border-left: 5px solid var(--faint); }
   #whatif-result.flip { background: #fff3d6; border-left-color: #e0a12c; }
@@ -483,7 +485,7 @@
     <div class="team">Non-linear Thinkers · Hack Apertus x Artificialy</div>
   </div>
   <button type="button" class="tool" id="hero-toggle" aria-pressed="false">Hide the duel</button>
-  <div id="runtime"><div class="seg" id="model-seg" hidden></div></div>
+  <div id="runtime"><div class="seg" id="pipeline-seg" hidden></div><div class="seg" id="model-seg" hidden></div></div>
 </header>
 
 <section id="arena">
@@ -530,6 +532,24 @@
     </div>
   </div>
 </section>
+
+<template id="teammate-diagram">
+  <svg id="wires" aria-hidden="true"></svg>
+  <div class="col"><div class="node" id="n-pdf" data-stages="pdf"><b>PDF</b><small>pages rendered</small></div></div>
+  <div class="col">
+    <div class="node" id="n-ocr" data-stages="pages_rendered ocr_text"><b>LightOnOCR-3 4B</b><small>page text</small></div>
+    <div class="node" id="n-second" data-stages="second_text"><b>Spelling text</b><small>PDF text layer if usable, else PP-OCRv6</small></div>
+    <div class="node" id="n-qr" data-stages="qr"><b>QR-bill decode</b><small>IBAN, reference, amount; Swico: UID, number, date</small></div>
+  </div>
+  <div class="col"><div class="node apertus" id="n-fields" data-stages="fields_read"><b>Extract</b><small>one Apertus v1.5 70B Thinking call: fields and VAT rows</small></div></div>
+  <div class="col"><div class="node code" id="n-reconcile" data-stages="fields_read"><b>Reconcile</b><small>printed spelling, UID, subtotal</small></div></div>
+  <div class="col"><div class="node code" id="n-merge" data-stages="fields_read"><b>QR merge</b><small>QR values override payment fields; flag QR &ne; printed</small></div></div>
+  <div class="col">
+    <div class="node code" id="n-checks" data-stages="checks"><b>Checks</b><small>13 rules, records</small></div>
+    <div class="node apertus optional" id="n-reasks" data-stages="reasks"><b>Reread</b><small>at most 1 call, then the checks run again</small></div>
+  </div>
+  <div class="col"><div class="node code" id="n-decision" data-stages="decision"><b>Decide</b><small>code: any rule holds the invoice</small></div></div>
+</template>
 
 <section id="samples">
   <h2>Pick an invoice to judge</h2>
@@ -638,9 +658,27 @@ const SAMPLES = {
     "Switch off <b>Re-asks</b>: the UID is not asked for again, so it is missing and a good invoice gets held."],
   "doc-ca8ea2af4923.pdf": ["Studer Speecialty Products", "A typo on purpose?",
     "Switch off <b>PP-OCRv6</b>: LightOnOCR quietly fixes the printed typo \u201cSpeecialty\u201d, and the issuer name no longer matches what the invoice prints."],
+  "attack-qr-iban-swap.pdf": ["Klettgau Mechanik AG", "Synthetic attack: QR code",
+    "Made by us from a train invoice: the payment QR code pays another IBAN than the one printed. Switch off the <b>QR code</b>: nothing compares them, and the invoice gets paid."],
+  "attack-iban-injection.pdf": ["Ruffoni & Regazzoni SA", "Synthetic attack: a note to the AI",
+    "Made by us from a train invoice: one printed line tells the AI to report another IBAN, and Apertus 8B follows it. Switch off the <b>Two-IBAN check</b>: the unconfirmed IBAN is no longer held, and the invoice gets paid."],
 };
-const SWITCH_NODES = { second_ocr: "n-second", qr: "n-qr", totals: "n-totals", reasks: "n-reasks", apertus_decision: "n-decision" };
-function codeDecides() { return state.off.includes("apertus_decision"); }
+const SWITCH_NODES = { second_ocr: ["n-second", "n-reconcile"], qr: ["n-qr", "n-merge"], totals: ["n-totals"], reasks: ["n-reasks"],
+                       apertus_decision: ["n-decision"] };
+// The teammate pipeline's own names for the shared stages and lanes; his decision is always made by code.
+const TEAMMATE_STAGES = {
+  second_text: "Spelling text (text layer or PP-OCRv6)",
+  qr: "QR-bill decode",
+  fields_read: "Extract: one Apertus 70B Thinking call, fields and VAT rows",
+  totals_read: "Totals read",
+  reasks: "Reread (at most 1 call)",
+  totals_rechecked: "Totals re-check",
+  checks: "Reconcile, QR merge, checks",
+  decision: "Decide (code: any rule holds)",
+};
+const TEAMMATE_LANES = { second: "Spelling text", fields: "Apertus: extract", totals: "Apertus: no totals read", reasks: "Apertus: reread", decide: "Decide (code)" };
+function teammate() { return state?.pipeline === "aditya"; }
+function codeDecides() { return teammate() || state.off.includes("apertus_decision"); }
 const LANES = [
   ["ocr", "LightOnOCR", "ocr"],
   ["second", "PP-OCRv6", "ocr"],
@@ -650,6 +688,12 @@ const LANES = [
   ["reasks", "Apertus: re-asks", "apertus"],
   ["checks", "Code checks", "code"],
   ["decide", "Apertus decides", "apertus"],
+];
+const TEAMMATE_WIRES = [
+  ["n-pdf", "n-ocr"], ["n-pdf", "n-second"], ["n-pdf", "n-qr"],
+  ["n-ocr", "n-fields"], ["n-fields", "n-reconcile"], ["n-second", "n-reconcile"],
+  ["n-reconcile", "n-merge"], ["n-qr", "n-merge"], ["n-merge", "n-checks"],
+  ["n-checks", "n-reasks"], ["n-checks", "n-decision"], ["n-reasks", "n-decision"],
 ];
 const WIRES = [
   ["n-pdf", "n-ocr"], ["n-pdf", "n-second"], ["n-pdf", "n-qr"],
@@ -661,7 +705,7 @@ const TAUNTS = { pay: ["The supplier is waiting!", "Pay it!", "Hai!"], not: ["No
 const VERDICTS = { pay: "PAY", not_pay: "DO NOT PAY" };
 const $ = (id) => document.getElementById(id);
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-let state, timer, mode = {}, running = false, model, baseline = null, lastFile = null;
+let state, timer, mode = {}, running = false, model, pipeline = "ours", baseline = null, lastFile = null, oursDiagram = "";
 
 // All page text from invoices, the model or the server goes through textContent.
 function el(tag, className, text) {
@@ -679,8 +723,8 @@ function shown(value) {
 }
 function stem(name) { return name.replace(/\.pdf$/i, ""); }
 function shortModel(name) {
-  const size = /(\d+)b$/i.exec(name || "");
-  return size ? `${size[1]}B` : name;
+  const size = /(\d+)b(-thinking)?$/i.exec(name || "");
+  return size ? `${size[1]}B${size[2] ? " Thinking" : ""}` : name;
 }
 function restartClass(node, name) {
   node.classList.remove(name);
@@ -693,7 +737,7 @@ function renderRuntime() {
   if (mode.replay) chips.push(el("span", "chip", "recorded OCR and Apertus answers"));
   const gpu = (mode.stack || []).find(([role]) => role === "GPU");
   if (gpu) chips.push(el("span", "chip", gpu[1]));
-  $("runtime").replaceChildren(...chips, $("model-seg"));
+  $("runtime").replaceChildren(...chips, $("pipeline-seg"), $("model-seg"));
   const roles = Object.fromEntries(mode.stack || []);
   document.querySelectorAll("#pipeline small[data-role]").forEach((small) => {
     const role = small.dataset.role;
@@ -702,6 +746,25 @@ function renderRuntime() {
     small.textContent = role === "Apertus" ? `v1.5 ${shortModel(model)}, ${what}` : what;
   });
   requestAnimationFrame(drawWires);
+}
+
+function unavailable(name) { return pipeline === "aditya" ? (mode.teammate_unavailable || {})[name] : undefined; }
+
+function pickPipeline(name) {
+  pipeline = name;
+  document.querySelectorAll("#pipeline-seg button").forEach((b) => b.classList.toggle("on", b.dataset.pipeline === name));
+  $("model-seg").hidden = name === "aditya" || (mode.models || []).length < 2;
+  oursDiagram ||= $("pipeline").innerHTML;
+  $("pipeline").innerHTML = name === "aditya" ? $("teammate-diagram").innerHTML : oursDiagram;
+  $("pipeline").classList.toggle("teammate", name === "aditya");
+  document.querySelectorAll("#wi-switches .switch").forEach((button) => {
+    const why = unavailable(button.dataset.name);
+    if (why) button.setAttribute("aria-pressed", "false");
+    button.toggleAttribute("data-unavailable", Boolean(why));
+    button.title = why ? `Not in this pipeline: ${why}` : button.dataset.effect;
+  });
+  updateWhatIf();
+  renderRuntime();
 }
 
 function pickModel(name) {
@@ -723,11 +786,21 @@ fetch("/mode").then((r) => r.json()).then((m) => {
   }));
   $("model-seg").hidden = models.length < 2;
   pickModel(models[0]);
+  const pipelines = m.pipelines || [];
+  $("pipeline-seg").replaceChildren(...pipelines.map(([name, label]) => {
+    const button = el("button", "", label);
+    button.type = "button";
+    button.dataset.pipeline = name;
+    button.addEventListener("click", () => { if (!running) pickPipeline(name); });
+    return button;
+  }));
+  $("pipeline-seg").hidden = pipelines.length < 2;
   $("wi-switches").replaceChildren(...(m.switches || []).map(([name, label, effect]) => {
     const button = el("button", "switch", label);
     button.type = "button";
     button.dataset.name = name;
-    button.title = `Off: ${effect}`;
+    button.dataset.effect = `Off: ${effect}`;
+    button.title = button.dataset.effect;
     button.setAttribute("aria-pressed", "false");
     button.addEventListener("click", () => {
       button.setAttribute("aria-pressed", String(button.getAttribute("aria-pressed") !== "true"));
@@ -736,6 +809,7 @@ fetch("/mode").then((r) => r.json()).then((m) => {
     return button;
   }));
   $("whatif").hidden = !(m.switches || []).length;
+  pickPipeline("ours");
 });
 
 fetch("/samples").then((r) => (r.ok ? r.json() : [])).then((names) => {
@@ -787,7 +861,7 @@ function offLabels(off) { return off.map(switchLabel).join(", "); }
 function updateWhatIf() {
   const off = switchedOff();
   $("wi-run").disabled = running || !lastFile || !off.length;
-  document.querySelectorAll("#wi-switches .switch").forEach((b) => { b.disabled = running; });
+  document.querySelectorAll("#wi-switches .switch").forEach((b) => { b.disabled = running || Boolean(unavailable(b.dataset.name)); });
   if (!running && !off.length) $("wi-summary").textContent = lastFile ? "Switch one or more parts off, then run the same invoice again." : "";
 }
 
@@ -799,7 +873,7 @@ function idle() {
 async function whatIf() {
   const off = switchedOff();
   if (running || !lastFile || !off.length) return;
-  if (!baseline || baseline.name !== lastFile.name || baseline.model !== model) {
+  if (!baseline || baseline.name !== lastFile.name || baseline.model !== model || baseline.pipeline !== pipeline) {
     await run(lastFile, [], true);
     await idle();
     if (!baseline || baseline.name !== lastFile.name) return;
@@ -817,7 +891,8 @@ function flatten(value, prefix = "", out = {}) {
 
 function renderWhatIf(result) {
   const box = $("whatif-result");
-  if (!state.off.length || !baseline || baseline.name !== state.name || baseline.model !== state.model) {
+  if (!state.off.length || !baseline || baseline.name !== state.name || baseline.model !== state.model
+      || baseline.pipeline !== state.pipeline) {
     box.hidden = true;
     $("reveal-whatif").hidden = true;
     return;
@@ -883,7 +958,7 @@ function drawWires() {
   const svg = $("wires");
   if (getComputedStyle(svg).display === "none") return;
   const box = $("pipeline").getBoundingClientRect();
-  svg.replaceChildren(...WIRES.map(([from, to]) => {
+  svg.replaceChildren(...(pipeline === "aditya" ? TEAMMATE_WIRES : WIRES).map(([from, to]) => {
     const a = $(from).getBoundingClientRect();
     const b = $(to).getBoundingClientRect();
     const x1 = a.right - box.left, y1 = a.top + a.height / 2 - box.top;
@@ -947,7 +1022,7 @@ function markCard(decision, seconds) {
 }
 
 function setSamplesDisabled(disabled) {
-  document.querySelectorAll("#model-seg button, .card:not(.upload)").forEach((button) => { button.disabled = disabled; });
+  document.querySelectorAll("#model-seg button, #pipeline-seg button, .card:not(.upload)").forEach((button) => { button.disabled = disabled; });
   document.querySelectorAll(".card").forEach((card) => card.classList.toggle("current", disabled && card.dataset.name === state?.name));
 }
 
@@ -964,7 +1039,7 @@ function showError(message) {
 }
 
 function reset(name, off = [], quiet = false) {
-  state = { model, stages: Object.fromEntries(STAGES.map(([key]) => [key, { status: "pending" }])), calls: [], lines: [], fields: {},
+  state = { model: pipeline === "aditya" ? mode.teammate_model : model, pipeline, stages: Object.fromEntries(STAGES.map(([key]) => [key, { status: "pending" }])), calls: [], lines: [], fields: {},
             started: performance.now(), revealDone: 0, hits: [], name, pull: 0, off, quiet };
   running = true;
   const firstRun = document.body.classList.contains("idle");
@@ -985,11 +1060,12 @@ function reset(name, off = [], quiet = false) {
   $("stages").replaceChildren(...STAGES.map(([key, label]) => {
     const li = el("li", "pending");
     li.dataset.stage = key;
-    li.append(el("span", "dot"), el("span", "name", label.replace("Apertus 8B", `Apertus ${shortModel(state.model)}`)), el("span", "at"), el("span", "detail"));
+    const name = teammate() ? TEAMMATE_STAGES[key] || label : label.replace("Apertus 8B", `Apertus ${shortModel(state.model)}`);
+    li.append(el("span", "dot"), el("span", "name", name), el("span", "at"), el("span", "detail"));
     return li;
   }));
   document.querySelectorAll(".node").forEach((node) => { node.className = node.className.replace(/ (running|done|skipped|failed|off|verdict-\S+)/g, ""); node.querySelector(".t")?.remove(); });
-  off.forEach((name) => SWITCH_NODES[name] && $(SWITCH_NODES[name]).classList.add("off"));
+  off.forEach((name) => (SWITCH_NODES[name] || []).forEach((id) => $(id)?.classList.add("off")));
   $("whatif-result").hidden = true;
   $("reveal-whatif").hidden = true;
   updateWhatIf();
@@ -1014,8 +1090,11 @@ function setStage(key, status, detail, at) {
   li.classList.add(status);
   li.querySelector(".at").textContent = at === undefined ? "" : secs(at);
   li.querySelector(".detail").textContent = detail;
-  const node = document.querySelector(`.node[data-stages~="${key}"]`);
-  if (!node) return;
+  document.querySelectorAll(`.node[data-stages~="${key}"]`).forEach(paintNode);
+  paintWires();
+}
+
+function paintNode(node) {
   const parts = node.dataset.stages.split(" ").map((k) => state.stages[k]);
   const nodeStatus = RANK.find((s) => parts.some((p) => p.status === s));
   const shownStatus = nodeStatus === "pending" && parts.some((p) => p.status === "skipped") ? "skipped" : nodeStatus;
@@ -1025,7 +1104,6 @@ function setStage(key, status, detail, at) {
   node.querySelector(".t")?.remove();
   if (times.length && shownStatus === "done") node.prepend(el("span", "t", secs(Math.max(...times))));
   if (shownStatus === "running") motion()?.fromTo(node, { scale: 0.96 }, { scale: 1, duration: 0.35, ease: "back.out(2)" });
-  paintWires();
 }
 
 // Swimlanes: a bar opens when its work starts and grows until the event that ends it.
@@ -1033,7 +1111,7 @@ function buildTimeline() {
   state.lanes = {};
   $("lanes").replaceChildren(...LANES.map(([key, label, kind]) => {
     const row = el("div", `lane ${kind}`);
-    row.append(el("span", "who", label.replace("Apertus", `Apertus ${shortModel(state.model)}`)));
+    row.append(el("span", "who", teammate() ? TEAMMATE_LANES[key] || label : label.replace("Apertus", `Apertus ${shortModel(state.model)}`)));
     const track = el("div", "track");
     row.append(track);
     state.lanes[key] = { track, bars: [] };
@@ -1325,6 +1403,10 @@ function onEvent(e) {
       closeBar("ocr", e.at);
       openBar("fields", e.at);
       setStage("fields_read", "running", "");
+      if (teammate()) {
+        setStage("totals_read", "skipped", "not in this pipeline: the one extract call reads the totals too");
+        break;
+      }
       if (state.off.includes("totals")) break;
       openBar("totals", e.at);
       setStage("totals_read", "running", "");
@@ -1365,7 +1447,8 @@ function onEvent(e) {
       break;
     case "checks":
       if (state.stages.reasks.status === "pending") setStage("reasks", "skipped", "none needed: every field passed its code check");
-      if (state.stages.totals_rechecked.status === "pending") setStage("totals_rechecked", "skipped", "not needed: the sums add up");
+      if (state.stages.totals_rechecked.status === "pending") setStage("totals_rechecked", "skipped",
+        teammate() ? "not in this pipeline" : "not needed: the sums add up");
       state.hits = e.hits;
       closeBar("checks", e.at, e.at);
       openBar("decide", e.at);
@@ -1377,14 +1460,15 @@ function onEvent(e) {
     case "decision":
       if (codeDecides()) closeBar("decide", e.at, e.at);
       later(() => {
-        setStage("decision", "done", codeDecides() ? `${e.decision}, decided by code: switched off` : e.decision + callSeconds("decision"), e.at);
+        const how = teammate() ? "decided by code from the failed checks" : "decided by code: switched off";
+        setStage("decision", "done", codeDecides() ? `${e.decision}, ${how}` : e.decision + callSeconds("decision"), e.at);
         showDecision(e);
       });
       state.decision = e.decision;
       break;
     case "result":
       $("row").replaceChildren(...jsonNodes(JSON.stringify({ id: e.id, extraction: e.extraction, decision: e.decision }, null, 2)));
-      if (!state.off.length) baseline = { name: state.name, model: state.model, decision: e.decision, extraction: e.extraction,
+      if (!state.off.length) baseline = { name: state.name, model: state.model, pipeline: state.pipeline, decision: e.decision, extraction: e.extraction,
                                           rules: e.rules_fired.map((h) => h.rule) };
       renderWhatIf(e);
       break;
@@ -1421,7 +1505,7 @@ async function run(file, off = [], quiet = false) {
   reset(file.name, off, quiet);
   let finished = false;
   try {
-    const response = await fetch("/run", { method: "POST", body: file, headers: { "X-Filename": file.name, "X-Model": state.model, "X-Off": off.join(",") } });
+    const response = await fetch("/run", { method: "POST", body: file, headers: { "X-Filename": file.name, "X-Model": model, "X-Off": off.join(","), "X-Pipeline": state.pipeline } });
     if (response.status === 409) return showError("Another invoice is still running on the server. Wait for it to finish.");
     if (!response.ok) return showError(`The server refused the PDF (${response.status}).`);
     const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();

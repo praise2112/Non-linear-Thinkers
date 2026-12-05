@@ -184,6 +184,13 @@ two-IBAN check, or the Apertus decision (code then decides: not_pay if any check
 lists the fields and checks that changed and whether the verdict flipped. A switched-off call or
 rule is skipped only for that run; `make predict` always runs every part.
 
+The header also switches to a teammate's pipeline, the second submission (`src/qr_pipeline`, copied
+from branch `nemali-qr-architecture` at `5ff8b69`): one Apertus 70B Thinking call extracts the
+fields and VAT rows, code reconciles them with the printed text, a Swiss QR-bill overrides the payment
+fields, the checks run, at most one reread follows, and code decides. It always calls the gateway
+live, never from saved answers. The switches that have a counterpart in it (second text, QR code,
+reread, company records) work there too; the others are greyed out with the reason.
+
 ## 🔧 Resources & Tools
 
 Check our resources & tools page for detailed information:

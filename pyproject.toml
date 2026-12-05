@@ -44,4 +44,4 @@ exclude = ["src/.gitkeep"]
 
 [tool.ruff]
 line-length = 100
-extend-exclude = ["docs/evidence"]
+extend-exclude = ["docs/evidence", "src/qr_pipeline"]  # src/qr_pipeline is a teammate's code, kept as he wrote it

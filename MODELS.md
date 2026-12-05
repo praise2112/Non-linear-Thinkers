@@ -34,9 +34,10 @@ Apertus v1.5 70B, [`swiss-ai/Apertus-v1.5-70B`](https://huggingface.co/swiss-ai/
 (`b212ebf8758bcd8200cc26b83a3f14759a94aa56`, served as `apertus-v1-5-70b`), was the second reader of
 earlier versions: it confirmed failed sums, re-asked for a missing IBAN and read again after invalid JSON.
 
-`apertus-v1-5-70b-thinking` ran in a teammate's separate pipeline (one call per invoice), which the
-report compares with ours; it is not part of this pipeline. `apertus-v1-5-8b-thinking` was probed while
-setting up and not used.
+`apertus-v1-5-70b-thinking`, the reasoning variant of Apertus v1.5 70B on the gateway, runs a teammate's
+pipeline (one call per invoice, code decides): the second submission, sub-v25, from branch
+`nemali-qr-architecture` at `5ff8b69`, and the demo's second pipeline (`src/qr_pipeline`, a copy of that
+code). `apertus-v1-5-8b-thinking` was probed while setting up and not used.
 
 Coding assistants helped us write code, review it and analyse the train data during development.
 None of them runs in the pipeline or sees an invoice at runtime.

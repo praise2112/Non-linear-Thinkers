@@ -13,6 +13,7 @@ import os
 import queue
 import re
 import shlex
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -31,6 +32,10 @@ import httpx
 import pymupdf
 from dotenv import dotenv_values
 
+from qr_pipeline import evidence
+from qr_pipeline.checks import Records as TeammateRecords
+from qr_pipeline.llm import ApertusClient as TeammateClient
+from qr_pipeline.pipeline import process_invoice
 from utils.constants import Country
 from utils.models import InvoiceExtraction
 
@@ -94,6 +99,15 @@ SWITCHES = {
     "iban_check": ("Two-IBAN check", "an invoice printing a second valid IBAN is not held for it"),
     "apertus_decision": ("Apertus decision", "code decides instead: not_pay if any check failed, else pay, with no sentence"),
 }
+# The teammate pipeline (src/qr_pipeline) runs instead of ours when the page asks for it, with its own model.
+PIPELINES = {"ours": "Ours: Apertus 8B", "aditya": "Aditya's: one Apertus 70B call"}
+TEAMMATE_MODEL = "apertus-v1-5-70b-thinking"
+TEAMMATE_REREAD = "Copy only the requested fields"
+TEAMMATE_UNAVAILABLE = {
+    "totals": "his pipeline reads the totals in its one extract call; there is no separate totals read",
+    "iban_check": "his pipeline has no two-IBAN check",
+    "apertus_decision": "his pipeline already decides in code",
+}
 RECORD_RULES = frozenset({"uid_unknown", "already_paid", "blacklisted", "iban_mismatch"})
 REASK_SYSTEMS = frozenset({
     extraction.NUMBER_SYSTEM, extraction.UID_SYSTEM, extraction.CURRENCY_SYSTEM, extraction.TERMS_SYSTEM,
@@ -138,6 +152,7 @@ def main():
     demo = Demo(
         readers=readers,
         records=Records(args.records),
+        teammate_records=None if args.offline else TeammateRecords(args.records),
         ocr_base_url=args.ocr_base_url,
         text_dir=args.text_dir,
         second_text_dir=args.second_text_dir,
@@ -211,6 +226,39 @@ def parse_switches(header: str | None) -> frozenset[str]:
     if unknown:
         raise ValueError(f"unknown parts {', '.join(sorted(unknown))}; known: {', '.join(SWITCHES)}")
     return names
+
+
+def parse_pipeline(header: str | None, off: frozenset[str]) -> str:
+    """The pipeline the page asked for, ours by default; a switch with no counterpart in it is refused."""
+    name = header or "ours"
+    if name not in PIPELINES:
+        raise ValueError(f"unknown pipeline {name}; known: {', '.join(PIPELINES)}")
+    unavailable = off & TEAMMATE_UNAVAILABLE.keys() if name == "aditya" else set()
+    if unavailable:
+        raise ValueError("; ".join(TEAMMATE_UNAVAILABLE[part] for part in sorted(unavailable)))
+    return name
+
+
+class ObservedTeammateClient(TeammateClient):
+    """The teammate's Apertus client on a cache dir of its own for one run; reports each request as it ends.
+    With re-asks switched off its reread is answered empty, as if never made."""
+
+    def __init__(self, cache_dir: Path, on_call: Callable[[dict], None], off: frozenset[str] = frozenset()):
+        super().__init__(TEAMMATE_MODEL, cache_dir)
+        self.client = self.client.with_options(timeout=120, max_retries=2)
+        self.on_call = on_call
+        self.off = off
+
+    def json_answer(self, system: str, user: str, schema: dict, max_tokens: int) -> dict:
+        reread = system.startswith(TEAMMATE_REREAD, system.find("\n") + 1)
+        if reread and "reasks" in self.off:
+            return {}
+        started = time.monotonic()
+        try:
+            return super().json_answer(system, user, schema, max_tokens)
+        finally:
+            self.on_call({"name": "reread" if reread else "fields read", "seconds": round(time.monotonic() - started, 2),
+                          "answered": True})
 
 
 def rules_off(off: frozenset[str]) -> frozenset[str]:
@@ -289,8 +337,10 @@ class Demo:
 
     def __init__(self, readers: dict[str, ObservedClient], records: Records, ocr_base_url: str | None,
                  text_dir: Path | None, second_text_dir: Path | None, second_ocr: SecondOcr | None,
-                 work_dir: Path, stack: list[list[str]] | None = None):
+                 work_dir: Path, stack: list[list[str]] | None = None, teammate_records: TeammateRecords | None = None):
+        """Without teammate_records (an offline demo) only our pipeline is offered."""
         self.readers = readers
+        self.teammate_records = teammate_records
         self.default_model = next(iter(readers))
         self.stack = stack or []
         self.records = records
@@ -314,44 +364,59 @@ class Demo:
             "models": list(self.readers),
             "stack": self.stack,
             "switches": [[name, label, effect] for name, (label, effect) in SWITCHES.items()],
+            "pipelines": [[name, label] for name, label in PIPELINES.items()
+                          if name == "ours" or self.teammate_records is not None],
+            "teammate_model": TEAMMATE_MODEL,
+            "teammate_unavailable": TEAMMATE_UNAVAILABLE,
         }
 
     def run(self, pdf_path: Path, emit: Callable[[dict], None], model: str | None = None,
-            off: frozenset[str] = frozenset()):
+            off: frozenset[str] = frozenset(), pipeline: str = "ours"):
         """Emits one event per stage, each with its time since the drop, and always ends with done.
-        model picks one of the readers, the first by default; off names the parts switched off."""
+        model picks one of the readers, the first by default; off names the parts switched off;
+        pipeline "aditya" runs the teammate pipeline, always live, on a cache dir emptied after the run."""
         started = time.monotonic()
-        reader = self.readers[model or self.default_model]
 
         def emit_at(stage: str, **details):
             emit({"stage": stage, "at": round(time.monotonic() - started, 2), **details})
 
-        calls, gateway_before, tokens_before = 0, reader.gateway_calls, reader.tokens
+        calls = 0
 
         def on_call(call: dict):
             nonlocal calls
             calls += 1
             emit_at("call", **call)
 
-        reader.on_call = on_call
+        teammate_cache = Path(tempfile.mkdtemp(dir=self.work_dir, prefix="teammate-")) if pipeline == "aditya" else None
         try:
+            if teammate_cache:
+                reader = ObservedTeammateClient(teammate_cache, on_call, off)
+            else:
+                reader = self.readers[model or self.default_model]
+                reader.on_call = on_call
+            gateway_before, tokens_before = reader.gateway_calls, reader.tokens
             with ThreadPoolExecutor(4) as side:
-                self.predict_streamed(pdf_path, reader, side, emit_at, off)
+                self.predict_streamed(pdf_path, reader, side, emit_at, off, teammate=teammate_cache is not None)
         except Exception as error:  # noqa: BLE001
             # Any failure ends this invoice on the page and in the log; the server keeps serving.
             traceback.print_exc()
             emit_at("error", message=repr(error))
+        finally:
+            if teammate_cache:
+                shutil.rmtree(teammate_cache, ignore_errors=True)
         emit_at("done", calls=calls, gateway_calls=reader.gateway_calls - gateway_before,
                 tokens=reader.tokens - tokens_before)
 
-    def predict_streamed(self, pdf_path: Path, reader: ObservedClient, side: ThreadPoolExecutor,
-                         emit_at: Callable[..., None], off: frozenset[str] = frozenset()):
+    def predict_streamed(self, pdf_path: Path, reader: ObservedClient | ObservedTeammateClient,
+                         side: ThreadPoolExecutor, emit_at: Callable[..., None], off: frozenset[str] = frozenset(),
+                         teammate: bool = False):
         with pymupdf.open(pdf_path) as document:
             thumbnails = [thumbnail(page) for page in document]
         emit_at("pdf", name=pdf_path.name, pages=len(thumbnails), thumbnails=thumbnails, off=sorted(off))
-        qr = side.submit(lambda: None) if "qr" in off else side.submit(decode_pdf, pdf_path)
-        qr.add_done_callback(lambda done: done.exception() or emit_at("qr", payloads=done.result() or [],
-                                                                      off="qr" in off))
+        decoder = evidence.decode_pdf if teammate else decode_pdf
+        qr = side.submit(lambda: None) if "qr" in off else side.submit(decoder, pdf_path)
+        qr.add_done_callback(lambda done: done.exception() or emit_at(
+            "qr", payloads=shown_payloads(done.result(), teammate), off="qr" in off))
         second = side.submit(lambda: None) if "second_ocr" in off else side.submit(self.second_text, pdf_path)
         second.add_done_callback(lambda done: done.exception() or emit_at(
             "second_text", source=self.mode()["second_ocr"], lines=(done.result() or "").count("\n"),
@@ -371,8 +436,16 @@ class Demo:
         def report(stage: str, value: object):
             emit_at(stage, **as_json(stage, value, lines))
 
-        result = predict(pdf_path.stem, text, second.result, qr.result, SwitchedReader(reader, off) if off else reader,
-                         self.records, report, rules_off(off), "apertus_decision" in off)
+        if teammate:
+            result = process_invoice(reader, text, second.result() or "", self.teammate_records, qr=qr.result(),
+                                     spelling_pages=None if "second_ocr" in off else evidence.spelling_pages(pdf_path),
+                                     report=report, rules_off=rules_off(off))
+            result = {"id": pdf_path.stem, **{key: result[key] for key in ("extraction", "decision", "apertus_reason",
+                                                                           "rules_fired")}}
+        else:
+            result = predict(pdf_path.stem, text, second.result, qr.result,
+                             SwitchedReader(reader, off) if off else reader, self.records, report, rules_off(off),
+                             "apertus_decision" in off)
         emit_at("result", **{**result, "extraction": result["extraction"].model_dump(mode="json")})
 
     def second_text(self, pdf_path: Path) -> str | None:
@@ -381,6 +454,14 @@ class Demo:
         if self.second_text_dir:
             return cached_text(self.second_text_dir, pdf_path)
         return None
+
+
+def shown_payloads(decoded: list[dict] | dict | None, teammate: bool) -> list[dict]:
+    """The QR payloads in the page's shape; the teammate decoder gives one bill's fields or none."""
+    if not teammate:
+        return decoded or []
+    fields = (decoded or {}).get("fields") or {}
+    return [{"iban": fields.get("iban"), "amount": fields.get("total"), "currency": fields.get("currency")}] if fields else []
 
 
 def cached_text(text_dir: Path, pdf_path: Path) -> str:
@@ -478,18 +559,22 @@ def handler_for(demo: Demo, samples: dict[str, Path]) -> type[BaseHTTPRequestHan
                 self.send_error(404)
 
         def do_POST(self):
-            """The PDF is the body, its file name the X-Filename header, the Apertus model the optional X-Model header and
-            the parts to switch off X-Off; the answer is server-sent events, which proxies pass on without buffering."""
+            """The PDF is the body, its file name the X-Filename header, the Apertus model the optional X-Model header,
+            the parts to switch off X-Off and the pipeline X-Pipeline; the answer is server-sent events, which proxies pass on without buffering."""
             length = int(self.headers.get("Content-Length", 0))
             name = re.sub(r"[^\w.-]", "_", Path(self.headers.get("X-Filename", "invoice.pdf")).name)
             model = self.headers.get("X-Model") or demo.default_model
             try:
                 off = parse_switches(self.headers.get("X-Off"))
+                pipeline = parse_pipeline(self.headers.get("X-Pipeline"), off)
             except ValueError as error:
                 self.send_error(400, str(error))
                 return
             if self.path != "/run" or not name.lower().endswith(".pdf") or not 0 < length <= MAX_PDF_BYTES:
                 self.send_error(400, "POST /run with a PDF body and its X-Filename")
+                return
+            if pipeline == "aditya" and demo.teammate_records is None:
+                self.send_error(400, "the teammate pipeline needs the gateway; this demo is offline")
                 return
             if model not in demo.readers:
                 self.send_error(400, f"X-Model must be one of {', '.join(demo.readers)}")
@@ -509,7 +594,7 @@ def handler_for(demo: Demo, samples: dict[str, Path]) -> type[BaseHTTPRequestHan
             def run_then_release():
                 """The run finishes and frees the demo even when the page goes away mid-stream."""
                 try:
-                    demo.run(pdf_path, events.put, model, off)
+                    demo.run(pdf_path, events.put, model, off, pipeline)
                 finally:
                     demo.busy.release()
 
