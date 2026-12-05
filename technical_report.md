@@ -9,22 +9,25 @@
 ## 1. Summary
 
 Elsinore Research AG, a Basel company, receives supplier invoices in German, French, Italian and
-English, as digital PDFs, scans and phone photos. For each invoice the system extracts the 11 scored
-payment fields exactly as printed (typos and wrong totals included) and decides `pay` or `not_pay`.
-An open-weights OCR model turns each page into text on our own GPU. Apertus v1.5 8B reads every
-field off that text; code checks each value against the text, the arithmetic and the company
-records; Apertus then decides and writes a one-sentence reason. Code never invents a value: it can
-drop an Apertus answer, ask Apertus again on the relevant lines, or swap in the spelling the invoice
-prints ([docs/rules.md](docs/rules.md)). We call this "Apertus reads, code verifies, Apertus decides
-and explains". Apertus reads text, so the OCR sets how much it can read: on 40 train invoices, swapping
-Tesseract for LightOnOCR-3 0.8B alone took the score from 0.611 to 0.866; the 4B model later reached 0.982.
+English. They are messy: 358 of the 400 train invoices are scans or phone photos, and some print typos
+and wrong totals. The job is one question per invoice, `pay` or `not_pay`, and a rule book a clerk
+already knows answers it: seven rules (a missing field, an unknown vendor, an invoice already paid, a
+blacklisted company, an IBAN that differs from the record, a failed IBAN checksum, sums that do not
+close) explain all 232 `not_pay` train invoices and fire on none of the 168 `pay` ones. Apertus v1.5 8B
+reads the 11 scored fields exactly as printed, code checks each value against the text, the arithmetic
+and the company records, and Apertus decides and writes a one-sentence reason. Code never invents a
+value: it can drop an Apertus answer, ask again on the relevant lines, or swap in the spelling the
+invoice prints ([docs/rules.md](docs/rules.md)).
 
-The Kaggle score is extraction accuracy times balanced accuracy (the mean of the recall on `pay`
-and the recall on `not_pay`). Our submissions sub-v22 and sub-v23 score 1.00000 on the public half
-of the 200 test invoices, first on the board by the tie rule (the earliest entry wins). On all 400 labelled train invoices the pipeline scores
-0.9999 (extraction 0.9999, classification 1.0). Our second final pick next to sub-v23, sub-v25, is a different design (section 2): one Apertus 70B call, then code decides; it also scores 1.00000. Before any tuning on them, 201 train invoices that
-nobody had looked at scored 0.976; that is our honest estimate for unseen layouts. Seven
-deterministic rules explain all 232 `not_pay` train invoices and fire on none of the 168 `pay` ones.
+Apertus reads text, so the OCR decides the score. On 40 train invoices, swapping Tesseract for
+LightOnOCR-3 0.8B alone took the score from 0.611 to 0.866; prompt fixes reached 0.923 and the 4B model
+0.982. Model size matters less: with fields and totals in one read, the 70B and the 8B tie on train
+(0.9996), and a separate 8B totals read reaches 0.9999 on about 16 GB of GPU memory instead of 140 GB.
+
+Result: 1.00000 on the public half of the 200 test invoices, first on the board, and 0.9999 on all 400
+train invoices (extraction 0.9999, classification 1.0). Before any tuning on them, 201 train invoices
+nobody had looked at scored 0.976, our estimate for unseen layouts. Our second final pick, sub-v25, is a
+different design (section 2): one Apertus 70B call, then code decides; it also scores 1.00000.
 
 | Jury criterion | Evidence | Section |
 |---|---|---|
@@ -45,11 +48,11 @@ deterministic rules explain all 232 `not_pay` train invoices and fire on none of
    into text. vLLM 0.34.0 serves it in bf16 (16-bit floating point, no quantization) at temperature
    0, with suffix speculative decoding (the server guesses the next tokens from text already written
    and the model checks them in one step).
-3. **Second text.** The page's own PDF text layer when it has a usable one, otherwise PP-OCRv6
-   medium, a conventional OCR of 34.5 million parameters (text detection plus line recognition).
-   LightOnOCR sometimes corrects a printed typo ("Versoxi" becomes "Versoix") and the score expects
-   the typo. When the issuer name, street or city
-   that Apertus read is not in the second text, code takes the closest printed spelling there.
+3. **Second text, to keep printed typos.** LightOnOCR sometimes corrects a typo the invoice prints
+   ("Versoxi" becomes "Versoix"), and the score expects the typo. A second text gives the printed
+   spelling: the PDF's own text layer when usable, otherwise PP-OCRv6 medium, a conventional OCR of
+   34.5 million parameters. When the issuer name, street or city that Apertus read is not in it, code
+   takes the closest spelling there.
 4. **QR decode.** zxing-cpp reads Swiss QR-bill and EPC payment codes. A QR value never fills a
    field. It only raises a `qr_mismatch` check when it contradicts a value that both texts print.
 5. **Apertus v1.5 8B**, five kinds of call. The fields read (call 1) and the totals read (call 2:
@@ -66,9 +69,6 @@ deterministic rules explain all 232 `not_pay` train invoices and fire on none of
 7. **Output.** `submission.csv`, plus `submission.reasons.jsonl` with the extraction, the decision,
    Apertus's reason and every rule that fired, per invoice.
 
-**What runs at the same time.** For one invoice, LightOnOCR, the second text and the QR decode run
-together, then the fields read and the totals read; for a folder, 64 invoices are in flight at the OCR
-server while QR runs on the CPU.
 
 ### Target architecture (mandatory)
 
@@ -104,8 +104,8 @@ synthetic invoices only; self-hosted Apertus numbers are estimates.
 
 | Choice we made | Alternative | What decided it |
 |---|---|---|
-| Apertus 8B, 3.3 calls per invoice | One Apertus 70B call per invoice, as in our second submission (below) | Train 400: 0.9999 against 0.9871; same gateway load, 20 invoices: 2.2 s against 4.6 s median. Self-hosted, the 8B needs about 16 GB against 140 GB |
-| Apertus decides from the check results | Code decides (any failed check means `not_pay`) | Same answers on train: the 8B decision matches the checks on all 400 train invoices. The challenge weighs "Apertus gives the answers", the Kaggle rules allow code to combine Apertus output, and the call writes the reason a clerk reads. The live demo offers both: code decides, and Apertus explains only held invoices |
+| Apertus 8B, 3.3 calls per invoice | Apertus 70B | Fields and totals in one read: both score 0.9996 on train 400. A separate 8B totals read reaches 0.9999. Self-hosted, the 8B needs about 16 GB against 140 GB |
+| Apertus decides from the check results | Code decides (any failed check means `not_pay`) | Same answers: the 8B decision matches the rule book on all 400 train invoices. Letting Apertus decide costs 1 s (5.1 s against 4.1 s on an H200) and writes the reason a clerk reads. The live demo runs the fast mode: code decides, Apertus explains only held invoices |
 | OCR in bf16 | FP8, INT8, 8-bit or 4-bit weights | Every scheme changed page layouts or caused repetition loops and lost answers (table in section 4.4); the best speed gain was 9% |
 | LightOnOCR-3 4B for every page | 0.8B, or photos to 4B and the rest to 0.8B | The 0.8B is faster but loses a decision; the router scored 0.9891 on train 400 |
 | Keep PP-OCRv6 | Drop the second text | Same pipeline with and without it: train 0.9992 against 0.9946, public 0.99707 against 0.99592 |
@@ -117,13 +117,12 @@ their weights, QR codes as a source of field values.
 
 ![The second submission, sub-v25. Blue boxes call Apertus; white boxes are code.](docs/second_pipeline.svg)
 
-Our second final pick, sub-v25, by Aditya Nemali, is built the other way. One Apertus 70B Thinking call
+Two different designs are less likely to fail on the same private-half invoices, so our second final
+pick, sub-v25 by Aditya Nemali, is built the other way. One Apertus 70B Thinking call
 reads the fields and VAT rows; code matches them to the printed spelling, lets the Swiss QR code set the
 payment fields, runs thirteen rules against the company records, allows at most one more Apertus call
 for a failing field, and decides: any rule fired means `not_pay`. It makes 1.01 calls per invoice. Train
-400: 0.9871 against our 0.9999 (it pays doc-88ad7a589161 and doc-aec6fe7e1c57); same gateway load: 4.6 s
-against 2.2 s median; public: both 1.00000. A different design is less likely to fail on the same
-private-half invoices.
+400: 0.9871 against our 0.9999; same gateway load: 4.6 s against 2.2 s median; public: both 1.00000.
 
 ## 3. Use of Apertus
 
@@ -237,7 +236,7 @@ Every version and experiment (60 rows), with its scores on each split and whethe
 
 | Step | Sample 40 | Bench 80 | Held-out 119 | Unseen 201 | Train 400 |
 |---|---|---|---|---|---|
-| Tesseract OCR, first prompt (0.611 after the totals-read fix) | 0.548 | | | | |
+| Tesseract, then the totals-read fix | 0.548, 0.611 | | | | |
 | LightOnOCR 0.8B, then prompt fixes | 0.866, 0.923 | | | | |
 | LightOnOCR 4B | 0.982 | 0.945 | 0.951 | | |
 | Code checks and re-asks (blind score on unseen) | | | | 0.9761 | |
@@ -275,8 +274,6 @@ Three more guards (`qr_mismatch`, `reference_checksum`, `due_before_issue`) fire
 and test invoices and cover cases the private half may hold.
 
 ### 4.4 Experiments kept and dropped
-
-Each kept change, with what it is worth on train or on the public board.
 
 | Kept | Effect |
 |---|---|
@@ -316,22 +313,15 @@ stops all 15, flags 0 of 168 pay invoices on five train OCR runs, and changes no
 
 ## 5. Limitations
 
-- **Expected score on new layouts: 0.976.** We scored 201 unseen train invoices before tuning on them.
-  That blind number, not the public 1.00000, is what to expect on layouts nobody has seen. Every rule
-  is general (section 4.3); none is keyed to a vendor or an invoice id.
-- **OCR text varies between GPU runs; decisions do not.** vLLM batches pages differently, so 116 to
-  153 of 400 train texts change between runs, yet four reruns gave the same 400 decisions and 0.9999.
-  Two fresh test OCR runs changed one field and no decision; two empty-cache Apertus runs changed only
-  the spaces in one IBAN. The saved texts and answers make a rerun byte-identical (section 6).
-- **A forged IBAN with valid check digits** is caught when the vendor's IBAN is on file or the QR code
-  is intact (section 4.5). 101 of 140 vendors have no IBAN on file, so storing it is the first pilot step.
-- **Rules the train set does not show.** The rule book holds the seven rules found in train. A new
-  rule is one function plus its train evidence, so the rule book grows with real cases. We did not
-  fine-tune on purpose: 400 invoices would teach their layouts, and we wanted models that stay general.
-- **OCR is the heaviest step** (2.4 of the 4.1 s on an H200). A smaller OCR, for example LightOnOCR
-  0.8B adapted to invoices, is the next cost cut; today the 0.8B loses one train decision.
-- **Synthetic data.** Real invoices add handwriting, credit notes and partial payments; a pilot on past
-  invoices with known decisions measures that.
+- **New layouts: expect 0.976,** the blind score on 201 unseen train invoices (section 4.1). Next: a
+  pilot on past invoices with known decisions, which also brings what synthetic data lacks:
+  handwriting, credit notes, partial payments.
+- **A forged IBAN with valid check digits** is caught only when the vendor's IBAN is on file or the QR
+  code is intact (section 4.5). 101 of 140 vendors have no IBAN on file. Next: store it.
+- **The rule book holds the seven rules train shows.** A new rule is one function plus its train
+  evidence. Next: add rules as real cases arrive. We did not fine-tune, so the models stay general.
+- **OCR is the heaviest step** (2.4 of the 4.1 s on an H200). Next: a smaller OCR, for example
+  LightOnOCR 0.8B adapted to invoices; today the 0.8B loses one train decision.
 - **Not yet run end to end:** a self-hosted Apertus and an air-gapped machine. The Docker image ran
   end to end on an A100: 400 train invoices in 19 minutes from a cold start, train 0.9999.
 
@@ -346,7 +336,7 @@ stops all 15, flags 0 of 168 pay invoices on five train OCR runs, and changes no
 - **Same answers on a rerun.** Every Apertus call runs at temperature 0 and is cached in
   `.cache/apertus/<sha256>.json` by a hash of the request. The OCR texts, QR codes and answers of the
   uploaded run ship in `reproduce/`: `make reproduce` rebuilds the sub-v23 CSV byte for byte offline
-  and checks its sha256. New PDFs rerun OCR (section 5) and call Apertus about 3.3 times per invoice.
+  and checks its sha256. New PDFs rerun OCR (section 4.5) and call Apertus about 3.3 times per invoice.
 - **Second submission.** sub-v25: branch `nemali-qr-architecture` at `5ff8b69`, `apertus-v1-5-70b-thinking`.
 - **Commands,** from the repository root:
 
@@ -360,8 +350,8 @@ make predict-docker PDF_DIR=<folder> OUT=<folder> # every step in one image, on-
 make test lint                       # tests, ruff clean
 ```
 
-- **Hardware.** OCR on one NVIDIA GPU (A100 and H200 on Hugging Face Jobs); 16 GB with the defaults,
-  12 GB with fewer pages in flight. Apertus through the event gateway.
+- **Hardware.** OCR on one NVIDIA GPU (A100 and H200 on Hugging Face Jobs), 12 GB or more
+  (section 2). Apertus through the event gateway.
 
 ## License and references
 
