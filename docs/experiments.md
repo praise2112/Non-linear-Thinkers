@@ -103,7 +103,7 @@ How to read the table:
 | 61 | sub-v24 (date-country) | 5 Dec 09:30 | Issue-date and country prompt fix on top of the `iban_unconfirmed` check (c688de6) | t400 on 5 OCR text sets | n/a | n/a | n/a | 1.0000 | t400 1.0000 on all 5 OCR text sets | 0.98798 | dropped: the rule set before upload kept it only if it held 1.00000 | [report](evidence/studies/datefix/README.md) |
 
 Each uploaded file was checked byte for byte against the test predictions of its run. The
-`sub-v22` and `sub-v23` uploads are the same file. The six uploads are in the folders of rows 34,
+`sub-v22` and `sub-v23` uploads are the same file. The six uploads before sub-v24 are in the folders of rows 34,
 36, 37, 41, 46 and 53 as `test_submission.csv`, each README with both hashes.
 
 ## How we measured
@@ -142,7 +142,9 @@ compared with a fresh bf16 run as the noise floor.
 
 **Kaggle uploads.** Seven uploads in total, each from a committed version (`sub-v17` ... `sub-v24`) and
 each a real method change. The rules (6(c)(iii)) ban using submissions to find single answers, so
-we never uploaded two files that differ in only a few test answers. When two candidate files for
+we never uploaded a file to test single answers: each upload carried a method measured on train first.
+sub-v24 changed 3 test answers as a side effect of a general prompt fix, and we set the rule to keep
+it only at 1.00000 before uploading; it scored 0.98798 and was dropped. When two candidate files for
 sub-v22 differed in one test decision, we uploaded only one and kept it whatever the score.
 sub-v23 gives the same answers as sub-v22; it was uploaded to put the single-model commit behind a
 public score.

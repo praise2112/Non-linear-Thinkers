@@ -51,7 +51,7 @@ invoices with the organisers' scorer, unless the row says Kaggle.
 - The train predictions, one CSV per split: `bench80.csv`, `heldout119.csv`, `fresh201.csv`,
   `train400.csv` (the three splits together), or `s40.csv` for the first sample runs. Other names
   are explained in the folder's README.
-- `test_submission.csv`: only for the six Kaggle uploads (rows 34, 36, 37, 41, 46, 53), byte for
+- `test_submission.csv`: only for the six Kaggle uploads up to sub-v23 (rows 34, 36, 37, 41, 46, 53; sub-v24 is reported as counts), byte for
   byte the uploaded file. Test predictions of other runs are left out.
 - `score_at_the_time.txt`, `calls.txt`: the score and gateway call counts as the run printed them.
 
