@@ -243,7 +243,7 @@ Every version and experiment (60 rows), with its scores on each split and whethe
 | Code checks and re-asks (blind score on unseen) | | | | 0.9761 | |
 | Three fixes from the unseen errors (v12) | | 0.9961 | 0.9938 | 0.9945 | 0.9946 |
 | PP-OCRv6 spelling (v13) | | 0.9981 | 0.9989 | 0.9998 | 0.9992 |
-| Final (sub-v22, sub-v23, deploy branch) | | 1.0000 | 0.9995 | 1.0000 | 0.9999 |
+| Final (sub-v22, sub-v23, final code) | | 1.0000 | 0.9995 | 1.0000 | 0.9999 |
 
 | Kaggle upload | Change | Public score |
 |---|---|---|
@@ -337,7 +337,7 @@ stops all 15, flags 0 of 168 pay invoices on five train OCR runs, and changes no
 
 ## 6. Reproducibility
 
-- **Commit.** Branch `praise/final` at `de1f60a`; later commits add documents and the demo page, and `make reproduce` still matches. It gives
+- **Commit.** Branch `main` at `de1f60a`; later commits add documents and the demo page, and `make reproduce` still matches. It gives
   the sub-v23 answers, plus speed changes and the `iban_unconfirmed` check, which changes no train or
   test answer. Submitted CSVs come from tags `sub-v22` (`22240f8`) and `sub-v23` (`ff4dec6`).
 - **Pinned.** LightOnOCR revision `b71010f0`, image `vllm/vllm-openai:v0.34.0`, paddleocr 3.7.0,
