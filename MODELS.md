@@ -34,8 +34,9 @@ Apertus v1.5 70B, [`swiss-ai/Apertus-v1.5-70B`](https://huggingface.co/swiss-ai/
 (`b212ebf8758bcd8200cc26b83a3f14759a94aa56`, served as `apertus-v1-5-70b`), was the second reader of
 earlier versions: it confirmed failed sums, re-asked for a missing IBAN and read again after invalid JSON.
 
-The gateway's reasoning variants, `apertus-v1-5-8b-thinking` and `apertus-v1-5-70b-thinking`,
-were probed while setting up and not used.
+`apertus-v1-5-70b-thinking` ran in a teammate's separate pipeline (one call per invoice), which the
+report compares with ours; it is not part of this pipeline. `apertus-v1-5-8b-thinking` was probed while
+setting up and not used.
 
 Coding assistants helped us write code, review it and analyse the train data during development.
 None of them runs in the pipeline or sees an invoice at runtime.
@@ -44,3 +45,4 @@ None of them runs in the pipeline or sees an invoice at runtime.
 | --- | --- | --- |
 | Claude (Anthropic) | `claude-opus-5-5`, `claude-fable-5-2` | Code, data analysis, code reviews |
 | Codex (OpenAI) | `gpt-6.2-sol`, `gpt-6.2-astra` | Code reviews; a blind pass recovering the not_pay rules from train |
+| Gemini (Google) | `gemini-3.8-flash` | Reviewed frames of the demo video |

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1d2433">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3a4556"/>
+    </marker>
+    <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a93a3"/>
+    </marker>
+  </defs>
+
+  <!-- On-premises boundary -->
+  <rect x="8" y="8" width="984" height="452" rx="12" fill="#f3f8f4" stroke="#2f7d4a" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <text x="26" y="34" font-size="16" font-weight="700" fill="#2f7d4a">ON-PREMISES AT RUNTIME: invoices, text, fields and decisions never cross this line</text>
+
+  <!-- Column A: input -->
+  <rect x="26" y="60" width="160" height="58" rx="8" fill="#fff" stroke="#3a4556"/>
+  <text x="106" y="84" text-anchor="middle" font-weight="700">Invoice PDFs</text>
+  <text x="106" y="104" text-anchor="middle" font-size="13">scans, photos, digital</text>
+
+  <rect x="26" y="160" width="160" height="58" rx="8" fill="#fff" stroke="#3a4556"/>
+  <text x="106" y="184" text-anchor="middle" font-weight="700">Page images</text>
+  <text x="106" y="204" text-anchor="middle" font-size="13">pymupdf, 300 dpi</text>
+
+  <!-- Column B: open-weights helpers -->
+  <rect x="214" y="52" width="232" height="80" rx="8" fill="#fff" stroke="#3a4556"/>
+  <text x="330" y="76" text-anchor="middle" font-weight="700">LightOnOCR-3 4B</text>
+  <text x="330" y="96" text-anchor="middle" font-size="13">page image to text, vLLM 0.34.0</text>
+  <text x="330" y="114" text-anchor="middle" font-size="13">bf16, suffix speculative decoding</text>
+
+  <rect x="214" y="160" width="232" height="58" rx="8" fill="#fff" stroke="#3a4556"/>
+  <text x="330" y="184" text-anchor="middle" font-weight="700">Second text</text>
+  <text x="330" y="204" text-anchor="middle" font-size="13">PDF text layer, else PP-OCRv6</text>
+
+  <rect x="214" y="236" width="232" height="58" rx="8" fill="#fff" stroke="#3a4556"/>
+  <text x="330" y="260" text-anchor="middle" font-weight="700">QR decode (zxing-cpp)</text>
+  <text x="330" y="280" text-anchor="middle" font-size="13">a check, never a field</text>
+
+  <!-- Column C: Apertus -->
+  <rect x="482" y="52" width="250" height="242" rx="8" fill="#eef2fb" stroke="#2b4c9b" stroke-width="2"/>
+  <text x="607" y="76" text-anchor="middle" font-weight="700" font-size="15" fill="#2b4c9b">Apertus v1.5 8B</text>
+  <text x="607" y="95" text-anchor="middle" font-size="12.5">self-hosted with vLLM, configured by</text>
+  <text x="607" y="112" text-anchor="middle" font-size="12" font-family="'DejaVu Sans Mono', monospace">LLM_NAME LLM_BASE_URL LLM_API_KEY</text>
+  <line x1="496" y1="124" x2="718" y2="124" stroke="#b7c3e0"/>
+  <text x="496" y="146" font-size="13"><tspan font-weight="700">1</tspan>  fields read, each as printed</text>
+  <text x="496" y="168" font-size="13"><tspan font-weight="700">2</tspan>  totals read, at the same time as 1</text>
+  <text x="496" y="190" font-size="13"><tspan font-weight="700">3</tspan>  re-ask on matching lines only,</text>
+  <text x="510" y="207" font-size="13">   when a check rejects a field</text>
+  <text x="496" y="229" font-size="13"><tspan font-weight="700">4</tspan>  totals re-check, when sums fail</text>
+  <text x="496" y="251" font-size="13"><tspan font-weight="700">5</tspan>  decision pay / not_pay</text>
+  <text x="510" y="268" font-size="13">   with a written reason</text>
+  <text x="607" y="287" text-anchor="middle" font-size="12" fill="#2b4c9b">3.3 calls per invoice on test</text>
+
+  <!-- Column D: code -->
+  <rect x="770" y="52" width="204" height="150" rx="8" fill="#fff8ec" stroke="#a8670f" stroke-width="2"/>
+  <text x="872" y="76" text-anchor="middle" font-weight="700" fill="#a8670f">Code checks (no model)</text>
+  <text x="784" y="100" font-size="13">value printed in the text?</text>
+  <text x="784" y="120" font-size="13">shapes, IBAN mod-97,</text>
+  <text x="784" y="138" font-size="13">reference checksum</text>
+  <text x="784" y="158" font-size="13">sums, due after issue</text>
+  <text x="784" y="178" font-size="13">QR agrees, record lookups</text>
+
+  <rect x="770" y="236" width="204" height="58" rx="8" fill="#fff" stroke="#3a4556"/>
+  <text x="872" y="260" text-anchor="middle" font-weight="700">elsinore.sqlite</text>
+  <text x="872" y="280" text-anchor="middle" font-size="13">vendors, blacklist, paid</text>
+
+  <!-- Bottom row inside boundary -->
+  <rect x="26" y="372" width="420" height="66" rx="8" fill="#fff" stroke="#8a93a3" stroke-dasharray="4 3"/>
+  <text x="40" y="396" font-weight="700">Disk cache</text>
+  <text x="40" y="416" font-size="13">OCR texts, and every Apertus answer keyed by a</text>
+  <text x="40" y="432" font-size="13">sha256 of the request: reruns make 0 calls</text>
+
+  <rect x="482" y="372" width="250" height="66" rx="8" fill="#fff" stroke="#8a93a3" stroke-dasharray="4 3"/>
+  <text x="496" y="396" font-weight="700">One Docker image</text>
+  <text x="496" y="416" font-size="13">make predict-docker PDF_DIR=...</text>
+  <text x="496" y="432" font-size="13">no PDFs, keys or weights inside</text>
+
+  <rect x="770" y="372" width="204" height="66" rx="8" fill="#fff" stroke="#3a4556"/>
+  <text x="872" y="396" text-anchor="middle" font-weight="700">submission.csv</text>
+  <text x="872" y="416" text-anchor="middle" font-size="13">reasons.jsonl: fields, rules</text>
+  <text x="872" y="432" text-anchor="middle" font-size="13">fired and reason, per invoice</text>
+
+  <!-- Arrows -->
+  <line x1="106" y1="118" x2="106" y2="158" stroke="#3a4556" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="186" y1="189" x2="200" y2="189" stroke="#3a4556" stroke-width="1.6"/>
+  <line x1="200" y1="92" x2="200" y2="265" stroke="#3a4556" stroke-width="1.6"/>
+  <line x1="200" y1="92" x2="212" y2="92" stroke="#3a4556" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="200" y1="189" x2="212" y2="189" stroke="#3a4556" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="200" y1="265" x2="212" y2="265" stroke="#3a4556" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- OCR text to Apertus -->
+  <line x1="446" y1="92" x2="480" y2="92" stroke="#3a4556" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="463" y="84" text-anchor="middle" font-size="11.5" fill="#5b6475">text</text>
+
+  <!-- Apertus to code and back -->
+  <line x1="732" y1="100" x2="768" y2="100" stroke="#3a4556" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="751" y="92" text-anchor="middle" font-size="10.5" fill="#5b6475">fields</text>
+  <line x1="768" y1="170" x2="734" y2="170" stroke="#a8670f" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="751" y="162" text-anchor="middle" font-size="10.5" fill="#a8670f">checks</text>
+
+  <!-- records to code -->
+  <line x1="872" y1="236" x2="872" y2="204" stroke="#3a4556" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- second text and QR to code, routed under Apertus -->
+  <polyline points="446,189 460,189 460,322 752,322 752,190 768,190" fill="none" stroke="#3a4556" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="446" y1="265" x2="460" y2="265" stroke="#3a4556" stroke-width="1.6"/>
+  <text x="606" y="316" text-anchor="middle" font-size="11.5" fill="#5b6475">printed spelling, QR payload</text>
+
+  <!-- decision to outputs -->
+  <polyline points="700,294 700,352 872,352 872,370" fill="none" stroke="#2b4c9b" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="786" y="346" text-anchor="middle" font-size="11.5" fill="#2b4c9b">decision 5</text>
+
+  <!-- Outside the boundary -->
+  <rect x="8" y="486" width="470" height="146" rx="10" fill="#fafafa" stroke="#8a93a3" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="24" y="510" font-weight="700" fill="#5b6475">BUILD TIME ONLY (one connected run)</text>
+  <text x="24" y="534" font-size="13">Docker Hub, PyPI, PaddlePaddle index: image layers</text>
+  <text x="24" y="554" font-size="13">Hugging Face: LightOnOCR-3, PP-OCRv6, Apertus weights</text>
+  <text x="24" y="578" font-size="13">Air-gapped: docker save / load the image, copy the</text>
+  <text x="24" y="596" font-size="13">model folder, set HF_HUB_OFFLINE=1</text>
+  <text x="24" y="620" font-size="12" fill="#5b6475">No invoice data flows out at build time.</text>
+
+  <rect x="500" y="486" width="492" height="146" rx="10" fill="#fdf3f2" stroke="#b5483b" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="516" y="510" font-weight="700" fill="#b5483b">DEVELOPMENT ONLY (synthetic Kaggle invoices)</text>
+  <text x="516" y="534" font-size="13">OCR ran on Hugging Face Jobs GPUs (A100, H200);</text>
+  <text x="516" y="554" font-size="13">the PDFs sat in a private Hugging Face dataset.</text>
+  <text x="516" y="578" font-size="13">Apertus ran on the event gateway (OpenAI-compatible).</text>
+  <text x="516" y="598" font-size="13">Deployed: the same code, LLM_BASE_URL set to the</text>
+  <text x="516" y="616" font-size="13">self-hosted Apertus. Neither path is needed.</text>
+</svg>
