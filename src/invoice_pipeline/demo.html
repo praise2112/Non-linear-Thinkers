@@ -1110,7 +1110,8 @@ $("pipeline").addEventListener("click", (event) => {
 
 function updateWhatIf() {
   const off = switchedOff();
-  $("wi-run").disabled = running || !lastFile || !off.length;
+  $("wi-run").disabled = running || !lastFile;
+  $("wi-run").textContent = off.length ? "Run again without them" : "Run again";
   document.querySelectorAll("#wi-switches .switch").forEach((b) => { b.disabled = running || Boolean(unavailable(b.dataset.name)); });
   if (!running && !off.length) $("wi-summary").textContent = lastFile ? "Switch a part off on the diagram, then run the same invoice again." : "";
   renderNodeToggles();
@@ -1123,7 +1124,8 @@ function idle() {
 // The full run is the reference: it runs first, without its reveal, when there is none for this invoice and model.
 async function whatIf() {
   const off = switchedOff();
-  if (running || !lastFile || !off.length) return;
+  if (running || !lastFile) return;
+  if (!off.length) return run(lastFile, []);
   if (!baseline || baseline.name !== lastFile.name || baseline.model !== model || baseline.pipeline !== pipeline) {
     await run(lastFile, [], true);
     await idle();
