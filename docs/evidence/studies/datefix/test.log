@@ -1,0 +1,3 @@
+wrote 200 predictions to explore/out/datefix/test/pred.csv and reasons to explore/out/datefix/test/pred.reasons.jsonl
+apertus-v1-5-8b: 207 gateway calls, 657480 tokens (cache hits are free)
+calls: {'reuse_copies': 0, 'gateway_requests': 207}

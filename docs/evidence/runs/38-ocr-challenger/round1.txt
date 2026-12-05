@@ -1,0 +1,5 @@
+base4b_digital42: Extraction score: 0.9993 Classification score: 1.0000 Leaderboard score (their product): 0.9993 
+l08_bench80: Extraction score: 0.9952 Classification score: 0.9875 Leaderboard score (their product): 0.9828 
+layer_digital42: Extraction score: 0.9960 Classification score: 0.9773 Leaderboard score (their product): 0.9733 
+ppv6plain_bench80: Extraction score: 0.9740 Classification score: 0.9625 Leaderboard score (their product): 0.9375 
+ppv6rows_bench80: Extraction score: 0.9775 Classification score: 0.9375 Leaderboard score (their product): 0.9164 

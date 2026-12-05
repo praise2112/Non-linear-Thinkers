@@ -1,0 +1,31 @@
+decision doc-0cf919e83d23: not_pay -> pay WRONG
+  field doc-10d557927779 subtotal: 145940.13 -> 143550.63 BROKE
+decision doc-15407651d6ed: not_pay -> pay WRONG
+decision doc-15adba8d81f9: not_pay -> pay WRONG
+  field doc-20e7bc33e139 subtotal: 34205.5 -> 34013.0 BROKE
+decision doc-216520a09f37: not_pay -> pay WRONG
+decision doc-2dd0c8d16ed9: not_pay -> pay WRONG
+decision doc-387fadd09cf4: not_pay -> pay WRONG
+decision doc-46574c60d6aa: not_pay -> pay WRONG
+decision doc-6f23aacb1000: not_pay -> pay WRONG
+decision doc-77308ab76207: not_pay -> pay WRONG
+decision doc-77aa6dee1c0c: not_pay -> pay WRONG
+decision doc-88ad7a589161: not_pay -> pay WRONG
+  field doc-88ad7a589161 subtotal: 21975.25 -> 34295.25 BROKE
+decision doc-8b189ea84700: not_pay -> pay WRONG
+  field doc-9547e414140c subtotal: 146820.42 -> 146549.7 BROKE
+decision doc-97292bd6e4d1: not_pay -> pay WRONG
+decision doc-a03ee8d1c37b: not_pay -> pay WRONG
+decision doc-aec6fe7e1c57: not_pay -> pay WRONG
+  field doc-aec6fe7e1c57 total: None -> 12735.0 BROKE
+decision doc-ba68a7aa1ea8: not_pay -> pay WRONG
+decision doc-c2ed931db399: not_pay -> pay WRONG
+decision doc-c661893637a1: not_pay -> pay WRONG
+decision doc-c812d07eb6b8: not_pay -> pay WRONG
+decision doc-ce2a20df510c: not_pay -> pay WRONG
+decision doc-d85af6080de4: not_pay -> pay WRONG
+decision doc-dbf11c9a2639: not_pay -> pay WRONG
+decision doc-e40ab4ecb462: not_pay -> pay WRONG
+decision doc-e4ed6e4f489c: not_pay -> pay WRONG
+decision doc-ea09f87329a1: not_pay -> pay WRONG
+decision doc-f5daf6f38ba2: not_pay -> pay WRONG

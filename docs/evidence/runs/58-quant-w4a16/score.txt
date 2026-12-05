@@ -1,0 +1,2 @@
+bf16_risk4.csv: 4 invoices, leaderboard 1.0000, extraction 1.0000, classification 1.0000
+w4a16_risk4.csv: 4 invoices, leaderboard 0.7115, extraction 0.7115, classification 1.0000

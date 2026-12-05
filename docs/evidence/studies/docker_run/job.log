@@ -1,0 +1,899 @@
+400 invoices to OCR into /cache/ocr/lighton
+starting vllm serve lightonai/LightOnOCR-3-4B, log in /cache/ocr/lighton.vllm.log
+1/400 doc-294a170b2462
+2/400 doc-04c218d5703f
+3/400 doc-1c26fb61d065
+4/400 doc-076b3eb93f25
+5/400 doc-172aa281a9bd
+6/400 doc-259d4df3be03
+7/400 doc-0cf919e83d23
+8/400 doc-22eb105c183c
+9/400 doc-12a8ace01467
+10/400 doc-1e2bf7521404
+11/400 doc-10d557927779
+12/400 doc-1ee79fb08685
+13/400 doc-0643b116c8d9
+14/400 doc-15adba8d81f9
+15/400 doc-2904ccd51d2b
+16/400 doc-16d52538f5be
+17/400 doc-16f9f196acca
+18/400 doc-29a041d16b9a
+19/400 doc-01923a4d70d5
+20/400 doc-16cbe14e820f
+21/400 doc-17fc406d00c7
+22/400 doc-22af40debe04
+23/400 doc-0ce75806c1ff
+24/400 doc-10d955147b7e
+25/400 doc-0cabb32f4cf3
+26/400 doc-0fef51df8f16
+27/400 doc-0d6260379d43
+28/400 doc-1ee319c8c55d
+29/400 doc-0fd88d860806
+30/400 doc-195cfb0286a6
+31/400 doc-04916c5389a0
+32/400 doc-09345f5587e4
+33/400 doc-2176af276782
+34/400 doc-05b4934e1fbb
+35/400 doc-2118d0756302
+36/400 doc-05c851bba2c0
+37/400 doc-1e949390a5bc
+38/400 doc-201f3fef4e0e
+39/400 doc-2a3aba7eff2f
+40/400 doc-216520a09f37
+41/400 doc-20e7bc33e139
+42/400 doc-02bdf92cfe32
+43/400 doc-00aa7906af32
+44/400 doc-1c26715f52eb
+45/400 doc-254aebe754e8
+46/400 doc-10507d245fe4
+47/400 doc-24ca3bc3a322
+48/400 doc-15407651d6ed
+49/400 doc-28140d050c81
+50/400 doc-2969315f3da7
+51/400 doc-26a020f115d1
+52/400 doc-278ac37a0855
+53/400 doc-2bd7ab62053d
+54/400 doc-288c62b2ae5d
+55/400 doc-26929a84e62e
+56/400 doc-1df108a71553
+57/400 doc-012a8d7faaf8
+58/400 doc-1f2efff6a02d
+59/400 doc-0ed2ad643a72
+60/400 doc-387fadd09cf4
+61/400 doc-2b38d3594adf
+62/400 doc-3932ad008ce0
+63/400 doc-0f2e7a785e68
+64/400 doc-08a956150d36
+65/400 doc-30e13e28b815
+66/400 doc-322e8266ba70
+67/400 doc-28ef883d93dc
+68/400 doc-2b0360670f61
+69/400 doc-176a98f51df8
+70/400 doc-31decfa617ca
+71/400 doc-32f8cf749cab
+72/400 doc-36f6b18e4665
+73/400 doc-3b530d2bd87c
+74/400 doc-3236aeac51df
+75/400 doc-29dc88abd2ec
+76/400 doc-36cf221fc9e5
+77/400 doc-29cc9b7acf52
+78/400 doc-29af90050dd3
+79/400 doc-350f0f6ed463
+80/400 doc-32adda4e9648
+81/400 doc-36ebc6c52d7c
+82/400 doc-3d2321ec1e80
+83/400 doc-1a672882f85f
+84/400 doc-299ae3458ee7
+85/400 doc-40d476def9e4
+86/400 doc-3930c9d3cd8b
+87/400 doc-48c7ee45f0e9
+88/400 doc-3c7920f2fa82
+89/400 doc-2fdfc4a8cd64
+90/400 doc-3059f8ef7935
+91/400 doc-3d8cff7065e5
+92/400 doc-4006150c76ed
+93/400 doc-2dd0c8d16ed9
+94/400 doc-08d20f0cdab8
+95/400 doc-40491f6885b0
+96/400 doc-48a40faeba6f
+97/400 doc-4279dcd054e1
+98/400 doc-406f3db67164
+99/400 doc-4deebe7952a2
+100/400 doc-31a9e4663d56
+101/400 doc-4f7ce14fa5f2
+102/400 doc-4b7ece7e66ab
+103/400 doc-4f1c284b18e1
+104/400 doc-4c150855c97b
+105/400 doc-2c252d327040
+106/400 doc-5296d84c09d2
+107/400 doc-3afc7f5cf864
+108/400 doc-44da93c5c67a
+109/400 doc-3f708be55da7
+110/400 doc-43752c6d1582
+111/400 doc-4ccb18ff19c4
+112/400 doc-4e09a4cc582a
+113/400 doc-46574c60d6aa
+114/400 doc-5bf00296fc39
+115/400 doc-56f36e915a11
+116/400 doc-345f3e66dd8e
+117/400 doc-3bdc3568e0fe
+118/400 doc-54a7ff6c4f44
+119/400 doc-4e3544e5795e
+120/400 doc-3bac1117c5c3
+121/400 doc-50cf520a84da
+122/400 doc-5181cf258074
+123/400 doc-4b8996126476
+124/400 doc-53124142dca4
+125/400 doc-54686c9e7645
+126/400 doc-5192e591de32
+127/400 doc-51d5d0b6d0d0
+128/400 doc-54e04dc643be
+129/400 doc-556c87eec7cd
+130/400 doc-463d725f31d5
+131/400 doc-578130af5947
+132/400 doc-5341d805b5e4
+133/400 doc-5b8f64eac54d
+134/400 doc-525ce0b6444c
+135/400 doc-46ec8a948399
+136/400 doc-629e63b95a2b
+137/400 doc-530e3178056d
+138/400 doc-5f954f2aff29
+139/400 doc-4d198efa267d
+140/400 doc-6f23aacb1000
+141/400 doc-67864aea62b2
+142/400 doc-698fba95c66e
+143/400 doc-6282988213f5
+144/400 doc-5214b5ed5dac
+145/400 doc-386f84998cb9
+146/400 doc-6d17023dde94
+147/400 doc-6e81cb738012
+148/400 doc-540b07d555b7
+149/400 doc-5801c0dd1d09
+150/400 doc-5e43e2fd7b9b
+151/400 doc-5caeaaaa0553
+152/400 doc-5bee1c903cf9
+153/400 doc-71048c47f18b
+154/400 doc-6ffc955c4745
+155/400 doc-63948432662b
+156/400 doc-6afd133ddc83
+157/400 doc-5d410850c24f
+158/400 doc-63a7989f12e7
+159/400 doc-7818716523f3
+160/400 doc-57c0560c6e22
+161/400 doc-5d523e67f03d
+162/400 doc-79c133d8b00e
+163/400 doc-7898e48e2d24
+164/400 doc-664f788e02d4
+165/400 doc-6339288d01ac
+166/400 doc-6fb08e5e2d27
+167/400 doc-71165f113ff0
+168/400 doc-5aa970ee5d6d
+169/400 doc-54b6d3e98621
+170/400 doc-6b049222b645
+171/400 doc-7243d5e53434
+172/400 doc-759e22b6e863
+173/400 doc-7912ce39053d
+174/400 doc-7d0885299410
+175/400 doc-7d02f6fcefbe
+176/400 doc-735044ca17ab
+177/400 doc-86d90358e24b
+178/400 doc-55d202c5de3e
+179/400 doc-7dff84d5bb53
+180/400 doc-801f9b1ceef8
+181/400 doc-73999b1c583b
+182/400 doc-78c1088ab234
+183/400 doc-702acac1c1f8
+184/400 doc-70363110dc1c
+185/400 doc-7a41a38655cd
+186/400 doc-8a0a5d01221d
+187/400 doc-89a17e34b80a
+188/400 doc-8c7aea53ac76
+189/400 doc-7fdbb71938c5
+190/400 doc-7abadb98b0d4
+191/400 doc-6909a8a81182
+192/400 doc-77308ab76207
+193/400 doc-82dcbc0a79b5
+194/400 doc-8f7545acf74d
+195/400 doc-8b01ac45002e
+196/400 doc-936d27303981
+197/400 doc-7e7582afa34b
+198/400 doc-8d9d333985d5
+199/400 doc-7b470b39f6e5
+200/400 doc-72a82794c83d
+201/400 doc-8f294677724d
+202/400 doc-87660e7ef0e4
+203/400 doc-99aec92d8328
+204/400 doc-7f159803a968
+205/400 doc-77aa6dee1c0c
+206/400 doc-81cc1b556cfc
+207/400 doc-822f6c3c22d0
+208/400 doc-8b1be06c74dc
+209/400 doc-91827a8ed9d9
+210/400 doc-887c9a8f0711
+211/400 doc-7c3e5ec39e85
+212/400 doc-99f56a3470e1
+213/400 doc-7d91a217b433
+214/400 doc-8836e341487d
+215/400 doc-8e1447a84e30
+216/400 doc-931c0287875e
+217/400 doc-8e3fb5cfc29e
+218/400 doc-8ad44e86b2cc
+219/400 doc-94e82f88e939
+220/400 doc-88ad7a589161
+221/400 doc-8b189ea84700
+222/400 doc-926c2a05435b
+223/400 doc-9d7575dc6304
+224/400 doc-856544516993
+225/400 doc-8681129b8db2
+226/400 doc-9f99b582c663
+227/400 doc-8db118f6353b
+228/400 doc-a1fc9a4365cb
+229/400 doc-5d6f3ab76611
+230/400 doc-87b1c0c7d443
+231/400 doc-ac51a0295a4c
+232/400 doc-a47de49add68
+233/400 doc-a8b27f499c60
+234/400 doc-94e15e82cb77
+235/400 doc-97292bd6e4d1
+236/400 doc-a6221e43be6a
+237/400 doc-940c17acffec
+238/400 doc-99cad4d113a9
+239/400 doc-a68f10ba059e
+240/400 doc-9bbec40cc391
+241/400 doc-9cc43a26ad7e
+242/400 doc-aab2c3be6f32
+243/400 doc-a220a40fad13
+244/400 doc-a941e7904be1
+245/400 doc-a382a97e636d
+246/400 doc-a47760d5b8be
+247/400 doc-a9f080af9118
+248/400 doc-9547e414140c
+249/400 doc-a50f632154d7
+250/400 doc-aa759550140b
+251/400 doc-a25efa0038ea
+252/400 doc-a03ee8d1c37b
+253/400 doc-9dda9d507640
+254/400 doc-9d7bcab20053
+255/400 doc-952f35151e8b
+256/400 doc-a63759a47d22
+257/400 doc-a8f2608bf762
+258/400 doc-a3bbb6545a76
+259/400 doc-b170e05c5ae5
+260/400 doc-a83fdb3f1d26
+261/400 doc-ba4648a0a168
+262/400 doc-b5baf591c5d2
+263/400 doc-aec6fe7e1c57
+264/400 doc-aa17a1933033
+265/400 doc-b2f9ae886f16
+266/400 doc-a4b3d7c41174
+267/400 doc-b24e731ed8c1
+268/400 doc-a801ba8ccd2d
+269/400 doc-af81a535f5b2
+270/400 doc-ad745132b660
+271/400 doc-a44a035e1ca0
+272/400 doc-ad922024f819
+273/400 doc-b8b3cf069c1c
+274/400 doc-98aa66a6263e
+275/400 doc-b5dfda7822e5
+276/400 doc-b0c06da93841
+277/400 doc-a920d76dfb41
+278/400 doc-a997ac99299a
+279/400 doc-bb810243fd2e
+280/400 doc-b4e219e16075
+281/400 doc-c1db0ee3cfed
+282/400 doc-c1ff091eeba5
+283/400 doc-baabee54ec40
+284/400 doc-b1951c28974d
+285/400 doc-c8cd54fc5095
+286/400 doc-b71cea0e66e0
+287/400 doc-b27ce875afc2
+288/400 doc-b3d9525a864d
+289/400 doc-c864a393c80a
+290/400 doc-caaddce46f40
+291/400 doc-c3d2164b7b81
+292/400 doc-b0adf25422b9
+293/400 doc-c4f93ce7887b
+294/400 doc-ba68a7aa1ea8
+295/400 doc-c1f065c1cd18
+296/400 doc-cc843f58f1d4
+297/400 doc-bae810562eb7
+298/400 doc-bb4a1d3738e3
+299/400 doc-b31beb1793a5
+300/400 doc-ce2a20df510c
+301/400 doc-ca9473260491
+302/400 doc-bfe324cb0799
+303/400 doc-b7352cda5c7f
+304/400 doc-c1d05d7f6aac
+305/400 doc-c2ed931db399
+306/400 doc-d25b2215f5dc
+307/400 doc-c155b257ec18
+308/400 doc-c661893637a1
+309/400 doc-b42e03c88665
+310/400 doc-ca8ea2af4923
+311/400 doc-c1a73974fb2c
+312/400 doc-db8125dba33d
+313/400 doc-bd25d3224b15
+314/400 doc-dbf11c9a2639
+315/400 doc-d1c92f127511
+316/400 doc-bba2a36d6295
+317/400 doc-c7232d9f0bba
+318/400 doc-dc7c553ba46d
+319/400 doc-c4355fa09866
+320/400 doc-c812d07eb6b8
+321/400 doc-d7ab90382ed3
+322/400 doc-d438220ebb10
+323/400 doc-bfe019538c9d
+324/400 doc-cbc2b69c6550
+325/400 doc-c73c9b743a13
+326/400 doc-c65c175c0cfc
+327/400 doc-d97bbc9a3c42
+328/400 doc-cbc8c00116a1
+329/400 doc-dee1ed480e3c
+330/400 doc-e0491ce09f6e
+331/400 doc-d96d343ea3a3
+332/400 doc-e04555a8cb1b
+333/400 doc-d5c0af6a6540
+334/400 doc-e07e291f0fba
+335/400 doc-dfc42b871eeb
+336/400 doc-d0667ac8144f
+337/400 doc-d85af6080de4
+338/400 doc-e9092046c96b
+339/400 doc-c43f94fb6da0
+340/400 doc-ef32f7a2c15a
+341/400 doc-c41ab7863dcf
+342/400 doc-ddcc6b724100
+343/400 doc-dcee9a60d616
+344/400 doc-cce238b7f0ee
+345/400 doc-dea80f1ef516
+346/400 doc-eb141b00e301
+347/400 doc-cc548f2da82c
+348/400 doc-ee9e126cc252
+349/400 doc-efc6d632b300
+350/400 doc-ee98fd82c467
+351/400 doc-dd408853cb28
+352/400 doc-cb309a77891f
+353/400 doc-df1a01cd3ffd
+354/400 doc-ec5caf27d80e
+355/400 doc-ded6df6ed9b3
+356/400 doc-e96d0496acc1
+357/400 doc-f6d6c07ae533
+358/400 doc-e12247a0defc
+359/400 doc-ee62e57ead9d
+360/400 doc-f03298232f9f
+361/400 doc-e4ed6e4f489c
+362/400 doc-e2871854c068
+363/400 doc-d4839f11d7ea
+364/400 doc-ee3b563e97f6
+365/400 doc-e4b7f5e14e2b
+366/400 doc-fa2a88ff092d
+367/400 doc-f18015122a62
+368/400 doc-f4fdd71817d3
+369/400 doc-e2dcf2a19f72
+370/400 doc-e40ab4ecb462
+371/400 doc-f5daf6f38ba2
+372/400 doc-e7efd43bd13d
+373/400 doc-db6d2f73d2b0
+374/400 doc-f74cee5b1a37
+375/400 doc-e45d1f098dd3
+376/400 doc-e1033bf402bd
+377/400 doc-fa7cd3de6081
+378/400 doc-e45f67ebdaba
+379/400 doc-e5d4dcf7f3c9
+380/400 doc-f1d6a6eeff9c
+381/400 doc-ea09f87329a1
+382/400 doc-f91a5f8c29b6
+383/400 doc-fdf0390bae2b
+384/400 doc-f6ba3958e24d
+385/400 doc-f4aa71cc3795
+386/400 doc-feede40a8de4
+387/400 doc-f6b76e202555
+388/400 doc-ea892590f1f8
+389/400 doc-f83eb40f42b0
+390/400 doc-f959d9bc4dcd
+391/400 doc-ee1fcee74e7e
+392/400 doc-f92b3cc17660
+393/400 doc-fdfd8b5ae48a
+394/400 doc-f7ec87b15553
+395/400 doc-f1f01319cb78
+396/400 doc-f641852631ab
+397/400 doc-ee1c80308bb5
+398/400 doc-fd19fbcd092d
+399/400 doc-fd9739a7f3b0
+400/400 doc-fddfbea46014
+ocr_seconds=675
+400 invoices to OCR into /cache/ocr/paddle
+Creating model: ('PP-OCRv6_medium_det', None, None)
+Connectivity check to the model hoster has been skipped because `PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK` is enabled.
+Using official model (PP-OCRv6_medium_det), the model files will be automatically downloaded and saved in `/models/paddlex/official_models/PP-OCRv6_medium_det`.
+Creating model: ('PP-OCRv6_medium_det', None, None)
+
+
+Downloading bytes:           |  0.00B            
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Reconstructing (incomplete total...):   0%|          |  0.00B / 62.0MB            
+
+Reconstructing (incomplete total...):   0%|          |  0.00B / 62.3MB            
+
+Reconstructing (incomplete total...):   0%|          |  0.00B / 62.3MB            
+
+Reconstructing (incomplete total...):   1%|          |  335kB / 62.3MB            
+
+Reconstructing (incomplete total...):   1%|          |  336kB / 62.3MB            
+
+Downloading bytes:           |  494kB,   ???B/s  
+
+Reconstructing (incomplete total...): 100%|██████████| 62.3MB / 62.3MB            
+
+Downloading bytes: ██████▋   | 41.9MB,  484kB/s  
+
+Fetching 5 files: 100%|██████████| 5/5 [00:02<00:00,  2.47it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:02<00:00,  2.47it/s]
+
+
+Downloading bytes: ██████████| 41.9MB, 24.3MB/s  
+
+Download complete: ██████████| 41.9MB, 24.3MB/s  
+
+Reconstruction complete: 100%|██████████| 62.3MB / 62.3MB, 30.8MB/s               Model files already exist. Using cached files. To redownload, please delete the directory manually: `/models/paddlex/official_models/PP-OCRv6_medium_det`.
+
+Download complete: ██████████| 41.9MB, 24.3MB/s  
+
+Reconstruction complete: 100%|██████████| 62.3MB / 62.3MB, 30.8MB/s  
+/opt/paddle/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+/opt/paddle/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: OMP_NUM_THREADS set to 4, not 1. The computation speed will not be optimized if you use data parallel. It will fail if this PaddlePaddle binary is compiled with OpenBlas since OpenBlas does not support multi-threads.
+PLEASE USE OMP_NUM_THREADS WISELY.
+WARNING: OMP_NUM_THREADS set to 4, not 1. The computation speed will not be optimized if you use data parallel. It will fail if this PaddlePaddle binary is compiled with OpenBlas since OpenBlas does not support multi-threads.
+PLEASE USE OMP_NUM_THREADS WISELY.
+Creating model: ('PP-OCRv6_medium_rec', None, None)
+Connectivity check to the model hoster has been skipped because `PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK` is enabled.
+Using official model (PP-OCRv6_medium_rec), the model files will be automatically downloaded and saved in `/models/paddlex/official_models/PP-OCRv6_medium_rec`.
+Creating model: ('PP-OCRv6_medium_rec', None, None)
+
+
+Downloading bytes:           |  0.00B            
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Reconstructing (incomplete total...):   0%|          |  0.00B /  151kB            
+
+Reconstructing (incomplete total...):  87%|████████▋ |  151kB /  174kB            
+
+Reconstructing (incomplete total...):  99%|█████████▉|  174kB /  176kB            
+
+Reconstructing (incomplete total...):  44%|████▍     |  176kB /  397kB            
+
+Reconstructing (incomplete total...):   0%|          |  176kB / 76.9MB            
+
+Downloading bytes:           |  449kB            
+
+Downloading bytes: ████▍     | 33.7MB,  353kB/s  
+
+Reconstructing (incomplete total...): 100%|██████████| 76.9MB / 76.9MB            
+
+Fetching 5 files: 100%|██████████| 5/5 [00:03<00:00,  1.66it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:03<00:00,  1.66it/s]
+
+
+Downloading bytes: ██████████| 69.9MB, 17.7MB/s  
+
+Download complete: ██████████| 69.9MB, 17.7MB/s  
+
+Reconstruction complete: 100%|██████████| 76.9MB / 76.9MB, 25.6MB/s               Model files already exist. Using cached files. To redownload, please delete the directory manually: `/models/paddlex/official_models/PP-OCRv6_medium_rec`.
+
+Download complete: ██████████| 69.9MB, 17.7MB/s  
+
+Reconstruction complete: 100%|██████████| 76.9MB / 76.9MB, 25.6MB/s  
+1/400 doc-00aa7906af32
+2/400 doc-012a8d7faaf8
+3/400 doc-01923a4d70d5
+4/400 doc-02bdf92cfe32
+5/400 doc-04c218d5703f
+6/400 doc-04916c5389a0
+7/400 doc-05c851bba2c0
+8/400 doc-05b4934e1fbb
+9/400 doc-076b3eb93f25
+10/400 doc-0643b116c8d9
+11/400 doc-08a956150d36
+12/400 doc-09345f5587e4
+13/400 doc-0cabb32f4cf3
+14/400 doc-08d20f0cdab8
+15/400 doc-0ce75806c1ff
+16/400 doc-0cf919e83d23
+17/400 doc-0d6260379d43
+18/400 doc-0f2e7a785e68
+19/400 doc-0ed2ad643a72
+20/400 doc-0fd88d860806
+21/400 doc-0fef51df8f16
+22/400 doc-10507d245fe4
+23/400 doc-10d955147b7e
+24/400 doc-12a8ace01467
+25/400 doc-10d557927779
+26/400 doc-15407651d6ed
+27/400 doc-15adba8d81f9
+28/400 doc-16cbe14e820f
+29/400 doc-16d52538f5be
+30/400 doc-16f9f196acca
+31/400 doc-172aa281a9bd
+32/400 doc-17fc406d00c7
+33/400 doc-176a98f51df8
+34/400 doc-195cfb0286a6
+35/400 doc-1c26715f52eb
+36/400 doc-1c26fb61d065
+37/400 doc-1a672882f85f
+38/400 doc-1df108a71553
+39/400 doc-1e2bf7521404
+40/400 doc-1e949390a5bc
+41/400 doc-1ee319c8c55d
+42/400 doc-1ee79fb08685
+43/400 doc-1f2efff6a02d
+44/400 doc-20e7bc33e139
+45/400 doc-201f3fef4e0e
+46/400 doc-2118d0756302
+47/400 doc-216520a09f37
+48/400 doc-22af40debe04
+49/400 doc-2176af276782
+50/400 doc-22eb105c183c
+51/400 doc-254aebe754e8
+52/400 doc-259d4df3be03
+53/400 doc-24ca3bc3a322
+54/400 doc-26a020f115d1
+55/400 doc-278ac37a0855
+56/400 doc-28140d050c81
+57/400 doc-26929a84e62e
+58/400 doc-288c62b2ae5d
+59/400 doc-2904ccd51d2b
+60/400 doc-28ef883d93dc
+61/400 doc-294a170b2462
+62/400 doc-2969315f3da7
+63/400 doc-29a041d16b9a
+64/400 doc-299ae3458ee7
+65/400 doc-29cc9b7acf52
+66/400 doc-29af90050dd3
+67/400 doc-2a3aba7eff2f
+68/400 doc-29dc88abd2ec
+69/400 doc-2b38d3594adf
+70/400 doc-2bd7ab62053d
+71/400 doc-2c252d327040
+72/400 doc-2b0360670f61
+73/400 doc-2dd0c8d16ed9
+74/400 doc-2fdfc4a8cd64
+75/400 doc-3059f8ef7935
+76/400 doc-31a9e4663d56
+77/400 doc-30e13e28b815
+78/400 doc-322e8266ba70
+79/400 doc-31decfa617ca
+80/400 doc-3236aeac51df
+81/400 doc-32adda4e9648
+82/400 doc-345f3e66dd8e
+83/400 doc-350f0f6ed463
+84/400 doc-32f8cf749cab
+85/400 doc-36ebc6c52d7c
+86/400 doc-36f6b18e4665
+87/400 doc-36cf221fc9e5
+88/400 doc-386f84998cb9
+89/400 doc-387fadd09cf4
+90/400 doc-3932ad008ce0
+91/400 doc-3930c9d3cd8b
+92/400 doc-3b530d2bd87c
+93/400 doc-3afc7f5cf864
+94/400 doc-3bac1117c5c3
+95/400 doc-3bdc3568e0fe
+96/400 doc-3c7920f2fa82
+97/400 doc-3d2321ec1e80
+98/400 doc-3f708be55da7
+99/400 doc-3d8cff7065e5
+100/400 doc-4006150c76ed
+101/400 doc-40491f6885b0
+102/400 doc-406f3db67164
+103/400 doc-40d476def9e4
+104/400 doc-4279dcd054e1
+105/400 doc-43752c6d1582
+106/400 doc-44da93c5c67a
+107/400 doc-46574c60d6aa
+108/400 doc-463d725f31d5
+109/400 doc-46ec8a948399
+110/400 doc-48a40faeba6f
+111/400 doc-4b7ece7e66ab
+112/400 doc-48c7ee45f0e9
+113/400 doc-4c150855c97b
+114/400 doc-4b8996126476
+115/400 doc-4ccb18ff19c4
+116/400 doc-4d198efa267d
+117/400 doc-4deebe7952a2
+118/400 doc-4e09a4cc582a
+119/400 doc-4f1c284b18e1
+120/400 doc-4e3544e5795e
+121/400 doc-4f7ce14fa5f2
+122/400 doc-50cf520a84da
+123/400 doc-5181cf258074
+124/400 doc-51d5d0b6d0d0
+125/400 doc-5192e591de32
+126/400 doc-5214b5ed5dac
+127/400 doc-5296d84c09d2
+128/400 doc-525ce0b6444c
+129/400 doc-53124142dca4
+130/400 doc-530e3178056d
+131/400 doc-540b07d555b7
+132/400 doc-5341d805b5e4
+133/400 doc-54686c9e7645
+134/400 doc-54a7ff6c4f44
+135/400 doc-54e04dc643be
+136/400 doc-556c87eec7cd
+137/400 doc-54b6d3e98621
+138/400 doc-56f36e915a11
+139/400 doc-55d202c5de3e
+140/400 doc-57c0560c6e22
+141/400 doc-578130af5947
+142/400 doc-5801c0dd1d09
+143/400 doc-5b8f64eac54d
+144/400 doc-5aa970ee5d6d
+145/400 doc-5bee1c903cf9
+146/400 doc-5bf00296fc39
+147/400 doc-5caeaaaa0553
+148/400 doc-5d523e67f03d
+149/400 doc-5d6f3ab76611
+150/400 doc-5d410850c24f
+151/400 doc-5f954f2aff29
+152/400 doc-6282988213f5
+153/400 doc-5e43e2fd7b9b
+154/400 doc-629e63b95a2b
+155/400 doc-6339288d01ac
+156/400 doc-63a7989f12e7
+157/400 doc-63948432662b
+158/400 doc-67864aea62b2
+159/400 doc-664f788e02d4
+160/400 doc-6909a8a81182
+161/400 doc-6afd133ddc83
+162/400 doc-698fba95c66e
+163/400 doc-6d17023dde94
+164/400 doc-6e81cb738012
+165/400 doc-6b049222b645
+166/400 doc-6fb08e5e2d27
+167/400 doc-6f23aacb1000
+168/400 doc-6ffc955c4745
+169/400 doc-702acac1c1f8
+170/400 doc-71048c47f18b
+171/400 doc-71165f113ff0
+172/400 doc-70363110dc1c
+173/400 doc-7243d5e53434
+174/400 doc-735044ca17ab
+175/400 doc-72a82794c83d
+176/400 doc-73999b1c583b
+177/400 doc-759e22b6e863
+178/400 doc-77308ab76207
+179/400 doc-7818716523f3
+180/400 doc-77aa6dee1c0c
+181/400 doc-7898e48e2d24
+182/400 doc-7912ce39053d
+183/400 doc-78c1088ab234
+184/400 doc-7a41a38655cd
+185/400 doc-79c133d8b00e
+186/400 doc-7abadb98b0d4
+187/400 doc-7b470b39f6e5
+188/400 doc-7c3e5ec39e85
+189/400 doc-7d02f6fcefbe
+190/400 doc-7d0885299410
+191/400 doc-7dff84d5bb53
+192/400 doc-7d91a217b433
+193/400 doc-7e7582afa34b
+194/400 doc-7f159803a968
+195/400 doc-7fdbb71938c5
+196/400 doc-801f9b1ceef8
+197/400 doc-81cc1b556cfc
+198/400 doc-822f6c3c22d0
+199/400 doc-82dcbc0a79b5
+200/400 doc-856544516993
+201/400 doc-86d90358e24b
+202/400 doc-8681129b8db2
+203/400 doc-87660e7ef0e4
+204/400 doc-87b1c0c7d443
+205/400 doc-8836e341487d
+206/400 doc-887c9a8f0711
+207/400 doc-89a17e34b80a
+208/400 doc-88ad7a589161
+209/400 doc-8a0a5d01221d
+210/400 doc-8ad44e86b2cc
+211/400 doc-8b01ac45002e
+212/400 doc-8b189ea84700
+213/400 doc-8c7aea53ac76
+214/400 doc-8b1be06c74dc
+215/400 doc-8d9d333985d5
+216/400 doc-8e1447a84e30
+217/400 doc-8db118f6353b
+218/400 doc-8e3fb5cfc29e
+219/400 doc-8f294677724d
+220/400 doc-8f7545acf74d
+221/400 doc-91827a8ed9d9
+222/400 doc-926c2a05435b
+223/400 doc-931c0287875e
+224/400 doc-936d27303981
+225/400 doc-94e15e82cb77
+226/400 doc-940c17acffec
+227/400 doc-94e82f88e939
+228/400 doc-952f35151e8b
+229/400 doc-9547e414140c
+230/400 doc-98aa66a6263e
+231/400 doc-99aec92d8328
+232/400 doc-97292bd6e4d1
+233/400 doc-99f56a3470e1
+234/400 doc-99cad4d113a9
+235/400 doc-9cc43a26ad7e
+236/400 doc-9bbec40cc391
+237/400 doc-9d7575dc6304
+238/400 doc-9d7bcab20053
+239/400 doc-9dda9d507640
+240/400 doc-a03ee8d1c37b
+241/400 doc-9f99b582c663
+242/400 doc-a1fc9a4365cb
+243/400 doc-a25efa0038ea
+244/400 doc-a220a40fad13
+245/400 doc-a382a97e636d
+246/400 doc-a3bbb6545a76
+247/400 doc-a44a035e1ca0
+248/400 doc-a47760d5b8be
+249/400 doc-a4b3d7c41174
+250/400 doc-a47de49add68
+251/400 doc-a50f632154d7
+252/400 doc-a6221e43be6a
+253/400 doc-a68f10ba059e
+254/400 doc-a63759a47d22
+255/400 doc-a801ba8ccd2d
+256/400 doc-a8b27f499c60
+257/400 doc-a8f2608bf762
+258/400 doc-a83fdb3f1d26
+259/400 doc-a941e7904be1
+260/400 doc-a920d76dfb41
+261/400 doc-a9f080af9118
+262/400 doc-a997ac99299a
+263/400 doc-aa17a1933033
+264/400 doc-aa759550140b
+265/400 doc-ac51a0295a4c
+266/400 doc-aab2c3be6f32
+267/400 doc-ad745132b660
+268/400 doc-ad922024f819
+269/400 doc-aec6fe7e1c57
+270/400 doc-af81a535f5b2
+271/400 doc-b0adf25422b9
+272/400 doc-b170e05c5ae5
+273/400 doc-b0c06da93841
+274/400 doc-b24e731ed8c1
+275/400 doc-b1951c28974d
+276/400 doc-b27ce875afc2
+277/400 doc-b2f9ae886f16
+278/400 doc-b3d9525a864d
+279/400 doc-b42e03c88665
+280/400 doc-b31beb1793a5
+281/400 doc-b4e219e16075
+282/400 doc-b5baf591c5d2
+283/400 doc-b5dfda7822e5
+284/400 doc-b71cea0e66e0
+285/400 doc-b7352cda5c7f
+286/400 doc-b8b3cf069c1c
+287/400 doc-ba4648a0a168
+288/400 doc-ba68a7aa1ea8
+289/400 doc-baabee54ec40
+290/400 doc-bae810562eb7
+291/400 doc-bb810243fd2e
+292/400 doc-bb4a1d3738e3
+293/400 doc-bba2a36d6295
+294/400 doc-bd25d3224b15
+295/400 doc-bfe324cb0799
+296/400 doc-bfe019538c9d
+297/400 doc-c1a73974fb2c
+298/400 doc-c155b257ec18
+299/400 doc-c1d05d7f6aac
+300/400 doc-c1db0ee3cfed
+301/400 doc-c1ff091eeba5
+302/400 doc-c1f065c1cd18
+303/400 doc-c3d2164b7b81
+304/400 doc-c2ed931db399
+305/400 doc-c41ab7863dcf
+306/400 doc-c4355fa09866
+307/400 doc-c43f94fb6da0
+308/400 doc-c4f93ce7887b
+309/400 doc-c661893637a1
+310/400 doc-c65c175c0cfc
+311/400 doc-c7232d9f0bba
+312/400 doc-c73c9b743a13
+313/400 doc-c812d07eb6b8
+314/400 doc-c864a393c80a
+315/400 doc-c8cd54fc5095
+316/400 doc-ca8ea2af4923
+317/400 doc-ca9473260491
+318/400 doc-cb309a77891f
+319/400 doc-caaddce46f40
+320/400 doc-cbc2b69c6550
+321/400 doc-cbc8c00116a1
+322/400 doc-cc548f2da82c
+323/400 doc-cc843f58f1d4
+324/400 doc-ce2a20df510c
+325/400 doc-cce238b7f0ee
+326/400 doc-d0667ac8144f
+327/400 doc-d25b2215f5dc
+328/400 doc-d1c92f127511
+329/400 doc-d4839f11d7ea
+330/400 doc-d438220ebb10
+331/400 doc-d5c0af6a6540
+332/400 doc-d7ab90382ed3
+333/400 doc-d85af6080de4
+334/400 doc-d96d343ea3a3
+335/400 doc-d97bbc9a3c42
+336/400 doc-db8125dba33d
+337/400 doc-db6d2f73d2b0
+338/400 doc-dbf11c9a2639
+339/400 doc-dc7c553ba46d
+340/400 doc-dcee9a60d616
+341/400 doc-dd408853cb28
+342/400 doc-ddcc6b724100
+343/400 doc-dea80f1ef516
+344/400 doc-ded6df6ed9b3
+345/400 doc-dee1ed480e3c
+346/400 doc-dfc42b871eeb
+347/400 doc-df1a01cd3ffd
+348/400 doc-e04555a8cb1b
+349/400 doc-e0491ce09f6e
+350/400 doc-e1033bf402bd
+351/400 doc-e07e291f0fba
+352/400 doc-e12247a0defc
+353/400 doc-e2dcf2a19f72
+354/400 doc-e2871854c068
+355/400 doc-e45d1f098dd3
+356/400 doc-e45f67ebdaba
+357/400 doc-e40ab4ecb462
+358/400 doc-e4b7f5e14e2b
+359/400 doc-e4ed6e4f489c
+360/400 doc-e7efd43bd13d
+361/400 doc-e5d4dcf7f3c9
+362/400 doc-e9092046c96b
+363/400 doc-ea09f87329a1
+364/400 doc-e96d0496acc1
+365/400 doc-ea892590f1f8
+366/400 doc-ec5caf27d80e
+367/400 doc-eb141b00e301
+368/400 doc-ee1fcee74e7e
+369/400 doc-ee1c80308bb5
+370/400 doc-ee3b563e97f6
+371/400 doc-ee98fd82c467
+372/400 doc-ee62e57ead9d
+373/400 doc-ee9e126cc252
+374/400 doc-ef32f7a2c15a
+375/400 doc-efc6d632b300
+376/400 doc-f03298232f9f
+377/400 doc-f18015122a62
+378/400 doc-f1f01319cb78
+379/400 doc-f1d6a6eeff9c
+380/400 doc-f4aa71cc3795
+381/400 doc-f4fdd71817d3
+382/400 doc-f641852631ab
+383/400 doc-f5daf6f38ba2
+384/400 doc-f6ba3958e24d
+385/400 doc-f6b76e202555
+386/400 doc-f6d6c07ae533
+387/400 doc-f74cee5b1a37
+388/400 doc-f7ec87b15553
+389/400 doc-f91a5f8c29b6
+390/400 doc-f83eb40f42b0
+391/400 doc-f92b3cc17660
+392/400 doc-f959d9bc4dcd
+393/400 doc-fa2a88ff092d
+394/400 doc-fd19fbcd092d
+395/400 doc-fa7cd3de6081
+396/400 doc-fddfbea46014
+397/400 doc-fd9739a7f3b0
+398/400 doc-fdf0390bae2b
+399/400 doc-fdfd8b5ae48a
+400/400 doc-feede40a8de4
+second_ocr_seconds=222
+decoded the payment QR codes of 400 invoices into /cache/qr
+wrote 400 predictions to /out/submission.csv and reasons to /out/submission.reasons.jsonl
+apertus-v1-5-8b: 1277 gateway calls, 2500702 tokens (cache hits are free)
+apertus_seconds=173

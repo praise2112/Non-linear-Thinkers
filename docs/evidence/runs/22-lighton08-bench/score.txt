@@ -1,0 +1,1 @@
+bench80.csv: 80 invoices, leaderboard 0.9764, extraction 0.9887, classification 0.9875

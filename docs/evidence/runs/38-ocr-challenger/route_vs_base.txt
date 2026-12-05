@@ -1,0 +1,10 @@
+decision doc-02bdf92cfe32: pay -> not_pay WRONG
+  field doc-02bdf92cfe32 number: '00001' -> None BROKE
+decision doc-73999b1c583b: pay -> not_pay WRONG
+  field doc-73999b1c583b subtotal: 23344.5 -> 850.0 BROKE
+  field doc-7898e48e2d24 number: '00068' -> None BROKE
+  field doc-ac51a0295a4c address_city: 'Genve' -> 'Genève' BROKE
+  field doc-bba2a36d6295 address_country: 'BE' -> 'LU' BROKE
+  field doc-dee1ed480e3c subtotal: 1034300.0 -> 976800.0 BROKE
+decision doc-e2871854c068: pay -> not_pay WRONG
+  field doc-e2871854c068 number: '00056' -> None BROKE

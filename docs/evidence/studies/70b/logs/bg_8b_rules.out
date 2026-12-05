@@ -1,0 +1,4 @@
+8b_rule1 inject: counts: {"base_cache_copies": 23, "gateway_requests": 10, "lookups": 33, "calls_incl_fallback": 33, "wall_seconds": 4.8, "skipped_totals": 0}
+8b_rule1 inject_exposed: counts: {"base_cache_copies": 31, "gateway_requests": 18, "lookups": 49, "calls_incl_fallback": 49, "wall_seconds": 6.9, "skipped_totals": 0}
+8b_rule2 inject: counts: {"base_cache_copies": 22, "gateway_requests": 11, "lookups": 33, "calls_incl_fallback": 33, "wall_seconds": 5.1, "skipped_totals": 0}
+8b_rule2 inject_exposed: counts: {"base_cache_copies": 25, "gateway_requests": 22, "lookups": 47, "calls_incl_fallback": 47, "wall_seconds": 6.9, "skipped_totals": 0}

@@ -1,0 +1,3 @@
+wrote 400 predictions to explore/out/fastocr/runs/fp8/train400.csv and reasons to explore/out/fastocr/runs/fp8/train400.reasons.jsonl
+apertus-v1-5-8b: 575 gateway calls, 1600889 tokens (cache hits are free)
+apertus-v1-5-70b: 19 gateway calls, 53733 tokens (cache hits are free)

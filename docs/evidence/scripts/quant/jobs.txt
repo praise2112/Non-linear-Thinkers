@@ -1,0 +1,11 @@
+quant-all quant-all-222441 6b132fa1dccc34da944f4f31 a100-large
+quant-all quant-all-223352 6b1331c55f905d9800573f41 a100-large
+quant-all quant-all-230525 6b13392a5f905d98005762ab a100-large
+# Spend (a100-large $2.50/h, h200 $5/h). Snapshot 22:14 UTC, jobs still running:
+# quant-all-222441 (6b132fa1) a100-large 49 min so far = $2.04; projected end ~22:40 after INT8 OCR, cancelled before static FP8: ~$3.13
+# quant-all-223352 (6b1331c5) a100-large 40 min so far = $1.67; timeout 45m caps it at $1.88
+# quant-all-230525 (6b13392a) a100-large 9 min so far = $0.38; timeout 55m caps it at $2.29
+# Total so far $4.09; projected worst case $7.30 of the $8 cap.
+# Update 22:33 UTC: quant-all-222441 cancelled after INT8 OCR, ran ~62 min = $2.58. quant-all-223352 completed, ~43 min = $1.79.
+# quant-all-230525 (W4A16) running since 22:05; expected end ~22:50 = ~$1.85 (cap $2.29). Total projected ~$6.22.
+# Final: 222441 62 min $2.58 (cancelled after INT8 OCR) + 223352 42m11s $1.76 + 230525 41m44s $1.74 = $6.08 of $8. Apertus calls: 328.

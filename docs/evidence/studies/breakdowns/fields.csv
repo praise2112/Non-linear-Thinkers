@@ -1,0 +1,12 @@
+field,blind f201,final f201,final t400
+issuer.name,0.9552,1.0,1.0
+payment.iban,0.9701,1.0,1.0
+total,0.995,1.0,1.0
+issuer.address,0.995,1.0,0.9995
+payment.reference,1.0,1.0,1.0
+number,1.0,1.0,1.0
+due_on,1.0,1.0,1.0
+currency,1.0,1.0,1.0
+issuer.uid,1.0,1.0,1.0
+issued_on,1.0,1.0,0.9975
+subtotal,1.0,1.0,1.0

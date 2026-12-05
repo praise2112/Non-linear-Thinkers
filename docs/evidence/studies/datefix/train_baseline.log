@@ -1,0 +1,6 @@
+wrote 400 predictions to explore/out/datefix/train_baseline/pred.csv and reasons to explore/out/datefix/train_baseline/pred.reasons.jsonl
+apertus-v1-5-8b: 411 gateway calls, 1231019 tokens (cache hits are free)
+calls: {'reuse_copies': 0, 'gateway_requests': 411}
+Extraction score: 1.0000
+Classification score: 1.0000
+Leaderboard score (their product): 1.0000

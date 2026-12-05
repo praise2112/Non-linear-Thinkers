@@ -1,0 +1,5 @@
+# Test only, never pushed: the deploy image plus LightOnOCR weights and a Triton kernel cache, outside the /models mount.
+FROM invoice-pipeline:latest
+COPY --chmod=a+rwX hub /opt/baked/hub
+COPY --chmod=a+rwX triton /opt/baked/triton
+ENV HF_HUB_CACHE=/opt/baked/hub TRITON_CACHE_DIR=/opt/baked/triton

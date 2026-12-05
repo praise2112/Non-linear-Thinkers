@@ -1,0 +1,4 @@
+bf16_risk2.csv: 2 invoices, leaderboard 1.0000, extraction 1.0000, classification 1.0000
+bf16_sub100.csv: 100 invoices, leaderboard 0.9996, extraction 0.9996, classification 1.0000
+int8_risk2.csv: 2 invoices, leaderboard 0.9808, extraction 0.9808, classification 1.0000
+int8_sub100.csv: 100 invoices, leaderboard 1.0000, extraction 1.0000, classification 1.0000

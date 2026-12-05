@@ -1,0 +1,58 @@
+  field doc-05c851bba2c0 currency: 'CHF' -> 'EUR' BROKE
+  field doc-05c851bba2c0 uid: 'CHE-321.507.393' -> None BROKE
+decision doc-0f2e7a785e68: pay -> not_pay WRONG
+  field doc-0f2e7a785e68 uid: 'CHE-027.992.507' -> None BROKE
+  field doc-0fd88d860806 uid: 'CHE-391.318.294' -> None BROKE
+  field doc-0fd88d860806 iban: 'IT96Q8858904004340850556761' -> None BROKE
+  field doc-172aa281a9bd currency: 'EUR' -> None BROKE
+  field doc-172aa281a9bd uid: 'CHE-167.624.861' -> None BROKE
+  field doc-195cfb0286a6 due_on: '2025-10-21' -> None BROKE
+  field doc-1e949390a5bc address_country: 'SM' -> 'CH' BROKE
+  field doc-28ef883d93dc uid: 'CHE-014.228.302' -> None BROKE
+  field doc-2969315f3da7 due_on: '2026-04-20' -> None BROKE
+  field doc-29a041d16b9a iban: 'CH37 1837 9341 7286 6716 0' -> None BROKE
+  field doc-29af90050dd3 uid: 'CHE-703.845.167' -> None BROKE
+  field doc-29dc88abd2ec due_on: '2026-05-28' -> None BROKE
+  field doc-2a3aba7eff2f currency: 'EUR' -> None BROKE
+decision doc-3930c9d3cd8b: pay -> not_pay WRONG
+  field doc-3930c9d3cd8b uid: 'CHE-499.391.705' -> None BROKE
+  field doc-3b530d2bd87c uid: 'CHE-508.916.307' -> None BROKE
+  field doc-3bdc3568e0fe uid: 'CHE-618.624.456' -> None BROKE
+  field doc-3d8cff7065e5 due_on: '2024-05-21' -> None BROKE
+  field doc-40491f6885b0 due_on: '2025-11-20' -> None BROKE
+  field doc-46574c60d6aa iban: 'IT96Q8858904004340850556761' -> None BROKE
+  field doc-51d5d0b6d0d0 due_on: '2025-07-21' -> None BROKE
+  field doc-5296d84c09d2 uid: 'CHE-130.689.112' -> None BROKE
+  field doc-530e3178056d currency: 'EUR' -> 'CHF' BROKE
+decision doc-556c87eec7cd: pay -> not_pay WRONG
+  field doc-556c87eec7cd iban: 'IT96Q8858904004340850556761' -> None BROKE
+decision doc-664f788e02d4: pay -> not_pay WRONG
+  field doc-664f788e02d4 uid: 'CHE-167.624.861' -> None BROKE
+  field doc-7c3e5ec39e85 address_country: 'FR' -> 'CH' BROKE
+  field doc-87b1c0c7d443 uid: 'CHE-027.992.507' -> None BROKE
+  field doc-8ad44e86b2cc iban: 'IE86 VOBD 8521 8108 3993 10' -> None BROKE
+decision doc-926c2a05435b: pay -> not_pay WRONG
+  field doc-926c2a05435b uid: 'CHE-049.778.276' -> None BROKE
+  field doc-9dda9d507640 currency: 'CHF' -> None BROKE
+  field doc-9f99b582c663 currency: 'EUR' -> 'CHF' BROKE
+  field doc-a1fc9a4365cb uid: 'CHE-618.624.456' -> None BROKE
+  field doc-a220a40fad13 due_on: '2025-08-20' -> None BROKE
+  field doc-a44a035e1ca0 uid: 'CHE-027.992.507' -> None BROKE
+  field doc-ad922024f819 uid: 'CHE-499.391.705' -> None BROKE
+  field doc-b0c06da93841 currency: 'EUR' -> 'CHF' BROKE
+  field doc-b1951c28974d uid: 'CHE-759.980.506' -> None BROKE
+  field doc-b5baf591c5d2 currency: 'EUR' -> None BROKE
+decision doc-bb4a1d3738e3: pay -> not_pay WRONG
+  field doc-bb4a1d3738e3 uid: 'CHE-759.980.506' -> None BROKE
+  field doc-c155b257ec18 currency: 'EUR' -> 'CHF' BROKE
+  field doc-c1db0ee3cfed currency: 'EUR' -> None BROKE
+  field doc-c7232d9f0bba iban: 'IT96Q8858904004340850556761' -> None BROKE
+  field doc-e1033bf402bd uid: 'CHE-493.792.796' -> None BROKE
+  field doc-e2dcf2a19f72 uid: 'CHE-027.992.507' -> None BROKE
+  field doc-e45d1f098dd3 currency: 'CHF' -> 'EUR' BROKE
+  field doc-ea09f87329a1 uid: 'CHE-819.092.592' -> None BROKE
+  field doc-f641852631ab uid: 'CHE-891.080.066' -> None BROKE
+  field doc-f6b76e202555 uid: 'CHE-167.624.861' -> None BROKE
+  field doc-fd19fbcd092d uid: 'CHE-628.443.821' -> None BROKE
+decision doc-feede40a8de4: pay -> not_pay WRONG
+  field doc-feede40a8de4 uid: 'CHE-167.624.861' -> None BROKE

@@ -1,0 +1,1 @@
+explore/wt_deploy/.venv/bin/python -m invoice_pipeline --text-dir repo/.cache/ocr/test --second-text-dir explore/out/variance/inputs/second_fresh1 --qr-dir explore/out/submissions/upload_sub-v23/qr_test --out explore/out/variance/ocr1_full/pred.csv --cache-dir explore/out/variance/ocr_cache1 --workers 8

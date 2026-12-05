@@ -1,0 +1,401 @@
+id,split,disposition,capture,language,currency,pages,reasons,vendor_in_bench80
+doc-00aa7906af32,fresh201,not_pay,photo,FR,CHF,2,uid_unknown,False
+doc-012a8d7faaf8,fresh201,pay,flat scan,FR,CHF,3,,True
+doc-01923a4d70d5,bench80,pay,photo,IT,EUR,2,,True
+doc-02bdf92cfe32,fresh201,pay,flat scan,IT,CHF,2,,True
+doc-04916c5389a0,fresh201,pay,photo,EN,CHF,2,,True
+doc-04c218d5703f,heldout119,pay,flat scan,EN,CHF,2,,True
+doc-05b4934e1fbb,fresh201,not_pay,flat scan,IT,CHF,2,uid_unknown,False
+doc-05c851bba2c0,heldout119,not_pay,photo,EN,CHF,1,uid_unknown;blacklisted,False
+doc-0643b116c8d9,heldout119,not_pay,photo,EN,CHF,2,uid_missing,False
+doc-076b3eb93f25,fresh201,not_pay,flat scan,EN,CHF,1,uid_missing,False
+doc-08a956150d36,bench80,pay,flat scan,IT,EUR,2,,True
+doc-08d20f0cdab8,fresh201,pay,flat scan,FR,CHF,3,,True
+doc-09345f5587e4,bench80,not_pay,flat scan,IT,EUR,2,uid_missing,True
+doc-0cabb32f4cf3,fresh201,pay,digital,IT,EUR,2,,True
+doc-0ce75806c1ff,heldout119,not_pay,flat scan,EN,CHF,2,number_missing,False
+doc-0cf919e83d23,fresh201,not_pay,photo,DE,CHF,2,other,False
+doc-0d6260379d43,fresh201,not_pay,flat scan,DE,EUR,2,uid_unknown,False
+doc-0ed2ad643a72,bench80,not_pay,photo,IT,CHF,2,already_paid,True
+doc-0f2e7a785e68,bench80,pay,photo,DE,EUR,1,,True
+doc-0fd88d860806,fresh201,not_pay,flat scan,IT,EUR,2,total_missing,False
+doc-0fef51df8f16,heldout119,not_pay,flat scan,IT,EUR,3,number_missing,True
+doc-10507d245fe4,fresh201,not_pay,flat scan,EN,CHF,2,already_paid,True
+doc-10d557927779,fresh201,not_pay,flat scan,EN,EUR,3,total_missing,False
+doc-10d955147b7e,fresh201,pay,flat scan,EN,EUR,2,,False
+doc-12a8ace01467,fresh201,not_pay,digital,EN,EUR,2,uid_missing,False
+doc-15407651d6ed,fresh201,not_pay,flat scan,EN,CHF,2,other,True
+doc-15adba8d81f9,bench80,not_pay,photo,EN,CHF,2,other,True
+doc-16cbe14e820f,fresh201,not_pay,flat scan,EN,CHF,2,iban_mismatch,True
+doc-16d52538f5be,heldout119,pay,photo,DE,CHF,2,,False
+doc-16f9f196acca,fresh201,pay,flat scan,FR,EUR,2,,True
+doc-172aa281a9bd,fresh201,not_pay,flat scan,FR,EUR,2,total_missing,True
+doc-176a98f51df8,bench80,not_pay,flat scan,DE,CHF,3,iban_checksum,True
+doc-17fc406d00c7,bench80,pay,flat scan,IT,CHF,2,,True
+doc-195cfb0286a6,fresh201,pay,photo,DE,CHF,2,,True
+doc-1a672882f85f,fresh201,not_pay,photo,IT,CHF,2,uid_unknown;blacklisted,True
+doc-1c26715f52eb,fresh201,pay,digital,DE,CHF,1,,True
+doc-1c26fb61d065,fresh201,not_pay,digital,DE,CHF,2,already_paid,True
+doc-1df108a71553,fresh201,pay,flat scan,EN,CHF,3,,False
+doc-1e2bf7521404,fresh201,pay,flat scan,FR,CHF,3,,True
+doc-1e949390a5bc,heldout119,not_pay,flat scan,IT,CHF,1,uid_unknown;blacklisted,False
+doc-1ee319c8c55d,bench80,not_pay,flat scan,DE,CHF,2,iban_missing,True
+doc-1ee79fb08685,fresh201,not_pay,photo,EN,EUR,2,uid_unknown,False
+doc-1f2efff6a02d,fresh201,pay,flat scan,FR,EUR,2,,True
+doc-201f3fef4e0e,heldout119,not_pay,flat scan,FR,EUR,2,uid_unknown,False
+doc-20e7bc33e139,bench80,pay,digital,IT,CHF,1,,True
+doc-2118d0756302,heldout119,not_pay,flat scan,EN,EUR,1,iban_missing,False
+doc-216520a09f37,fresh201,not_pay,flat scan,IT,CHF,1,other,False
+doc-2176af276782,fresh201,pay,photo,EN,EUR,3,,True
+doc-22af40debe04,fresh201,pay,flat scan,DE,CHF,2,,False
+doc-22eb105c183c,heldout119,not_pay,flat scan,EN,CHF,1,uid_unknown;blacklisted,False
+doc-24ca3bc3a322,fresh201,not_pay,flat scan,IT,EUR,3,uid_unknown;blacklisted,False
+doc-254aebe754e8,fresh201,not_pay,photo,EN,CHF,1,already_paid,False
+doc-259d4df3be03,heldout119,not_pay,flat scan,FR,CHF,2,uid_missing,False
+doc-26929a84e62e,fresh201,pay,photo,IT,EUR,3,,True
+doc-26a020f115d1,bench80,not_pay,photo,DE,CHF,1,uid_missing,True
+doc-278ac37a0855,heldout119,not_pay,digital,FR,CHF,2,already_paid,False
+doc-28140d050c81,heldout119,not_pay,flat scan,EN,CHF,2,uid_unknown,False
+doc-288c62b2ae5d,fresh201,not_pay,photo,EN,CHF,1,uid_missing,False
+doc-28ef883d93dc,fresh201,not_pay,flat scan,FR,EUR,1,uid_unknown;blacklisted,False
+doc-2904ccd51d2b,heldout119,pay,digital,EN,CHF,2,,True
+doc-294a170b2462,heldout119,not_pay,flat scan,FR,CHF,2,uid_missing,False
+doc-2969315f3da7,bench80,not_pay,photo,DE,CHF,2,uid_missing,True
+doc-299ae3458ee7,heldout119,pay,flat scan,FR,CHF,3,,True
+doc-29a041d16b9a,fresh201,not_pay,flat scan,FR,EUR,2,uid_unknown,True
+doc-29af90050dd3,bench80,not_pay,photo,IT,EUR,2,uid_unknown,True
+doc-29cc9b7acf52,fresh201,pay,flat scan,IT,EUR,2,,True
+doc-29dc88abd2ec,fresh201,not_pay,photo,EN,EUR,2,uid_missing,False
+doc-2a3aba7eff2f,fresh201,pay,flat scan,EN,EUR,2,,True
+doc-2b0360670f61,heldout119,pay,flat scan,IT,EUR,2,,True
+doc-2b38d3594adf,fresh201,not_pay,digital,DE,CHF,3,uid_unknown,False
+doc-2bd7ab62053d,fresh201,pay,digital,FR,CHF,3,,True
+doc-2c252d327040,fresh201,pay,flat scan,IT,CHF,2,,True
+doc-2dd0c8d16ed9,bench80,not_pay,photo,IT,CHF,1,other,True
+doc-2fdfc4a8cd64,heldout119,not_pay,flat scan,IT,CHF,2,already_paid,False
+doc-3059f8ef7935,fresh201,not_pay,flat scan,DE,CHF,2,uid_missing,False
+doc-30e13e28b815,fresh201,not_pay,photo,DE,CHF,3,uid_missing,False
+doc-31a9e4663d56,heldout119,pay,flat scan,DE,CHF,2,,False
+doc-31decfa617ca,fresh201,not_pay,flat scan,IT,CHF,2,already_paid,False
+doc-322e8266ba70,fresh201,not_pay,digital,EN,CHF,2,uid_unknown;blacklisted,False
+doc-3236aeac51df,fresh201,not_pay,flat scan,EN,CHF,2,uid_unknown;blacklisted,True
+doc-32adda4e9648,fresh201,pay,flat scan,EN,CHF,2,,True
+doc-32f8cf749cab,heldout119,not_pay,photo,DE,CHF,3,uid_missing,False
+doc-345f3e66dd8e,heldout119,not_pay,digital,DE,CHF,2,total_missing,False
+doc-350f0f6ed463,bench80,pay,digital,EN,CHF,2,,True
+doc-36cf221fc9e5,fresh201,pay,photo,EN,CHF,3,,False
+doc-36ebc6c52d7c,bench80,pay,photo,DE,CHF,1,,True
+doc-36f6b18e4665,fresh201,pay,digital,DE,CHF,2,,False
+doc-386f84998cb9,fresh201,not_pay,photo,EN,CHF,1,iban_missing,True
+doc-387fadd09cf4,heldout119,not_pay,flat scan,EN,EUR,2,other,False
+doc-3930c9d3cd8b,heldout119,pay,flat scan,EN,EUR,2,,True
+doc-3932ad008ce0,heldout119,pay,flat scan,EN,CHF,2,,False
+doc-3afc7f5cf864,bench80,not_pay,photo,IT,CHF,2,iban_checksum,True
+doc-3b530d2bd87c,fresh201,not_pay,flat scan,EN,EUR,2,uid_unknown,False
+doc-3bac1117c5c3,fresh201,not_pay,flat scan,EN,EUR,1,uid_unknown;blacklisted,False
+doc-3bdc3568e0fe,heldout119,not_pay,flat scan,EN,CHF,2,uid_unknown;blacklisted,True
+doc-3c7920f2fa82,heldout119,not_pay,photo,EN,CHF,2,iban_mismatch,True
+doc-3d2321ec1e80,fresh201,pay,flat scan,DE,CHF,2,,True
+doc-3d8cff7065e5,heldout119,pay,flat scan,DE,CHF,2,,True
+doc-3f708be55da7,heldout119,not_pay,flat scan,EN,EUR,1,uid_missing,False
+doc-4006150c76ed,fresh201,pay,photo,IT,CHF,2,,False
+doc-40491f6885b0,fresh201,pay,photo,DE,CHF,2,,True
+doc-406f3db67164,fresh201,pay,photo,EN,CHF,2,,True
+doc-40d476def9e4,heldout119,not_pay,photo,DE,CHF,2,uid_missing,False
+doc-4279dcd054e1,bench80,pay,photo,EN,CHF,2,,True
+doc-43752c6d1582,bench80,pay,photo,FR,CHF,2,,True
+doc-44da93c5c67a,heldout119,pay,flat scan,IT,CHF,2,,False
+doc-463d725f31d5,heldout119,pay,photo,EN,CHF,3,,True
+doc-46574c60d6aa,fresh201,not_pay,flat scan,IT,EUR,2,other,False
+doc-46ec8a948399,fresh201,pay,flat scan,IT,CHF,2,,False
+doc-48a40faeba6f,bench80,pay,photo,DE,CHF,1,,True
+doc-48c7ee45f0e9,fresh201,not_pay,photo,DE,EUR,2,number_missing,False
+doc-4b7ece7e66ab,bench80,not_pay,photo,FR,CHF,1,uid_unknown,True
+doc-4b8996126476,heldout119,pay,photo,IT,CHF,2,,False
+doc-4c150855c97b,bench80,pay,photo,EN,CHF,2,,True
+doc-4ccb18ff19c4,fresh201,not_pay,flat scan,DE,CHF,2,iban_missing,False
+doc-4d198efa267d,fresh201,pay,flat scan,EN,CHF,2,,False
+doc-4deebe7952a2,bench80,not_pay,photo,FR,CHF,2,uid_unknown,True
+doc-4e09a4cc582a,fresh201,not_pay,flat scan,DE,CHF,2,uid_unknown,False
+doc-4e3544e5795e,heldout119,not_pay,photo,IT,CHF,3,uid_unknown,False
+doc-4f1c284b18e1,fresh201,pay,flat scan,FR,EUR,2,,True
+doc-4f7ce14fa5f2,fresh201,not_pay,flat scan,EN,EUR,2,uid_unknown,False
+doc-50cf520a84da,fresh201,not_pay,flat scan,FR,CHF,1,iban_missing,False
+doc-5181cf258074,heldout119,not_pay,photo,DE,CHF,2,iban_missing,False
+doc-5192e591de32,heldout119,not_pay,photo,EN,CHF,2,uid_unknown,False
+doc-51d5d0b6d0d0,heldout119,pay,digital,DE,CHF,2,,True
+doc-5214b5ed5dac,fresh201,pay,flat scan,FR,CHF,3,,True
+doc-525ce0b6444c,fresh201,not_pay,flat scan,IT,EUR,4,uid_unknown;blacklisted,False
+doc-5296d84c09d2,heldout119,not_pay,flat scan,IT,EUR,1,uid_unknown,False
+doc-530e3178056d,bench80,not_pay,photo,IT,EUR,2,uid_unknown;blacklisted,True
+doc-53124142dca4,fresh201,not_pay,flat scan,FR,CHF,2,uid_unknown;blacklisted,False
+doc-5341d805b5e4,fresh201,not_pay,flat scan,EN,CHF,2,iban_missing,True
+doc-540b07d555b7,heldout119,not_pay,flat scan,FR,CHF,2,already_paid,False
+doc-54686c9e7645,fresh201,pay,flat scan,EN,CHF,2,,True
+doc-54a7ff6c4f44,bench80,not_pay,photo,FR,CHF,1,uid_unknown;blacklisted,True
+doc-54b6d3e98621,bench80,pay,photo,IT,CHF,2,,True
+doc-54e04dc643be,fresh201,pay,digital,EN,CHF,2,,True
+doc-556c87eec7cd,fresh201,pay,photo,IT,EUR,1,,False
+doc-55d202c5de3e,bench80,not_pay,photo,FR,CHF,3,already_paid,True
+doc-56f36e915a11,heldout119,pay,flat scan,FR,CHF,3,,True
+doc-578130af5947,bench80,pay,flat scan,DE,CHF,2,,True
+doc-57c0560c6e22,fresh201,not_pay,digital,EN,EUR,2,already_paid,True
+doc-5801c0dd1d09,fresh201,not_pay,flat scan,EN,EUR,2,uid_missing,False
+doc-5aa970ee5d6d,fresh201,pay,photo,EN,EUR,3,,False
+doc-5b8f64eac54d,fresh201,pay,flat scan,DE,CHF,2,,True
+doc-5bee1c903cf9,bench80,not_pay,photo,DE,CHF,2,uid_unknown,True
+doc-5bf00296fc39,bench80,not_pay,photo,IT,EUR,2,iban_mismatch,True
+doc-5caeaaaa0553,bench80,pay,flat scan,EN,EUR,1,,True
+doc-5d410850c24f,heldout119,pay,photo,EN,EUR,2,,False
+doc-5d523e67f03d,fresh201,pay,digital,EN,CHF,2,,False
+doc-5d6f3ab76611,fresh201,not_pay,flat scan,FR,CHF,2,iban_missing,False
+doc-5e43e2fd7b9b,heldout119,not_pay,flat scan,IT,EUR,2,uid_unknown,False
+doc-5f954f2aff29,heldout119,pay,digital,DE,CHF,2,,True
+doc-6282988213f5,fresh201,pay,digital,DE,CHF,2,,False
+doc-629e63b95a2b,heldout119,pay,flat scan,EN,CHF,2,,True
+doc-6339288d01ac,fresh201,not_pay,flat scan,FR,CHF,1,uid_unknown;blacklisted,False
+doc-63948432662b,bench80,not_pay,photo,IT,CHF,2,uid_missing,True
+doc-63a7989f12e7,fresh201,pay,flat scan,DE,EUR,1,,False
+doc-664f788e02d4,fresh201,pay,photo,FR,EUR,3,,True
+doc-67864aea62b2,heldout119,not_pay,flat scan,DE,CHF,2,iban_missing,True
+doc-6909a8a81182,heldout119,pay,flat scan,EN,CHF,2,,False
+doc-698fba95c66e,heldout119,not_pay,flat scan,EN,CHF,2,uid_missing,False
+doc-6afd133ddc83,fresh201,not_pay,digital,IT,EUR,2,uid_unknown;blacklisted,False
+doc-6b049222b645,bench80,not_pay,photo,EN,EUR,2,iban_missing,True
+doc-6d17023dde94,fresh201,not_pay,flat scan,DE,CHF,2,uid_missing,False
+doc-6e81cb738012,bench80,pay,digital,FR,CHF,3,,True
+doc-6f23aacb1000,heldout119,not_pay,photo,EN,CHF,2,other,True
+doc-6fb08e5e2d27,heldout119,pay,photo,DE,CHF,2,,True
+doc-6ffc955c4745,heldout119,pay,flat scan,IT,CHF,2,,True
+doc-702acac1c1f8,bench80,pay,photo,IT,CHF,2,,True
+doc-70363110dc1c,fresh201,pay,photo,IT,CHF,3,,False
+doc-71048c47f18b,heldout119,pay,flat scan,EN,CHF,2,,True
+doc-71165f113ff0,fresh201,pay,digital,FR,EUR,3,,True
+doc-7243d5e53434,bench80,pay,photo,FR,CHF,2,,True
+doc-72a82794c83d,bench80,not_pay,photo,EN,CHF,3,already_paid,True
+doc-735044ca17ab,heldout119,pay,photo,FR,EUR,2,,True
+doc-73999b1c583b,fresh201,pay,flat scan,IT,CHF,2,,True
+doc-759e22b6e863,fresh201,not_pay,photo,FR,CHF,2,uid_unknown,False
+doc-77308ab76207,fresh201,not_pay,flat scan,DE,CHF,1,other,False
+doc-77aa6dee1c0c,heldout119,not_pay,photo,IT,EUR,3,other,True
+doc-7818716523f3,fresh201,not_pay,flat scan,IT,CHF,2,iban_checksum,True
+doc-7898e48e2d24,heldout119,not_pay,flat scan,IT,CHF,2,iban_missing,True
+doc-78c1088ab234,bench80,pay,photo,IT,CHF,2,,True
+doc-7912ce39053d,fresh201,not_pay,flat scan,DE,CHF,2,uid_unknown,False
+doc-79c133d8b00e,heldout119,not_pay,photo,IT,CHF,2,uid_missing,False
+doc-7a41a38655cd,heldout119,not_pay,digital,EN,CHF,1,uid_unknown,False
+doc-7abadb98b0d4,heldout119,pay,photo,IT,CHF,2,,True
+doc-7b470b39f6e5,fresh201,pay,photo,EN,EUR,2,,False
+doc-7c3e5ec39e85,heldout119,not_pay,photo,FR,EUR,2,uid_unknown,False
+doc-7d02f6fcefbe,heldout119,pay,photo,DE,CHF,2,,False
+doc-7d0885299410,heldout119,not_pay,flat scan,EN,CHF,2,iban_checksum,False
+doc-7d91a217b433,fresh201,not_pay,flat scan,IT,EUR,2,uid_unknown;blacklisted,False
+doc-7dff84d5bb53,heldout119,not_pay,flat scan,DE,CHF,2,uid_unknown,True
+doc-7e7582afa34b,heldout119,pay,flat scan,IT,EUR,2,,True
+doc-7f159803a968,fresh201,not_pay,photo,EN,CHF,2,already_paid,True
+doc-7fdbb71938c5,fresh201,not_pay,photo,EN,CHF,1,iban_missing,True
+doc-801f9b1ceef8,fresh201,not_pay,flat scan,EN,CHF,2,uid_unknown,False
+doc-81cc1b556cfc,fresh201,not_pay,flat scan,EN,CHF,2,uid_unknown;blacklisted,False
+doc-822f6c3c22d0,fresh201,not_pay,flat scan,IT,CHF,2,uid_unknown;blacklisted,False
+doc-82dcbc0a79b5,bench80,pay,photo,DE,CHF,2,,True
+doc-856544516993,heldout119,pay,photo,EN,CHF,2,,False
+doc-8681129b8db2,bench80,pay,flat scan,EN,EUR,3,,True
+doc-86d90358e24b,heldout119,pay,flat scan,EN,EUR,2,,True
+doc-87660e7ef0e4,fresh201,not_pay,photo,FR,CHF,2,uid_unknown;blacklisted,False
+doc-87b1c0c7d443,heldout119,not_pay,flat scan,DE,EUR,2,already_paid,True
+doc-8836e341487d,heldout119,pay,flat scan,DE,CHF,2,,False
+doc-887c9a8f0711,heldout119,not_pay,flat scan,DE,CHF,2,already_paid,True
+doc-88ad7a589161,fresh201,not_pay,photo,IT,CHF,2,other,True
+doc-89a17e34b80a,fresh201,pay,flat scan,DE,CHF,1,,True
+doc-8a0a5d01221d,heldout119,not_pay,photo,DE,CHF,2,uid_missing,False
+doc-8ad44e86b2cc,fresh201,not_pay,flat scan,EN,CHF,1,uid_unknown,False
+doc-8b01ac45002e,fresh201,not_pay,flat scan,EN,CHF,2,uid_unknown,False
+doc-8b189ea84700,heldout119,not_pay,flat scan,EN,CHF,2,other,False
+doc-8b1be06c74dc,fresh201,pay,flat scan,IT,CHF,2,,False
+doc-8c7aea53ac76,fresh201,not_pay,digital,FR,CHF,3,iban_mismatch,True
+doc-8d9d333985d5,fresh201,not_pay,photo,IT,EUR,2,uid_unknown,False
+doc-8db118f6353b,fresh201,pay,flat scan,DE,CHF,3,,False
+doc-8e1447a84e30,fresh201,not_pay,flat scan,EN,CHF,2,uid_unknown,False
+doc-8e3fb5cfc29e,bench80,not_pay,flat scan,EN,EUR,2,uid_unknown;blacklisted,True
+doc-8f294677724d,bench80,pay,flat scan,EN,CHF,2,,True
+doc-8f7545acf74d,fresh201,not_pay,flat scan,EN,CHF,2,uid_missing,False
+doc-91827a8ed9d9,heldout119,pay,photo,EN,CHF,2,,True
+doc-926c2a05435b,bench80,pay,photo,FR,EUR,2,,True
+doc-931c0287875e,bench80,not_pay,photo,DE,CHF,3,uid_unknown,True
+doc-936d27303981,heldout119,pay,flat scan,EN,CHF,2,,True
+doc-940c17acffec,heldout119,not_pay,photo,FR,CHF,2,uid_unknown,False
+doc-94e15e82cb77,heldout119,not_pay,photo,DE,CHF,2,number_missing,False
+doc-94e82f88e939,heldout119,not_pay,flat scan,EN,CHF,2,already_paid,True
+doc-952f35151e8b,heldout119,not_pay,flat scan,DE,CHF,2,uid_unknown;blacklisted,False
+doc-9547e414140c,fresh201,not_pay,flat scan,DE,EUR,2,uid_unknown;blacklisted,False
+doc-97292bd6e4d1,bench80,not_pay,photo,IT,EUR,2,other,True
+doc-98aa66a6263e,heldout119,pay,digital,EN,EUR,3,,False
+doc-99aec92d8328,fresh201,pay,flat scan,EN,CHF,2,,True
+doc-99cad4d113a9,fresh201,pay,photo,EN,CHF,2,,True
+doc-99f56a3470e1,fresh201,not_pay,flat scan,DE,CHF,2,total_missing,True
+doc-9bbec40cc391,fresh201,not_pay,photo,IT,EUR,2,uid_unknown;blacklisted,False
+doc-9cc43a26ad7e,heldout119,pay,photo,DE,CHF,1,,False
+doc-9d7575dc6304,fresh201,not_pay,flat scan,EN,CHF,2,iban_mismatch,True
+doc-9d7bcab20053,fresh201,pay,photo,EN,CHF,2,,False
+doc-9dda9d507640,fresh201,not_pay,photo,EN,CHF,2,uid_unknown;blacklisted,False
+doc-9f99b582c663,bench80,not_pay,flat scan,FR,EUR,2,uid_unknown;blacklisted,True
+doc-a03ee8d1c37b,bench80,not_pay,digital,IT,EUR,2,other,True
+doc-a1fc9a4365cb,bench80,not_pay,photo,EN,CHF,1,uid_unknown;blacklisted,True
+doc-a220a40fad13,bench80,pay,photo,DE,CHF,2,,True
+doc-a25efa0038ea,fresh201,not_pay,flat scan,EN,CHF,2,uid_missing,False
+doc-a382a97e636d,fresh201,pay,flat scan,FR,EUR,2,,True
+doc-a3bbb6545a76,fresh201,pay,flat scan,EN,CHF,2,,False
+doc-a44a035e1ca0,heldout119,not_pay,flat scan,DE,EUR,1,iban_mismatch,True
+doc-a47760d5b8be,fresh201,not_pay,flat scan,DE,CHF,1,iban_mismatch,False
+doc-a47de49add68,fresh201,pay,photo,EN,CHF,2,,False
+doc-a4b3d7c41174,bench80,not_pay,flat scan,IT,CHF,1,iban_checksum,True
+doc-a50f632154d7,heldout119,not_pay,photo,DE,CHF,1,iban_missing,True
+doc-a6221e43be6a,heldout119,pay,photo,IT,CHF,2,,True
+doc-a63759a47d22,fresh201,pay,photo,IT,EUR,2,,True
+doc-a68f10ba059e,fresh201,not_pay,digital,EN,CHF,2,iban_missing,False
+doc-a801ba8ccd2d,bench80,not_pay,flat scan,IT,CHF,3,uid_unknown,True
+doc-a83fdb3f1d26,fresh201,not_pay,flat scan,DE,CHF,2,uid_unknown,False
+doc-a8b27f499c60,bench80,pay,digital,DE,CHF,1,,True
+doc-a8f2608bf762,bench80,not_pay,digital,EN,CHF,2,uid_unknown;blacklisted,True
+doc-a920d76dfb41,heldout119,not_pay,flat scan,DE,CHF,2,uid_unknown,False
+doc-a941e7904be1,fresh201,not_pay,flat scan,FR,CHF,2,uid_unknown;blacklisted,True
+doc-a997ac99299a,heldout119,pay,photo,DE,CHF,2,,False
+doc-a9f080af9118,bench80,pay,photo,EN,CHF,2,,True
+doc-aa17a1933033,heldout119,pay,flat scan,DE,CHF,2,,True
+doc-aa759550140b,fresh201,pay,flat scan,IT,CHF,2,,False
+doc-aab2c3be6f32,bench80,pay,photo,EN,CHF,2,,True
+doc-ac51a0295a4c,fresh201,pay,flat scan,EN,CHF,2,,False
+doc-ad745132b660,heldout119,not_pay,flat scan,DE,CHF,2,uid_unknown;blacklisted,False
+doc-ad922024f819,heldout119,not_pay,flat scan,EN,EUR,2,iban_missing,True
+doc-aec6fe7e1c57,fresh201,not_pay,flat scan,IT,CHF,1,total_missing,False
+doc-af81a535f5b2,bench80,not_pay,photo,EN,CHF,2,already_paid,True
+doc-b0adf25422b9,heldout119,not_pay,photo,IT,EUR,3,uid_unknown,True
+doc-b0c06da93841,heldout119,not_pay,photo,IT,EUR,4,uid_unknown,False
+doc-b170e05c5ae5,heldout119,not_pay,photo,EN,EUR,2,already_paid,False
+doc-b1951c28974d,fresh201,not_pay,flat scan,IT,EUR,2,already_paid,True
+doc-b24e731ed8c1,fresh201,pay,digital,EN,CHF,2,,False
+doc-b27ce875afc2,fresh201,pay,flat scan,DE,CHF,2,,False
+doc-b2f9ae886f16,fresh201,pay,photo,IT,CHF,1,,False
+doc-b31beb1793a5,fresh201,not_pay,photo,EN,CHF,2,uid_missing,False
+doc-b3d9525a864d,bench80,pay,digital,FR,CHF,2,,True
+doc-b42e03c88665,heldout119,pay,digital,IT,CHF,2,,True
+doc-b4e219e16075,fresh201,not_pay,photo,EN,EUR,2,total_missing,True
+doc-b5baf591c5d2,heldout119,not_pay,flat scan,EN,EUR,2,total_missing,True
+doc-b5dfda7822e5,bench80,pay,photo,DE,CHF,1,,True
+doc-b71cea0e66e0,fresh201,not_pay,flat scan,DE,CHF,2,uid_unknown;blacklisted,False
+doc-b7352cda5c7f,fresh201,not_pay,photo,EN,CHF,2,already_paid,True
+doc-b8b3cf069c1c,fresh201,pay,photo,EN,CHF,3,,False
+doc-ba4648a0a168,heldout119,pay,photo,EN,CHF,2,,True
+doc-ba68a7aa1ea8,heldout119,not_pay,flat scan,IT,CHF,1,other,True
+doc-baabee54ec40,bench80,not_pay,photo,DE,CHF,1,iban_missing,True
+doc-bae810562eb7,heldout119,pay,flat scan,DE,CHF,2,,False
+doc-bb4a1d3738e3,fresh201,pay,flat scan,IT,EUR,2,,True
+doc-bb810243fd2e,fresh201,not_pay,flat scan,EN,CHF,1,iban_missing,False
+doc-bba2a36d6295,heldout119,not_pay,flat scan,FR,EUR,2,uid_unknown,False
+doc-bd25d3224b15,heldout119,not_pay,photo,FR,CHF,2,number_missing,True
+doc-bfe019538c9d,fresh201,pay,flat scan,EN,CHF,3,,True
+doc-bfe324cb0799,bench80,pay,photo,FR,CHF,2,,True
+doc-c155b257ec18,heldout119,not_pay,flat scan,IT,EUR,2,uid_unknown,True
+doc-c1a73974fb2c,fresh201,not_pay,flat scan,EN,CHF,2,uid_unknown,False
+doc-c1d05d7f6aac,bench80,not_pay,flat scan,EN,CHF,2,already_paid,True
+doc-c1db0ee3cfed,fresh201,not_pay,photo,EN,EUR,2,total_missing,True
+doc-c1f065c1cd18,fresh201,not_pay,photo,EN,CHF,2,uid_unknown,False
+doc-c1ff091eeba5,fresh201,pay,digital,EN,EUR,2,,True
+doc-c2ed931db399,fresh201,not_pay,photo,EN,CHF,2,other,True
+doc-c3d2164b7b81,heldout119,not_pay,digital,IT,CHF,2,already_paid,True
+doc-c41ab7863dcf,heldout119,not_pay,flat scan,FR,EUR,2,uid_unknown;blacklisted,False
+doc-c4355fa09866,bench80,pay,photo,IT,CHF,2,,True
+doc-c43f94fb6da0,fresh201,pay,photo,EN,CHF,2,,True
+doc-c4f93ce7887b,bench80,not_pay,photo,FR,CHF,2,uid_missing,True
+doc-c65c175c0cfc,fresh201,not_pay,photo,IT,EUR,3,total_missing,True
+doc-c661893637a1,fresh201,not_pay,flat scan,DE,CHF,1,other,False
+doc-c7232d9f0bba,fresh201,not_pay,flat scan,IT,EUR,2,uid_unknown,False
+doc-c73c9b743a13,bench80,pay,photo,EN,EUR,3,,True
+doc-c812d07eb6b8,heldout119,not_pay,photo,EN,EUR,3,other,True
+doc-c864a393c80a,fresh201,not_pay,photo,FR,CHF,2,uid_missing,False
+doc-c8cd54fc5095,fresh201,not_pay,photo,IT,CHF,2,iban_checksum,True
+doc-ca8ea2af4923,heldout119,pay,flat scan,EN,CHF,2,,False
+doc-ca9473260491,fresh201,not_pay,photo,FR,CHF,1,already_paid,False
+doc-caaddce46f40,fresh201,not_pay,flat scan,DE,CHF,2,already_paid,False
+doc-cb309a77891f,fresh201,not_pay,digital,EN,CHF,3,uid_unknown,False
+doc-cbc2b69c6550,bench80,pay,photo,EN,EUR,2,,True
+doc-cbc8c00116a1,fresh201,not_pay,photo,IT,CHF,2,total_missing,True
+doc-cc548f2da82c,fresh201,pay,flat scan,EN,EUR,2,,False
+doc-cc843f58f1d4,bench80,not_pay,photo,EN,CHF,2,number_missing,True
+doc-cce238b7f0ee,fresh201,not_pay,photo,EN,CHF,2,iban_missing,True
+doc-ce2a20df510c,fresh201,not_pay,flat scan,EN,CHF,2,other,True
+doc-d0667ac8144f,heldout119,pay,flat scan,EN,EUR,2,,False
+doc-d1c92f127511,heldout119,pay,flat scan,DE,CHF,2,,False
+doc-d25b2215f5dc,fresh201,pay,digital,EN,CHF,2,,False
+doc-d438220ebb10,fresh201,not_pay,photo,DE,CHF,2,uid_missing,False
+doc-d4839f11d7ea,fresh201,not_pay,flat scan,FR,CHF,1,total_missing,False
+doc-d5c0af6a6540,bench80,pay,photo,EN,CHF,2,,True
+doc-d7ab90382ed3,fresh201,pay,photo,EN,CHF,2,,False
+doc-d85af6080de4,bench80,not_pay,photo,EN,CHF,2,other,True
+doc-d96d343ea3a3,heldout119,not_pay,photo,DE,CHF,2,uid_unknown;blacklisted,False
+doc-d97bbc9a3c42,fresh201,pay,flat scan,DE,CHF,2,,True
+doc-db6d2f73d2b0,fresh201,not_pay,photo,FR,CHF,3,iban_mismatch;iban_checksum,True
+doc-db8125dba33d,bench80,not_pay,photo,DE,CHF,1,iban_missing,True
+doc-dbf11c9a2639,fresh201,not_pay,photo,EN,CHF,2,other,True
+doc-dc7c553ba46d,fresh201,not_pay,flat scan,EN,CHF,1,already_paid,True
+doc-dcee9a60d616,fresh201,pay,photo,IT,EUR,2,,True
+doc-dd408853cb28,bench80,pay,photo,EN,CHF,2,,True
+doc-ddcc6b724100,fresh201,pay,photo,FR,CHF,2,,True
+doc-dea80f1ef516,fresh201,pay,flat scan,IT,EUR,2,,True
+doc-ded6df6ed9b3,fresh201,not_pay,flat scan,EN,CHF,2,already_paid,False
+doc-dee1ed480e3c,fresh201,not_pay,flat scan,EN,CHF,2,uid_unknown;blacklisted,False
+doc-df1a01cd3ffd,bench80,not_pay,flat scan,EN,CHF,3,total_missing,True
+doc-dfc42b871eeb,bench80,pay,photo,EN,CHF,2,,True
+doc-e04555a8cb1b,fresh201,not_pay,flat scan,DE,CHF,3,uid_unknown,True
+doc-e0491ce09f6e,heldout119,not_pay,flat scan,FR,EUR,2,number_missing,True
+doc-e07e291f0fba,heldout119,pay,photo,EN,CHF,2,,False
+doc-e1033bf402bd,bench80,not_pay,digital,DE,CHF,2,uid_unknown;blacklisted,True
+doc-e12247a0defc,heldout119,not_pay,flat scan,EN,CHF,2,already_paid,False
+doc-e2871854c068,fresh201,pay,flat scan,IT,CHF,3,,True
+doc-e2dcf2a19f72,fresh201,not_pay,flat scan,DE,EUR,2,iban_mismatch;iban_checksum,True
+doc-e40ab4ecb462,fresh201,not_pay,photo,EN,EUR,2,other,False
+doc-e45d1f098dd3,heldout119,not_pay,digital,EN,CHF,3,uid_unknown,False
+doc-e45f67ebdaba,heldout119,not_pay,flat scan,FR,EUR,2,already_paid,True
+doc-e4b7f5e14e2b,fresh201,not_pay,digital,EN,CHF,2,uid_missing,False
+doc-e4ed6e4f489c,fresh201,not_pay,digital,EN,CHF,3,other,True
+doc-e5d4dcf7f3c9,bench80,not_pay,flat scan,FR,CHF,3,uid_unknown,True
+doc-e7efd43bd13d,heldout119,not_pay,flat scan,DE,EUR,2,uid_unknown,False
+doc-e9092046c96b,heldout119,not_pay,flat scan,EN,CHF,2,uid_unknown,False
+doc-e96d0496acc1,bench80,pay,photo,DE,CHF,2,,True
+doc-ea09f87329a1,fresh201,not_pay,flat scan,DE,EUR,2,other,False
+doc-ea892590f1f8,fresh201,pay,flat scan,EN,CHF,2,,False
+doc-eb141b00e301,bench80,pay,photo,FR,CHF,3,,True
+doc-ec5caf27d80e,heldout119,pay,digital,EN,CHF,2,,True
+doc-ee1c80308bb5,fresh201,pay,flat scan,FR,CHF,3,,False
+doc-ee1fcee74e7e,heldout119,pay,flat scan,EN,CHF,2,,True
+doc-ee3b563e97f6,fresh201,pay,photo,DE,CHF,1,,False
+doc-ee62e57ead9d,bench80,pay,photo,IT,EUR,2,,True
+doc-ee98fd82c467,heldout119,pay,flat scan,EN,CHF,2,,True
+doc-ee9e126cc252,fresh201,pay,photo,DE,EUR,2,,False
+doc-ef32f7a2c15a,fresh201,not_pay,photo,DE,EUR,2,already_paid,False
+doc-efc6d632b300,heldout119,not_pay,flat scan,FR,CHF,1,number_missing,False
+doc-f03298232f9f,fresh201,not_pay,photo,DE,CHF,2,already_paid,False
+doc-f18015122a62,heldout119,not_pay,flat scan,EN,CHF,2,uid_missing,False
+doc-f1d6a6eeff9c,fresh201,not_pay,photo,IT,EUR,2,iban_missing,True
+doc-f1f01319cb78,fresh201,not_pay,flat scan,FR,EUR,2,uid_unknown,False
+doc-f4aa71cc3795,fresh201,pay,flat scan,IT,CHF,2,,True
+doc-f4fdd71817d3,fresh201,not_pay,flat scan,EN,CHF,2,total_missing,True
+doc-f5daf6f38ba2,fresh201,not_pay,flat scan,FR,CHF,3,other,True
+doc-f641852631ab,fresh201,not_pay,photo,DE,EUR,1,iban_checksum,False
+doc-f6b76e202555,bench80,not_pay,photo,FR,EUR,3,iban_checksum,True
+doc-f6ba3958e24d,heldout119,not_pay,photo,IT,CHF,2,uid_unknown;blacklisted,False
+doc-f6d6c07ae533,fresh201,pay,photo,EN,CHF,2,,False
+doc-f74cee5b1a37,fresh201,pay,flat scan,EN,CHF,2,,True
+doc-f7ec87b15553,fresh201,pay,flat scan,IT,CHF,2,,False
+doc-f83eb40f42b0,heldout119,pay,photo,IT,EUR,2,,True
+doc-f91a5f8c29b6,fresh201,pay,photo,DE,CHF,1,,True
+doc-f92b3cc17660,fresh201,not_pay,flat scan,IT,EUR,2,already_paid,True
+doc-f959d9bc4dcd,fresh201,not_pay,flat scan,EN,CHF,3,uid_unknown,False
+doc-fa2a88ff092d,heldout119,not_pay,flat scan,EN,CHF,2,iban_mismatch,True
+doc-fa7cd3de6081,bench80,pay,photo,EN,EUR,2,,True
+doc-fd19fbcd092d,fresh201,not_pay,flat scan,DE,CHF,1,uid_unknown;blacklisted,False
+doc-fd9739a7f3b0,fresh201,not_pay,flat scan,EN,EUR,2,uid_unknown,False
+doc-fddfbea46014,heldout119,not_pay,digital,FR,CHF,3,already_paid,True
+doc-fdf0390bae2b,heldout119,pay,flat scan,IT,EUR,2,,True
+doc-fdfd8b5ae48a,bench80,pay,photo,FR,EUR,2,,True
+doc-feede40a8de4,fresh201,pay,photo,FR,EUR,2,,True

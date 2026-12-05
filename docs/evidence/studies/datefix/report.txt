@@ -1,0 +1,38 @@
+Date and country fix (branch praise/date-country, commit c688de6, worktree explore/wt_datefix, from praise/iban-check dd7450e)
+
+Change (src/invoice_pipeline/extraction.py):
+- issued_on description: "Invoice or document date (Rechnungsdatum, Belegdatum, Datum, Date de facture, Data fattura,
+  Invoice date), exactly as printed. Never a service, delivery or order date (Leistungsdatum, Lieferdatum, Date de
+  livraison, Data consegna, Delivery date)."
+- issuer_country description: "... from the issuer's address: its postal prefix (CH-, FL-, D-, A-, F-, I-) or printed
+  country name. Never from a phone number, website or VAT number."
+- Country re-ask prompt: "Answer from the address alone: a phone number, website, VAT number or place of jurisdiction
+  does not tell the country."
+- Country re-ask input: only the lines that print the prefixed postal code (I-23900 Lecco), instead of every line
+  holding the bare postal code (footers with .ch website, phone, "Foro competente: Roveredo GR").
+  The prompt wording alone did not fix doc-b0c06da93841: the 8B answered CH both in the main read and in the re-ask
+  over the old lines. With the narrower lines it answers IT. The answer is still kept only if it matches the prefix.
+- tests/test_checks.py: one test (re-ask shows only the prefixed lines). make test 148 passed, make lint clean.
+
+Train 400 (make score ONLY_SUBMITTED=true), each from a fresh copy of its explore/out/robust/cache/<set>,
+compared to explore/out/iban_check/train_<set>/pred.csv (the sub-v23 answers):
+  baseline (best400)  1.0000 (was 0.9999). Changed: doc-67864aea62b2 issued_on 2025-08-14 -> 2025-08-23,
+                      doc-b0c06da93841 country CH -> IT. Nothing else, 0 decisions.
+  ocr_a100_base       1.0000. Same 2 fixes. Format only (scorer ignores spaces and case, score unchanged):
+                      doc-5aa970ee5d6d city 'Imerick' -> 'imerick'; doc-d96d343ea3a3 IBAN spaces added.
+  ocr_a100_retry      1.0000. Same 2 fixes, nothing else.
+  ocr_a100_spec       1.0000. Same 2 fixes; doc-d96d343ea3a3 IBAN spaces added (format only).
+  ocr_h200            1.0000. Same 2 fixes; doc-d96d343ea3a3 IBAN spaces removed (format only).
+  0 decisions changed on any set. Verdict: KEEP.
+
+Test 200 (sub-v23 inputs: ocr_lighton/test4, upload_sub-v23 second texts and QR, cache copy of iban_check test_v23),
+vs upload_sub-v23/submission.csv, counts only:
+  invoices with any field changed: 3 (2 beyond whitespace/case), decisions changed: 2.
+  CSV: explore/out/datefix/submission_datefix_test.csv (upload candidate; not uploaded).
+
+Gateway calls: 1,163 (probe 6, train baseline 411, other train sets 133 + 116 + 136 + 154, test 207).
+The main read prompt changed, so every new text needs one new read; texts the other sets share with baseline reused
+its answers. 2 of the baseline calls were avoidable (a relative --reuse path, fixed).
+
+Rerun: explore/datefix/run.py (one set), explore/datefix/train_others.sh, explore/datefix/count_changes.py.
+Caches: explore/out/datefix/cache/<run>.

@@ -1,0 +1,6 @@
+best: 400 texts, presence 3769/3789
+h200_vfp8: 400 texts, 331 differ from best, presence 3766/3789, lost 3, gained 0, mean chars 4202
+   lost doc-556c87eec7cd reference
+   lost doc-6ffc955c4745 issuer_name
+   lost doc-b5dfda7822e5 issuer_name
+h200_ofp8: 400 texts, 308 differ from best, presence 3769/3789, lost 0, gained 0, mean chars 4288

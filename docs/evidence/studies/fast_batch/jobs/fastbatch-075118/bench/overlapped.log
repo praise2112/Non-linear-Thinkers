@@ -1,0 +1,33 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+No files matched allow_patterns=['jobs/fastbatch-075118/pdfs/*'].
+
+
+Downloading bytes:           |  0.00B            
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+Fetching 0 files: 0it [00:00, ?it/s]
+Fetching 0 files: 0it [00:00, ?it/s]
+
+
+Download complete:           |  0.00B            
+
+Reconstruction complete: |          |  0.00B /  0.00B                         ✓ Downloaded
+  path: /work
+
+Download complete:           |  0.00B            
+
+Reconstruction complete: |          |  0.00B /  0.00B            
+pdfs=400 pages=803 gpu=NVIDIA A100-SXM4-80GB
+triton_cache=triton_cache/NVIDIA_A100-SXM4-80GB.tar
+ocr_server_ready_seconds=144
+second_ocr_install_wait_seconds=144
+second_ocr_workers=2 free_mib=14426
+second_ocr_seconds=267
+ocr_seconds=675
+all_seconds=675
+Found 1,206 files to upload
+Uploading... 768/1,206 files checked, 0/0 uploaded (0.00B transferred), 0 committed in 0 commit(s)
+Upload completed in 5 commits.
+✓ Uploaded
+  url: https://huggingface.co/datasets/<hf-user>/invoice-ocr-bench/commit/9a5e304dc9a03f7a86b84b978d1539f2289c6644

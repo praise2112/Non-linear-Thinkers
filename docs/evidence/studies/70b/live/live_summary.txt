@@ -1,0 +1,3 @@
+8b: 20 invoices, median 2.1s, p90 3.3s, max 4.2s, 3.35 calls/invoice, tokens in/out per invoice 5677/415
+70bm: 20 invoices, median 8.3s, p90 10.0s, max 12.2s, 2.15 calls/invoice, tokens in/out per invoice 3691/376
+70btm: 19 invoices, median 5.7s, p90 6.9s, max 8.3s, 2.16 calls/invoice, tokens in/out per invoice 3720/375

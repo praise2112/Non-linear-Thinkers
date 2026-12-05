@@ -1,0 +1,20 @@
+1796453491 0 gpu=NVIDIA A100-SXM4-80GB nproc=96 cpu.max=1200000 100000
+1796453572 81 setup done pdfs=400
+1796453581 90 paddle warm-up done
+1796453581 90 paddle_w4 start
+1796453708 217 paddle_w4 status=0 seconds=127
+1796453708 217 paddle_w2 start
+1796453925 434 paddle_w2 status=0 seconds=217
+1796453925 434 paddle_w8 start
+1796454016 525 paddle_w8 status=0 seconds=91
+1796454016 525 paddle_w4_rec16 start
+1796454152 661 paddle_w4_rec16 status=0 seconds=136
+1796454161 670 overlapped start
+1796454855 1364 overlapped status=0
+1796454857 1366 lighton_alone start
+1796454937 1446 lighton_alone ready_seconds=80
+1796455379 1888 lighton_alone status=0 seconds=522 texts=400
+1796455384 1893 bi_run1 start
+1796455443 1952 bi_run1 ready_seconds=59
+1796455443 1952 bi_run1 status=1 seconds=59 texts=0
+1796455446 1955 bench done

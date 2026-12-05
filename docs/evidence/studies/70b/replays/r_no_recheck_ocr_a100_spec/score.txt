@@ -1,0 +1,3 @@
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999

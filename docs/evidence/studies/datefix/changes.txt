@@ -1,0 +1,19 @@
+train_baseline vs iban_check/train_baseline:
+invoices 400, with any field changed 2, decisions changed 0
+fields: ['doc-67864aea62b2', 'doc-b0c06da93841'] decisions: []
+
+train_ocr_a100_base vs iban_check/train_ocr_a100_base:
+invoices 400, with any field changed 4, decisions changed 0
+fields: ['doc-5aa970ee5d6d', 'doc-67864aea62b2', 'doc-b0c06da93841', 'doc-d96d343ea3a3'] decisions: []
+
+train_ocr_a100_retry vs iban_check/train_ocr_a100_retry:
+invoices 400, with any field changed 2, decisions changed 0
+fields: ['doc-67864aea62b2', 'doc-b0c06da93841'] decisions: []
+
+train_ocr_a100_spec vs iban_check/train_ocr_a100_spec:
+invoices 400, with any field changed 3, decisions changed 0
+fields: ['doc-67864aea62b2', 'doc-b0c06da93841', 'doc-d96d343ea3a3'] decisions: []
+
+train_ocr_h200 vs iban_check/train_ocr_h200:
+invoices 400, with any field changed 3, decisions changed 0
+fields: ['doc-67864aea62b2', 'doc-b0c06da93841', 'doc-d96d343ea3a3'] decisions: []

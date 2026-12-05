@@ -1,0 +1,3 @@
+sub100_bf16.csv: 100 invoices, leaderboard 0.9996, extraction 0.9996, classification 1.0000
+sub100_fp8_after_fix.csv: 100 invoices, leaderboard 0.9996, extraction 0.9996, classification 1.0000
+sub100_fp8_before_fix.csv: 100 invoices, leaderboard 0.9985, extraction 0.9985, classification 1.0000

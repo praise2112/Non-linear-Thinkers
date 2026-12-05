@@ -1,0 +1,32 @@
+best: 400 texts, presence 3769/3789
+conc64_tuned_nopool: 399 texts, 130 differ from best, presence 3759/3789, lost 10, gained 0, mean chars 4200
+   lost doc-46ec8a948399 city
+   lost doc-46ec8a948399 iban
+   lost doc-46ec8a948399 issuer_name
+   lost doc-46ec8a948399 number
+   lost doc-46ec8a948399 reference
+   lost doc-46ec8a948399 street
+   lost doc-46ec8a948399 subtotal
+   lost doc-46ec8a948399 total
+   lost doc-46ec8a948399 uid
+   lost doc-46ec8a948399 zip
+w4a16_conc64_tuned: 398 texts, 367 differ from best, presence 3752/3789, lost 18, gained 1, mean chars 4339
+   lost doc-ca8ea2af4923 city
+   lost doc-ca8ea2af4923 iban
+   lost doc-ca8ea2af4923 number
+   lost doc-ca8ea2af4923 reference
+   lost doc-ca8ea2af4923 street
+   lost doc-ca8ea2af4923 subtotal
+   lost doc-ca8ea2af4923 total
+   lost doc-ca8ea2af4923 uid
+   lost doc-ca8ea2af4923 zip
+   lost doc-cb309a77891f city
+   lost doc-cb309a77891f iban
+   lost doc-cb309a77891f issuer_name
+   lost doc-cb309a77891f number
+   lost doc-cb309a77891f street
+   lost doc-cb309a77891f subtotal
+   lost doc-cb309a77891f total
+   lost doc-cb309a77891f uid
+   lost doc-cb309a77891f zip
+   gained doc-d7ab90382ed3 issuer_name

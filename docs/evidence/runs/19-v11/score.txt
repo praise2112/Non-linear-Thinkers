@@ -1,0 +1,4 @@
+bench80.csv: 80 invoices, leaderboard 0.9961, extraction 0.9961, classification 1.0000
+fresh201.csv: 201 invoices, leaderboard 0.9855, extraction 0.9916, classification 0.9938
+heldout119.csv: 119 invoices, leaderboard 0.9938, extraction 0.9938, classification 1.0000
+train400.csv: 400 invoices, leaderboard 0.9902, extraction 0.9931, classification 0.9970

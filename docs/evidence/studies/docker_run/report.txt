@@ -1,0 +1,48 @@
+Docker image end to end on a cloud GPU (praise/deploy a9e56dd), 5 Dec 2026
+
+Result: the image ran the whole pipeline on the 400 train PDFs on an HF Job (A100) and scored
+train 0.9999 (extraction 0.9999, classification 1.0000), 400 of 400 invoices.
+
+Registry
+- HF Jobs takes a public image (Docker Hub, ghcr.io, public cr.hf.co) or a Space image
+  (hf.co/spaces/...). The jobs API has no field for registry credentials (huggingface_hub 2.5.0
+  _jobs_api.py sends only dockerImage or spaceId), and the docs only promise public images.
+- GHCR private: ruled out. No way to pass credentials to Jobs, and the gh token has no write:packages.
+- Private cr.hf.co Container Repo: ruled out for now. Container publishing is not enabled on the
+  account (API 403), and the Jobs docs mention only public Container Repos.
+- Used: private Docker Space <hf-user>/invoice-pipeline-image. The docs name this as the way to
+  run a private image. HF builds the Dockerfile from the Space repo (the Dockerfile, pyproject.toml,
+  uv.lock, README.md with a Space header, utils/ and src/ from a9e56dd, no secrets) and the job pulls the build.
+  Non-PRO accounts cannot host Docker Spaces on free cpu-basic, so it was created on cpu-upgrade
+  ($0.03/h) and paused once the job had pulled the image.
+
+Privacy proof (API checks)
+- Before upload: hf spaces info -> private=True; anonymous GET /api/spaces/... -> 401.
+- After upload and build: private=True, anonymous 401.
+- After the job: Space private=True (PAUSED), anonymous 401; dataset <hf-user>/invoice-ocr-bench
+  private=True, anonymous 401.
+- PDFs, elsinore.sqlite and outputs went only through the private dataset (jobs/docker-20261205-080027/).
+
+Image size
+- Local build from explore/wt_deploy (a9e56dd): invoice-pipeline:a9e56dd, 33.1 GB
+  (33,148,591,608 bytes); the vllm/vllm-openai:v0.34.0 base alone is 25.7 GB.
+- Space build: about 9 min queue to push. Job image pull: 54 s (created 07:00:30, started 07:01:24 UTC).
+
+Job
+- id 6b13b68edccc34da94518790 (name docker-20261205-080027), a100-large, timeout 34m,
+  image hf.co/spaces/<hf-user>/invoice-pipeline-image, command = docker_predict.sh
+  (the same entry point as make predict-docker) after downloading the PDFs and records.
+- Secrets: HF_TOKEN, LLM_NAME (apertus-v1-5-8b), LLM_BASE_URL, LLM_API_KEY (values read from .env, never printed).
+- Launcher: explore/docker_run/launch.sh. Logs: hf_job.log, job.log. Outputs: submission.csv,
+  submission.reasons.jsonl.
+
+Timings (job log, cold caches: models downloaded, no OCR or Apertus cache)
+- ocr_seconds=675 (LightOnOCR-3-4B: model download, vLLM start, 400 invoices)
+- second_ocr_seconds=222 (PP-OCRv6 on the GPU)
+- apertus_seconds=173 (Apertus 8B through the gateway, empty answer cache)
+- Job run time 19 min 17 s (07:01:24 -> 07:20:41 UTC); 20 min 11 s from creation.
+
+Spend
+- Job: 20.2 min x $2.50/h = about $0.84 (at most; $0.80 counted from the start).
+- Space: cpu-upgrade for about 10 min = about $0.01.
+- Total: about $0.85 of the $1.50 budget.

@@ -1,0 +1,54 @@
+Hint: A new version of huggingface_hub (2.6.0) is available! You are using version 2.4.0.
+To update, run: hf update
+Hint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.
+/work
+/work/dl
+gpu=NVIDIA H200 cpus=224
+triton_cache=triton_cache/NVIDIA_H200.tar
+server_started_at=8
+pipeline_import_seconds=0.68
+driver_started_at=9
+[timing] starting the PP-OCRv6 worker
+[timing] server healthy after 92s of driver time
+[timing] warm-up lighton+qr doc-26a020f115d1: 4.09s
+[timing] warm-up lighton+qr doc-b2f9ae886f16: 2.93s
+[timing] warm-up lighton+qr doc-294a170b2462: 1.94s
+[timing] warm-up lighton+qr doc-8b01ac45002e: 2.70s
+[timing] warm-up lighton+qr doc-2176af276782: 3.89s
+[timing] paddle worker ready after 3.3s
+[timing] warm-up paddle doc-26a020f115d1: 0.921s
+[timing] warm-up paddle doc-b2f9ae886f16: 0.406s
+[timing] warm-up paddle doc-294a170b2462: 0.580s
+[timing] warm-up paddle doc-8b01ac45002e: 0.533s
+[timing] warm-up paddle doc-2176af276782: 1.084s
+wrote 1 predictions to /work/jobs/timing-010603/out/apertus/doc-e7efd43bd13d.csv and reasons to /work/jobs/timing-010603/out/apertus/doc-e7efd43bd13d.reasons.jsonl
+apertus-v1-5-8b: 3 gateway calls, 5728 tokens (cache hits are free)
+[timing] {"id": "doc-e7efd43bd13d", "pages": 2, "lighton": 2.841480820905417, "qr": 0.16086081601679325, "paddle": 0.633, "ocr_wall": 3.002371571958065, "pipeline_status": 0, "apertus": 2.7736721781548113, "total": 5.776045317994431, "sequential_sum": 6.409013815077022, "gateway_calls": 3, "decision": "not_pay"}
+wrote 1 predictions to /work/jobs/timing-010603/out/apertus/doc-7818716523f3.csv and reasons to /work/jobs/timing-010603/out/apertus/doc-7818716523f3.reasons.jsonl
+apertus-v1-5-8b: 3 gateway calls, 4675 tokens (cache hits are free)
+[timing] {"id": "doc-7818716523f3", "pages": 2, "lighton": 2.185094171902165, "qr": 0.2798429250251502, "paddle": 0.562, "ocr_wall": 2.4649567510932684, "pipeline_status": 0, "apertus": 2.4949843210633844, "total": 4.959942359942943, "sequential_sum": 5.5219214179907, "gateway_calls": 3, "decision": "not_pay"}
+wrote 1 predictions to /work/jobs/timing-010603/out/apertus/doc-cc548f2da82c.csv and reasons to /work/jobs/timing-010603/out/apertus/doc-cc548f2da82c.reasons.jsonl
+apertus-v1-5-8b: 3 gateway calls, 5853 tokens (cache hits are free)
+[timing] {"id": "doc-cc548f2da82c", "pages": 2, "lighton": 3.0490411820355803, "qr": 0.27042325399816036, "paddle": 0.728, "ocr_wall": 3.31948222219944, "pipeline_status": 0, "apertus": 2.283344677882269, "total": 5.602827909169719, "sequential_sum": 6.330809113916009, "gateway_calls": 3, "decision": "pay"}
+wrote 1 predictions to /work/jobs/timing-010603/out/apertus/doc-f1d6a6eeff9c.csv and reasons to /work/jobs/timing-010603/out/apertus/doc-f1d6a6eeff9c.reasons.jsonl
+apertus-v1-5-8b: 3 gateway calls, 6354 tokens (cache hits are free)
+[timing] {"id": "doc-f1d6a6eeff9c", "pages": 2, "lighton": 2.9133743999991566, "qr": 0.4483182050753385, "paddle": 0.801, "ocr_wall": 3.361710513010621, "pipeline_status": 0, "apertus": 2.044907441129908, "total": 5.406619357177988, "sequential_sum": 6.207600046204403, "gateway_calls": 3, "decision": "not_pay"}
+wrote 1 predictions to /work/jobs/timing-010603/out/apertus/doc-7d0885299410.csv and reasons to /work/jobs/timing-010603/out/apertus/doc-7d0885299410.reasons.jsonl
+apertus-v1-5-8b: 3 gateway calls, 4453 tokens (cache hits are free)
+[timing] {"id": "doc-7d0885299410", "pages": 2, "lighton": 2.2269523760769516, "qr": 0.27080917288549244, "paddle": 0.563, "ocr_wall": 2.4977809090632945, "pipeline_status": 0, "apertus": 2.3929899600334466, "total": 4.890771821141243, "sequential_sum": 5.45375150899589, "gateway_calls": 3, "decision": "not_pay"}
+[timing] 5 timed invoices, 15 gateway requests
+[timing] lighton         median   2.84s  min   2.19s  max   3.05s
+[timing] paddle          median   0.63s  min   0.56s  max   0.80s
+[timing] qr              median   0.27s  min   0.16s  max   0.45s
+[timing] ocr_wall        median   3.00s  min   2.46s  max   3.36s
+[timing] apertus         median   2.39s  min   2.04s  max   2.77s
+[timing] total           median   5.41s  min   4.89s  max   5.78s
+[timing] sequential_sum  median   6.21s  min   5.45s  max   6.41s
+driver_status=0 driver_ended_at=147
+(APIServer pid=550) INFO 12-05 00:08:17 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 2.94, Accepted throughput: 324.87 tokens/s, Drafted throughput: 1341.47 tokens/s, Accepted: 3249 tokens, Drafted: 13416 tokens, Per-position acceptance rate: 0.379, 0.317, 0.277, 0.237, 0.215, 0.200, 0.166, 0.145, Avg Draft acceptance rate: 24.2%
+(APIServer pid=550) INFO 12-05 00:08:27 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 2.40, Accepted throughput: 172.59 tokens/s, Drafted throughput: 985.53 tokens/s, Accepted: 1726 tokens, Drafted: 9856 tokens, Per-position acceptance rate: 0.291, 0.235, 0.203, 0.173, 0.153, 0.136, 0.113, 0.098, Avg Draft acceptance rate: 17.5%
+(APIServer pid=550) INFO 12-05 00:08:37 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 2.72, Accepted throughput: 261.87 tokens/s, Drafted throughput: 1219.07 tokens/s, Accepted: 2619 tokens, Drafted: 12192 tokens, Per-position acceptance rate: 0.350, 0.274, 0.247, 0.218, 0.194, 0.176, 0.149, 0.111, Avg Draft acceptance rate: 21.5%
+Found 57 files to upload
+Uploading... 57/57 files checked, 0/0 uploaded (0.00B transferred), 0 committed in 0 commit(s)
+https://huggingface.co/datasets/<hf-user>/invoice-ocr-bench/commit/d040c9133f8f738796932334b0f1174b8a59acd2
+Hint: If the job is still running, use `hf jobs logs -f 6b13556fdccc34da9450032f` to stream new logs until it completes.

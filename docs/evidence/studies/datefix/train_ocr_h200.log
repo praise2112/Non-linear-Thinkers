@@ -1,0 +1,6 @@
+wrote 400 predictions to explore/out/datefix/train_ocr_h200/pred.csv and reasons to explore/out/datefix/train_ocr_h200/pred.reasons.jsonl
+apertus-v1-5-8b: 154 gateway calls, 483118 tokens (cache hits are free)
+calls: {'reuse_copies': 258, 'gateway_requests': 154}
+Extraction score: 1.0000
+Classification score: 1.0000
+Leaderboard score (their product): 1.0000

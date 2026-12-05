@@ -1,0 +1,2 @@
+70b inject: counts: {"base_cache_copies": 0, "gateway_requests": 31, "lookups": 31, "calls_incl_fallback": 31, "wall_seconds": 21.2, "skipped_totals": 0}
+70b inject_exposed: counts: {"base_cache_copies": 0, "gateway_requests": 48, "lookups": 48, "calls_incl_fallback": 48, "wall_seconds": 31.2, "skipped_totals": 0}

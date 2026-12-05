@@ -1,0 +1,11 @@
+invoices 200, Apertus calls 661, per invoice 3.31, gateway calls 0 (cache only)
+  totals read         200
+  fields read         200
+  decision            200
+  re-ask               45
+  totals re-check      15
+  JSON repair retry     1
+re-asks on 37 invoices, totals re-check on 15
+calls per invoice: 3: 149 invoices, 4: 42 invoices, 5: 8 invoices, 6: 1 invoices
+characters per invoice: sent 16053, received 818
+output CSV vs runs/53-sub-v23/test_submission.csv: byte-identical, sha256 58c0a511e5098a9d

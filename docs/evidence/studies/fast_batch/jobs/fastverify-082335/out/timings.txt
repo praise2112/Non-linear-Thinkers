@@ -1,0 +1,6 @@
+pdfs=400 pages=803 gpu=NVIDIA A100-SXM4-80GB
+triton_cache=triton_cache/NVIDIA_A100-SXM4-80GB.tar
+ocr_seconds=585
+second_ocr_install_wait_seconds=585
+second_ocr_seconds=92 second_ocr_workers=8 free_mib=81153
+all_seconds=677

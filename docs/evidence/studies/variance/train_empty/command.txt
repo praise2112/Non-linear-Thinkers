@@ -1,0 +1,1 @@
+explore/wt_deploy/.venv/bin/python -m invoice_pipeline --text-dir explore/out/fastocr/best400 --second-text-dir explore/out/submissions/upload_sub-v23/second_ocr_train --qr-dir explore/out/submissions/upload_sub-v23/qr_train --out explore/out/variance/train_empty/pred.csv --cache-dir explore/out/variance/train_empty/cache --workers 8 --ids data/train.csv

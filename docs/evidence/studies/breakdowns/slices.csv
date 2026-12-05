@@ -1,0 +1,49 @@
+trait,value,run,invoices,leaderboard,extraction,classification,wrong_decisions,field_misses
+all,all,blind f201,201,0.9761,0.9904,0.9855,3,21
+capture,digital,blind f201,22,0.9948,0.9948,1.0,0,1
+capture,flat scan,blind f201,113,0.9805,0.9875,0.993,1,14
+capture,photo,blind f201,66,0.9632,0.9941,0.969,2,6
+language,DE,blind f201,43,0.9919,0.9919,1.0,0,3
+language,EN,blind f201,83,0.9925,0.9925,1.0,0,8
+language,FR,blind f201,32,0.9887,0.9887,1.0,0,4
+language,IT,blind f201,43,0.9187,0.9862,0.9315,3,6
+currency,CHF,blind f201,140,0.9803,0.9923,0.988,2,12
+currency,EUR,blind f201,61,0.9657,0.9863,0.9792,1,9
+pages,1,blind f201,28,0.8936,0.9876,0.9048,2,3
+pages,2,blind f201,142,0.985,0.9907,0.9942,1,14
+pages,3,blind f201,30,0.9913,0.9913,1.0,0,4
+pages,4,blind f201,1,1.0,1.0,1.0,0,0
+vendor_in_bench80,False,blind f201,116,0.9675,0.9877,0.9795,2,15
+vendor_in_bench80,True,blind f201,85,0.9815,0.9942,0.9872,1,6
+all,all,final f201,201,1.0,1.0,1.0,0,0
+capture,digital,final f201,22,1.0,1.0,1.0,0,0
+capture,flat scan,final f201,113,1.0,1.0,1.0,0,0
+capture,photo,final f201,66,1.0,1.0,1.0,0,0
+language,DE,final f201,43,1.0,1.0,1.0,0,0
+language,EN,final f201,83,1.0,1.0,1.0,0,0
+language,FR,final f201,32,1.0,1.0,1.0,0,0
+language,IT,final f201,43,1.0,1.0,1.0,0,0
+currency,CHF,final f201,140,1.0,1.0,1.0,0,0
+currency,EUR,final f201,61,1.0,1.0,1.0,0,0
+pages,1,final f201,28,1.0,1.0,1.0,0,0
+pages,2,final f201,142,1.0,1.0,1.0,0,0
+pages,3,final f201,30,1.0,1.0,1.0,0,0
+pages,4,final f201,1,1.0,1.0,1.0,0,0
+vendor_in_bench80,False,final f201,116,1.0,1.0,1.0,0,0
+vendor_in_bench80,True,final f201,85,1.0,1.0,1.0,0,0
+all,all,final t400,400,0.9999,0.9999,1.0,0,2
+capture,digital,final t400,42,1.0,1.0,1.0,0,0
+capture,flat scan,final t400,197,0.9998,0.9998,1.0,0,1
+capture,photo,final t400,161,0.9999,0.9999,1.0,0,1
+language,DE,final t400,91,0.9996,0.9996,1.0,0,1
+language,EN,final t400,155,1.0,1.0,1.0,0,0
+language,FR,final t400,65,1.0,1.0,1.0,0,0
+language,IT,final t400,89,0.9998,0.9998,1.0,0,1
+currency,CHF,final t400,285,0.9999,0.9999,1.0,0,1
+currency,EUR,final t400,115,0.9999,0.9999,1.0,0,1
+pages,1,final t400,55,1.0,1.0,1.0,0,0
+pages,2,final t400,289,0.9999,0.9999,1.0,0,1
+pages,3,final t400,54,1.0,1.0,1.0,0,0
+pages,4,final t400,2,0.9923,0.9923,1.0,0,1
+vendor_in_bench80,False,final t400,181,0.9999,0.9999,1.0,0,1
+vendor_in_bench80,True,final t400,219,0.9998,0.9998,1.0,0,1

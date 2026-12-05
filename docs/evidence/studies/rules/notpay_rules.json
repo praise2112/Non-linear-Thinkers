@@ -1,0 +1,140 @@
+{
+ "fires": {
+  "uid_unknown (only rule firing) | not_pay": 50,
+  "uid_unknown | not_pay": 87,
+  "blacklisted | not_pay": 37,
+  "blacklisted: name | not_pay": 13,
+  "missing_field (only rule firing) | not_pay": 71,
+  "missing_field | not_pay": 71,
+  "missing_field: issuer UID | not_pay": 29,
+  "missing_field: invoice number | not_pay": 8,
+  "sums_wrong without second_read | not_pay": 25,
+  "sums_wrong without reported_amounts | not_pay": 24,
+  "sums_wrong without zero_rate_base | not_pay": 25,
+  "sums_wrong without rate_tenfold | not_pay": 25,
+  "sums_wrong (only rule firing) | not_pay": 25,
+  "sums_wrong | not_pay": 25,
+  "sums_wrong: subtotal + VAT vs total | not_pay": 25,
+  "already_paid (only rule firing) | not_pay": 31,
+  "already_paid | not_pay": 31,
+  "missing_field: total | not_pay": 14,
+  "sums_wrong: VAT bases vs subtotal | not_pay": 6,
+  "iban_mismatch (only rule firing) | not_pay": 8,
+  "iban_mismatch | not_pay": 10,
+  "iban_checksum (only rule firing) | not_pay": 8,
+  "iban_checksum | not_pay": 10,
+  "blacklisted: UID | not_pay": 13,
+  "missing_field: IBAN | not_pay": 20,
+  "blacklisted: IBAN | not_pay": 11,
+  "sums_wrong: first read only, dropped by the 70B re-read | pay": 1,
+  "sums_wrong without second_read | pay": 1,
+  "decision flips without second_read | pay": 1,
+  "sums_wrong: VAT line | not_pay": 6,
+  "decision flips without reported_amounts | not_pay": 1
+ },
+ "pay_gaps_top": [
+  [
+   0.01,
+   "doc-ee98fd82c467",
+   false
+  ],
+  [
+   0.01,
+   "doc-d5c0af6a6540",
+   false
+  ],
+  [
+   0.01,
+   "doc-bae810562eb7",
+   false
+  ],
+  [
+   0.01,
+   "doc-702acac1c1f8",
+   false
+  ],
+  [
+   0.01,
+   "doc-6ffc955c4745",
+   false
+  ],
+  [
+   0.01,
+   "doc-1f2efff6a02d",
+   false
+  ],
+  [
+   0.0,
+   "doc-feede40a8de4",
+   false
+  ],
+  [
+   0.0,
+   "doc-fdfd8b5ae48a",
+   false
+  ],
+  [
+   0.0,
+   "doc-fdf0390bae2b",
+   false
+  ],
+  [
+   0.0,
+   "doc-fa7cd3de6081",
+   false
+  ]
+ ],
+ "flagged_gaps_bottom": [
+  [
+   0.36,
+   "doc-ea09f87329a1",
+   true
+  ],
+  [
+   6.38,
+   "doc-387fadd09cf4",
+   true
+  ],
+  [
+   99.0,
+   "doc-15407651d6ed",
+   true
+  ],
+  [
+   107.28,
+   "doc-77308ab76207",
+   true
+  ],
+  [
+   240.0,
+   "doc-c661893637a1",
+   true
+  ],
+  [
+   268.35,
+   "doc-97292bd6e4d1",
+   true
+  ],
+  [
+   271.16,
+   "doc-77aa6dee1c0c",
+   true
+  ],
+  [
+   319.62,
+   "doc-c812d07eb6b8",
+   true
+  ],
+  [
+   950.0,
+   "doc-c2ed931db399",
+   true
+  ],
+  [
+   1008.0,
+   "doc-2dd0c8d16ed9",
+   true
+  ]
+ ],
+ "misses": []
+}

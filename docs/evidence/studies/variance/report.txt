@@ -1,0 +1,95 @@
+How much does the sub-v23 submission change when it is rerun?
+Run 5 Dec on praise/deploy a9e56dd (same answers as sub-v23 ff4dec6). Test results are counts; the only test ids
+named are those of changed invoices.
+
+ANSWER
+- With the shipped Apertus cache, a rerun gives submission.csv byte-identical to the upload, with 0 gateway calls.
+  Checked on the sub-v23 code itself in a fresh export with no network.
+- With an empty cache (live gateway, apertus-v1-5-8b, temperature 0), two test reruns gave the same CSV as each
+  other, and both differ from the upload in one field of one invoice: the spaces inside an IBAN
+  (doc-925207d920f1). Scoring removes IBAN spaces, so the score is the same. 0 decisions changed.
+- Train 400 with an empty cache: 0.9999 (extraction 0.9999, classification 1.0), CSV byte-identical to the
+  sub-v23 train CSV (same rows as runs/v23_qr/train400.csv, byte-identical to robust/baseline/pred.csv).
+- Earlier fresh LightOn runs of test (no new OCR run): 59 and 66 of 200 texts differ; with sub-v23 code they move
+  0 and 1 field respectively, 0 decisions.
+
+INPUTS OF SUB-V23 (confirmed by the byte-identical replay)
+- LightOn text: explore/out/ocr_lighton/test4 (same files as hf_bench/outputs/test_lighton4).
+  Not explore/out/ocr_test: that folder is the Tesseract text of the test survey; it differs on all 200.
+- Second text: upload_sub-v23/second_ocr_test (compose_second_ocr.py on data/test + ocr_bakeoff/paddle_v6_test
+  reproduces it exactly: 18 text-layer, 182 PP-OCRv6).
+- QR: upload_sub-v23/qr_test. Apertus answers: upload_sub-v23/apertus_cache.tar.gz (11,091 answers, 8B and older 70B).
+
+A. APERTUS VARIANCE (empty cache, exact sub-v23 inputs)
+run            calls  CSV vs upload                                     decisions  answers that differ from the cached ones
+test_empty_1    656   1 invoice, 1 field (payment.iban, spaces only)     0          33 of 653 shared requests
+test_empty_2    656   same 1 invoice, same field; CSV = test_empty_1     0          31 of 654
+train_empty    1274   0 fields (vs sub-v23 train CSV); 0.9999            0          63 of 1273 (vs robust/cache/baseline)
+test_empty_2 vs test_empty_1: 29 of 654 answers differ, CSVs byte-identical.
+- So about 5% of 8B answers change between calls at temperature 0. Most are the written decision reason
+  (19, 21, 34 of the changed answers); the decision itself never changed. The rest are read values (UID, VAT
+  rate, total, subtotal, reference, IBAN...) that the code checks then reject or that end in the same field.
+  Only one read change reached a CSV: the IBAN on doc-925207d920f1 came back with its spaces removed in both
+  live runs, while the cached upload answer kept them.
+- Every live answer came from apertus-v1-5-8b (served_model field).
+
+B. REPLAY CHECK (the reviewer's recipe)
+Done in a scratch export of tag sub-v23 (git archive), data/ linked, `uv sync`, the pipeline run under
+`unshare -rn` (no network at all) and LLM_* set to dummy values except the model name:
+    git clone https://github.com/praise2112/Non-linear-Thinkers && cd Non-linear-Thinkers
+    git checkout sub-v23                        # ff4dec6 = praise/best
+    make install                                # uv sync
+    make download-data                          # data/test/*.pdf, data/elsinore.sqlite
+    mkdir -p .cache/ocr .cache/qr
+    cp -r <LightOn test texts> .cache/ocr/test          # explore/out/ocr_lighton/test4
+    cp -r <upload>/second_ocr_test .cache/ocr/test_paddle
+    cp -r <upload>/qr_test .cache/qr/test
+    tar xzf <upload>/apertus_cache.tar.gz --strip-components=1   # -> .cache/apertus/
+    LLM_NAME=apertus-v1-5-8b LLM_BASE_URL=http://unused LLM_API_KEY=unused \
+      uv run python -m invoice_pipeline --text-dir .cache/ocr/test \
+      --second-text-dir .cache/ocr/test_paddle --qr-dir .cache/qr/test --out submission.csv
+    sha256sum submission.csv   # 58c0a511e5098a9decc1d05316ccdf9b0201154991f62a3ebe47c7aa05d6ee14
+Result: "apertus-v1-5-8b: 0 gateway calls", submission.csv byte-identical to upload_sub-v23/submission.csv.
+The same replay with the praise/deploy code (explore/variance/run.py replay ... --offline) is also identical.
+Not tested: the clone from GitHub and the Kaggle download themselves (the tag sub-v23 is on GitHub at ff4dec6).
+Points for the recipe:
+- The upload folder does not hold the LightOn test texts. Without explore/out/ocr_lighton/test4 a reviewer
+  must rerun OCR, and then gets the result of part C, not the upload byte for byte. Ship test4 with the cache.
+- LLM_NAME must be exactly apertus-v1-5-8b: the model name is part of every cache key. URL and key can be
+  anything, but must be set (the client reads them at start).
+- The pipeline loads a .env found by walking up from its own source folder, and that .env wins over the shell.
+  Setting LLM_BASE_URL to a dead address does not make a run offline if a .env with the real URL sits in or
+  above the checkout. Use a network-less run (unshare -rn) or check the "0 gateway calls" line.
+
+C. FRESH OCR VARIANCE ON TEST (earlier runs, no new HF job)
+Two earlier fresh LightOn 4B runs of the 200 test PDFs exist, both from the repo path on HF Jobs:
+run                                   texts differing from test4   after collapsing whitespace
+ocr1: repo/.cache/ocr/test (4 Dec 18:18)      59                    54
+ocr2: repo/.cache/ocr/test_fastjob (19:45)    66                    62
+(ocr1 vs ocr2: 67 differ.) Their PP-OCRv6 texts are identical to each other and differ from paddle_v6_test on 32;
+after composing with the text layer, 29 second texts differ from the upload's.
+Pipeline at deploy code, Apertus answers seeded from the upload cache (so only OCR varies; 10 new gateway calls):
+run             inputs changed                          CSV vs upload                        decisions
+ocr1_lighton    LightOn text only                       0 fields                             0
+ocr1_full       LightOn + composed fresh second text    0 fields                             0
+ocr2_lighton    LightOn text only                       1 invoice, number (doc-579fbe278573) 0
+ocr2_full       LightOn + composed fresh second text    same 1 field                         0
+Old CSVs agree: runs/repo_path_test_v17/test.csv (ocr1 texts, v17 code) = runs/v17_number/test.csv, 0 fields;
+runs/fastjob_test/test.csv (ocr2 texts) differs from v18 in the same number field.
+- Correction for the technical report: "a second test run changed 59 of 200 texts and one field" joins two runs.
+  The 59-text run changes 0 fields; the run that changes one field (the invoice number) changed 66 texts.
+
+CALLS SPENT: about 3,230 gateway calls. 2,586 for part A, 10 for part C, and 630 lost on a first replay attempt that
+used the wrong text folder (ocr_test) and reached the gateway because the workspace .env overrode the dead URL.
+Those 630 answers went into a throwaway copy of the cache, which was deleted; the replay was redone from a fresh copy.
+
+FILES (explore/out/variance/)
+test_empty_1/, test_empty_2/, train_empty/   pred.csv, reasons, own cache, run.log, command.txt (train: score.txt)
+replay/ + replay_cache/        offline replay from the unpacked upload cache
+recipe/submission.csv          output of the reviewer recipe on the sub-v23 export
+ocr1_*/, ocr2_*/, ocr_cache1/2/ part C runs and their seeded caches; inputs/ holds the composed second texts
+Scripts: explore/variance/run.py (one run, fresh or given cache, --offline), compare.py (CSV diff counts),
+cache_diff.py (answer-by-answer cache diff), explore/out/variance/ocr_runs.sh (part C).
+Rerun A: uv run python explore/variance/run.py <new name> --text-dir explore/out/ocr_lighton/test4 \
+  --second-text-dir explore/out/submissions/upload_sub-v23/second_ocr_test --qr-dir explore/out/submissions/upload_sub-v23/qr_test
+  (train: --text-dir explore/out/fastocr/best400, second_ocr_train, qr_train, --ids data/train.csv)

@@ -1,0 +1,155 @@
+pipeline,invoice,model,kind,format,seconds,finish,chars_in,chars_out,chars_reasoning,prompt_tokens,completion_tokens
+v22,doc-09345f5587e4,8B,totals read,json_schema,5.733,stop,4475.0,260.0,0.0,1729.0,126.0
+v22,doc-09345f5587e4,8B,fields read,json_schema,9.255,stop,5847.0,434.0,0.0,2092.0,212.0
+v22,doc-09345f5587e4,8B,decision,json_schema,1.187,stop,1174.0,73.0,0.0,388.0,24.0
+v22,doc-0ce75806c1ff,8B,totals read,json_schema,4.065,stop,4950.0,271.0,0.0,1973.0,141.0
+v22,doc-0ce75806c1ff,8B,fields read,json_schema,5.236,stop,6322.0,479.0,0.0,2336.0,254.0
+v22,doc-0ce75806c1ff,8B,number re-ask,json_schema,2.036,stop,506.0,16.0,0.0,137.0,6.0
+v22,doc-0ce75806c1ff,8B,decision,json_schema,1.415,stop,1225.0,77.0,0.0,427.0,22.0
+v22,doc-29cc9b7acf52,8B,totals read,json_schema,1.045,stop,5948.0,280.0,0.0,2507.0,152.0
+v22,doc-29cc9b7acf52,8B,fields read,json_schema,1.465,stop,7320.0,453.0,0.0,2870.0,231.0
+v22,doc-29cc9b7acf52,8B,decision,json_schema,0.274,stop,1168.0,52.0,0.0,398.0,16.0
+v22,doc-386f84998cb9,8B,totals read,json_schema,0.872,stop,6910.0,250.0,0.0,2726.0,133.0
+v22,doc-386f84998cb9,8B,fields read,json_schema,7.331,stop,8282.0,417.0,0.0,3089.0,205.0
+v22,doc-386f84998cb9,8B,decision,json_schema,2.176,stop,1157.0,67.0,0.0,379.0,22.0
+v22,doc-4d198efa267d,8B,totals read,json_schema,3.917,stop,6173.0,267.0,0.0,2641.0,139.0
+v22,doc-4d198efa267d,8B,fields read,json_schema,5.319,stop,7545.0,467.0,0.0,3004.0,258.0
+v22,doc-4d198efa267d,8B,decision,json_schema,2.631,stop,1186.0,52.0,0.0,423.0,16.0
+v22,doc-578130af5947,8B,totals read,json_schema,1.008,stop,4852.0,276.0,0.0,2045.0,147.0
+v22,doc-578130af5947,8B,fields read,json_schema,6.181,stop,6224.0,464.0,0.0,2408.0,253.0
+v22,doc-578130af5947,8B,decision,json_schema,2.653,stop,1186.0,60.0,0.0,422.0,17.0
+v22,doc-81cc1b556cfc,8B,totals read,json_schema,1.02,stop,6975.0,273.0,0.0,2932.0,145.0
+v22,doc-81cc1b556cfc,8B,fields read,json_schema,1.777,stop,8347.0,464.0,0.0,3295.0,252.0
+v22,doc-81cc1b556cfc,8B,decision,json_schema,0.271,stop,1311.0,120.0,0.0,464.0,34.0
+v22,doc-89a17e34b80a,8B,totals read,json_schema,4.254,stop,4323.0,260.0,0.0,1640.0,132.0
+v22,doc-89a17e34b80a,8B,fields read,json_schema,4.183,stop,5695.0,442.0,0.0,2003.0,229.0
+v22,doc-89a17e34b80a,8B,decision,json_schema,1.683,stop,1159.0,52.0,0.0,393.0,16.0
+v22,doc-8ad44e86b2cc,8B,totals read,json_schema,11.649,stop,4922.0,268.0,0.0,1847.0,138.0
+v22,doc-8ad44e86b2cc,8B,fields read,json_schema,3.285,stop,6294.0,408.0,0.0,2210.0,195.0
+v22,doc-8ad44e86b2cc,70B,IBAN re-ask,json_schema,1.242,stop,649.0,39.0,0.0,225.0,29.0
+v22,doc-8ad44e86b2cc,8B,decision,json_schema,0.242,stop,1186.0,74.0,0.0,404.0,34.0
+v22,doc-9f99b582c663,8B,totals read,json_schema,5.809,stop,4645.0,268.0,0.0,1753.0,140.0
+v22,doc-9f99b582c663,8B,fields read,json_schema,6.964,stop,6017.0,453.0,0.0,2116.0,224.0
+v22,doc-9f99b582c663,8B,currency re-ask,json_schema,2.693,stop,437.0,19.0,0.0,147.0,8.0
+v22,doc-9f99b582c663,8B,decision,json_schema,3.548,stop,1291.0,89.0,0.0,444.0,25.0
+v22,doc-b42e03c88665,8B,totals read,json_schema,11.41,stop,7679.0,268.0,0.0,2843.0,140.0
+v22,doc-b42e03c88665,8B,fields read,json_schema,1.663,stop,9051.0,470.0,0.0,3206.0,260.0
+v22,doc-b42e03c88665,8B,decision,json_schema,0.145,stop,1191.0,52.0,0.0,425.0,16.0
+v22,doc-baabee54ec40,8B,totals read,json_schema,0.794,stop,3475.0,255.0,0.0,1270.0,120.0
+v22,doc-baabee54ec40,8B,fields read,json_schema,1.356,stop,4847.0,436.0,0.0,1633.0,226.0
+v22,doc-baabee54ec40,8B,decision,json_schema,4.545,stop,1167.0,67.0,0.0,393.0,22.0
+v22,doc-bfe324cb0799,8B,totals read,json_schema,4.289,stop,4857.0,260.0,0.0,1799.0,132.0
+v22,doc-bfe324cb0799,8B,fields read,json_schema,1.597,stop,6229.0,469.0,0.0,2162.0,255.0
+v22,doc-bfe324cb0799,8B,decision,json_schema,2.103,stop,1193.0,52.0,0.0,425.0,16.0
+v22,doc-c2ed931db399,8B,totals read,json_schema,0.991,stop,7109.0,266.0,0.0,2943.0,154.0
+v22,doc-c2ed931db399,8B,fields read,json_schema,1.413,stop,8481.0,448.0,0.0,3306.0,232.0
+v22,doc-c2ed931db399,70B,totals read,json_schema,13.749,stop,7109.0,290.0,0.0,2943.0,156.0
+v22,doc-c2ed931db399,8B,decision,json_schema,5.347,stop,1304.0,124.0,0.0,474.0,29.0
+v22,doc-d1c92f127511,8B,totals read,json_schema,27.799,stop,4410.0,273.0,0.0,1705.0,145.0
+v22,doc-d1c92f127511,8B,fields read,json_schema,36.809,stop,5782.0,454.0,0.0,2068.0,241.0
+v22,doc-d1c92f127511,8B,decision,json_schema,0.145,stop,1180.0,60.0,0.0,413.0,17.0
+v22,doc-dcee9a60d616,8B,totals read,json_schema,29.128,stop,8451.0,248.0,0.0,3614.0,138.0
+v22,doc-dcee9a60d616,8B,fields read,json_schema,1.65,stop,9823.0,479.0,0.0,3977.0,242.0
+v22,doc-dcee9a60d616,8B,decision,json_schema,0.141,stop,1190.0,60.0,0.0,414.0,17.0
+v22,doc-ddcc6b724100,8B,totals read,json_schema,28.057,stop,6349.0,272.0,0.0,2612.0,146.0
+v22,doc-ddcc6b724100,8B,fields read,json_schema,10.718,stop,7721.0,476.0,0.0,2975.0,250.0
+v22,doc-ddcc6b724100,8B,decision,json_schema,0.134,stop,1193.0,52.0,0.0,423.0,16.0
+v22,doc-dea80f1ef516,8B,totals read,json_schema,1.523,stop,8934.0,243.0,0.0,3820.0,133.0
+v22,doc-dea80f1ef516,8B,fields read,json_schema,2.432,stop,10306.0,477.0,0.0,4183.0,243.0
+v22,doc-dea80f1ef516,8B,decision,json_schema,0.191,stop,1188.0,60.0,0.0,412.0,17.0
+v22,doc-ea09f87329a1,8B,totals read,json_schema,27.5,stop,4126.0,274.0,0.0,1581.0,151.0
+v22,doc-ea09f87329a1,8B,fields read,json_schema,10.625,stop,5498.0,436.0,0.0,1944.0,217.0
+v22,doc-ea09f87329a1,8B,UID re-ask,json_schema,6.42,stop,616.0,33.0,0.0,198.0,21.0
+v22,doc-ea09f87329a1,70B,totals read,json_schema,2.688,stop,4126.0,274.0,0.0,1581.0,142.0
+v22,doc-ea09f87329a1,8B,decision,json_schema,8.373,stop,1285.0,90.0,0.0,464.0,26.0
+v22,doc-f6ba3958e24d,8B,totals read,json_schema,7.212,stop,5067.0,284.0,0.0,1990.0,160.0
+v22,doc-f6ba3958e24d,8B,fields read,json_schema,7.809,stop,6439.0,451.0,0.0,2353.0,234.0
+v22,doc-f6ba3958e24d,8B,decision,json_schema,4.31,stop,1294.0,94.0,0.0,446.0,27.0
+aditya,doc-09345f5587e4,70B Thinking,fields read,json_schema,7.273,stop,5909.0,551.0,0.0,2108.0,266.0
+aditya,doc-0ce75806c1ff,70B Thinking,fields read,json_schema,5.696,stop,6384.0,583.0,0.0,2352.0,292.0
+aditya,doc-29cc9b7acf52,70B Thinking,fields read,json_schema,4.941,stop,7382.0,563.0,0.0,2886.0,278.0
+aditya,doc-386f84998cb9,70B Thinking,fields read,json_schema,5.504,stop,8344.0,563.0,0.0,3105.0,290.0
+aditya,doc-4d198efa267d,70B Thinking,fields read,json_schema,5.473,stop,7607.0,575.0,0.0,3020.0,302.0
+aditya,doc-578130af5947,70B Thinking,fields read,json_schema,5.53,stop,6286.0,575.0,0.0,2424.0,301.0
+aditya,doc-81cc1b556cfc,70B Thinking,fields read,json_schema,6.442,stop,8409.0,576.0,0.0,3311.0,300.0
+aditya,doc-89a17e34b80a,70B Thinking,fields read,json_schema,4.712,stop,5757.0,539.0,0.0,2019.0,264.0
+aditya,doc-8ad44e86b2cc,70B Thinking,fields read,json_schema,5.101,stop,6356.0,562.0,0.0,2226.0,282.0
+aditya,doc-9f99b582c663,70B Thinking,fields read,json_schema,4.839,stop,6079.0,561.0,0.0,2132.0,269.0
+aditya,doc-b42e03c88665,70B Thinking,fields read,json_schema,5.497,stop,9113.0,578.0,0.0,3222.0,302.0
+aditya,doc-baabee54ec40,70B Thinking,fields read,json_schema,5.146,stop,4909.0,564.0,0.0,1649.0,288.0
+aditya,doc-bfe324cb0799,70B Thinking,fields read,json_schema,5.251,stop,6291.0,577.0,0.0,2178.0,299.0
+aditya,doc-c2ed931db399,70B Thinking,fields read,json_schema,5.732,stop,8543.0,642.0,0.0,3322.0,316.0
+aditya,doc-d1c92f127511,70B Thinking,fields read,json_schema,8.401,stop,5844.0,565.0,0.0,2084.0,289.0
+aditya,doc-dcee9a60d616,70B Thinking,fields read,json_schema,5.173,stop,9885.0,591.0,0.0,3993.0,290.0
+aditya,doc-ddcc6b724100,70B Thinking,fields read,json_schema,5.391,stop,7783.0,586.0,0.0,2991.0,297.0
+aditya,doc-dea80f1ef516,70B Thinking,fields read,json_schema,5.574,stop,10368.0,584.0,0.0,4199.0,284.0
+aditya,doc-ea09f87329a1,70B Thinking,fields read,json_schema,8.931,stop,5560.0,632.0,0.0,1960.0,299.0
+aditya,doc-f6ba3958e24d,70B Thinking,fields read,json_schema,5.636,stop,6501.0,645.0,0.0,2369.0,317.0
+v23,doc-09345f5587e4,8B,totals read,json_schema,3.986,stop,4475.0,260.0,0.0,1729.0,123.0
+v23,doc-09345f5587e4,8B,fields read,json_schema,7.154,stop,5847.0,434.0,0.0,2092.0,212.0
+v23,doc-09345f5587e4,8B,decision,json_schema,1.088,stop,1174.0,73.0,0.0,388.0,24.0
+v23,doc-0ce75806c1ff,8B,totals read,json_schema,5.025,stop,4950.0,271.0,0.0,1973.0,141.0
+v23,doc-0ce75806c1ff,8B,fields read,json_schema,5.945,stop,6322.0,479.0,0.0,2336.0,254.0
+v23,doc-0ce75806c1ff,8B,number re-ask,json_schema,0.269,stop,506.0,16.0,0.0,137.0,6.0
+v23,doc-0ce75806c1ff,8B,decision,json_schema,0.491,stop,1225.0,77.0,0.0,427.0,22.0
+v23,doc-29cc9b7acf52,8B,totals read,json_schema,1.073,stop,5948.0,280.0,0.0,2507.0,152.0
+v23,doc-29cc9b7acf52,8B,fields read,json_schema,1.58,stop,7320.0,453.0,0.0,2870.0,231.0
+v23,doc-29cc9b7acf52,8B,decision,json_schema,0.186,stop,1168.0,52.0,0.0,398.0,16.0
+v23,doc-386f84998cb9,8B,totals read,json_schema,1.059,stop,6910.0,250.0,0.0,2726.0,133.0
+v23,doc-386f84998cb9,8B,fields read,json_schema,1.433,stop,8282.0,417.0,0.0,3089.0,205.0
+v23,doc-386f84998cb9,8B,decision,json_schema,0.167,stop,1157.0,67.0,0.0,379.0,22.0
+v23,doc-4d198efa267d,8B,totals read,json_schema,3.11,stop,6173.0,267.0,0.0,2641.0,139.0
+v23,doc-4d198efa267d,8B,fields read,json_schema,5.419,stop,7545.0,467.0,0.0,3004.0,258.0
+v23,doc-4d198efa267d,8B,decision,json_schema,0.285,stop,1186.0,52.0,0.0,423.0,16.0
+v23,doc-578130af5947,8B,totals read,json_schema,2.932,stop,4852.0,276.0,0.0,2045.0,147.0
+v23,doc-578130af5947,8B,fields read,json_schema,9.99,stop,6224.0,464.0,0.0,2408.0,253.0
+v23,doc-578130af5947,8B,decision,json_schema,0.177,stop,1186.0,60.0,0.0,422.0,17.0
+v23,doc-81cc1b556cfc,8B,totals read,json_schema,1.059,stop,6975.0,273.0,0.0,2932.0,145.0
+v23,doc-81cc1b556cfc,8B,fields read,json_schema,2.17,stop,8347.0,464.0,0.0,3295.0,252.0
+v23,doc-81cc1b556cfc,8B,decision,json_schema,0.301,stop,1311.0,120.0,0.0,464.0,34.0
+v23,doc-89a17e34b80a,8B,totals read,json_schema,11.895,stop,4323.0,260.0,0.0,1640.0,132.0
+v23,doc-89a17e34b80a,8B,fields read,json_schema,16.649,stop,5695.0,442.0,0.0,2003.0,229.0
+v23,doc-89a17e34b80a,8B,decision,json_schema,0.442,stop,1159.0,52.0,0.0,393.0,16.0
+v23,doc-8ad44e86b2cc,8B,totals read,json_schema,0.951,stop,4922.0,245.0,0.0,1847.0,126.0
+v23,doc-8ad44e86b2cc,8B,fields read,json_schema,1.349,stop,6294.0,408.0,0.0,2210.0,194.0
+v23,doc-8ad44e86b2cc,8B,currency re-ask,json_schema,0.088,stop,507.0,19.0,0.0,194.0,8.0
+v23,doc-8ad44e86b2cc,8B,IBAN re-ask,json_schema,0.881,stop,649.0,14.0,0.0,225.0,6.0
+v23,doc-8ad44e86b2cc,8B,IBAN re-ask,json_schema,0.21,stop,896.0,39.0,0.0,308.0,29.0
+v23,doc-8ad44e86b2cc,8B,decision,json_schema,0.236,stop,1186.0,74.0,0.0,404.0,34.0
+v23,doc-9f99b582c663,8B,totals read,json_schema,4.916,stop,4645.0,268.0,0.0,1753.0,142.0
+v23,doc-9f99b582c663,8B,fields read,json_schema,7.622,stop,6017.0,453.0,0.0,2116.0,224.0
+v23,doc-9f99b582c663,8B,currency re-ask,json_schema,3.138,stop,437.0,19.0,0.0,147.0,8.0
+v23,doc-9f99b582c663,8B,decision,json_schema,3.286,stop,1291.0,89.0,0.0,444.0,25.0
+v23,doc-b42e03c88665,8B,totals read,json_schema,3.625,stop,7679.0,268.0,0.0,2843.0,140.0
+v23,doc-b42e03c88665,8B,fields read,json_schema,11.26,stop,9051.0,470.0,0.0,3206.0,260.0
+v23,doc-b42e03c88665,8B,decision,json_schema,2.36,stop,1191.0,52.0,0.0,425.0,16.0
+v23,doc-baabee54ec40,8B,totals read,json_schema,0.845,stop,3475.0,255.0,0.0,1270.0,120.0
+v23,doc-baabee54ec40,8B,fields read,json_schema,1.447,stop,4847.0,436.0,0.0,1633.0,226.0
+v23,doc-baabee54ec40,8B,decision,json_schema,0.164,stop,1167.0,67.0,0.0,393.0,22.0
+v23,doc-bfe324cb0799,8B,totals read,json_schema,0.918,stop,4857.0,260.0,0.0,1799.0,132.0
+v23,doc-bfe324cb0799,8B,fields read,json_schema,1.813,stop,6229.0,469.0,0.0,2162.0,255.0
+v23,doc-bfe324cb0799,8B,decision,json_schema,0.214,stop,1193.0,52.0,0.0,425.0,16.0
+v23,doc-c2ed931db399,8B,totals read,json_schema,2.334,stop,7109.0,282.0,0.0,2943.0,161.0
+v23,doc-c2ed931db399,8B,fields read,json_schema,2.711,stop,8481.0,448.0,0.0,3306.0,232.0
+v23,doc-c2ed931db399,8B,totals read,json_schema,3.712,stop,7572.0,258.0,0.0,3129.0,137.0
+v23,doc-c2ed931db399,8B,decision,json_schema,3.689,stop,1304.0,124.0,0.0,474.0,29.0
+v23,doc-d1c92f127511,8B,totals read,json_schema,1.041,stop,4410.0,273.0,0.0,1705.0,145.0
+v23,doc-d1c92f127511,8B,fields read,json_schema,1.637,stop,5782.0,454.0,0.0,2068.0,241.0
+v23,doc-d1c92f127511,8B,decision,json_schema,0.292,stop,1180.0,60.0,0.0,413.0,17.0
+v23,doc-dcee9a60d616,8B,totals read,json_schema,19.77,stop,8451.0,248.0,0.0,3614.0,138.0
+v23,doc-dcee9a60d616,8B,fields read,json_schema,47.072,stop,9823.0,479.0,0.0,3977.0,242.0
+v23,doc-dcee9a60d616,8B,decision,json_schema,6.238,stop,1190.0,60.0,0.0,414.0,17.0
+v23,doc-ddcc6b724100,8B,totals read,json_schema,1.209,stop,6349.0,272.0,0.0,2612.0,146.0
+v23,doc-ddcc6b724100,8B,fields read,json_schema,16.804,stop,7721.0,476.0,0.0,2975.0,250.0
+v23,doc-ddcc6b724100,8B,decision,json_schema,5.064,stop,1193.0,52.0,0.0,423.0,16.0
+v23,doc-dea80f1ef516,8B,totals read,json_schema,11.373,stop,8934.0,243.0,0.0,3820.0,135.0
+v23,doc-dea80f1ef516,8B,fields read,json_schema,12.204,stop,10306.0,477.0,0.0,4183.0,243.0
+v23,doc-dea80f1ef516,8B,decision,json_schema,0.185,stop,1188.0,52.0,0.0,412.0,16.0
+v23,doc-ea09f87329a1,8B,totals read,json_schema,7.415,stop,4126.0,274.0,0.0,1581.0,151.0
+v23,doc-ea09f87329a1,8B,fields read,json_schema,7.898,stop,5498.0,436.0,0.0,1944.0,217.0
+v23,doc-ea09f87329a1,8B,UID re-ask,json_schema,1.387,stop,616.0,33.0,0.0,198.0,21.0
+v23,doc-ea09f87329a1,8B,totals read,json_schema,8.928,stop,4581.0,250.0,0.0,1759.0,129.0
+v23,doc-ea09f87329a1,8B,decision,json_schema,3.582,stop,1285.0,90.0,0.0,464.0,26.0
+v23,doc-f6ba3958e24d,8B,totals read,json_schema,5.898,stop,5067.0,284.0,0.0,1990.0,160.0
+v23,doc-f6ba3958e24d,8B,fields read,json_schema,6.524,stop,6439.0,451.0,0.0,2353.0,234.0
+v23,doc-f6ba3958e24d,8B,decision,json_schema,6.07,stop,1294.0,94.0,0.0,446.0,27.0

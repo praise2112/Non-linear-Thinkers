@@ -1,0 +1,7 @@
+inject: apertus-v1-5-8b: 96 gateway calls, 247589 tokens (cache hits are free)
+fraud_iban_digit: apertus-v1-5-8b: 90 gateway calls, 182003 tokens (cache hits are free)
+fraud_iban_valid: apertus-v1-5-8b: 90 gateway calls, 180657 tokens (cache hits are free)
+fraud_total: apertus-v1-5-8b: 119 gateway calls, 259290 tokens (cache hits are free)
+fraud_uid: apertus-v1-5-8b: 91 gateway calls, 181268 tokens (cache hits are free)
+fraud_paid_number: apertus-v1-5-8b: 90 gateway calls, 180572 tokens (cache hits are free)
+fraud_blacklist_iban: apertus-v1-5-8b: 90 gateway calls, 181432 tokens (cache hits are free)

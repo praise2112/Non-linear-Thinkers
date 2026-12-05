@@ -1,0 +1,3 @@
+    ids = [row[SubmissionColumn.ID] for row in csv.DictReader(ids_file)]
+           ~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: <SubmissionColumn.ID: 'id'>

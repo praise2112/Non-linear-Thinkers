@@ -44,3 +44,4 @@ exclude = ["src/.gitkeep"]
 
 [tool.ruff]
 line-length = 100
+extend-exclude = ["docs/evidence"]

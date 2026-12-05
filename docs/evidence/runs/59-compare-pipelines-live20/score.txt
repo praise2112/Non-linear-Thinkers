@@ -1,0 +1,3 @@
+live_deploy.csv: 20 invoices, leaderboard 1.0000, extraction 1.0000, classification 1.0000
+live_qr_architecture.csv: 20 invoices, leaderboard 0.9942, extraction 0.9942, classification 1.0000
+live_v22.csv: 20 invoices, leaderboard 1.0000, extraction 1.0000, classification 1.0000

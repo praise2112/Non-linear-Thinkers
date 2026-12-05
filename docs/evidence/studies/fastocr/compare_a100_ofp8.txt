@@ -1,0 +1,2 @@
+best: 400 texts, presence 3769/3789
+a100_ofp8: 400 texts, 260 differ from best, presence 3769/3789, lost 0, gained 0, mean chars 4265

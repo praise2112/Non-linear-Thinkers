@@ -1,0 +1,8 @@
+best: 400 texts, presence 3769/3789
+fp8_conc128_tuned: 400 texts, 291 differ from best, presence 3769/3789, lost 1, gained 1, mean chars 4190
+   lost doc-c155b257ec18 number
+   gained doc-d7ab90382ed3 issuer_name
+w4a16: 400 texts, 366 differ from best, presence 3770/3789, lost 0, gained 1, mean chars 4342
+   gained doc-d7ab90382ed3 issuer_name
+fp8: 400 texts, 297 differ from best, presence 3770/3789, lost 0, gained 1, mean chars 4180
+   gained doc-d7ab90382ed3 issuer_name

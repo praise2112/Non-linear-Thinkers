@@ -1,0 +1,271 @@
+{
+ "v22": {
+  "live_score": {
+   "n": 20,
+   "not_pay": "10 of 10",
+   "extraction": 1.0,
+   "classification": 1.0,
+   "board": 1.0,
+   "fields": {
+    "payment.iban": 1.0,
+    "total": 1.0,
+    "currency": 1.0,
+    "payment.reference": 1.0,
+    "issuer.name": 1.0,
+    "number": 1.0,
+    "due_on": 1.0,
+    "issuer.uid": 1.0,
+    "issued_on": 1.0,
+    "subtotal": 1.0,
+    "issuer.address": 1.0
+   },
+   "field_misses": {
+    "payment.iban": 0,
+    "total": 0,
+    "currency": 0,
+    "payment.reference": 0,
+    "issuer.name": 0,
+    "number": 0,
+    "due_on": 0,
+    "issuer.uid": 0,
+    "issued_on": 0,
+    "subtotal": 0,
+    "issuer.address": 0
+   },
+   "recall": {
+    "uid_missing": "1/1",
+    "uid_unknown": "4/4",
+    "number_missing": "1/1",
+    "iban_missing": "2/2",
+    "blacklisted": "3/3",
+    "other": "2/2"
+   }
+  },
+  "http": 63,
+  "errors": 0,
+  "replay_train": {
+   "calls": {
+    "70B": 0.08,
+    "8B": 3.13
+   },
+   "gateway": {
+    "70B": 0.08,
+    "8B": 3.13
+   },
+   "chars_in": 14941.8475,
+   "chars_out": 811.435
+  },
+  "replay_test": {
+   "calls": {
+    "70B": 0.08,
+    "8B": 3.22
+   },
+   "gateway": {
+    "70B": 0.08,
+    "8B": 3.23
+   },
+   "chars_in": 16018.015,
+   "chars_out": 819.45
+  },
+  "train": {
+   "n": 400,
+   "not_pay": "232 of 232",
+   "extraction": 0.9998653846153845,
+   "classification": 1.0,
+   "board": 0.9998653846153845,
+   "fields": {
+    "payment.iban": 1.0,
+    "total": 1.0,
+    "currency": 1.0,
+    "payment.reference": 1.0,
+    "issuer.name": 1.0,
+    "number": 1.0,
+    "due_on": 1.0,
+    "issuer.uid": 1.0,
+    "issued_on": 0.9975,
+    "subtotal": 1.0,
+    "issuer.address": 0.9995
+   },
+   "field_misses": {
+    "payment.iban": 0,
+    "total": 0,
+    "currency": 0,
+    "payment.reference": 0,
+    "issuer.name": 0,
+    "number": 0,
+    "due_on": 0,
+    "issuer.uid": 0,
+    "issued_on": 1,
+    "subtotal": 0,
+    "issuer.address": 1
+   },
+   "recall": {
+    "uid_missing": "29/29",
+    "uid_unknown": "87/87",
+    "number_missing": "8/8",
+    "total_missing": "14/14",
+    "iban_missing": "20/20",
+    "already_paid": "31/31",
+    "blacklisted": "37/37",
+    "iban_mismatch": "10/10",
+    "iban_checksum": "10/10",
+    "other": "25/25"
+   }
+  }
+ },
+ "aditya": {
+  "live_score": {
+   "n": 20,
+   "not_pay": "10 of 10",
+   "extraction": 0.9942307692307691,
+   "classification": 1.0,
+   "board": 0.9942307692307691,
+   "fields": {
+    "payment.iban": 1.0,
+    "total": 1.0,
+    "currency": 1.0,
+    "payment.reference": 0.95,
+    "issuer.name": 1.0,
+    "number": 1.0,
+    "due_on": 1.0,
+    "issuer.uid": 1.0,
+    "issued_on": 1.0,
+    "subtotal": 1.0,
+    "issuer.address": 1.0
+   },
+   "field_misses": {
+    "payment.iban": 0,
+    "total": 0,
+    "currency": 0,
+    "payment.reference": 1,
+    "issuer.name": 0,
+    "number": 0,
+    "due_on": 0,
+    "issuer.uid": 0,
+    "issued_on": 0,
+    "subtotal": 0,
+    "issuer.address": 0
+   },
+   "recall": {
+    "uid_missing": "1/1",
+    "uid_unknown": "4/4",
+    "number_missing": "1/1",
+    "iban_missing": "2/2",
+    "blacklisted": "3/3",
+    "other": "2/2"
+   }
+  },
+  "http": 19,
+  "errors": 0
+ },
+ "v23": {
+  "live_score": {
+   "n": 20,
+   "not_pay": "10 of 10",
+   "extraction": 1.0,
+   "classification": 1.0,
+   "board": 1.0,
+   "fields": {
+    "payment.iban": 1.0,
+    "total": 1.0,
+    "currency": 1.0,
+    "payment.reference": 1.0,
+    "issuer.name": 1.0,
+    "number": 1.0,
+    "due_on": 1.0,
+    "issuer.uid": 1.0,
+    "issued_on": 1.0,
+    "subtotal": 1.0,
+    "issuer.address": 1.0
+   },
+   "field_misses": {
+    "payment.iban": 0,
+    "total": 0,
+    "currency": 0,
+    "payment.reference": 0,
+    "issuer.name": 0,
+    "number": 0,
+    "due_on": 0,
+    "issuer.uid": 0,
+    "issued_on": 0,
+    "subtotal": 0,
+    "issuer.address": 0
+   },
+   "recall": {
+    "uid_missing": "1/1",
+    "uid_unknown": "4/4",
+    "number_missing": "1/1",
+    "iban_missing": "2/2",
+    "blacklisted": "3/3",
+    "other": "2/2"
+   }
+  },
+  "http": 61,
+  "errors": 0,
+  "replay_train": {
+   "calls": {
+    "8B": 3.22
+   },
+   "gateway": {
+    "8B": 3.22
+   },
+   "chars_in": 14983.2775,
+   "chars_out": 809.8975
+  },
+  "replay_test": {
+   "calls": {
+    "8B": 3.3
+   },
+   "gateway": {
+    "8B": 3.31
+   },
+   "chars_in": 16053.395,
+   "chars_out": 818.215
+  },
+  "train": {
+   "n": 400,
+   "not_pay": "232 of 232",
+   "extraction": 0.9998653846153845,
+   "classification": 1.0,
+   "board": 0.9998653846153845,
+   "fields": {
+    "payment.iban": 1.0,
+    "total": 1.0,
+    "currency": 1.0,
+    "payment.reference": 1.0,
+    "issuer.name": 1.0,
+    "number": 1.0,
+    "due_on": 1.0,
+    "issuer.uid": 1.0,
+    "issued_on": 0.9975,
+    "subtotal": 1.0,
+    "issuer.address": 0.9995
+   },
+   "field_misses": {
+    "payment.iban": 0,
+    "total": 0,
+    "currency": 0,
+    "payment.reference": 0,
+    "issuer.name": 0,
+    "number": 0,
+    "due_on": 0,
+    "issuer.uid": 0,
+    "issued_on": 1,
+    "subtotal": 0,
+    "issuer.address": 1
+   },
+   "recall": {
+    "uid_missing": "29/29",
+    "uid_unknown": "87/87",
+    "number_missing": "8/8",
+    "total_missing": "14/14",
+    "iban_missing": "20/20",
+    "already_paid": "31/31",
+    "blacklisted": "37/37",
+    "iban_mismatch": "10/10",
+    "iban_checksum": "10/10",
+    "other": "25/25"
+   }
+  }
+ }
+}

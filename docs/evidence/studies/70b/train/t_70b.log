@@ -1,0 +1,6 @@
+wrote 400 predictions to explore/out/70b/t_70b/pred.csv and reasons to explore/out/70b/t_70b/pred.reasons.jsonl
+apertus-v1-5-70b: 821 gateway calls, 2212434 tokens (cache hits are free)
+counts: {"base_cache_copies": 419, "gateway_requests": 821, "lookups": 1240, "calls_incl_fallback": 1240, "wall_seconds": 505.0, "skipped_totals": 0}
+Extraction score: 0.9994
+Classification score: 0.9957
+Leaderboard score (their product): 0.9951

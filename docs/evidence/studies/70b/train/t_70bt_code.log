@@ -1,0 +1,15 @@
+doc-04916c5389a0: APITimeoutError('Request timed out.')
+doc-10d557927779: APITimeoutError('Request timed out.')
+doc-3c7920f2fa82: APITimeoutError('Request timed out.')
+doc-9547e414140c: APITimeoutError('Request timed out.')
+doc-c1d05d7f6aac: APITimeoutError('Request timed out.')
+doc-f6ba3958e24d: APITimeoutError('Request timed out.')
+doc-f74cee5b1a37: APITimeoutError('Request timed out.')
+doc-df1a01cd3ffd: APITimeoutError('Request timed out.')
+wrote 400 predictions to explore/out/70b/t_70bt_code/pred.csv and reasons to explore/out/70b/t_70bt_code/pred.reasons.jsonl
+apertus-v1-5-70b-thinking: 26 gateway calls, 51794 tokens (cache hits are free)
+pipeline exit: 8 invoices hit a pipeline error and were written as not_pay: doc-04916c5389a0, doc-10d557927779, doc-3c7920f2fa82, doc-9547e414140c, doc-c1d05d7f6aac, doc-df1a01cd3ffd, doc-f6ba3958e24d, doc-f74cee5b1a37
+counts: {"base_cache_copies": 805, "gateway_requests": 34, "lookups": 833, "calls_incl_fallback": 833, "wall_seconds": 397.1, "skipped_totals": 0}
+Extraction score: 0.9816
+Classification score: 0.9919
+Leaderboard score (their product): 0.9737

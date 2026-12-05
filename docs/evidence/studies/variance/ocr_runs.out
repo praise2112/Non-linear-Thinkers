@@ -1,0 +1,8 @@
+ocr2_lighton exit 0
+['wrote 200 predictions to explore/out/variance/ocr2_lighton/pred.csv and reasons to explore/out/variance/ocr2_lighton/pred.reasons.jsonl', 'apertus-v1-5-8b: 6 gateway calls, 18038 tokens (cache hits are free)']
+ocr1_lighton exit 0
+['wrote 200 predictions to explore/out/variance/ocr1_lighton/pred.csv and reasons to explore/out/variance/ocr1_lighton/pred.reasons.jsonl', 'apertus-v1-5-8b: 4 gateway calls, 13049 tokens (cache hits are free)']
+ocr2_full exit 0
+['wrote 200 predictions to explore/out/variance/ocr2_full/pred.csv and reasons to explore/out/variance/ocr2_full/pred.reasons.jsonl', 'apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)']
+ocr1_full exit 0
+['wrote 200 predictions to explore/out/variance/ocr1_full/pred.csv and reasons to explore/out/variance/ocr1_full/pred.reasons.jsonl', 'apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)']

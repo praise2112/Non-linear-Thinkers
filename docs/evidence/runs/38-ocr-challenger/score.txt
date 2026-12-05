@@ -1,0 +1,11 @@
+base4b_bench80.csv: 80 invoices, leaderboard 0.9981, extraction 0.9981, classification 1.0000
+base4b_digital42.csv: 42 invoices, leaderboard 0.9993, extraction 0.9993, classification 1.0000
+base4b_train400.csv: 400 invoices, leaderboard 0.9992, extraction 0.9992, classification 1.0000
+cascade_any_bench80.csv: 80 invoices, leaderboard 0.9981, extraction 0.9981, classification 1.0000
+cascade_not_pay_bench80.csv: 80 invoices, leaderboard 0.9981, extraction 0.9981, classification 1.0000
+l08_bench80.csv: 80 invoices, leaderboard 0.9828, extraction 0.9952, classification 0.9875
+layer_digital42.csv: 42 invoices, leaderboard 0.9733, extraction 0.9960, classification 0.9773
+ppv6plain_bench80.csv: 80 invoices, leaderboard 0.9375, extraction 0.9740, classification 0.9625
+ppv6rows_bench80.csv: 80 invoices, leaderboard 0.9164, extraction 0.9775, classification 0.9375
+route_bench80.csv: 80 invoices, leaderboard 0.9981, extraction 0.9981, classification 1.0000
+route_train400.csv: 400 invoices, leaderboard 0.9891, extraction 0.9980, classification 0.9911

@@ -1,0 +1,13 @@
+400 invoices to OCR into /work/jobs/fastbatch-075118/bench/bi_run1
+starting vllm serve lightonai/LightOnOCR-3-4B, log in /work/jobs/fastbatch-075118/bench/bi_run1.vllm.log
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/work/src/invoice_pipeline/ocr.py", line 158, in <module>
+    main()
+  File "/work/src/invoice_pipeline/ocr.py", line 59, in main
+    server = start_server(log_path, shlex.split(args.serve_args))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/src/invoice_pipeline/ocr.py", line 96, in start_server
+    raise RuntimeError(f"vllm serve exited with code {server.returncode}; see {log_path}")
+RuntimeError: vllm serve exited with code 1; see /work/jobs/fastbatch-075118/bench/bi_run1.vllm.log

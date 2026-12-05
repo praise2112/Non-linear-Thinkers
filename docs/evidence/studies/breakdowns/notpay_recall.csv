@@ -1,0 +1,12 @@
+reason,blind f201,final f201,final t400
+uid_unknown,46/46,46/46,87/87
+blacklisted,21/21,21/21,37/37
+uid_missing,14/14,14/14,29/29
+number_missing,1/1,1/1,8/8
+other,13/14,14/14,25/25
+already_paid,15/15,15/15,31/31
+total_missing,10/11,11/11,14/14
+iban_mismatch,6/6,6/6,10/10
+iban_checksum,5/5,5/5,10/10
+iban_missing,10/10,10/10,20/20
+pay (left unheld),80/81,81/81,168/168

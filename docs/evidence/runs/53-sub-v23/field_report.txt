@@ -1,0 +1,13 @@
+capture            digital  flat scan   photo     all
+field                                                
+issued_on              1.0     0.9949  1.0000  0.9975
+issuer.address         1.0     1.0000  0.9988  0.9995
+due_on                 1.0     1.0000  1.0000  1.0000
+currency               1.0     1.0000  1.0000  1.0000
+issuer.name            1.0     1.0000  1.0000  1.0000
+issuer.uid             1.0     1.0000  1.0000  1.0000
+number                 1.0     1.0000  1.0000  1.0000
+payment.iban           1.0     1.0000  1.0000  1.0000
+payment.reference      1.0     1.0000  1.0000  1.0000
+subtotal               1.0     1.0000  1.0000  1.0000
+total                  1.0     1.0000  1.0000  1.0000

@@ -1,0 +1,10 @@
+PP-OCRv6 2 workers vs 4 workers: 400/400 identical, 0 differ, 0 missing
+PP-OCRv6 8 workers vs 4 workers: 400/400 identical, 0 differ, 0 missing
+PP-OCRv6 run alongside LightOnOCR vs 4 workers: 400/400 identical, 0 differ, 0 missing
+PP-OCRv6 final script (verify job) vs 4 workers: 400/400 identical, 0 differ, 0 missing
+PP-OCRv6 recognition batch 16 vs 4 workers (batch 6): 105/400 identical, 295 differ, 0 missing
+PP-OCRv6 4 workers vs sub-v23 texts: 329/400 identical, 71 differ, 0 missing
+LightOnOCR alone vs overlapped run: 291/400 identical, 109 differ, 0 missing
+LightOnOCR alone vs verify job: 278/400 identical, 122 differ, 0 missing
+LightOnOCR overlapped run vs verify job: 287/400 identical, 113 differ, 0 missing
+QR verify job vs sub-v23 QR: 400/400 identical, 0 differ, 0 missing

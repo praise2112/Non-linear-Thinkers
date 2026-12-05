@@ -1,0 +1,4 @@
+bench80: Extraction score: 1.0000 Classification score: 1.0000 Leaderboard score (their product): 1.0000 
+heldout119: Extraction score: 0.9995 Classification score: 1.0000 Leaderboard score (their product): 0.9995 
+fresh201: Extraction score: 1.0000 Classification score: 1.0000 Leaderboard score (their product): 1.0000 
+train400: Extraction score: 0.9999 Classification score: 1.0000 Leaderboard score (their product): 0.9999 

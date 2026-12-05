@@ -1,0 +1,7 @@
+  field doc-0fd88d860806 iban: 'IT96Q8858904004340850556761' -> None BROKE
+  field doc-46574c60d6aa iban: 'IT96Q8858904004340850556761' -> None BROKE
+decision doc-556c87eec7cd: pay -> not_pay WRONG
+  field doc-556c87eec7cd iban: 'IT96Q8858904004340850556761' -> None BROKE
+decision doc-6282988213f5: pay -> not_pay WRONG
+  field doc-8ad44e86b2cc iban: 'IE86 VOBD 8521 8108 3993 10' -> None BROKE
+  field doc-c7232d9f0bba iban: 'IT96Q8858904004340850556761' -> None BROKE

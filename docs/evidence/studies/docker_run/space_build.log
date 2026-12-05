@@ -1,0 +1,269 @@
+===== Build Queued at 2026-12-05 06:54:12 / Commit SHA: 8d75688 =====
+--> FROM docker.io/vllm/vllm-openai:v0.34.0@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1
+DONE 0.1s
+DONE 78.3s
+DONE 107.2s
+DONE 109.3s
+DONE 112.0s
+DONE 112.2s
+DONE 116.8s
+DONE 116.9s
+--> RUN unset UV_OVERRIDE UV_INDEX_STRATEGY     && uv venv --seed /opt/paddle     && uv pip install --python /opt/paddle/bin/python paddlepaddle-gpu==3.2.2        --index-url https://www.paddlepaddle.org.cn/packages/stable/cu126/     && uv pip install --python /opt/paddle/bin/python paddleocr==3.7.0        pymupdf==1.27.2.3 httpx==0.29.0 pillow==13.0.0 numpy==2.3.5
+Using CPython 3.12.3 interpreter at: /usr/bin/python3
+Creating virtual environment with seed packages at: /opt/paddle
++ pip==26.3
+Using Python 3.12.3 environment at: /opt/paddle
+Resolved 29 packages in 17.27s
+Downloading nvidia-cuda-cccl-cu12 (2.7MiB)
+Downloading nvidia-nvjitlink-cu12 (18.8MiB)
+Downloading nvidia-curand-cu12 (53.7MiB)
+Downloading nvidia-cusparse-cu12 (206.5MiB)
+Downloading networkx (2.0MiB)
+Downloading nvidia-nccl-cu12 (192.0MiB)
+Downloading nvidia-cusparselt-cu12 (149.5MiB)
+Downloading nvidia-cudnn-cu12 (544.5MiB)
+Downloading nvidia-cuda-cupti-cu12 (8.5MiB)
+Downloading nvidia-cufft-cu12 (190.9MiB)
+Downloading paddlepaddle-gpu (1.8GiB)
+Downloading numpy (15.6MiB)
+Downloading nvidia-cusolver-cu12 (150.9MiB)
+Downloading pillow (6.7MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (22.6MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+Downloading nvidia-cublas-cu12 (374.9MiB)
+Downloaded nvidia-cuda-cccl-cu12
+Downloaded networkx
+Downloaded nvidia-cuda-cupti-cu12
+Downloaded nvidia-cufile-cu12
+Downloaded pillow
+Downloaded numpy
+Downloaded nvidia-nvjitlink-cu12
+Downloaded nvidia-cuda-nvrtc-cu12
+Downloaded nvidia-curand-cu12
+Downloaded nvidia-cusparselt-cu12
+Downloaded nvidia-cusolver-cu12
+Downloaded nvidia-nccl-cu12
+Downloaded nvidia-cufft-cu12
+Downloaded nvidia-cusparse-cu12
+Downloaded nvidia-cublas-cu12
+Downloaded nvidia-cudnn-cu12
+Downloaded paddlepaddle-gpu
+Prepared 29 packages in 2m 56s
+Installed 29 packages in 267ms
+Bytecode compiled 2500 files in 2.25s
++ anyio==4.12.1
++ certifi==2026.1.4
++ h11==0.16.0
++ httpcore==1.0.9
++ httpx==0.28.1
++ idna==3.11
++ networkx==3.6.1
++ numpy==2.4.1
++ nvidia-cublas-cu12==12.6.4.1
++ nvidia-cuda-cccl-cu12==12.6.77
++ nvidia-cuda-cupti-cu12==12.6.80
++ nvidia-cuda-nvrtc-cu12==12.6.77
++ nvidia-cuda-runtime-cu12==12.6.77
++ nvidia-cudnn-cu12==9.5.1.17
++ nvidia-cufft-cu12==11.3.0.4
++ nvidia-cufile-cu12==1.11.1.6
++ nvidia-curand-cu12==10.3.7.77
++ nvidia-cusolver-cu12==11.7.1.2
++ nvidia-cusparse-cu12==12.5.4.2
++ nvidia-cusparselt-cu12==0.6.3
++ nvidia-nccl-cu12==2.25.1
++ nvidia-nvjitlink-cu12==12.6.85
++ nvidia-nvtx-cu12==12.6.77
++ opt-einsum==3.3.0
++ paddlepaddle-gpu==3.2.2
++ pillow==12.1.0
++ protobuf==6.33.4
++ safetensors==0.7.0
++ typing-extensions==4.15.0
+Using Python 3.12.3 environment at: /opt/paddle
+Resolved 67 packages in 361ms
+Downloading hf-xet (4.1MiB)
+Downloading aiohttp (1.8MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading cryptography (4.7MiB)
+Downloading chardet (1.6MiB)
+Downloading shapely (2.2MiB)
+Downloading pypdfium2 (3.8MiB)
+Downloading pycryptodome (3.4MiB)
+Downloading paddlex (2.1MiB)
+Downloading pandas (11.5MiB)
+Downloading pillow (6.8MiB)
+Downloading modelscope (5.8MiB)
+Downloading numpy (15.8MiB)
+Downloading opencv-contrib-python (65.5MiB)
+Downloading pymupdf (23.8MiB)
+Downloaded chardet
+Downloaded aiohttp
+Downloaded shapely
+Downloaded pydantic-core
+Downloaded paddlex
+Downloaded pycryptodome
+Downloaded pypdfium2
+Downloaded hf-xet
+Downloaded cryptography
+Downloaded pillow
+Downloaded modelscope
+Downloaded pandas
+Downloaded numpy
+Downloaded pymupdf
+Downloaded opencv-contrib-python
+Prepared 62 packages in 869ms
+Uninstalled 4 packages in 32ms
+Installed 62 packages in 460ms
+Bytecode compiled 8066 files in 6.41s
++ aiohappyeyeballs==2.7.1
++ aiohttp==3.14.5
++ aiosignal==1.4.0
++ aistudio-sdk==0.3.9
++ annotated-types==0.8.0
++ attrs==26.1.0
++ bce-python-sdk==0.9.84
++ cffi==2.1.1
++ chardet==7.7.0
++ charset-normalizer==3.5.3
++ click==8.5.1
++ colorlog==6.12.0
++ crc32c==2.9.post0
++ cryptography==51.0.1
++ filelock==4.3.3
++ frozenlist==1.8.0
++ fsspec==2026.9.0
++ future==1.0.0
++ hf-xet==1.8.0
++ httpcore2==2.3.0
+- httpx==0.28.1
++ httpx==0.29.0
++ httpx2==2.3.0
++ huggingface-hub==2.6.0
++ imagesize==2.0.1
++ modelscope==1.40.3
++ modelscope-hub==0.7.3
++ multidict==7.2.1
+- numpy==2.4.1
++ numpy==2.3.5
++ opencv-contrib-python==4.10.0.84
++ packaging==26.4
++ paddleocr==3.7.0
++ paddlex==3.7.2
++ pandas==3.1.2
+- pillow==12.1.0
++ pillow==13.0.0
++ prettytable==3.19.0
++ propcache==0.5.4
++ psutil==7.2.2
++ py-cpuinfo==9.0.0
++ pyclipper==1.4.0
++ pycparser==3.12
++ pycryptodome==4.7.0
++ pydantic==2.14.4
++ pydantic-core==2.50.5
++ pymupdf==1.27.2.3
++ pypdfium2==5.15.2
++ python-bidi==0.6.12
++ python-dateutil==4.0.0
++ pyyaml==6.0.2
++ requests==2.34.2
++ ruamel-yaml==0.19.1
++ setuptools==84.2.1
++ shapely==2.2.0
++ six==1.17.0
++ tqdm==4.70.1
++ truststore==0.10.5
+- typing-extensions==4.15.0
++ typing-extensions==4.16.0
++ typing-inspection==0.4.5
++ tzdata==2026.6
++ ujson==6.1.0
++ urllib3==2.8.0
++ wcwidth==0.9.6
++ yarl==1.25.1
+DONE 205.3s
+--> WORKDIR /app
+DONE 0.2s
+--> COPY pyproject.toml uv.lock README.md ./
+DONE 0.0s
+--> RUN uv sync --frozen --no-dev --no-install-project
+Using CPython 3.12.3 interpreter at: /usr/bin/python3
+Creating virtual environment at: .venv
+Downloading pandas (11.8MiB)
+Downloading pillow (6.8MiB)
+Downloading networkx (2.0MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading openai (2.4MiB)
+Downloading pymupdf (65.8MiB)
+Downloading numpy (15.8MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading zxing-cpp (1.1MiB)
+Downloaded zxing-cpp
+Downloaded pydantic-core
+Downloaded networkx
+Downloaded pillow
+Downloaded openai
+Downloaded numpy
+Downloaded pandas
+Downloaded onnxruntime
+Downloaded pymupdf
+Prepared 39 packages in 633ms
+Installed 39 packages in 359ms
+Bytecode compiled 5762 files in 4.39s
++ annotated-types==0.8.0
++ anyio==4.16.0
++ certifi==2026.11.20
++ dateparser==1.5.1
++ flatbuffers==25.12.19
++ h11==0.16.0
++ httpcore==1.0.9
++ httpcore2==2.18.0
++ httpx==0.29.0
++ httpx2==2.18.0
++ idna==3.20
++ jiter==0.19.0
++ networkx==3.7
++ numpy==2.3.5
++ onnxruntime==1.32.0
++ openai==3.63.0
++ packaging==26.4
++ pandas==2.3.3
++ pillow==13.0.0
++ protobuf==7.36.2
++ psutil==7.2.2
++ pydantic==2.14.4
++ pydantic-core==2.50.5
++ pymupdf==2.2
++ pymupdf-layout==2.2
++ pymupdf4llm==2.2
++ python-dateutil==4.0.0
++ python-dotenv==1.2.4
++ pytz==2026.6
++ pyyaml==6.0.2
++ regex==2026.12.2
++ sniffio==1.3.1
++ tabulate==0.10.0
++ truststore==0.10.5
++ typing-extensions==4.16.0
++ typing-inspection==0.4.5
++ tzdata==2026.6
++ tzlocal==5.4.5
++ zxing-cpp==3.2.1
+DONE 5.8s
+--> COPY utils utils
+DONE 0.1s
+--> COPY src src
+DONE 0.0s
+--> RUN uv sync --frozen --no-dev
+Building to-pay-or-not-to-pay @ file:///app
+Built to-pay-or-not-to-pay @ file:///app
+Prepared 1 package in 397ms
+Installed 1 package in 1ms
+Bytecode compiled 5762 files in 426ms
++ to-pay-or-not-to-pay==0.1.0 (from file:///app)
+DONE 1.0s
+--> Pushing image
+DONE 30.5s
+--> Exporting cache
+DONE 0.3s

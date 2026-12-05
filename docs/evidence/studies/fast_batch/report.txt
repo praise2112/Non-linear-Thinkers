@@ -1,0 +1,73 @@
+FASTER BATCH OCR (branch praise/fast-batch, worktree explore/wt_batch)
+
+Answer: the batch OCR stage is about 6% faster on the HF path and about 23% faster on the Docker path, on one
+A100 with all 400 train PDFs (803 pages). PP-OCRv6 texts are byte-identical to before. LightOnOCR cannot be made
+bit-repeatable with vLLM 0.34.0: its batch-invariant mode refuses this model at startup.
+
+WHAT CHANGED
+- PP-OCRv6 runs after LightOnOCR with one worker per 7 GB of free GPU memory, up to 8 (A100 and H200: 8;
+  16 GB card: 2, as before). It used to run 4 workers (HF job) or 2 workers (Docker).
+- The QR decoding runs on the CPU while LightOnOCR does (Docker path, and now the HF job too).
+- ocr_hf_job.sh restores the prebuilt Paddle venv from the dataset when it is there (paddle_env/...tar.zst),
+  else pip installs as before. ocr_hf.sh, the Makefile (ocr-hf passes QR_DIR) and README also download the QR output.
+- Not changed: second_ocr.py, ocr.py, vLLM flags.
+
+WHY NOT RUN PP-OCRv6 AT THE SAME TIME AS LIGHTONOCR
+Tried it as asked: PP-OCRv6 with 2 workers, started once vLLM was healthy (free memory 14.4 GB).
+- vLLM's decode rate fell from about 1,950 to about 1,100 tokens/s for the 267 s PP-OCRv6 ran. PP-OCRv6 is
+  GPU-heavy (70% GPU use at 4 workers, 92% at 8), and two processes on one GPU take turns, not share.
+- GPU memory reached 81,024 of 81,920 MiB. One PP-OCRv6 worker peaks at about 6.5 GB, not 5.
+- Result: 531 s after the server was ready, against 533 s for LightOnOCR alone followed by PP-OCRv6 with 8 workers.
+  Same speed, near-OOM, more code. So the scripts run PP-OCRv6 after LightOnOCR, with more workers.
+
+NUMBERS (A100-SXM4-80GB, 400 train invoices, time after the vLLM server is ready)
+| Stage | Before | After |
+|---|---|---|
+| LightOnOCR | 442-451 s (two runs) | same (code unchanged) |
+| PP-OCRv6, HF job | 127 s (4 workers) | 92 s (8 workers) |
+| PP-OCRv6, Docker | 217 s (2 workers) | 92 s (8 workers) |
+| QR, Docker | after both OCRs | hidden under LightOnOCR |
+| Invoices/hour, HF job | about 2,510 | about 2,650 (verify job: 451 + 92 s) |
+| Invoices/hour, Docker | about 2,170 or less (QR time not counted) | about 2,650 |
+PP-OCRv6 alone, all 400 PDFs: 2 workers 217 s (13.4 GB peak), 4 workers 127 s (26.7 GB), 8 workers 91 s (52.4 GB).
+The final ocr_hf_job.sh, end to end in one job (fastverify-082335): server start 134 s, LightOnOCR 451 s,
+PP-OCRv6 92 s with 8 workers (free memory 81,153 MiB after vLLM stopped), Paddle venv restore and QR hidden,
+total 677 s. Before, the HF job also waited for the pip install when it outlasted LightOnOCR (335-367 s in earlier
+logs); the restore removes that.
+H200 (ESTIMATE, PP-OCRv6 not measured on H200, assumed no slower than on the A100): LightOnOCR 0.247 s/page gives
+198 s for these 803 pages; before 198 + 127 = 325 s, about 4,400 invoices/hour; after 198 + 92 = 290 s, about
+5,000 invoices/hour.
+
+IDENTICAL-TEXT CHECKS (PP-OCRv6, all 400)
+- 2, 4 and 8 workers: 400/400 byte-identical to each other. Run alongside LightOnOCR: 400/400 identical.
+  Final script (verify job): 400/400 identical to the 4-worker bench run.
+- Recognition batch size 16 instead of 6: 295 of 400 texts differ (PaddleX pads each batch to its widest line).
+  Rejected.
+- Model kept loaded across PDFs: already the case (one model per pool worker). Pages with a usable text layer
+  already skip the OCR before rendering.
+- Against the sub-v23 texts (upload_sub-v23/second_ocr_train): 71 of 400 differ. That is the A100 environment,
+  not this change; the old praise/deploy code gives the same A100 texts. Train 400 replay with these texts
+  (best400 LightOn texts, sub-v23 QR): 0.9999 (extraction 0.9999, classification 1.0), every cell of the
+  prediction CSV identical to the robust baseline, 0 gateway calls.
+- QR: 400/400 identical to upload_sub-v23/qr_train.
+
+DETERMINISM (item 3)
+- VLLM_BATCH_INVARIANT=1 makes vLLM 0.34.0 exit at startup: "RuntimeError: VLLM batch_invariant mode is not
+  supported for GDN_ATTN." LightOnOCR-3 is Qwen3.5 with 18 linear-attention (GDN) layers, and
+  GDNAttentionBackend does not support the mode (vllm/v1/attention/backends/gdn_attn.py; the check is in
+  vllm/v1/attention/selector.py). Confirmed in the bench job (bi_run1.vllm.log). Ampere itself is supported
+  (triton matmul overrides on SM80); the hybrid layers are the blocker. No speed cost could be measured.
+- Default mode, same A100, same 400 PDFs: 109 of 400 LightOnOCR texts differ between two runs (122 for a third
+  run). Earlier reruns of this kind kept 0.9999 and every decision (explore/out/robust/report.md), so .cache/ocr
+  stays the way to reproduce a run.
+
+HF SPEND (a100-large, $2.50/h)
+- fastbatch-075118, job 6b13b46bdccc34da94517783: 32.7 min, $1.36 (PP-OCRv6 settings, overlap, LightOnOCR
+  alone, batch-invariant probe).
+- fastverify-082335, job 6b13bbfb5f905d9800597ce1: 12.6 min, $0.52 (final ocr_hf_job.sh end to end).
+- Total $1.88. Dataset <hf-user>/invoice-ocr-bench checked private before and after. Gateway calls: 0.
+
+FILES
+- Scripts: explore/fast_batch/ (launch.sh, bench_job.sh, paddle_rec_batch.py, launch_verify.sh, verify_job.sh,
+  analyze.py). Job outputs: explore/out/fast_batch/jobs/. Job ids: explore/timing/jobs.txt.
+- Not done: a Docker-path run on a big GPU (same commands as the HF job; tested only by make test and bash -n).

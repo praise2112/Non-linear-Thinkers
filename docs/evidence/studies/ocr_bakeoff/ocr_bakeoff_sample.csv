@@ -1,0 +1,41 @@
+id,capture,language,pages,qr_found,currency,rate_count,redacted,tesseract_misread,disposition
+doc-01923a4d70d5,photo,IT,2,False,EUR,1,True,True,pay
+doc-08a956150d36,flat scan,IT,2,True,EUR,1,False,False,pay
+doc-09345f5587e4,flat scan,IT,2,True,EUR,2,True,False,not_pay
+doc-15adba8d81f9,photo,EN,2,True,CHF,1,True,False,not_pay
+doc-176a98f51df8,flat scan,DE,3,False,CHF,1,True,False,not_pay
+doc-17fc406d00c7,flat scan,IT,2,False,CHF,2,False,True,pay
+doc-1ee319c8c55d,flat scan,DE,2,False,CHF,2,False,False,not_pay
+doc-20e7bc33e139,digital,IT,1,False,CHF,2,False,False,pay
+doc-350f0f6ed463,digital,EN,2,True,CHF,1,False,False,pay
+doc-36ebc6c52d7c,photo,DE,1,False,CHF,0,False,False,pay
+doc-3afc7f5cf864,photo,IT,2,True,CHF,0,False,False,not_pay
+doc-43752c6d1582,photo,FR,2,True,CHF,1,True,False,pay
+doc-4deebe7952a2,photo,FR,2,False,CHF,1,True,False,not_pay
+doc-530e3178056d,photo,IT,2,False,EUR,1,False,False,not_pay
+doc-578130af5947,flat scan,DE,2,False,CHF,1,True,False,pay
+doc-5caeaaaa0553,flat scan,EN,1,False,EUR,1,False,False,pay
+doc-63948432662b,photo,IT,2,False,CHF,2,True,False,not_pay
+doc-6e81cb738012,digital,FR,3,True,CHF,1,False,False,pay
+doc-8681129b8db2,flat scan,EN,3,False,EUR,2,False,False,pay
+doc-8e3fb5cfc29e,flat scan,EN,2,False,EUR,1,True,False,not_pay
+doc-8f294677724d,flat scan,EN,2,False,CHF,2,False,False,pay
+doc-9f99b582c663,flat scan,FR,2,False,EUR,1,False,False,not_pay
+doc-a03ee8d1c37b,digital,IT,2,False,EUR,1,True,False,not_pay
+doc-a1fc9a4365cb,photo,EN,1,False,CHF,1,False,False,not_pay
+doc-a4b3d7c41174,flat scan,IT,1,False,CHF,1,False,False,not_pay
+doc-a801ba8ccd2d,flat scan,IT,3,False,CHF,1,False,False,not_pay
+doc-a8b27f499c60,digital,DE,1,False,CHF,1,False,False,pay
+doc-a8f2608bf762,digital,EN,2,True,CHF,1,False,False,not_pay
+doc-b3d9525a864d,digital,FR,2,True,CHF,1,True,False,pay
+doc-baabee54ec40,photo,DE,1,False,CHF,2,True,False,not_pay
+doc-c1d05d7f6aac,flat scan,EN,2,False,CHF,2,False,False,not_pay
+doc-c73c9b743a13,photo,EN,3,False,EUR,2,True,True,pay
+doc-cbc2b69c6550,photo,EN,2,False,EUR,0,False,True,pay
+doc-d5c0af6a6540,photo,EN,2,True,CHF,0,True,True,pay
+doc-dd408853cb28,photo,EN,2,True,CHF,0,True,True,pay
+doc-df1a01cd3ffd,flat scan,EN,3,True,CHF,2,False,False,not_pay
+doc-e1033bf402bd,digital,DE,2,False,CHF,1,False,False,not_pay
+doc-e5d4dcf7f3c9,flat scan,FR,3,True,CHF,1,True,False,not_pay
+doc-e96d0496acc1,photo,DE,2,True,CHF,0,True,True,pay
+doc-fa7cd3de6081,photo,EN,2,False,EUR,1,False,False,pay

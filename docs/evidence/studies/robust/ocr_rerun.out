@@ -1,0 +1,20 @@
+apertus-v1-5-8b: 7 gateway calls, 16402 tokens (cache hits are free)
+experiment cache: {'base_cache_copies': 5, 'gateway_requests': 7}
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999
+apertus-v1-5-8b: 4 gateway calls, 9790 tokens (cache hits are free)
+experiment cache: {'base_cache_copies': 2, 'gateway_requests': 4}
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999
+apertus-v1-5-8b: 9 gateway calls, 27443 tokens (cache hits are free)
+experiment cache: {'base_cache_copies': 7, 'gateway_requests': 9}
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999
+apertus-v1-5-8b: 11 gateway calls, 27261 tokens (cache hits are free)
+experiment cache: {'base_cache_copies': 9, 'gateway_requests': 11}
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999

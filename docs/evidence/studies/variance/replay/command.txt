@@ -1,0 +1,1 @@
+unshare -rn explore/wt_deploy/.venv/bin/python -m invoice_pipeline --text-dir explore/out/ocr_lighton/test4 --second-text-dir explore/out/submissions/upload_sub-v23/second_ocr_test --qr-dir explore/out/submissions/upload_sub-v23/qr_test --out explore/out/variance/replay/pred.csv --cache-dir explore/out/variance/replay_cache/repo/.cache/apertus --workers 8

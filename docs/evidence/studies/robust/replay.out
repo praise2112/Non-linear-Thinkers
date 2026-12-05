@@ -1,0 +1,29 @@
+apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+experiment cache: {'base_cache_copies': 0, 'gateway_requests': 0}
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999
+apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+experiment cache: {'base_cache_copies': 0, 'gateway_requests': 0}
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999
+apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+experiment cache: {'base_cache_copies': 0, 'gateway_requests': 0}
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999
+apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+experiment cache: {'base_cache_copies': 0, 'gateway_requests': 0}
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999
+inject: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+inject_name: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+inject_exposed: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+fraud_iban_digit: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+fraud_iban_valid: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+fraud_total: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+fraud_uid: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+fraud_paid_number: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)
+fraud_blacklist_iban: apertus-v1-5-8b: 0 gateway calls, 0 tokens (cache hits are free)

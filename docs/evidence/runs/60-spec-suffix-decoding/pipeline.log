@@ -1,0 +1,4 @@
+wrote 400 predictions to explore/out/spec/score400/train400.csv and reasons to explore/out/spec/score400/train400.reasons.jsonl
+apertus-v1-5-8b: 57 gateway calls, 179753 tokens (cache hits are free)
+apertus-v1-5-70b: 5 gateway calls, 17787 tokens (cache hits are free)
+cache misses: 62

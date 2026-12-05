@@ -1,0 +1,6 @@
+wrote 400 predictions to explore/out/fastocr/runs/base/train400.csv and reasons to explore/out/fastocr/runs/base/train400.reasons.jsonl
+apertus-v1-5-8b: 137 gateway calls, 408340 tokens (cache hits are free)
+apertus-v1-5-70b: 7 gateway calls, 16687 tokens (cache hits are free)
+Extraction score: 0.9999
+Classification score: 1.0000
+Leaderboard score (their product): 0.9999

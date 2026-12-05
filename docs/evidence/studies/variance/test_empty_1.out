@@ -1,0 +1,2 @@
+test_empty_1 exit 0
+['wrote 200 predictions to explore/out/variance/test_empty_1/pred.csv and reasons to explore/out/variance/test_empty_1/pred.reasons.jsonl', 'apertus-v1-5-8b: 656 gateway calls, 1346698 tokens (cache hits are free)']

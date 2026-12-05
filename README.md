@@ -120,6 +120,9 @@ How it works:
 [docs/rules.md](docs/rules.md) lists every rule code applies to Apertus output, with what it
 changes on the 400 train invoices.
 
+[docs/experiments.md](docs/experiments.md) lists every version and experiment we measured, with
+its scores on each train split and on the Kaggle public board, and how we measured them.
+
 [MODELS.md](MODELS.md) lists every model we used, with its revision, role and licence.
 
 ## Run on new PDFs (one command, on-prem)

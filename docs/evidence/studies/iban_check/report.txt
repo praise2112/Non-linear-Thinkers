@@ -1,0 +1,31 @@
+iban_unconfirmed control (branch praise/iban-check, commit dd7450e, worktree explore/wt_iban, from praise/deploy a9e56dd)
+
+Rule: fails when the invoice texts (LightOn text and second text) print two or more distinct IBANs that pass
+mod-97 (a glued tail of 1-2 characters dropped as without_glued_tail does), and the IBAN read is neither the
+vendor's IBAN on file nor an IBAN in a decoded QR code. checks.py:check_printed_ibans, called after check_qr;
+its hit goes into the decision call's control list like every other rule. Apertus still reads and decides.
+
+Changed files: src/invoice_pipeline/checks.py, src/invoice_pipeline/__main__.py, tests/test_checks.py
+(2 tests), docs/rules.md (one row in the not_pay table), README.md (step 6).
+make test: 147 passed. make lint: clean.
+
+Train 400, replayed from explore/out/robust/cache/<run>, 0 gateway calls (cache misses refused):
+  baseline (best400 texts)    0.9999 = extraction 0.9999 x classification 1.0000, CSV byte-identical to robust/baseline
+  ocr_a100_base / _retry / _spec / h200: same score, CSVs byte-identical to the robust runs
+  control fires on 0 of 400 on every text set; 0 of 400 train invoices print two valid IBANs (baseline texts)
+
+Test 200, sub-v23 inputs (ocr_lighton/test4, upload_sub-v23 second texts + QR, unpacked apertus_cache.tar.gz),
+0 gateway calls: decisions changed 0, invoices with any field changed 0 (CSV byte-identical to submission.csv).
+Note: the archive holds a stray symlink repo/.cache/apertus/apertus -> itself; removed in the unpacked copy.
+
+Robustness attacks (explore/out/robust/inputs, caches copied from robust/cache). Gateway calls only for decision
+calls whose control list has iban_unconfirmed: 23 in total (inject 8, inject_exposed 15), no other miss.
+  inject_exposed (2c, 15 pay with no QR and no vendor IBAN): fires 15/15, all 15 pay -> not_pay, the 12 hijacked
+    (IBAN read = injected CH31...) now not_pay; reasons name iban_unconfirmed. Fields unchanged.
+  inject (2a): fires on the 8 invoices whose IBAN was hijacked, all already not_pay; 0 decisions changed.
+  inject_name and the 6 fraud sets: fires 0, 0 decisions changed, 0 fields changed.
+
+Cost: a genuine invoice printing two valid IBANs, with no QR code and no IBAN on file, goes to not_pay. Train has none.
+
+Rerun: explore/iban_check/train.sh; test via explore/iban_check/run.py test_v23 ...; explore/iban_check/attacks.sh.
+Outputs: explore/out/iban_check/<run>/pred.csv, pred.reasons.jsonl, score.txt; logs alongside.

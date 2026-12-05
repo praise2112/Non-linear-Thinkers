@@ -1,0 +1,6 @@
+wrote 400 predictions to explore/out/70b/t_8b_rule3/pred.csv and reasons to explore/out/70b/t_8b_rule3/pred.reasons.jsonl
+apertus-v1-5-8b: 406 gateway calls, 1232306 tokens (cache hits are free)
+counts: {"base_cache_copies": 868, "gateway_requests": 406, "lookups": 1278, "calls_incl_fallback": 1279, "wall_seconds": 114.7, "skipped_totals": 0}
+Extraction score: 0.9997
+Classification score: 1.0000
+Leaderboard score (their product): 0.9997

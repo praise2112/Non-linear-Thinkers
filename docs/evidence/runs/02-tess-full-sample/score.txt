@@ -1,0 +1,1 @@
+s40.csv: 40 invoices, leaderboard 0.5480, extraction 0.8431, classification 0.6500

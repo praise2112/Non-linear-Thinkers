@@ -1,0 +1,54 @@
+field                  iban  issuer_name  number  reference  subtotal  total    uid    all
+ocr                                                                                       
+bench_lighton08       0.987        0.962    1.00      1.000     0.988  1.000  1.000  0.990
+cmp_indra             0.987        0.975    1.00      0.938     1.000  1.000  0.987  0.986
+cmp_paddle_mobile_hf  1.000        1.000    1.00      0.958     0.988  1.000  0.987  0.992
+cmp_surya             0.987        1.000    1.00      1.000     1.000  1.000  1.000  0.998
+docling               0.697        0.675    0.81      0.708     0.750  0.797  0.507  0.708
+indra                 0.987        0.975    1.00      0.938     1.000  1.000  0.987  0.986
+lighton4_hf           1.000        0.988    1.00      1.000     1.000  1.000  1.000  0.998
+marker                0.987        1.000    1.00      1.000     1.000  1.000  1.000  0.998
+mineru                0.974        1.000    1.00      0.958     1.000  0.987  1.000  0.990
+nemotron_parse        1.000        1.000    1.00      1.000     1.000  0.987  1.000  0.998
+ovisocr3              1.000        0.975    1.00      1.000     0.812  0.975  1.000  0.963
+paddle_mobile_hf      1.000        1.000    1.00      0.958     0.988  1.000  0.987  0.992
+paddle_v6             1.000        1.000    1.00      0.958     1.000  1.000  1.000  0.996
+paddleocr_vl          0.961        0.975    1.00      0.958     0.938  0.962  0.933  0.961
+paddleocr_vl_8k       0.961        0.975    1.00      0.958     0.938  0.962  0.947  0.963
+surya                 0.987        1.000    1.00      1.000     1.000  1.000  1.000  0.998
+capture               digital  flat scan  photo
+ocr                                            
+bench_lighton08         1.000      1.000  0.986
+cmp_indra               0.981      1.000  0.984
+cmp_paddle_mobile_hf    0.981      1.000  0.992
+cmp_surya               1.000      1.000  0.997
+docling                 0.755      0.747  0.690
+indra                   0.981      1.000  0.984
+lighton4_hf             1.000      1.000  0.997
+marker                  1.000      1.000  0.997
+mineru                  1.000      1.000  0.986
+nemotron_parse          1.000      1.000  0.997
+ovisocr3                0.981      0.939  0.967
+paddle_mobile_hf        0.981      1.000  0.992
+paddle_v6               0.981      1.000  0.997
+paddleocr_vl            1.000      0.960  0.956
+paddleocr_vl_8k         1.000      0.980  0.953
+surya                   1.000      1.000  0.997
+ocr
+bench_lighton08         1.000000
+cmp_indra               1.000000
+cmp_paddle_mobile_hf    1.000000
+cmp_surya               1.000000
+docling                 0.959381
+indra                   1.000000
+lighton4_hf             1.000000
+marker                  1.000000
+mineru                  1.000000
+nemotron_parse          1.000000
+ovisocr3                1.000000
+paddle_mobile_hf        1.000000
+paddle_v6               1.000000
+paddleocr_vl            1.000000
+paddleocr_vl_8k         1.000000
+surya                   1.000000
+Name: docs with text, dtype: float64
