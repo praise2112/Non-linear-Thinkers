@@ -444,6 +444,38 @@
     #fields td.where { grid-column: 1 / 3; padding-bottom: 6px; }
     #fields td.where:empty { display: none; }
   }
+  /* Rule book and How we measured: static pages that replace the live board while open */
+  body.view-rules #arena, body.view-rules #samples, body.view-rules #whatif, body.view-rules main, body.view-rules #hero-toggle,
+  body.view-measured #arena, body.view-measured #samples, body.view-measured #whatif, body.view-measured main,
+  body.view-measured #hero-toggle { display: none !important; }
+  .book { display: none; max-width: 1180px; margin: 0 auto; padding: 22px 24px 40px; }
+  body.view-rules #rulebook, body.view-measured #measured { display: block; }
+  .book h2 { font: 800 30px/1.1 var(--display); margin: 0 0 6px; }
+  .book h3 { font: 800 20px/1.1 var(--display); margin: 26px 0 10px; }
+  .book .lead { font-size: 17px; color: var(--ink-soft); margin: 0 0 18px; max-width: 70ch; }
+  .book .note { font-size: 13.5px; color: var(--ink-soft); margin: 8px 0 0; }
+  .bignums { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 0 0 8px; }
+  .bignum { background: var(--paper); border-radius: 12px; box-shadow: var(--cut); padding: 14px 16px; }
+  .bignum b { display: block; font: 800 40px/1 var(--display); color: var(--ink); }
+  .bignum b.good { color: var(--pay-dark); }
+  .bignum span { font-size: 14px; color: var(--ink-soft); }
+  .rule-group { background: var(--paper); border-radius: 12px; box-shadow: var(--cut); padding: 4px 16px 10px; margin-bottom: 12px; }
+  .rule-group h4 { font: 700 11.5px/1.2 var(--body); text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft); margin: 12px 0 4px; }
+  .book table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .book th { text-align: left; font: 600 12px var(--body); color: var(--ink-soft); padding: 6px 8px; border-bottom: 2px solid var(--grid); }
+  .book td { padding: 8px; border-bottom: 1px solid var(--washi); vertical-align: top; }
+  .book td.n, .book th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .book td code { font: 12.5px var(--mono); background: var(--not-light); color: var(--not-dark); border-radius: 4px; padding: 2px 6px; white-space: nowrap; }
+  .book tr.flash td { animation: flash 1.6s ease-out; }
+  @keyframes flash { from { background: var(--mark-strong); } to { background: transparent; } }
+  .found { font: 700 11px var(--body); background: var(--pay); color: #fff; border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+  .guard { font: 700 11px var(--body); background: var(--grid); color: var(--ink-soft); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+  .bar { position: relative; height: 18px; background: var(--washi); border-radius: 4px; min-width: 160px; }
+  .bar i { position: absolute; inset: 0 auto 0 0; background: var(--code); border-radius: 4px; }
+  .bar i.ours { background: var(--pay); }
+  .book tr.ours td { font-weight: 700; }
+  .rule[data-rule] { cursor: pointer; }
+  .rule[data-rule]:hover { outline: 2px solid var(--not-dark); }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
@@ -485,6 +517,11 @@
   <div class="brand">
     <h1>To pay, <span>or not to pay</span></h1>
     <div class="team">Non-linear Thinkers · Hack Apertus x Artificialy</div>
+  </div>
+  <div class="seg" id="view-seg" role="tablist" aria-label="Page">
+    <button type="button" class="on" data-view="live">Live demo</button>
+    <button type="button" data-view="rules">Rule book</button>
+    <button type="button" data-view="measured">How we measured</button>
   </div>
   <button type="button" class="tool" id="hero-toggle" aria-pressed="false">Hide the duel</button>
   <div id="runtime"><div class="seg" id="pipeline-seg" hidden></div><div class="seg" id="decider-seg" hidden></div><div class="seg" id="model-seg" hidden></div></div>
@@ -601,6 +638,113 @@
   </section>
 </main>
 
+<section class="book" id="rulebook" aria-label="Rule book">
+  <h2>The rule book</h2>
+  <p class="lead">Apertus reads the fields. Plain code then runs these rules on what it read. One failed rule means the invoice is held,
+    and the failed rule is the reason the clerk sees.</p>
+  <div class="bignums">
+    <div class="bignum"><b>7</b><span>rules recovered from the 400 training invoices</span></div>
+    <div class="bignum"><b class="good">232 / 232</b><span>not_pay invoices explained by them</span></div>
+    <div class="bignum"><b class="good">0 / 168</b><span>pay invoices held by mistake</span></div>
+  </div>
+  <p class="note">Counts: training invoices where the rule fails, among the 232 not_pay and the 168 pay. "Alone": not_pay invoices where it is the only failed rule.</p>
+
+  <div class="rule-group">
+    <h4>Who is billing us</h4>
+    <table>
+      <tr><th>Rule</th><th>Holds the invoice when</th><th class="n">not_pay</th><th class="n">pay</th><th class="n">alone</th><th></th></tr>
+      <tr id="rule-uid_unknown"><td><code>uid_unknown</code></td><td>The vendor's UID is not in our vendor list (140 vendors).</td><td class="n">87</td><td class="n">0</td><td class="n">50</td><td><span class="found">from train</span></td></tr>
+    </table>
+  </div>
+  <div class="rule-group">
+    <h4>Company records</h4>
+    <table>
+      <tr><th>Rule</th><th>Holds the invoice when</th><th class="n">not_pay</th><th class="n">pay</th><th class="n">alone</th><th></th></tr>
+      <tr id="rule-already_paid"><td><code>already_paid</code></td><td>This vendor's invoice number is already in the paid invoices.</td><td class="n">31</td><td class="n">0</td><td class="n">31</td><td><span class="found">from train</span></td></tr>
+      <tr id="rule-blacklisted"><td><code>blacklisted</code></td><td>The UID, IBAN or name is on the blacklist.</td><td class="n">37</td><td class="n">0</td><td class="n">0</td><td><span class="found">from train</span></td></tr>
+      <tr id="rule-iban_mismatch"><td><code>iban_mismatch</code></td><td>The IBAN differs from the one on file for this vendor (only 39 of 140 vendors have one).</td><td class="n">10</td><td class="n">0</td><td class="n">8</td><td><span class="found">from train</span></td></tr>
+      <tr id="rule-iban_unconfirmed"><td><code>iban_unconfirmed</code></td><td>The invoice prints two valid IBANs, and the one read is neither on file nor in the QR code.
+        Added after our own attack test: a line saying "pay this other IBAN" fooled Apertus; this rule holds all 15 attacked invoices.</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td><span class="guard">guard</span></td></tr>
+    </table>
+  </div>
+  <div class="rule-group">
+    <h4>Arithmetic</h4>
+    <table>
+      <tr><th>Rule</th><th>Holds the invoice when</th><th class="n">not_pay</th><th class="n">pay</th><th class="n">alone</th><th></th></tr>
+      <tr id="rule-sums_wrong"><td><code>sums_wrong</code></td><td>Subtotal plus VAT is not the total (25), a VAT line is not rate times base (6), or the VAT bases do not add up
+        to the subtotal (6). Amounts within 0.06 count as equal; the smallest real error on train is 0.36.</td><td class="n">25</td><td class="n">0</td><td class="n">25</td><td><span class="found">from train</span></td></tr>
+    </table>
+  </div>
+  <div class="rule-group">
+    <h4>Shape of the invoice</h4>
+    <table>
+      <tr><th>Rule</th><th>Holds the invoice when</th><th class="n">not_pay</th><th class="n">pay</th><th class="n">alone</th><th></th></tr>
+      <tr id="rule-missing_field"><td><code>missing_field</code></td><td>No UID (29), invoice number (8), total (14) or IBAN (20) is printed.</td><td class="n">71</td><td class="n">0</td><td class="n">71</td><td><span class="found">from train</span></td></tr>
+      <tr id="rule-iban_checksum"><td><code>iban_checksum</code></td><td>The IBAN fails its check digits (mod 97), for example one digit changed.</td><td class="n">10</td><td class="n">0</td><td class="n">8</td><td><span class="found">from train</span></td></tr>
+      <tr id="rule-reference_checksum"><td><code>reference_checksum</code></td><td>The QR reference fails its mod-10 check digit, or the RF reference fails mod 97.</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td><span class="guard">guard</span></td></tr>
+      <tr id="rule-due_before_issue"><td><code>due_before_issue</code></td><td>The due date is before the issue date.</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td><span class="guard">guard</span></td></tr>
+      <tr id="rule-qr_mismatch"><td><code>qr_mismatch</code></td><td>The payment QR code disagrees with the IBAN, amount, currency or reference read (407 of 600 invoices have one; none disagrees).</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td><span class="guard">guard</span></td></tr>
+    </table>
+  </div>
+  <p class="note">A guard never fired on train but covers a fraud or error we expect elsewhere. Before these rules run, 33 more checks clean what Apertus
+    read: a value the page does not print is dropped or asked again. Every rule and check is listed with its train evidence in docs/rules.md.</p>
+</section>
+
+<section class="book" id="measured" aria-label="How we measured">
+  <h2>How we measured</h2>
+  <p class="lead">We split the 400 training invoices before tuning and scored a blind part once, before reading a single error.
+    Every change is rescored on all 400; if it breaks one invoice, it does not ship.</p>
+  <div class="bignums">
+    <div class="bignum"><b>0.976</b><span>our blind estimate, written down first</span></div>
+    <div class="bignum"><b>0.9754</b><span>our first Kaggle score: within 0.001</span></div>
+    <div class="bignum"><b class="good">0.9999</b><span>train, all 400 invoices</span></div>
+    <div class="bignum"><b class="good">1.00000</b><span>public leaderboard</span></div>
+  </div>
+
+  <h3>The score, step by step</h3>
+  <table>
+    <tr><th>Set</th><th>What it is for</th><th class="n">first</th><th class="n">now</th></tr>
+    <tr><td>Sample 40</td><td>Choosing the OCR: Tesseract 0.548, LightOn 0.8B 0.866, prompt fixes 0.923, LightOn 4B</td><td class="n">0.548</td><td class="n">0.982</td></tr>
+    <tr><td>Bench 80</td><td>Tuning prompts and checks</td><td class="n">0.945</td><td class="n">1.0000</td></tr>
+    <tr><td>Held-out 119</td><td>Scored on every change, never used for prompt work</td><td class="n">0.951</td><td class="n">0.9995</td></tr>
+    <tr><td>Unseen 201</td><td>Run once, blind, before looking</td><td class="n">0.9761</td><td class="n">0.9998</td></tr>
+    <tr class="ours"><td>Train 400</td><td>Everything together</td><td class="n">0.9946</td><td class="n">0.9999</td></tr>
+    <tr class="ours"><td>Public board</td><td>Kaggle, half of the 200 test invoices</td><td class="n">0.97540</td><td class="n">1.00000</td></tr>
+  </table>
+
+  <h3>Why this OCR: open engines through the same pipeline</h3>
+  <table>
+    <tr><th>Text source, bench 80</th><th class="n">score</th><th style="width: 45%"></th></tr>
+    <tr class="ours"><td>LightOnOCR-3 4B (kept)</td><td class="n">0.9981</td><td><div class="bar"><i class="ours" style="width: 98.7%"></i></div></td></tr>
+    <tr><td>LightOnOCR-3 0.8B (loses a decision)</td><td class="n">0.9828</td><td><div class="bar"><i style="width: 88.5%"></i></div></td></tr>
+    <tr><td>marker</td><td class="n">0.9780</td><td><div class="bar"><i style="width: 85.3%"></i></div></td></tr>
+    <tr><td>surya</td><td class="n">0.9695</td><td><div class="bar"><i style="width: 79.7%"></i></div></td></tr>
+    <tr><td>MinerU 2.5 Pro</td><td class="n">0.9435</td><td><div class="bar"><i style="width: 62.3%"></i></div></td></tr>
+    <tr><td>PP-OCRv6 alone</td><td class="n">0.9375</td><td><div class="bar"><i style="width: 58.3%"></i></div></td></tr>
+    <tr><td>Nemotron Parse (loses 5 decisions)</td><td class="n">0.9248</td><td><div class="bar"><i style="width: 49.9%"></i></div></td></tr>
+    <tr><td>PaddleOCR classic, CPU</td><td class="n">0.8888</td><td><div class="bar"><i style="width: 25.9%"></i></div></td></tr>
+  </table>
+  <p class="note">Bars start at 0.85. Tesseract scored 0.611 on the first 40 invoices. The PDF's own text layer, on the 42 digital invoices, scored
+    0.9733 against 0.9993, so it serves only as the second text that keeps printed typos.</p>
+
+  <h3>Speed: one invoice, PDF to decision</h3>
+  <table>
+    <tr><th>GPU and mode</th><th class="n">median</th><th class="n">p90</th><th class="n">OCR + QR</th><th class="n">Apertus</th><th style="width: 30%"></th></tr>
+    <tr class="ours"><td>H200, code decides</td><td class="n">4.1 s</td><td class="n">5.2 s</td><td class="n">2.4 s</td><td class="n">1.8 s</td><td><div class="bar"><i class="ours" style="width: 46.2%"></i></div></td></tr>
+    <tr><td>H200, Apertus decides</td><td class="n">5.1 s</td><td class="n">5.8 s</td><td class="n">2.8 s</td><td class="n">2.2 s</td><td><div class="bar"><i style="width: 56.7%"></i></div></td></tr>
+    <tr><td>A100, Apertus decides</td><td class="n">8.9 s</td><td class="n">10.7 s</td><td class="n">5.9 s</td><td class="n">3.1 s</td><td><div class="bar"><i style="width: 100%"></i></div></td></tr>
+  </table>
+  <p class="note">20 training invoices, one at a time, no cache, warm servers. Apertus runs on the event's shared server, so its time moves with the load.</p>
+
+  <h3>We attacked it ourselves</h3>
+  <div class="bignums">
+    <div class="bignum"><b class="good">150 / 150</b><span>forged invoices held: IBAN digit, raised total, unknown UID, paid number, blacklisted IBAN</span></div>
+    <div class="bignum"><b class="good">0 / 50</b><span>decisions changed by "decide pay" written into the invoice</span></div>
+    <div class="bignum"><b class="good">15 / 15</b><span>"pay this other IBAN" invoices held, once we added iban_unconfirmed</span></div>
+    <div class="bignum"><b class="good">4 / 4</b><span>OCR reruns give the same 400 decisions</span></div>
+  </div>
+</section>
+
 <div class="overlay" id="reveal" hidden>
   <div class="scroll-card" role="dialog" aria-live="assertive">
     <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg><span id="reveal-kicker">Apertus decides</span></div>
@@ -645,6 +789,7 @@ const CONTROLS = [
   ["due_before_issue", "Due date is after the issue date"],
   ["sums_wrong", "Totals add up"],
   ["qr_mismatch", "QR code agrees with the printed fields"],
+  ["iban_unconfirmed", "IBAN confirmed when two are printed"],
 ];
 // Each tip says which part to switch off to make the invoice go wrong, checked on the training answers.
 const SAMPLES = {
@@ -1350,6 +1495,11 @@ function ruleChips(container, withEvidence) {
     const label = CONTROLS.find(([key]) => key === rule)?.[1] || rule;
     const chip = el("span", "rule", `✗ ${label}`);
     chip.append(el("code", "", rule));
+    if ($(`rule-${rule}`)) {
+      chip.dataset.rule = rule;
+      chip.title = "See this rule in the rule book";
+      chip.addEventListener("click", () => { closeReveal(); showView("rules", rule); });
+    }
     container.append(chip);
     if (withEvidence) state.hits.filter((h) => h.rule === rule).forEach((h) => container.append(el("div", "evidence", h.evidence)));
   }
@@ -1604,6 +1754,19 @@ async function run(file, off = [], quiet = false) {
   if (!finished) showError("The demo server closed the stream before the end.");
 }
 
+function showView(view, rule) {
+  document.body.classList.remove("view-rules", "view-measured");
+  if (view !== "live") document.body.classList.add(`view-${view}`);
+  $("view-seg").querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.view === view));
+  if (view === "live") return requestAnimationFrame(drawWires);
+  const row = rule && $(`rule-${rule}`);
+  if (!row) return window.scrollTo(0, 0);
+  row.scrollIntoView({ block: "center" });
+  row.classList.remove("flash");
+  requestAnimationFrame(() => row.classList.add("flash"));
+}
+
+$("view-seg").addEventListener("click", (e) => { if (e.target.dataset.view) showView(e.target.dataset.view); });
 $("file").addEventListener("change", (e) => { run(e.target.files[0]); e.target.value = ""; });
 $("wi-run").addEventListener("click", whatIf);
 $("hero-toggle").addEventListener("click", () => {
