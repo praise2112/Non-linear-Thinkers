@@ -32,7 +32,7 @@ def process_invoice(reader: ApertusClient, text: str, spelling: str, records: Re
             fields[f"vat_{i}_{key}"] = row[key]
 
     def validate():
-        extraction = with_printed_spelling(to_extraction(fields, text + "\n" + spelling), spelling)
+        extraction = with_printed_spelling(to_extraction(fields, text + "\n" + spelling), spelling, text)
         reference = extraction.payment.reference
         if reference and not any(printed_in(reference, transcript) for transcript in (text, spelling)):
             extraction.payment.reference = None

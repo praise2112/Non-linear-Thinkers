@@ -1,0 +1,3 @@
+model,extraction,balanced_accuracy,combined,correct,total,calls,tokens,seconds,pipeline_errors,cap,prompt_tokens,completion_tokens,truncated,reported_reasoning_calls
+apertus-v1-5-8b,0.995576923076923,0.9673913043478262,0.96311245819398,194,200,203,669402,72.0,0,16384,609472,59930,0,0
+apertus-v1-5-8b-thinking,0.9613846153846154,0.7942834138486312,0.7636118543292456,162,200,211,1019464,1448.27,5,16384,635200,384264,3,0

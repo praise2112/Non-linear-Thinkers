@@ -9,6 +9,29 @@ from utils.models import ExtractedAddress, ExtractedParty, ExtractedPayment, Inv
 from .llm import IDENTITY, ApertusClient, neutralize_markers, object_schema
 from .printed import compact, iban_checksum_ok, is_printed_amount, parse_amount, parse_date
 
+# Country names in the four invoice languages. Limit output to the challenge enum.
+COUNTRY_NAMES = {
+    Country.CH: ("Schweiz", "Suisse", "Svizzera", "Switzerland"),
+    Country.LI: ("Liechtenstein",),
+    Country.DE: ("Deutschland", "Allemagne", "Germania", "Germany"),
+    Country.AT: ("Österreich", "Autriche", "Austria"),
+    Country.FR: ("Frankreich", "France", "Francia"),
+    Country.MC: ("Monaco",),
+    Country.BE: ("Belgien", "Belgique", "Belgio", "Belgium"),
+    Country.LU: ("Luxemburg", "Luxembourg", "Lussemburgo"),
+    Country.NL: ("Niederlande", "Pays-Bas", "Paesi Bassi", "Netherlands"),
+    Country.IT: ("Italien", "Italie", "Italia", "Italy"),
+    Country.SM: ("San Marino", "Saint-Marin"),
+    Country.IE: ("Irland", "Irlande", "Irlanda", "Ireland"),
+    Country.ES: ("Spanien", "Espagne", "Spagna", "Spain", "España"),
+    Country.PT: ("Portugal", "Portogallo"),
+    Country.FI: ("Finnland", "Finlande", "Finlandia", "Finland"),
+    Country.MT: ("Malta", "Malte"),
+    Country.GR: ("Griechenland", "Grèce", "Grecia", "Greece"),
+}
+COUNTRY_BY_NAME = {name.casefold(): code for code, names in COUNTRY_NAMES.items()
+                   for name in (code.value, *names)}
+
 FIELDS = {
     "number": "Invoice number only, without its label (Rechnung Nr., Facture N°, Fattura n., Invoice No.), which may be a table header above the value. Not an order, delivery, customer or reference number.",
     "issued_on": "Invoice date (Rechnungsdatum, Datum, Date de facture, Data fattura, Invoice date), exactly as printed. Not an order, delivery or service period date.",
@@ -93,7 +116,7 @@ def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
     printed = [code for code, pattern in markers.items() if re.search(pattern, invoice_text, re.I)]
     if len(printed) == 1:
         currency = printed[0]
-    country = (text["issuer_country"] or "").upper()
+    country = COUNTRY_BY_NAME.get((text["issuer_country"] or "").casefold())
     issued = parse_date(text["issued_on"])
     due = parse_date(text["due_on"])
     terms = set(PAYMENT_TERMS.findall(invoice_text))
@@ -123,7 +146,7 @@ def to_extraction(answer: dict, invoice_text: str) -> InvoiceExtraction:
                 house_number=text["issuer_house_number"],
                 zip=text["issuer_zip"],
                 city=text["issuer_city"],
-                country=Country(country) if country in Country.__members__ else None,
+                country=country,
             ),
             uid=None if is_buyer_uid(text["issuer_uid"]) else as_printed_uid(text["issuer_uid"], invoice_text),
         ),

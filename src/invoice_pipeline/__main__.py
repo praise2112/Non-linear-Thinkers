@@ -33,8 +33,13 @@ def main():
     parser.add_argument("--ids", type=Path, help="CSV with an id column; default: every text file")
     parser.add_argument("--records", type=Path, default=Path("data/elsinore.sqlite"))
     parser.add_argument("--cache-dir", type=Path, default=Path(".cache/apertus"))
+    parser.add_argument("--model", help="Apertus gateway model (defaults to LLM_NAME)")
+    parser.add_argument("--max-completion-tokens", type=int, help="override the completion cap for every gateway call")
+    parser.add_argument("--reasoning-effort", choices=["low"], help="request low reasoning effort on a thinking model")
     parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
+    if args.max_completion_tokens is not None and args.max_completion_tokens < 1:
+        parser.error("--max-completion-tokens must be positive")
     os.environ.update({name: value for name, value in dotenv_values().items() if value})
 
     if args.ids:
@@ -42,7 +47,12 @@ def main():
             ids = [row[SubmissionColumn.ID] for row in csv.DictReader(ids_file)]
     else:
         ids = sorted(path.stem for path in args.text_dir.glob("*.txt"))
-    reader = ApertusClient(os.environ["LLM_NAME"], args.cache_dir)
+    model = args.model or os.environ["LLM_NAME"]
+    if args.reasoning_effort and not model.endswith("-thinking"):
+        parser.error("--reasoning-effort requires a thinking model")
+    reader = ApertusClient(model, args.cache_dir)
+    reader.reasoning_effort = args.reasoning_effort
+    reader.max_completion_tokens = args.max_completion_tokens
     records = Records(args.records)
 
     def run_or_hold(invoice_id: str) -> dict:

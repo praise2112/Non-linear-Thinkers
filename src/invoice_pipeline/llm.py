@@ -5,6 +5,7 @@ import json
 import os
 import re
 import threading
+import time
 from pathlib import Path
 
 from openai import OpenAI
@@ -24,6 +25,8 @@ class ApertusClient:
     def __init__(self, model: str, cache_dir: Path):
         self.model = model
         self.cache_dir = cache_dir
+        self.max_completion_tokens: int | None = None
+        self.reasoning_effort: str | None = None
         self.gateway_calls = 0
         self.tokens = 0
         self._count_lock = threading.Lock()
@@ -41,8 +44,10 @@ class ApertusClient:
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
             "temperature": 0,
             # Thinking models share the completion budget between reasoning and JSON.
-            "max_tokens": max_tokens + 8192 if self.model.endswith("-thinking") else max_tokens,
+            "max_tokens": self.max_completion_tokens or (max_tokens + 8192 if self.model.endswith("-thinking") else max_tokens),
         }
+        if self.reasoning_effort is not None:
+            request["reasoning_effort"] = self.reasoning_effort
         key = hashlib.sha256(json.dumps([request, schema], sort_keys=True).encode()).hexdigest()
         cached = self.cache_dir / f"{key}.json"
         if cached.exists():
@@ -53,12 +58,16 @@ class ApertusClient:
 
         strict = {"type": "json_schema", "json_schema": {"name": "answer", "strict": True, "schema": schema}}
 
+        started = time.monotonic()
         response = self.client.chat.completions.create(**request, response_format=strict)  # type: ignore[call-overload]
+        latency_seconds = time.monotonic() - started
         with self._count_lock:
             self.gateway_calls += 1
             self.tokens += response.usage.total_tokens if response.usage else 0
         choice = response.choices[0]
         record = {"served_model": response.model, "finish_reason": choice.finish_reason,
+                  "latency_seconds": latency_seconds,
+                  "usage": response.usage.model_dump(exclude_none=True) if response.usage else None,
                   "format": strict["type"], "raw": choice.message.content}
         answer = None
         if choice.finish_reason == "stop":

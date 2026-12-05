@@ -217,3 +217,15 @@ def test_qr_fills_missing_amount_and_rejects_conflicting_bills(records):
     assert process_invoice(reader, TEXT, TEXT, records, qr=qr)["decision"] == "pay"
     disputed = {"fields": {}, "errors": ["Multiple Swiss QR-bills disagree"]}
     assert process_invoice(Reader(FIELDS), TEXT, TEXT, records, qr=disputed)["reason_codes"] == ["qr_invalid"]
+
+
+@pytest.mark.parametrize(("name", "code"), [
+    ("Suisse", "CH"), ("Svizzera", "CH"), ("Allemagne", "DE"), ("France", "FR"),
+    ("lussemburgo", "LU"), ("ÖSTERREICH", "AT"), ("Pays-Bas", "NL"), ("it", "IT"),
+    ("Unknown", None), ("Paris", None),
+])
+def test_only_country_field_is_mapped_to_iso(records, name, code):
+    fields = {**FIELDS, "issuer_city": "Paris", "issuer_country": name}
+    result = process_invoice(Reader(fields), TEXT, TEXT, records)
+    assert result["extraction"].issuer.address.country == code
+    assert result["extraction"].issuer.address.city == "Paris"

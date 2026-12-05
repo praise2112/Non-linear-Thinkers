@@ -15,7 +15,7 @@ MIN_SIMILARITY = 0.85
 LOOKALIKES = str.maketrans("I1|0’`", "lllo''")
 
 
-def with_printed_spelling(extraction: InvoiceExtraction, second_text: str) -> InvoiceExtraction:
+def with_printed_spelling(extraction: InvoiceExtraction, second_text: str, reading_text: str = "") -> InvoiceExtraction:
     issuer = extraction.issuer
     city = issuer.address.city
     house = issuer.address.house_number
@@ -23,9 +23,27 @@ def with_printed_spelling(extraction: InvoiceExtraction, second_text: str) -> In
         # A footer may name the legal venue; use the postal address for city spelling.
         postal = re.compile(r"^(?:[A-Z]{1,3}-)?" + re.escape(issuer.address.zip) + r"\s+([^\d|;:]+)$")
         candidates = {m[1].strip() for line in second_text.splitlines() if (m := postal.fullmatch(line.strip()))}
+        if not candidates and reading_text:
+            # Native PDF text may join the address and a neighbouring column.
+            # Accept the reading-order city's spelling only beside the same ZIP in both.
+            for line in reading_text.splitlines():
+                match = postal.fullmatch(line.strip())
+                if match:
+                    value = match[1].strip()
+                    address_start = re.escape(issuer.address.zip) + r"[ \t]+" + re.escape(value)
+                    if re.search(r"(?<!\w)" + address_start + r"(?!\w)", second_text, re.I):
+                        candidates.add(value)
         if len(candidates) == 1:
             candidate = candidates.pop()
-            if SequenceMatcher(None, city.casefold(), candidate.casefold()).ratio() >= 0.75:
+            # Independent address blocks can confirm even distant spellings (e.g. Genève/Geneva).
+            address_lines = [line.strip() for line in reading_text.splitlines() if line.strip()]
+            street = issuer.address.street
+            corroborated = street and any(
+                street.casefold() in previous.casefold()
+                and (match := postal.fullmatch(current)) and match[1].strip() == candidate
+                for previous, current in zip(address_lines, address_lines[1:])
+            )
+            if corroborated or SequenceMatcher(None, city.casefold(), candidate.casefold()).ratio() >= 0.75:
                 city = candidate
     if issuer.address.street and house:
         street = re.escape(issuer.address.street)

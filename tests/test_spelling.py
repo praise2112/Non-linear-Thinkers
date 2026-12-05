@@ -46,3 +46,22 @@ def test_legal_suffix_in_issuer_address_block_overrides_footer_glyph_error():
     text = "Esempio Sagl\nVia Alta 8\n6900 Lugano\nFooter: Esempio Sagi"
     assert with_printed_spelling(fields, text).issuer.name == "Esempio Sagl"
     assert with_printed_spelling(fields, text.replace("Via Alta", "Via Bassa")).issuer.name == "Esempio Sagi"
+
+
+def test_postal_city_in_merged_pdf_columns_requires_both_transcripts():
+    fields = InvoiceExtraction.model_validate({"issuer": {
+        "address": {"zip": "2163", "city": "Luxemburg", "country": "LU"}}})
+    native = "2163 Luxembourg EU      VAT LU12345678\nLuxemburg"
+    result = with_printed_spelling(fields, native, "2163 Luxembourg\nLuxemburg")
+    assert result.issuer.address.city == "Luxembourg"
+    assert result.issuer.address.country == "LU"
+    assert with_printed_spelling(fields, native, "9999 Luxembourg").issuer.address.city == "Luxemburg"
+    assert with_printed_spelling(fields, "2163 Luxemburg", "2163 Luxemburg").issuer.address.city == "Luxemburg"
+
+
+def test_distant_city_spellings_use_the_same_issuer_address_in_both_readings():
+    fields = InvoiceExtraction.model_validate({"issuer": {
+        "address": {"street": "Rue Centrale", "zip": "2502", "city": "Biel", "country": "CH"}}})
+    address = "Rue Centrale 8\n2502 Bienne"
+    assert with_printed_spelling(fields, address, address).issuer.address.city == "Bienne"
+    assert with_printed_spelling(fields, "Rue Centrale 8\n2502 Biel", address).issuer.address.city == "Biel"
