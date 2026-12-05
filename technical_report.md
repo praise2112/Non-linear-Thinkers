@@ -3,7 +3,7 @@
 - **Challenge partner:** Artificialy
 - **Challenge:** To Pay, or Not to Pay, that is the question
 - **Event:** On-site Basel
-- **Team:** Non-linear Thinkers (Joel Kabangu Kabobo, Karthikeyan L, Elizabeth Lavilla, Aditya Nemali, Praise Oketola)
+- **Team:** Non-linear Thinkers (Joel Kabangu Kabobo, Karthikeyan Lakshmanan, Elizabeth Lavilla, Aditya Nemali, Praise Oketola)
 - **Demo:** [link to video: to fill]
 
 ## 1. Summary
