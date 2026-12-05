@@ -288,10 +288,19 @@
   body.hero-hidden #arena, body.hero-hidden #samples { display: none; }
 
   /* What if: switch parts off and run the same invoice again */
-  #whatif { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 4px 24px 8px; }
+  #whatif { display: flex; justify-content: flex-end; align-items: center; gap: 8px 12px; margin-top: 8px; text-align: right; }
+  #whatif[hidden], #wi-switches[hidden] { display: none; }
   body.idle #whatif { display: none; }
-  #whatif .wi-title { font: 800 15px var(--display); }
-  #wi-switches { display: flex; flex-wrap: wrap; gap: 6px; }
+  .nt-row { position: absolute; top: -9px; right: 6px; display: flex; gap: 3px; z-index: 2; white-space: nowrap; }
+  .node:has(.nt + .nt) { padding-top: 20px; }
+  .nt { font: 700 10px/1 var(--body); letter-spacing: 0.04em; text-transform: uppercase; border: 1.5px solid var(--pay); background: var(--paper);
+        color: var(--pay-dark); border-radius: 999px; padding: 2px 6px 2px 5px; cursor: pointer; display: flex; white-space: nowrap; align-items: center; gap: 4px; }
+  .nt::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--pay); }
+  .nt[aria-pressed="true"] { border-color: var(--not); color: var(--not); background: var(--not-light); text-decoration: line-through; }
+  .nt[aria-pressed="true"]::before { background: var(--not); }
+  .nt:disabled { cursor: wait; opacity: 0.6; }
+  .nt[data-unavailable] { cursor: not-allowed; opacity: 0.35; text-decoration: line-through; }
+  #wires path.off { stroke-dasharray: 3 4; opacity: 0.35; }
   .switch { font: 600 12.5px var(--body); border: 1.5px solid var(--grid); background: var(--paper); color: var(--ink); border-radius: 999px;
             padding: 4px 11px 4px 9px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
   .switch::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--pay); }
@@ -571,6 +580,11 @@
         <div class="col"><div class="node apertus optional" id="n-reasks" data-stages="reasks totals_rechecked"><b>Re-asks</b><small>only if a check fails</small></div></div>
         <div class="col"><div class="node apertus" id="n-decision" data-stages="decision"><b>Apertus decides</b><small>pay or not, and why</small></div></div>
       </div>
+      <div id="whatif" hidden>
+        <div id="wi-switches" hidden></div>
+        <span id="wi-summary"></span>
+        <button type="button" id="wi-run" disabled>Run again without them</button>
+      </div>
     </div>
     <div class="fighter" id="fighter-not" role="button" aria-label="Not to pay ninja">
       <span class="bubble"></span>
@@ -609,12 +623,6 @@
   </div>
 </section>
 
-<section id="whatif" hidden>
-  <span class="wi-title">What if a part is off?</span>
-  <div id="wi-switches"></div>
-  <button type="button" id="wi-run" disabled>Run again without them</button>
-  <span id="wi-summary"></span>
-</section>
 
 <main id="main">
   <section class="panel" id="scroll">
@@ -1042,11 +1050,47 @@ function switchedOff() {
 function switchLabel(name) { return (mode.switches || []).find(([key]) => key === name)?.[1] || name; }
 function offLabels(off) { return off.map(switchLabel).join(", "); }
 
+// Which diagram node carries each part's on/off toggle; the hidden #wi-switches buttons keep the state.
+const TOGGLE_NODES = { second_ocr: "n-second", qr: "n-qr", totals: "n-totals", reasks: "n-reasks", records: "n-checks",
+                       iban_check: "n-checks", apertus_decision: "n-decision" };
+const TOGGLE_NAMES = { records: "Records", iban_check: "Two-IBAN" };
+
+function renderNodeToggles() {
+  document.querySelectorAll("#pipeline .nt-row").forEach((row) => row.remove());
+  document.querySelectorAll("#wi-switches .switch").forEach((source) => {
+    const node = $(TOGGLE_NODES[source.dataset.name]);
+    if (!node) return;
+    const row = node.querySelector(".nt-row") || node.appendChild(el("div", "nt-row"));
+    const off = source.getAttribute("aria-pressed") === "true";
+    const toggle = el("button", "nt", TOGGLE_NAMES[source.dataset.name] || (off ? "off" : "on"));
+    toggle.type = "button";
+    toggle.dataset.name = source.dataset.name;
+    toggle.setAttribute("aria-pressed", String(off));
+    toggle.setAttribute("aria-label", `${switchLabel(source.dataset.name)}: ${off ? "off" : "on"}`);
+    toggle.title = source.title;
+    toggle.disabled = source.disabled;
+    toggle.toggleAttribute("data-unavailable", source.hasAttribute("data-unavailable"));
+    row.append(toggle);
+  });
+  if (!running) Object.entries(SWITCH_NODES).forEach(([name, ids]) => {
+    const off = switchedOff().includes(name);
+    ids.forEach((id) => $(id)?.classList.toggle("off", off));
+  });
+  paintWires();
+}
+
+$("pipeline").addEventListener("click", (event) => {
+  const toggle = event.target.closest(".nt");
+  if (!toggle || toggle.disabled || toggle.hasAttribute("data-unavailable")) return;
+  document.querySelector(`#wi-switches .switch[data-name="${toggle.dataset.name}"]`)?.click();
+});
+
 function updateWhatIf() {
   const off = switchedOff();
   $("wi-run").disabled = running || !lastFile || !off.length;
   document.querySelectorAll("#wi-switches .switch").forEach((b) => { b.disabled = running || Boolean(unavailable(b.dataset.name)); });
-  if (!running && !off.length) $("wi-summary").textContent = lastFile ? "Switch one or more parts off, then run the same invoice again." : "";
+  if (!running && !off.length) $("wi-summary").textContent = lastFile ? "Switch a part off on the diagram, then run the same invoice again." : "";
+  renderNodeToggles();
 }
 
 function idle() {
@@ -1159,7 +1203,7 @@ function drawWires() {
 function paintWires() {
   document.querySelectorAll("#wires path").forEach((path) => {
     const from = $(path.dataset.from).classList, to = $(path.dataset.to).classList;
-    path.setAttribute("class", from.contains("done") && to.contains("running") ? "live"
+    path.setAttribute("class", from.contains("off") || to.contains("off") ? "off" : from.contains("done") && to.contains("running") ? "live"
       : from.contains("done") && (to.contains("done") || to.contains("failed") || [...to].some((c) => c.startsWith("verdict"))) ? "done" : "");
   });
 }
