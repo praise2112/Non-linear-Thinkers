@@ -16,7 +16,8 @@ field off that text; code checks each value against the text, the arithmetic and
 records; Apertus then decides and writes a one-sentence reason. Code never invents a value: it can
 drop an Apertus answer, ask Apertus again on the relevant lines, or swap in the spelling the invoice
 prints ([docs/rules.md](docs/rules.md)). We call this "Apertus reads, code verifies, Apertus decides
-and explains".
+and explains". Apertus reads text, so the OCR sets how much it can read: on 40 train invoices, swapping
+Tesseract for LightOnOCR-3 0.8B alone took the score from 0.611 to 0.866; the 4B model later reached 0.982.
 
 The Kaggle score is extraction accuracy times balanced accuracy (the mean of the recall on `pay`
 and the recall on `not_pay`). Our submissions sub-v22 and sub-v23 score 1.00000 on the public half
@@ -96,7 +97,7 @@ synthetic invoices only; self-hosted Apertus numbers are estimates.
 |---|---|---|
 | OCR throughput | 0.528 s per page on an A100, 0.247 s on an H200 | Measured, 803 train pages, 64 invoices in flight |
 | Invoices per hour | About 2,650 on one A100 with PP-OCRv6; about 7,000 OCR only on an H200 | A100 measured on 400 invoices; H200 estimated |
-| One invoice end to end, H200, warm | 5.4 s median (4.9 to 5.8), PDF to decision for a 2-page scan: OCR and QR 3.0 s (PP-OCRv6 runs alongside LightOn), Apertus 2.4 s. When the gateway is busy, Apertus alone took up to 17 s | Measured, 5 train invoices, two runs |
+| One invoice end to end, warm, no cache | H200: 4.1 s median (p90 5.2) with code deciding: OCR and QR 2.4 s, Apertus 1.8 s; 5.1 s when Apertus also decides. A100: 8.9 s. On a busy gateway Apertus alone took up to 17 s | Measured, 20 train invoices, one at a time |
 | GPU memory | OCR weights 8.6 GiB, about 33 GiB at full rate (mostly KV cache, the attention memory of pages in flight); runs on a 12 GB card at low concurrency. Apertus 8B about 16 GB, 70B about 140 GB | Measured (OCR), estimated (Apertus) |
 
 ### Trade-offs
@@ -104,7 +105,7 @@ synthetic invoices only; self-hosted Apertus numbers are estimates.
 | Choice we made | Alternative | What decided it |
 |---|---|---|
 | Apertus 8B, 3.3 calls per invoice | One Apertus 70B call per invoice, as in our second submission (below) | Train 400: 0.9999 against 0.9871; same gateway load, 20 invoices: 2.2 s against 4.6 s median. Self-hosted, the 8B needs about 16 GB against 140 GB |
-| Apertus decides from the check results | Code decides (any failed check means `not_pay`) | Same answers on train: the 8B decision matches the checks on all 400 train invoices. The challenge weighs "Apertus gives the answers", the Kaggle rules allow code to combine Apertus output, and the call adds 0.4 s median while writing the reason a clerk reads |
+| Apertus decides from the check results | Code decides (any failed check means `not_pay`) | Same answers on train: the 8B decision matches the checks on all 400 train invoices. The challenge weighs "Apertus gives the answers", the Kaggle rules allow code to combine Apertus output, and the call writes the reason a clerk reads. The live demo offers both: code decides, and Apertus explains only held invoices |
 | OCR in bf16 | FP8, INT8, 8-bit or 4-bit weights | Every scheme changed page layouts or caused repetition loops and lost answers (table in section 4.4); the best speed gain was 9% |
 | LightOnOCR-3 4B for every page | 0.8B, or photos to 4B and the rest to 0.8B | The 0.8B is faster but loses a decision; the router scored 0.9891 on train 400 |
 | Keep PP-OCRv6 | Drop the second text | Same pipeline with and without it: train 0.9992 against 0.9946, public 0.99707 against 0.99592 |
@@ -324,6 +325,11 @@ stops all 15, flags 0 of 168 pay invoices on five train OCR runs, and changes no
   the spaces in one IBAN. The saved texts and answers make a rerun byte-identical (section 6).
 - **A forged IBAN with valid check digits** is caught when the vendor's IBAN is on file or the QR code
   is intact (section 4.5). 101 of 140 vendors have no IBAN on file, so storing it is the first pilot step.
+- **Rules the train set does not show.** The rule book holds the seven rules found in train. A new
+  rule is one function plus its train evidence, so the rule book grows with real cases. We did not
+  fine-tune on purpose: 400 invoices would teach their layouts, and we wanted models that stay general.
+- **OCR is the heaviest step** (2.4 of the 4.1 s on an H200). A smaller OCR, for example LightOnOCR
+  0.8B adapted to invoices, is the next cost cut; today the 0.8B loses one train decision.
 - **Synthetic data.** Real invoices add handwriting, credit notes and partial payments; a pilot on past
   invoices with known decisions measures that.
 - **Not yet run end to end:** a self-hosted Apertus and an air-gapped machine. The Docker image ran
