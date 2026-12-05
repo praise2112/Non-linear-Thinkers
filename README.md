@@ -178,6 +178,12 @@ reason. Each field sits next to the OCR line that prints it. The page runs the s
   the OCR texts by PDF name and answers only from the saved Apertus answers in `CACHE`, so it
   replays invoices that ran before.
 
+"What if a part is off?" switches one or more parts off and runs the same invoice again, next to
+the full run: PP-OCRv6, the QR code, the totals read, the re-asks, the company records, the
+two-IBAN check, or the Apertus decision (code then decides: not_pay if any check failed). The page
+lists the fields and checks that changed and whether the verdict flipped. A switched-off call or
+rule is skipped only for that run; `make predict` always runs every part.
+
 ## 🔧 Resources & Tools
 
 Check our resources & tools page for detailed information:

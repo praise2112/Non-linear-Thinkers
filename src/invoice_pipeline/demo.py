@@ -84,6 +84,21 @@ DATE_LIKE = re.compile(
     r"|\d{1,2}\.?\s+[^\W\d_]{3,}\.?\s+\d{4}|[^\W\d_]{3,}\.?\s+\d{1,2},?\s+\d{4}"
 )
 MAX_PDF_BYTES = 30_000_000
+# The parts a viewer may switch off to see what each contributes, with what switching it off means.
+SWITCHES = {
+    "second_ocr": ("PP-OCRv6", "no second text: no printed spellings, the checks see the LightOnOCR text only"),
+    "qr": ("QR code", "the payment QR code is not decoded, so nothing is compared with it"),
+    "totals": ("Totals read", "Apertus does not read the totals block, so the sums cannot be checked"),
+    "reasks": ("Re-asks", "a field a check rejects is not asked again, and failed sums are not re-checked"),
+    "records": ("Company records", "no check against vendors, paid invoices and the blacklist"),
+    "iban_check": ("Two-IBAN check", "an invoice printing a second valid IBAN is not held for it"),
+    "apertus_decision": ("Apertus decision", "code decides instead: not_pay if any check failed, else pay, with no sentence"),
+}
+RECORD_RULES = frozenset({"uid_unknown", "already_paid", "blacklisted", "iban_mismatch"})
+REASK_SYSTEMS = frozenset({
+    extraction.NUMBER_SYSTEM, extraction.UID_SYSTEM, extraction.CURRENCY_SYSTEM, extraction.TERMS_SYSTEM,
+    extraction.COUNTRY_SYSTEM, extraction.ADDRESS_SYSTEM, extraction.IBAN_SYSTEM,
+})
 
 
 def main():
@@ -189,6 +204,41 @@ class ObservedClient(ApertusClient):
         return record
 
 
+def parse_switches(header: str | None) -> frozenset[str]:
+    """The switched-off parts from a comma-separated header; an unknown name is refused."""
+    names = frozenset(name.strip() for name in (header or "").split(",") if name.strip())
+    unknown = names - SWITCHES.keys()
+    if unknown:
+        raise ValueError(f"unknown parts {', '.join(sorted(unknown))}; known: {', '.join(SWITCHES)}")
+    return names
+
+
+def rules_off(off: frozenset[str]) -> frozenset[str]:
+    rules = set(RECORD_RULES) if "records" in off else set()
+    if "iban_check" in off:
+        rules.add("iban_unconfirmed")
+    return frozenset(rules)
+
+
+class SwitchedReader:
+    """An Apertus reader with the switched-off calls answered empty, as if never made; other calls go through.
+    Without re-asks the totals re-check returns the first read unchanged."""
+
+    def __init__(self, reader: ApertusClient, off: frozenset[str]):
+        self.reader = reader
+        self.off = off
+
+    def json_answer(self, system: str, user: str, schema: dict, max_tokens: int,
+                    follow_up: tuple[str, str] | None = None) -> dict:
+        if "totals" in self.off and system == totals.TOTALS_SYSTEM:
+            return {}
+        if "reasks" in self.off and system in REASK_SYSTEMS:
+            return {}
+        if "reasks" in self.off and system == totals.TOTALS_SYSTEM and follow_up:
+            return json.loads(follow_up[0])
+        return self.reader.json_answer(system, user, schema, max_tokens, follow_up=follow_up)
+
+
 def call_name(messages: list[dict]) -> str:
     name = CALL_NAMES.get(messages[0]["content"], "other")
     if len(messages) > 2:
@@ -263,11 +313,13 @@ class Demo:
             "replay": self.ocr_base_url is None,
             "models": list(self.readers),
             "stack": self.stack,
+            "switches": [[name, label, effect] for name, (label, effect) in SWITCHES.items()],
         }
 
-    def run(self, pdf_path: Path, emit: Callable[[dict], None], model: str | None = None):
+    def run(self, pdf_path: Path, emit: Callable[[dict], None], model: str | None = None,
+            off: frozenset[str] = frozenset()):
         """Emits one event per stage, each with its time since the drop, and always ends with done.
-        model picks one of the readers; the first one by default."""
+        model picks one of the readers, the first by default; off names the parts switched off."""
         started = time.monotonic()
         reader = self.readers[model or self.default_model]
 
@@ -284,7 +336,7 @@ class Demo:
         reader.on_call = on_call
         try:
             with ThreadPoolExecutor(4) as side:
-                self.predict_streamed(pdf_path, reader, side, emit_at)
+                self.predict_streamed(pdf_path, reader, side, emit_at, off)
         except Exception as error:  # noqa: BLE001
             # Any failure ends this invoice on the page and in the log; the server keeps serving.
             traceback.print_exc()
@@ -293,15 +345,17 @@ class Demo:
                 tokens=reader.tokens - tokens_before)
 
     def predict_streamed(self, pdf_path: Path, reader: ObservedClient, side: ThreadPoolExecutor,
-                         emit_at: Callable[..., None]):
+                         emit_at: Callable[..., None], off: frozenset[str] = frozenset()):
         with pymupdf.open(pdf_path) as document:
             thumbnails = [thumbnail(page) for page in document]
-        emit_at("pdf", name=pdf_path.name, pages=len(thumbnails), thumbnails=thumbnails)
-        qr = side.submit(decode_pdf, pdf_path)
-        qr.add_done_callback(lambda done: done.exception() or emit_at("qr", payloads=done.result()))
-        second = side.submit(self.second_text, pdf_path)
+        emit_at("pdf", name=pdf_path.name, pages=len(thumbnails), thumbnails=thumbnails, off=sorted(off))
+        qr = side.submit(lambda: None) if "qr" in off else side.submit(decode_pdf, pdf_path)
+        qr.add_done_callback(lambda done: done.exception() or emit_at("qr", payloads=done.result() or [],
+                                                                      off="qr" in off))
+        second = side.submit(lambda: None) if "second_ocr" in off else side.submit(self.second_text, pdf_path)
         second.add_done_callback(lambda done: done.exception() or emit_at(
-            "second_text", source=self.mode()["second_ocr"], lines=(done.result() or "").count("\n")))
+            "second_text", source=self.mode()["second_ocr"], lines=(done.result() or "").count("\n"),
+            off="second_ocr" in off))
 
         if self.ocr_base_url:
             renders = render_pages(pdf_path, self.renderer)
@@ -317,7 +371,8 @@ class Demo:
         def report(stage: str, value: object):
             emit_at(stage, **as_json(stage, value, lines))
 
-        result = predict(pdf_path.stem, text, second.result, qr.result, reader, self.records, report)
+        result = predict(pdf_path.stem, text, second.result, qr.result, SwitchedReader(reader, off) if off else reader,
+                         self.records, report, rules_off(off), "apertus_decision" in off)
         emit_at("result", **{**result, "extraction": result["extraction"].model_dump(mode="json")})
 
     def second_text(self, pdf_path: Path) -> str | None:
@@ -423,11 +478,16 @@ def handler_for(demo: Demo, samples: dict[str, Path]) -> type[BaseHTTPRequestHan
                 self.send_error(404)
 
         def do_POST(self):
-            """The PDF is the body, its file name the X-Filename header, the Apertus model the optional
-            X-Model header; the answer is a stream of server-sent events, which proxies pass on without buffering."""
+            """The PDF is the body, its file name the X-Filename header, the Apertus model the optional X-Model header and
+            the parts to switch off X-Off; the answer is server-sent events, which proxies pass on without buffering."""
             length = int(self.headers.get("Content-Length", 0))
             name = re.sub(r"[^\w.-]", "_", Path(self.headers.get("X-Filename", "invoice.pdf")).name)
             model = self.headers.get("X-Model") or demo.default_model
+            try:
+                off = parse_switches(self.headers.get("X-Off"))
+            except ValueError as error:
+                self.send_error(400, str(error))
+                return
             if self.path != "/run" or not name.lower().endswith(".pdf") or not 0 < length <= MAX_PDF_BYTES:
                 self.send_error(400, "POST /run with a PDF body and its X-Filename")
                 return
@@ -449,7 +509,7 @@ def handler_for(demo: Demo, samples: dict[str, Path]) -> type[BaseHTTPRequestHan
             def run_then_release():
                 """The run finishes and frees the demo even when the page goes away mid-stream."""
                 try:
-                    demo.run(pdf_path, events.put, model)
+                    demo.run(pdf_path, events.put, model, off)
                 finally:
                     demo.busy.release()
 

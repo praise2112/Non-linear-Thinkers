@@ -147,7 +147,7 @@
   body.dragging .card.upload, body.dragging #arena { outline: 3px dashed var(--apertus); outline-offset: -6px; }
 
   /* The board */
-  main { display: grid; grid-template-columns: 30fr 28fr 42fr; gap: 16px; padding: 8px 24px 22px; align-items: start; }
+  main { display: grid; grid-template-columns: var(--c-scroll, 30fr) var(--c-log, 28fr) var(--c-evidence, 42fr); gap: 16px; padding: 8px 24px 22px; align-items: start; }
   body.idle main { display: none; }
   .panel { background: var(--paper); border-radius: 12px; box-shadow: var(--cut); padding: 14px 16px; min-width: 0; }
   .panel h2 { font: 800 18px/1.1 var(--display); margin: 0 0 10px; }
@@ -254,9 +254,62 @@
   #controls li.skip { color: var(--ink-soft); }
   #controls code { font: 11px var(--mono); color: var(--faint); display: block; font-weight: 400; }
   #controls .evidence { grid-column: 2; font: 500 13.5px/1.35 var(--body); color: var(--not-dark); margin-top: 2px; }
-  details { margin-top: 14px; }
-  details summary { cursor: pointer; color: var(--ink-soft); font-size: 13px; }
-  pre#row { font: 12px/1.4 var(--mono); background: var(--washi); padding: 8px; border-radius: 6px; overflow: auto; }
+  .json-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; }
+  .json-head h3 { margin: 0; }
+  .json-note { font-size: 12.5px; margin: 4px 0 6px; }
+  .mini { font: 600 12px var(--body); color: var(--ink); background: var(--paper); border: 1px solid var(--grid); border-radius: 999px;
+          padding: 3px 11px; cursor: pointer; }
+  .mini:hover { border-color: var(--ink); }
+  pre.json { font: 12.5px/1.5 var(--mono); background: #2a1d18; color: #e9dccb; padding: 12px 14px; border-radius: 8px; overflow: auto;
+             max-height: 340px; margin: 0; white-space: pre; }
+  pre.json .k { color: #f2c28b; } pre.json .s { color: #b9dba8; } pre.json .n { color: #8fc3ea; } pre.json .b { color: #e8a0b4; }
+
+  /* Folding: a folded column keeps only its title, turned on its side */
+  .fold { float: right; width: 24px; height: 24px; border: 1px solid var(--grid); border-radius: 6px; background: var(--paper); color: var(--ink-soft);
+          font: 700 14px/1 var(--body); cursor: pointer; margin-left: 8px; }
+  .fold:hover { color: var(--ink); border-color: var(--ink); }
+  .panel.folded { padding: 10px 6px; cursor: pointer; overflow: hidden !important; }
+  .panel.folded > :not(h2) { display: none !important; }
+  .panel.folded h2 { writing-mode: vertical-rl; margin: 0 auto; white-space: nowrap; }
+  .panel.folded h2 .quiet { display: none; }
+  .panel.folded .fold { float: none; margin: 0 0 10px; writing-mode: horizontal-tb; }
+  .tool { border: 1px solid #5a4a40; background: transparent; color: #e9dccb; border-radius: 999px; padding: 4px 12px; font: 600 13px var(--body);
+          cursor: pointer; }
+  .tool:hover { border-color: #e9dccb; }
+  body.hero-hidden #arena, body.hero-hidden #samples { display: none; }
+
+  /* What if: switch parts off and run the same invoice again */
+  #whatif { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 4px 24px 8px; }
+  body.idle #whatif { display: none; }
+  #whatif .wi-title { font: 800 15px var(--display); }
+  #wi-switches { display: flex; flex-wrap: wrap; gap: 6px; }
+  .switch { font: 600 12.5px var(--body); border: 1.5px solid var(--grid); background: var(--paper); color: var(--ink); border-radius: 999px;
+            padding: 4px 11px 4px 9px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .switch::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--pay); }
+  .switch[aria-pressed="true"] { border-color: var(--not); background: var(--not-light); text-decoration: line-through; }
+  .switch[aria-pressed="true"]::before { background: var(--not); }
+  .switch:disabled, #wi-run:disabled { cursor: wait; opacity: 0.6; }
+  #wi-run { font: 700 13px var(--body); border: 0; background: var(--ink); color: var(--paper); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  #wi-summary { font-size: 13.5px; color: var(--ink-soft); }
+  #wi-summary b { color: var(--ink); }
+  .node.off { opacity: 0.35; border-style: dashed; }
+  .node.off b { text-decoration: line-through; }
+  #whatif-result { border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; background: var(--washi); border-left: 5px solid var(--faint); }
+  #whatif-result.flip { background: #fff3d6; border-left-color: #e0a12c; }
+  #whatif-result .wi-head { font: 800 15px var(--display); }
+  #whatif-result ul { margin: 6px 0 0; padding-left: 18px; font-size: 13.5px; }
+  #whatif-result code { font: 12px var(--mono); }
+  #reveal-whatif { font: 700 14px var(--body); color: #8a5a00; background: #fff3d6; border-radius: 8px; padding: 6px 12px; margin: 12px auto 0;
+                   max-width: 640px; }
+  #reveal-whatif[hidden] { display: none; }
+
+  /* Sample tips */
+  .card .info { position: absolute; top: 6px; right: 6px; z-index: 2; width: 22px; height: 22px; border-radius: 50%; background: var(--ink);
+                color: var(--paper); font: italic 700 13px/22px Georgia, serif; text-align: center; cursor: help; }
+  #tip { position: fixed; z-index: 70; max-width: 320px; background: var(--ink); color: var(--paper); font-size: 13px; line-height: 1.4;
+         padding: 9px 12px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); pointer-events: none; }
+  #tip[hidden] { display: none; }
+  #tip b { color: #f2c28b; }
 
   /* The verdict reveal and the page lightbox */
   .overlay { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 18px; background: rgba(42, 29, 24, 0.74);
@@ -322,8 +375,8 @@
   body.idle .card:nth-child(n+5) { animation-delay: 0.24s; }
 
   @media (min-width: 1100px) and (min-height: 760px) {
-    body:not(.idle) { height: 100vh; display: grid; grid-template-rows: auto auto auto 1fr; }
-    body:not(.idle) main { min-height: 0; align-items: stretch; }
+    body:not(.idle) { height: 100vh; display: flex; flex-direction: column; }
+    body:not(.idle) main { flex: 1 1 0; min-height: 0; align-items: stretch; }
     body:not(.idle) .panel { overflow: auto; }
     body:not(.idle) #scroll { display: flex; flex-direction: column; overflow: hidden; }
     body:not(.idle) #pages { flex: 1 1 58%; height: auto; min-height: 0; }
@@ -429,6 +482,7 @@
     <h1>To pay, <span>or not to pay</span></h1>
     <div class="team">Non-linear Thinkers · Hack Apertus x Artificialy</div>
   </div>
+  <button type="button" class="tool" id="hero-toggle" aria-pressed="false">Hide the duel</button>
   <div id="runtime"><div class="seg" id="model-seg" hidden></div></div>
 </header>
 
@@ -484,16 +538,23 @@
   </div>
 </section>
 
-<main>
+<section id="whatif" hidden>
+  <span class="wi-title">What if a part is off?</span>
+  <div id="wi-switches"></div>
+  <button type="button" id="wi-run" disabled>Run again without them</button>
+  <span id="wi-summary"></span>
+</section>
+
+<main id="main">
   <section class="panel" id="scroll">
-    <h2>The invoice <span class="quiet" id="ocr-source"></span></h2>
+    <h2><button type="button" class="fold" aria-label="Fold this column">&minus;</button>The invoice <span class="quiet" id="ocr-source"></span></h2>
     <div id="pages"></div>
     <div id="page-bar" hidden><button type="button" id="page-prev" aria-label="previous page">&lsaquo;</button>
       <span id="page-count"></span><button type="button" id="page-next" aria-label="next page">&rsaquo;</button></div>
     <div id="ocr-panel"><div id="ocr"></div></div>
   </section>
   <section class="panel" id="log">
-    <h2>Timeline</h2>
+    <h2><button type="button" class="fold" aria-label="Fold this column">&minus;</button>Timeline</h2>
     <div id="timeline">
       <div id="timeline-grid"></div>
       <div id="lanes"></div>
@@ -505,18 +566,23 @@
     <div id="error"></div>
   </section>
   <section class="panel" id="evidence">
+    <h2><button type="button" class="fold" aria-label="Fold this column">&minus;</button>The verdict</h2>
+    <div id="whatif-result" hidden></div>
     <div id="decision"></div>
     <h3>Fields Apertus read, and the line that prints each</h3>
     <table id="fields"></table>
     <h3>Code checks</h3>
     <ul id="controls"></ul>
-    <details><summary>The submission row, as the batch run writes it</summary><pre id="row"></pre></details>
+    <div class="json-head"><h3>Submission JSON</h3><button type="button" class="mini" id="copy-json">Copy</button></div>
+    <p class="quiet json-note">What submission.csv gets for this invoice: its id, the extraction and the decision.</p>
+    <pre class="json" id="row"></pre>
   </section>
 </main>
 
 <div class="overlay" id="reveal" hidden>
   <div class="scroll-card" role="dialog" aria-live="assertive">
     <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg><span id="reveal-kicker">Apertus decides</span></div>
+    <div id="reveal-whatif" hidden></div>
     <div class="hanko" id="reveal-verdict"></div>
     <div id="reveal-time"></div>
     <div class="reveal-rules" id="reveal-rules"></div>
@@ -525,6 +591,7 @@
     <button type="button">See the evidence</button>
   </div>
 </div>
+<div id="tip" role="tooltip" hidden></div>
 <div class="overlay" id="lightbox" hidden>
   <button type="button" class="flip" id="lightbox-prev" aria-label="previous page">&lsaquo;</button>
   <img alt="invoice page, enlarged">
@@ -557,13 +624,23 @@ const CONTROLS = [
   ["sums_wrong", "Totals add up"],
   ["qr_mismatch", "QR code agrees with the printed fields"],
 ];
+// Each tip says which part to switch off to make the invoice go wrong, checked on the training answers.
 const SAMPLES = {
-  "doc-2904ccd51d2b.pdf": ["Hofer IT Solutions GmbH", "A clean invoice?"],
-  "doc-16cbe14e820f.pdf": ["Hofer IT Solutions GmbH", "Same vendor, new bank?"],
-  "doc-0cf919e83d23.pdf": ["Arnold Revision AG", "A phone photo"],
-  "doc-b170e05c5ae5.pdf": ["Hofer Repairs AG", "Seen this one before?"],
-  "doc-0f2e7a785e68.pdf": ["Industrieservice Jacoby", "Needs a second look"],
+  "doc-2904ccd51d2b.pdf": ["Hofer IT Solutions GmbH", "A clean invoice?",
+    "Every check passes. Switch off any one part: it is still paid, so this is the control for the others."],
+  "doc-16cbe14e820f.pdf": ["Hofer IT Solutions GmbH", "Same vendor, new bank?",
+    "Switch off <b>Company records</b>: the IBAN is no longer compared with the vendor's, and the changed bank account gets paid."],
+  "doc-0cf919e83d23.pdf": ["Arnold Revision AG", "A phone photo",
+    "Switch off the <b>Totals read</b>: the printed total 26,998.00, where the sums give 2,699.80, is no longer caught, and the invoice gets paid."],
+  "doc-b170e05c5ae5.pdf": ["Hofer Repairs AG", "Seen this one before?",
+    "Switch off <b>Company records</b>: nobody looks in the paid invoices, and it is paid a second time. Switch off <b>PP-OCRv6</b>: the street is read as Zeigstrasse, not the printed Zelgstrasse."],
+  "doc-0f2e7a785e68.pdf": ["Industrieservice Jacoby", "Needs a second look",
+    "Switch off <b>Re-asks</b>: the UID is not asked for again, so it is missing and a good invoice gets held."],
+  "doc-ca8ea2af4923.pdf": ["Studer Speecialty Products", "A typo on purpose?",
+    "Switch off <b>PP-OCRv6</b>: LightOnOCR quietly fixes the printed typo \u201cSpeecialty\u201d, and the issuer name no longer matches what the invoice prints."],
 };
+const SWITCH_NODES = { second_ocr: "n-second", qr: "n-qr", totals: "n-totals", reasks: "n-reasks", apertus_decision: "n-decision" };
+function codeDecides() { return state.off.includes("apertus_decision"); }
 const LANES = [
   ["ocr", "LightOnOCR", "ocr"],
   ["second", "PP-OCRv6", "ocr"],
@@ -584,7 +661,7 @@ const TAUNTS = { pay: ["The supplier is waiting!", "Pay it!", "Hai!"], not: ["No
 const VERDICTS = { pay: "PAY", not_pay: "DO NOT PAY" };
 const $ = (id) => document.getElementById(id);
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-let state, timer, mode = {}, running = false, model;
+let state, timer, mode = {}, running = false, model, baseline = null, lastFile = null;
 
 // All page text from invoices, the model or the server goes through textContent.
 function el(tag, className, text) {
@@ -646,12 +723,25 @@ fetch("/mode").then((r) => r.json()).then((m) => {
   }));
   $("model-seg").hidden = models.length < 2;
   pickModel(models[0]);
+  $("wi-switches").replaceChildren(...(m.switches || []).map(([name, label, effect]) => {
+    const button = el("button", "switch", label);
+    button.type = "button";
+    button.dataset.name = name;
+    button.title = `Off: ${effect}`;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => {
+      button.setAttribute("aria-pressed", String(button.getAttribute("aria-pressed") !== "true"));
+      updateWhatIf();
+    });
+    return button;
+  }));
+  $("whatif").hidden = !(m.switches || []).length;
 });
 
 fetch("/samples").then((r) => (r.ok ? r.json() : [])).then((names) => {
   const known = Object.keys(SAMPLES).filter((name) => names.includes(name));
   const cards = [...known, ...names.filter((name) => !known.includes(name))].map((name) => {
-    const [vendor, teaser] = SAMPLES[name] || [stem(name), "A training invoice"];
+    const [vendor, teaser, tip] = SAMPLES[name] || [stem(name), "A training invoice"];
     const card = el("button", "card");
     card.type = "button";
     card.dataset.name = name;
@@ -662,12 +752,125 @@ fetch("/samples").then((r) => (r.ok ? r.json() : [])).then((names) => {
     const text = el("span", "text");
     text.append(el("span", "vendor", vendor), el("span", "teaser", teaser));
     card.append(image, text);
+    if (tip) {
+      const info = el("span", "info", "i");
+      info.setAttribute("aria-label", "What to switch off");
+      info.addEventListener("mouseenter", () => showTip(info, tip));
+      info.addEventListener("mouseleave", () => { $("tip").hidden = true; });
+      card.append(info);
+    }
     card.addEventListener("click", () => runSample(name));
     return card;
   });
   $("sample-list").prepend(...cards);
   $("samples").querySelector("h2").textContent = cards.length ? "Pick an invoice to judge" : "Judge an invoice";
 });
+
+// Tips are fixed page text, so their markup is ours; nothing from an invoice goes in.
+function showTip(anchor, html) {
+  const tip = $("tip");
+  tip.innerHTML = html;
+  tip.hidden = false;
+  const box = anchor.getBoundingClientRect();
+  const left = Math.min(Math.max(8, box.left + box.width / 2 - tip.offsetWidth / 2), innerWidth - tip.offsetWidth - 8);
+  const top = box.top - tip.offsetHeight - 8 > 8 ? box.top - tip.offsetHeight - 8 : box.bottom + 8;
+  tip.style.left = `${left}px`;
+  tip.style.top = `${top}px`;
+}
+
+function switchedOff() {
+  return [...document.querySelectorAll("#wi-switches .switch[aria-pressed=true]")].map((b) => b.dataset.name);
+}
+function switchLabel(name) { return (mode.switches || []).find(([key]) => key === name)?.[1] || name; }
+function offLabels(off) { return off.map(switchLabel).join(", "); }
+
+function updateWhatIf() {
+  const off = switchedOff();
+  $("wi-run").disabled = running || !lastFile || !off.length;
+  document.querySelectorAll("#wi-switches .switch").forEach((b) => { b.disabled = running; });
+  if (!running && !off.length) $("wi-summary").textContent = lastFile ? "Switch one or more parts off, then run the same invoice again." : "";
+}
+
+function idle() {
+  return new Promise((resolve) => { const check = () => (running ? setTimeout(check, 100) : resolve()); check(); });
+}
+
+// The full run is the reference: it runs first, without its reveal, when there is none for this invoice and model.
+async function whatIf() {
+  const off = switchedOff();
+  if (running || !lastFile || !off.length) return;
+  if (!baseline || baseline.name !== lastFile.name || baseline.model !== model) {
+    await run(lastFile, [], true);
+    await idle();
+    if (!baseline || baseline.name !== lastFile.name) return;
+  }
+  await run(lastFile, off);
+}
+
+function flatten(value, prefix = "", out = {}) {
+  for (const [key, inner] of Object.entries(value || {})) {
+    if (inner && typeof inner === "object") flatten(inner, `${prefix}${key}.`, out);
+    else out[prefix + key] = inner;
+  }
+  return out;
+}
+
+function renderWhatIf(result) {
+  const box = $("whatif-result");
+  if (!state.off.length || !baseline || baseline.name !== state.name || baseline.model !== state.model) {
+    box.hidden = true;
+    $("reveal-whatif").hidden = true;
+    return;
+  }
+  const before = flatten(baseline.extraction), after = flatten(result.extraction);
+  const fields = Object.keys(before).filter((key) => JSON.stringify(before[key]) !== JSON.stringify(after[key]));
+  const rulesBefore = new Set(baseline.rules), rulesAfter = new Set(result.rules_fired.map((h) => h.rule));
+  const stopped = [...rulesBefore].filter((r) => !rulesAfter.has(r)), started = [...rulesAfter].filter((r) => !rulesBefore.has(r));
+  const flipped = baseline.decision !== result.decision;
+  const without = `Without ${offLabels(state.off)}`;
+  let head = `${without}: the same verdict, ${VERDICTS[result.decision]}.`;
+  if (flipped && result.decision === "pay") head = `${without}, this invoice gets PAID. The full pipeline holds it.`;
+  if (flipped && result.decision === "not_pay") head = `${without}, this invoice gets HELD. The full pipeline pays it.`;
+  box.className = flipped ? "flip" : "";
+  const list = el("ul");
+  for (const rule of stopped) list.append(el("li", "", `No longer caught: ${CONTROLS.find(([k]) => k === rule)?.[1] || rule} (${rule})`));
+  for (const rule of started) list.append(el("li", "", `Now fails: ${CONTROLS.find(([k]) => k === rule)?.[1] || rule} (${rule})`));
+  for (const key of fields) list.append(el("li", "", `${key}: ${shown(before[key])} \u2192 ${shown(after[key])}`));
+  if (!list.children.length) list.append(el("li", "", "No field and no check changed."));
+  box.replaceChildren(el("div", "wi-head", head), list);
+  box.hidden = false;
+  $("reveal-whatif").textContent = flipped ? `${without}. The full pipeline said ${VERDICTS[baseline.decision]}.`
+    : `${without}. Same verdict as the full pipeline.`;
+  $("reveal-whatif").hidden = false;
+  const changed = stopped.length + started.length + fields.length;
+  $("wi-summary").replaceChildren(el("b", "", flipped ? "The verdict flips." : "Same verdict."),
+    ` ${changed} change${changed === 1 ? "" : "s"} against the full run, listed in the verdict column.`);
+}
+
+function jsonNodes(text) {
+  const nodes = [];
+  const token = /("(?:\\.|[^"\\])*")(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/g;
+  let last = 0;
+  for (const match of text.matchAll(token)) {
+    nodes.push(document.createTextNode(text.slice(last, match.index)));
+    const kind = match[1] ? (match[2] ? "k" : "s") : match[3] ? "b" : "n";
+    nodes.push(el("span", kind, match[1] || match[0]));
+    if (match[2]) nodes.push(document.createTextNode(match[2]));
+    last = match.index + match[0].length;
+  }
+  nodes.push(document.createTextNode(text.slice(last)));
+  return nodes;
+}
+
+function layoutColumns() {
+  for (const panel of document.querySelectorAll("main .panel")) {
+    const folded = panel.classList.contains("folded");
+    if (folded) $("main").style.setProperty(`--c-${panel.id}`, "52px");
+    else $("main").style.removeProperty(`--c-${panel.id}`);
+    panel.querySelector(".fold").innerHTML = folded ? "&plus;" : "&minus;";
+    panel.querySelector(".fold").setAttribute("aria-label", folded ? "Unfold this column" : "Fold this column");
+  }
+}
 
 async function runSample(name) {
   if (running) return;
@@ -760,9 +963,9 @@ function showError(message) {
   markCard("error", serverNow());
 }
 
-function reset(name) {
+function reset(name, off = [], quiet = false) {
   state = { model, stages: Object.fromEntries(STAGES.map(([key]) => [key, { status: "pending" }])), calls: [], lines: [], fields: {},
-            started: performance.now(), revealDone: 0, hits: [], name, pull: 0 };
+            started: performance.now(), revealDone: 0, hits: [], name, pull: 0, off, quiet };
   running = true;
   const firstRun = document.body.classList.contains("idle");
   document.body.classList.remove("idle");
@@ -785,7 +988,12 @@ function reset(name) {
     li.append(el("span", "dot"), el("span", "name", label.replace("Apertus 8B", `Apertus ${shortModel(state.model)}`)), el("span", "at"), el("span", "detail"));
     return li;
   }));
-  document.querySelectorAll(".node").forEach((node) => { node.className = node.className.replace(/ (running|done|skipped|failed|verdict-\S+)/g, ""); node.querySelector(".t")?.remove(); });
+  document.querySelectorAll(".node").forEach((node) => { node.className = node.className.replace(/ (running|done|skipped|failed|off|verdict-\S+)/g, ""); node.querySelector(".t")?.remove(); });
+  off.forEach((name) => SWITCH_NODES[name] && $(SWITCH_NODES[name]).classList.add("off"));
+  $("whatif-result").hidden = true;
+  $("reveal-whatif").hidden = true;
+  updateWhatIf();
+  $("wi-summary").textContent = off.length ? `Running without ${offLabels(off)}...` : quiet ? "Running the full pipeline first, as the reference..." : "";
   buildTimeline();
   clearInterval(timer);
   timer = setInterval(() => {
@@ -1011,23 +1219,26 @@ function showDecision(e) {
   ruleChips(rules, false);
   const verdict = el("div", "verdict", VERDICTS[e.decision]);
   verdict.append(el("span", "", ""));
-  $("decision").replaceChildren(verdict, rules, el("div", "reason", `Apertus ${shortModel(state.model)}: “${e.reason}”`));
+  const reason = codeDecides() ? "Code decided from the checks; Apertus was not asked, so there is no sentence."
+    : `Apertus ${shortModel(state.model)}: “${e.reason}”`;
+  $("decision").replaceChildren(verdict, rules, el("div", "reason", reason));
   $("n-decision").classList.add(`verdict-${e.decision}`);
   paintWires();
   pull(e.decision === "pay" ? -1 : 1);
   fighters(e.decision);
-  revealVerdict(e);
+  if (!state.quiet) revealVerdict(e);
 }
 
 function revealVerdict(e) {
   const overlay = $("reveal");
   overlay.className = `overlay ${e.decision}`;
   $("reveal-verdict").textContent = VERDICTS[e.decision];
-  $("reveal-kicker").textContent = `Apertus ${shortModel(state.model)} decides`;
+  $("reveal-kicker").textContent = codeDecides() ? "Code decides" : `Apertus ${shortModel(state.model)} decides`;
   const rules = $("reveal-rules");
   rules.replaceChildren();
   if (!ruleChips(rules, true)) rules.append(el("div", "clean", `All ${CONTROLS.length} code checks pass.`));
-  const words = `“${e.reason}”`.split(/(\s+)/).map((word) => el("span", "w", word));
+  const sentence = codeDecides() ? "Code decided from the checks. No Apertus sentence." : `“${e.reason}”`;
+  const words = sentence.split(/(\s+)/).map((word) => el("span", "w", word));
   $("reveal-sentence").replaceChildren(...words);
   renderTotals();
   overlay.hidden = false;
@@ -1079,7 +1290,9 @@ function onEvent(e) {
   state.offset ??= (performance.now() - state.started) / 1000 - e.at;
   switch (e.stage) {
     case "pdf":
-      ["ocr", "second", "qr"].forEach((key) => openBar(key, e.at));
+      openBar("ocr", e.at);
+      if (!state.off.includes("second_ocr")) openBar("second", e.at);
+      if (!state.off.includes("qr")) openBar("qr", e.at);
       setStage("pdf", "done", `${e.name}, ${e.pages} page${e.pages > 1 ? "s" : ""}`, e.at);
       $("pages").replaceChildren(...e.thumbnails.map((src, index) => {
         const img = el("img");
@@ -1111,15 +1324,19 @@ function onEvent(e) {
       setStage("ocr_text", "done", `${e.lines.filter((l) => l).length} lines` + (mode.replay ? ", replayed from the cache" : ""), e.at);
       closeBar("ocr", e.at);
       openBar("fields", e.at);
+      setStage("fields_read", "running", "");
+      if (state.off.includes("totals")) break;
       openBar("totals", e.at);
-      ["fields_read", "totals_read"].forEach((k) => setStage(k, "running", ""));
+      setStage("totals_read", "running", "");
       break;
     case "second_text":
+      if (e.off) { setStage("second_text", "skipped", "switched off: no second text"); break; }
       closeBar("second", e.at);
       setStage("second_text", "done", `${e.lines} lines; used for printed spellings and the QR check`, e.at);
       break;
     case "qr":
       state.qrFound = e.payloads.length > 0;
+      if (e.off) { setStage("qr", "skipped", "switched off: the QR code is not decoded"); break; }
       closeBar("qr", e.at);
       setStage("qr", "done", e.payloads.length ? e.payloads.map((p) =>
         `IBAN ${shown(p.iban)}, amount ${shown(p.amount)} ${shown(p.currency)}`).join("; ") : "none on the invoice", e.at);
@@ -1132,6 +1349,7 @@ function onEvent(e) {
       break;
     }
     case "totals_read":
+      if (state.off.includes("totals")) { setStage("totals_read", "skipped", "switched off: Apertus is not asked for the totals"); break; }
       setStage("totals_read", "done", totalsDetail(e) + callSeconds("totals read"), e.at);
       break;
     case "fields_read":
@@ -1157,14 +1375,18 @@ function onEvent(e) {
       setStage("decision", "running", "");
       break;
     case "decision":
+      if (codeDecides()) closeBar("decide", e.at, e.at);
       later(() => {
-        setStage("decision", "done", e.decision + callSeconds("decision"), e.at);
+        setStage("decision", "done", codeDecides() ? `${e.decision}, decided by code: switched off` : e.decision + callSeconds("decision"), e.at);
         showDecision(e);
       });
       state.decision = e.decision;
       break;
     case "result":
-      $("row").textContent = JSON.stringify(e.extraction, null, 1) + "\n" + e.decision;
+      $("row").replaceChildren(...jsonNodes(JSON.stringify({ id: e.id, extraction: e.extraction, decision: e.decision }, null, 2)));
+      if (!state.off.length) baseline = { name: state.name, model: state.model, decision: e.decision, extraction: e.extraction,
+                                          rules: e.rules_fired.map((h) => h.rule) };
+      renderWhatIf(e);
       break;
     case "error":
       state.decision = "error";
@@ -1185,6 +1407,7 @@ function onEvent(e) {
       later(() => {
         running = false;
         setSamplesDisabled(false);
+        updateWhatIf();
         if (state.decision !== "error") markCard(state.decision, e.at);
         renderTotals();
       });
@@ -1192,12 +1415,13 @@ function onEvent(e) {
   }
 }
 
-async function run(file) {
+async function run(file, off = [], quiet = false) {
   if (running || !file || !file.name.toLowerCase().endsWith(".pdf")) return;
-  reset(file.name);
+  lastFile = file;
+  reset(file.name, off, quiet);
   let finished = false;
   try {
-    const response = await fetch("/run", { method: "POST", body: file, headers: { "X-Filename": file.name, "X-Model": state.model } });
+    const response = await fetch("/run", { method: "POST", body: file, headers: { "X-Filename": file.name, "X-Model": state.model, "X-Off": off.join(",") } });
     if (response.status === 409) return showError("Another invoice is still running on the server. Wait for it to finish.");
     if (!response.ok) return showError(`The server refused the PDF (${response.status}).`);
     const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
@@ -1223,6 +1447,22 @@ async function run(file) {
 }
 
 $("file").addEventListener("change", (e) => { run(e.target.files[0]); e.target.value = ""; });
+$("wi-run").addEventListener("click", whatIf);
+$("hero-toggle").addEventListener("click", () => {
+  const hidden = document.body.classList.toggle("hero-hidden");
+  $("hero-toggle").textContent = hidden ? "Show the duel" : "Hide the duel";
+  $("hero-toggle").setAttribute("aria-pressed", String(hidden));
+  if (!hidden) requestAnimationFrame(drawWires);
+});
+document.querySelectorAll("main .panel").forEach((panel) => {
+  panel.querySelector(".fold").addEventListener("click", (e) => { e.stopPropagation(); panel.classList.toggle("folded"); layoutColumns(); });
+  panel.addEventListener("click", () => { if (panel.classList.contains("folded")) { panel.classList.remove("folded"); layoutColumns(); } });
+});
+$("copy-json").addEventListener("click", async () => {
+  await navigator.clipboard.writeText($("row").textContent);
+  $("copy-json").textContent = "Copied";
+  setTimeout(() => { $("copy-json").textContent = "Copy"; }, 1500);
+});
 $("reveal").addEventListener("click", closeReveal);
 $("lightbox").addEventListener("click", () => { $("lightbox").hidden = true; });
 $("lightbox-prev").addEventListener("click", (e) => { e.stopPropagation(); openPage(state.lightboxPage - 1); });

@@ -40,3 +40,10 @@ def decide(client: ApertusClient, extraction: InvoiceExtraction, hits: list[Rule
     if decision not in Disposition:
         raise ValueError(f"Apertus returned no decision: {json.dumps(answer)}")
     return Decision(decision, str(answer.get("reason", "")))
+
+
+def decide_by_code(hits: list[RuleHit]) -> Decision:
+    """The policy without Apertus: not_pay when any control failed, its reason the failed rules."""
+    if not hits:
+        return Decision(Disposition.PAY.value, "all controls passed")
+    return Decision(Disposition.NOT_PAY.value, "; ".join(f"{hit.rule}: {hit.evidence}" for hit in hits))

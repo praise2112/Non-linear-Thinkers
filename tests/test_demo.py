@@ -9,13 +9,17 @@ import pymupdf
 
 from invoice_pipeline import decision, extraction
 from invoice_pipeline.checks import Records
+from invoice_pipeline.decision import decide_by_code
 from invoice_pipeline.demo import (
+    RECORD_RULES,
     Demo,
     ObservedClient,
+    SwitchedReader,
     call_name,
     handler_for,
     plain_lines,
     printed_line,
+    rules_off,
     sample_pdfs,
 )
 from invoice_pipeline.llm import REPAIR
@@ -150,3 +154,54 @@ def test_a_run_with_an_apertus_model_outside_the_allowlist_is_refused():
         assert response.status_code == 400
     finally:
         server.shutdown()
+
+
+def test_a_run_switching_off_a_part_outside_the_allowlist_is_refused():
+    demo = SimpleNamespace(readers={"apertus-v1-5-8b": None}, default_model="apertus-v1-5-8b")
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler_for(demo, {}))
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    try:
+        response = httpx.post(f"http://127.0.0.1:{server.server_port}/run", content=b"%PDF-a",
+                              headers={"X-Filename": "doc-a.pdf", "X-Off": "totals,decision"})
+        assert response.status_code == 400
+    finally:
+        server.shutdown()
+
+
+def test_switched_off_calls_are_answered_without_apertus_and_the_first_totals_read_stands():
+    asked = []
+    reader = SimpleNamespace(json_answer=lambda system, *_, **__: asked.append(system) or {"asked": True})
+    without_reasks = SwitchedReader(reader, frozenset({"reasks"}))
+
+    assert without_reasks.json_answer(extraction.UID_SYSTEM, "lines", {}, 60) == {}
+    assert without_reasks.json_answer(TOTALS_SYSTEM, "invoice", {}, 600, follow_up=('{"total": "12.50"}', "check")) == {"total": "12.50"}
+    assert without_reasks.json_answer(TOTALS_SYSTEM, "invoice", {}, 600) == {"asked": True}
+    assert SwitchedReader(reader, frozenset({"totals"})).json_answer(TOTALS_SYSTEM, "invoice", {}, 600) == {}
+    assert asked == [TOTALS_SYSTEM]
+    assert rules_off(frozenset({"records", "iban_check"})) == RECORD_RULES | {"iban_unconfirmed"}
+
+
+def test_a_replayed_invoice_with_parts_off_says_so_and_skips_their_work(tmp_path, monkeypatch):
+    demo, pdf = replay_demo(tmp_path, monkeypatch)
+    (tmp_path / "doc-1.txt").write_text("Muster AG\nRechnung\n")
+    events = []
+    demo.run(pdf, events.append, off=frozenset({"qr", "second_ocr", "totals"}))
+
+    by_stage = {event["stage"]: event for event in events}
+    assert by_stage["pdf"]["off"] == ["qr", "second_ocr", "totals"]
+    assert by_stage["qr"]["off"] and by_stage["second_text"]["off"]
+    assert "totals read" not in [event["name"] for event in events if event["stage"] == "call"]
+    assert by_stage["done"]["stage"] == "done" and "error" not in by_stage
+
+
+def test_with_the_apertus_decision_off_code_holds_on_any_failed_check_and_names_it(tmp_path, monkeypatch):
+    demo, pdf = replay_demo(tmp_path, monkeypatch)
+    (tmp_path / "doc-1.txt").write_text("Muster AG\nRechnung\n")
+    events = []
+    demo.run(pdf, events.append, off=frozenset({"apertus_decision"}))
+
+    result = next(event for event in events if event["stage"] == "result")
+    assert result["decision"] == "not_pay"
+    assert result["apertus_reason"].startswith("missing_field: ")
+    assert "decision" not in [event["name"] for event in events if event["stage"] == "call"]
+    assert decide_by_code([]).decision == "pay"
