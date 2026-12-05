@@ -4,7 +4,7 @@
 - **Challenge:** To Pay, or Not to Pay, that is the question
 - **Event:** On-site Basel
 - **Team:** Non-linear Thinkers (Joel Kabangu Kabobo, Karthikeyan Lakshmanan, Elizabeth Lavilla, Aditya Nemali, Praise Oketola)
-- **Demo:** [link to video: to fill]
+- **Demo:** live app at <https://mud-rockband-bulge.ngrok-free.dev> (up during judging); video: [link to video: to fill]
 
 ## 1. Summary
 
