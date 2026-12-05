@@ -45,6 +45,13 @@
   .seg button { border: 0; background: transparent; color: #e9dccb; padding: 4px 11px; font-size: 13px; cursor: pointer; }
   .seg button.on { background: var(--paper); color: var(--ink); font-weight: 700; }
   .seg button:disabled { cursor: wait; }
+  #arch-controls { display: flex; justify-content: center; gap: 10px 26px; flex-wrap: wrap; margin: 4px 0 10px; font-size: 13px; }
+  #arch-controls .ctl { display: flex; align-items: center; gap: 8px; }
+  #arch-controls .ctl:has(.seg[hidden]) { display: none; }
+  #arch-controls .ctl > span { color: var(--ink-soft); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+  #arch-controls .seg { border-color: var(--ink-soft); background: var(--paper); }
+  #arch-controls .seg button { color: var(--ink); }
+  #arch-controls .seg button.on { background: var(--ink); color: var(--paper); }
 
   /* The dojo: the duel, then the pipeline it is fought with */
   #arena { position: relative; overflow: hidden; padding: 16px 24px 0; border-bottom: 3px solid var(--wood-dark);
@@ -524,7 +531,7 @@
     <button type="button" data-view="measured">How we measured</button>
   </div>
   <button type="button" class="tool" id="hero-toggle" aria-pressed="false">Hide the duel</button>
-  <div id="runtime"><div class="seg" id="pipeline-seg" hidden></div><div class="seg" id="decider-seg" hidden></div><div class="seg" id="model-seg" hidden></div></div>
+  <div id="runtime"></div>
 </header>
 
 <section id="arena">
@@ -539,10 +546,15 @@
       <div class="tag">TO PAY</div>
     </div>
     <div class="middle">
-      <p id="intro">Every invoice starts a duel. Apertus reads, code verifies, Apertus decides and says why.</p>
+      <p id="intro">Every invoice starts a duel. Apertus reads, the rule book decides, Apertus explains.</p>
       <p id="intro-sub">Pick an invoice below, or drop your own PDF anywhere on the page.</p>
       <div id="now"><span id="now-name"></span><span id="clock">0.0 s</span></div>
       <div class="rope" id="rope"><span class="center"></span><span class="knot"></span></div>
+      <div id="arch-controls">
+        <div class="ctl"><span>Pipeline</span><div class="seg" id="pipeline-seg" hidden></div></div>
+        <div class="ctl"><span>Apertus model</span><div class="seg" id="model-seg" hidden></div></div>
+        <div class="ctl"><span>Who decides</span><div class="seg" id="decider-seg" hidden></div></div>
+      </div>
       <div id="pipeline" aria-label="The pipeline">
         <svg id="wires" aria-hidden="true"></svg>
         <div class="col"><div class="node" id="n-pdf" data-stages="pdf"><b>PDF</b><small>pages rendered</small></div></div>
@@ -887,7 +899,7 @@ function renderRuntime() {
   if (mode.replay) chips.push(el("span", "chip", "recorded OCR and Apertus answers"));
   const gpu = (mode.stack || []).find(([role]) => role === "GPU");
   if (gpu) chips.push(el("span", "chip", gpu[1]));
-  $("runtime").replaceChildren(...chips, $("pipeline-seg"), $("decider-seg"), $("model-seg"));
+  $("runtime").replaceChildren(...chips);
   const roles = Object.fromEntries(mode.stack || []);
   document.querySelectorAll("#pipeline small[data-role]").forEach((small) => {
     const role = small.dataset.role;
