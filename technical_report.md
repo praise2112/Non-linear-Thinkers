@@ -119,7 +119,7 @@ gateway, on synthetic invoices only. We did not run a self-hosted Apertus, so it
 | OCR in bf16 | FP8, INT8, 8-bit or 4-bit weights | Every scheme changed page layouts or caused repetition loops and lost answers (table in section 4.4); the best speed gain was 9% |
 | Suffix speculative decoding | Plain decoding | One invoice 9.8 s to 5.5 s; throughput (0.527 s per page) and train score unchanged |
 | LightOnOCR-3 4B for every page | 0.8B, or photos to 4B and the rest to 0.8B | The 0.8B is faster but loses a decision; the router scored 0.9891 on train 400 |
-| Keep PP-OCRv6 | Drop the second text | Train 0.9946 and public 0.99592 without it, against 0.99707 with it |
+| Keep PP-OCRv6 | Drop the second text | Same pipeline with and without it: train 0.9992 against 0.9946, public 0.99707 against 0.99592 |
 
 Left out on purpose: fine-tuning, rules beyond the seven train rules, OCR models with revenue limits on
 their weights, QR codes as a source of field values.
@@ -298,12 +298,12 @@ Each kept change, with what it is worth on train or on the public board.
 |---|---|
 | Quantized OCR weights (FP8, INT8, 8-bit and 4-bit weights) | Every scheme loses fields or decisions; the best gain was 9% (INT8 on A100). Details: docs/experiments.md |
 | Lower page resolution (1,536 or 1,280 px) | 24 to 33% faster, but loses 6 or 12 of 3,769 printed values |
-| 128 invoices in flight | The server drops connections |
+| 128 invoices in flight | 1 of 400 invoices fails |
 | One read for fields and totals | Train 0.9996 |
 | PDF text layer only, no OCR, on digital PDFs | 0.9733 against 0.9993 for the 4B on the 42 digital train invoices; 1 decision lost |
 | Apertus 70B for the reads | Our best 70B setup (one read, 2.14 calls) also reaches train 1.0000, but 8.3 s against 2.1 s live and about 140 GB against 16 GB |
 | LightOnOCR 0.8B | Loses a decision |
-| No PP-OCRv6 | Train 0.9946, public 0.99592 |
+| No PP-OCRv6 | Train 0.9946 and public 0.99592, against 0.9992 and 0.99707 with it |
 | Prompt sentence for 0% VAT lines | Lost a real printed error on train |
 | Decision by code only | Same answers on train; dropped because the challenge weighs Apertus giving the answers |
 
