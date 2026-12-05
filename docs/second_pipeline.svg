@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 96" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#1d2433">
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3a4556"/>
+    </marker>
+  </defs>
+  <rect x="8" y="10" width="122" height="76" rx="8" fill="#fff" stroke="#3a4556" stroke-width="1"/>
+  <text x="69.0" y="34" text-anchor="middle" font-weight="700" font-size="14">Read</text>
+  <text x="69.0" y="54" text-anchor="middle">OCR, printed text,</text>
+  <text x="69.0" y="72" text-anchor="middle">QR decode</text>
+  <line x1="132" y1="48" x2="150" y2="48" stroke="#3a4556" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <rect x="152" y="10" width="122" height="76" rx="8" fill="#eef2fb" stroke="#2b4c9b" stroke-width="2"/>
+  <text x="213.0" y="34" text-anchor="middle" font-weight="700" font-size="14">Extract</text>
+  <text x="213.0" y="54" text-anchor="middle">Apertus 70B,</text>
+  <text x="213.0" y="72" text-anchor="middle">one call</text>
+  <line x1="276" y1="48" x2="294" y2="48" stroke="#3a4556" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <rect x="296" y="10" width="122" height="76" rx="8" fill="#fff" stroke="#3a4556" stroke-width="1"/>
+  <text x="357.0" y="34" text-anchor="middle" font-weight="700" font-size="14">Reconcile</text>
+  <text x="357.0" y="54" text-anchor="middle">printed spelling,</text>
+  <text x="357.0" y="72" text-anchor="middle">UID, subtotal</text>
+  <line x1="420" y1="48" x2="438" y2="48" stroke="#3a4556" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <rect x="440" y="10" width="122" height="76" rx="8" fill="#fff" stroke="#3a4556" stroke-width="1"/>
+  <text x="501.0" y="34" text-anchor="middle" font-weight="700" font-size="14">QR merge</text>
+  <text x="501.0" y="54" text-anchor="middle">QR sets payment,</text>
+  <text x="501.0" y="72" text-anchor="middle">flags mismatch</text>
+  <line x1="564" y1="48" x2="582" y2="48" stroke="#3a4556" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <rect x="584" y="10" width="122" height="76" rx="8" fill="#fff" stroke="#3a4556" stroke-width="1"/>
+  <text x="645.0" y="34" text-anchor="middle" font-weight="700" font-size="14">Checks</text>
+  <text x="645.0" y="54" text-anchor="middle">13 rules,</text>
+  <text x="645.0" y="72" text-anchor="middle">company records</text>
+  <line x1="708" y1="48" x2="726" y2="48" stroke="#3a4556" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <rect x="728" y="10" width="122" height="76" rx="8" fill="#eef2fb" stroke="#2b4c9b" stroke-width="2"/>
+  <text x="789.0" y="34" text-anchor="middle" font-weight="700" font-size="14">Reread</text>
+  <text x="789.0" y="54" text-anchor="middle">Apertus, at most</text>
+  <text x="789.0" y="72" text-anchor="middle">1 call, if printed</text>
+  <line x1="852" y1="48" x2="870" y2="48" stroke="#3a4556" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <rect x="872" y="10" width="122" height="76" rx="8" fill="#fff" stroke="#3a4556" stroke-width="1"/>
+  <text x="933.0" y="34" text-anchor="middle" font-weight="700" font-size="14">Decide</text>
+  <text x="933.0" y="54" text-anchor="middle">code: any rule</text>
+  <text x="933.0" y="72" text-anchor="middle">fired holds</text>
+</svg>
