@@ -467,6 +467,14 @@
   body.view-measured #hero-toggle { display: none !important; }
   .book { display: none; max-width: 1180px; margin: 0 auto; padding: 22px 24px 40px; }
   body.view-rules #rulebook, body.view-measured #measured { display: block; }
+  #simple-intro { display: none; padding: 18px 24px 0; }
+  #simple-intro h2 { font: 700 30px/1.15 var(--display); margin: 0 0 6px; }
+  #simple-intro p { margin: 0; color: var(--ink-soft); max-width: 70ch; }
+  body.view-simple #simple-intro { display: block; }
+  body.view-simple #arena, body.view-simple #hero-toggle, body.view-simple #log, body.view-simple #ocr-panel,
+  body.view-simple .json-head, body.view-simple .json-note, body.view-simple #row, body.view-simple main .fold { display: none !important; }
+  body.view-simple main { grid-template-columns: 2fr 3fr; }
+  @media (max-width: 900px) { body.view-simple main { grid-template-columns: 1fr; } }
   .book h2 { font: 800 30px/1.1 var(--display); margin: 0 0 6px; }
   .book h3 { font: 800 20px/1.1 var(--display); margin: 26px 0 10px; }
   .book .lead { font-size: 17px; color: var(--ink-soft); margin: 0 0 18px; max-width: 70ch; }
@@ -536,7 +544,8 @@
     <div class="team">Non-linear Thinkers · Hack Apertus x Artificialy</div>
   </div>
   <div class="seg" id="view-seg" role="tablist" aria-label="Page">
-    <button type="button" class="on" data-view="live">Live demo</button>
+    <button type="button" class="on" data-view="simple">Demo</button>
+    <button type="button" data-view="live">Under the hood</button>
     <button type="button" data-view="rules">Rule book</button>
     <button type="button" data-view="measured">How we measured</button>
   </div>
@@ -616,6 +625,11 @@
   </div>
   <div class="col"><div class="node code" id="n-decision" data-stages="decision"><b>Decide</b><small>code: any rule holds the invoice</small></div></div>
 </template>
+
+<section id="simple-intro">
+  <h2>Would you pay this invoice?</h2>
+  <p>Pick an invoice. Apertus reads it, the rule book decides, and Apertus explains any hold. Open <b>Under the hood</b> to watch each step and switch parts off.</p>
+</section>
 
 <section id="samples">
   <h2>Pick an invoice to judge</h2>
@@ -1819,7 +1833,7 @@ async function run(file, off = [], quiet = false) {
 }
 
 function showView(view, rule) {
-  document.body.classList.remove("view-rules", "view-measured");
+  document.body.classList.remove("view-rules", "view-measured", "view-simple");
   if (view !== "live") document.body.classList.add(`view-${view}`);
   $("view-seg").querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.view === view));
   if (view === "live") return requestAnimationFrame(drawWires);
@@ -1831,6 +1845,7 @@ function showView(view, rule) {
 }
 
 $("view-seg").addEventListener("click", (e) => { if (e.target.dataset.view) showView(e.target.dataset.view); });
+showView("simple");
 $("file").addEventListener("change", (e) => { run(e.target.files[0]); e.target.value = ""; });
 $("wi-run").addEventListener("click", whatIf);
 $("hero-toggle").addEventListener("click", () => {
