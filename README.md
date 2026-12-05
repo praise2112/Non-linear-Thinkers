@@ -184,6 +184,15 @@ two-IBAN check, or the Apertus decision (code then decides: not_pay if any check
 lists the fields and checks that changed and whether the verdict flipped. A switched-off call or
 rule is skipped only for that run; `make predict` always runs every part.
 
+The decision toggle picks who decides. "Code decides, Apertus explains holds" is the page's
+default and the fast one: code pays an invoice when every check passes, without a decision call,
+and asks Apertus only to word why a held invoice is held; Apertus cannot turn a hold into pay.
+"Apertus decides (as submitted)" runs the decision exactly as `make predict` does.
+
+Hovering a field draws a box around the line that prints it on the page image. Boxes come from
+the PDF text layer, or from PP-OCRv6 on scanned pages when it runs live; replay has no boxes for
+scans, and a field whose text matches no line gets no box.
+
 The header also switches to a teammate's pipeline, the second submission (`src/qr_pipeline`, copied
 from branch `nemali-qr-architecture` at `5ff8b69`): one Apertus 70B Thinking call extracts the
 fields and VAT rows, code reconciles them with the printed text, a Swiss QR-bill overrides the payment

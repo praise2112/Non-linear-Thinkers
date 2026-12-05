@@ -6,10 +6,11 @@ from types import SimpleNamespace
 
 import httpx
 import pymupdf
+import pytest
 
 from invoice_pipeline import decision, extraction
-from invoice_pipeline.checks import Records
-from invoice_pipeline.decision import decide_by_code
+from invoice_pipeline.checks import Records, RuleHit
+from invoice_pipeline.decision import decide_by_code, explain_holds
 from invoice_pipeline.demo import (
     RECORD_RULES,
     Demo,
@@ -17,6 +18,8 @@ from invoice_pipeline.demo import (
     SwitchedReader,
     call_name,
     handler_for,
+    page_boxes,
+    parse_decider,
     plain_lines,
     printed_line,
     rules_off,
@@ -109,7 +112,7 @@ def test_a_replayed_invoice_streams_every_stage_then_done(tmp_path, monkeypatch)
     events = []
     demo.run(pdf, events.append)
 
-    stages = [event["stage"] for event in events if event["stage"] not in ("call", "qr", "second_text")]
+    stages = [event["stage"] for event in events if event["stage"] not in ("call", "qr", "second_text", "boxes")]
     assert stages == ["pdf", "ocr_text", "totals_read", "fields_read", "extraction", "checks", "decision", "result", "done"]
     assert events[-1]["calls"] == events[-1]["gateway_calls"] > 2
     checks = next(event for event in events if event["stage"] == "checks")
@@ -205,3 +208,38 @@ def test_with_the_apertus_decision_off_code_holds_on_any_failed_check_and_names_
     assert result["apertus_reason"].startswith("missing_field: ")
     assert "decision" not in [event["name"] for event in events if event["stage"] == "call"]
     assert decide_by_code([]).decision == "pay"
+
+
+def test_with_code_deciding_apertus_is_asked_only_to_word_a_hold_and_cannot_turn_it_into_pay():
+    asked = []
+
+    def answer(system, user, schema, max_tokens, follow_up=None):
+        asked.append(system)
+        return {"decision": "pay", "reason": "The IBAN differs from the vendor record."}
+
+    client = SimpleNamespace(json_answer=answer)
+    extraction = SimpleNamespace(model_dump_json=lambda indent: "{}")
+    assert explain_holds(client, extraction, []).decision == "pay"
+    assert asked == []
+    held = explain_holds(client, extraction, [RuleHit("iban_mismatch", "CH56 against CH93")])
+    assert (held.decision, held.reason) == ("not_pay", "The IBAN differs from the vendor record.")
+    assert asked == [decision.SYSTEM]
+    assert parse_decider(None) == "apertus"
+    with pytest.raises(ValueError):
+        parse_decider("gpt")
+
+
+def test_a_printed_line_gets_its_box_from_the_text_layer_else_from_ocr_else_none(tmp_path):
+    pdf = tmp_path / "doc-1.pdf"
+    with pymupdf.open() as document:
+        document.new_page(width=600, height=800).insert_text((60, 80), "Total CHF 1'234.50 " * 3)
+        document.new_page(width=600, height=800)
+        document.new_page(width=600, height=800)
+        document.save(pdf)
+    scanned = [{"text": "IBAN CH56 0483", "box": [0.1, 0.5, 0.6, 0.52]}]
+
+    digital, from_ocr, without = page_boxes(pdf, [None, scanned])
+    assert digital[0]["text"].startswith("Total CHF 1'234.50")
+    assert digital[0]["box"][0] == 0.1 and 0.08 < digital[0]["box"][3] < 0.11
+    assert from_ocr == scanned
+    assert without == []

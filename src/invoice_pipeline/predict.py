@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 
 from .checks import Records, check, check_printed_ibans, check_qr, check_sums
-from .decision import decide, decide_by_code
+from .decision import decide, decide_by_code, explain_holds
 from .extraction import extract, with_reasked_iban
 from .llm import ApertusClient
 from .spelling import with_printed_spelling
@@ -38,10 +38,10 @@ def predict(
     records: Records,
     report: Callable[[str, object], None] = ignore,
     rules_off: frozenset[str] = frozenset(),
-    code_decides: bool = False,
+    decider: str = "apertus",
 ) -> dict:
     """second_text and qr_payloads are fetched only when first needed, so the two Apertus reads start on the LightOnOCR
-    text alone. report gets each stage's result; rules_off drops those rules' hits; code_decides skips Apertus."""
+    text alone. report gets each stage's result; rules_off drops those rules' hits; decider is apertus, code, or explain_holds (code decides, Apertus words holds)."""
     with ThreadPoolExecutor(1) as side:
         fields = side.submit(extract, reader, text)
         totals_answer = read_totals(reader, text)
@@ -69,7 +69,12 @@ def predict(
     hits += check_qr(extraction, payloads, texts) + check_printed_ibans(extraction, records, payloads, texts)
     hits = [hit for hit in hits if hit.rule not in rules_off]
     report("checks", hits)
-    decision = decide_by_code(hits) if code_decides else decide(reader, extraction, hits)
+    if decider == "code":
+        decision = decide_by_code(hits)
+    elif decider == "explain_holds":
+        decision = explain_holds(reader, extraction, hits)
+    else:
+        decision = decide(reader, extraction, hits)
     report("decision", decision)
     return {"id": invoice_id, "extraction": extraction, "decision": decision.decision,
             "apertus_reason": decision.reason, "rules_fired": [asdict(hit) for hit in hits]}

@@ -46,6 +46,7 @@ from .ocr import SERVE_ARGS, render_pages, transcribe_rendered
 from .predict import predict
 from .printed import is_printed_amount, is_printed_code, parse_date
 from .qr_bill import decode_pdf
+from .second_ocr import usable_text
 
 PAGE = Path(__file__).with_name("demo.html")
 APERTUS_MODELS = ["apertus-v1-5-8b", "apertus-v1-5-70b"]
@@ -101,6 +102,7 @@ SWITCHES = {
 }
 # The teammate pipeline (src/qr_pipeline) runs instead of ours when the page asks for it, with its own model.
 PIPELINES = {"ours": "Ours: Apertus 8B", "aditya": "Aditya's: one Apertus 70B call"}
+DECIDERS = {"explain_holds": "Code decides, Apertus explains holds", "apertus": "Apertus decides (as submitted)"}
 TEAMMATE_MODEL = "apertus-v1-5-70b-thinking"
 TEAMMATE_REREAD = "Copy only the requested fields"
 TEAMMATE_UNAVAILABLE = {
@@ -226,6 +228,14 @@ def parse_switches(header: str | None) -> frozenset[str]:
     if unknown:
         raise ValueError(f"unknown parts {', '.join(sorted(unknown))}; known: {', '.join(SWITCHES)}")
     return names
+
+
+def parse_decider(header: str | None) -> str:
+    """Who decides for our pipeline, Apertus by default as in the batch run; an unknown name is refused."""
+    name = header or "apertus"
+    if name not in DECIDERS:
+        raise ValueError(f"unknown decider {name}; known: {', '.join(DECIDERS)}")
+    return name
 
 
 def parse_pipeline(header: str | None, off: frozenset[str]) -> str:
@@ -364,6 +374,7 @@ class Demo:
             "models": list(self.readers),
             "stack": self.stack,
             "switches": [[name, label, effect] for name, (label, effect) in SWITCHES.items()],
+            "deciders": [[name, label] for name, label in DECIDERS.items()],
             "pipelines": [[name, label] for name, label in PIPELINES.items()
                           if name == "ours" or self.teammate_records is not None],
             "teammate_model": TEAMMATE_MODEL,
@@ -371,10 +382,11 @@ class Demo:
         }
 
     def run(self, pdf_path: Path, emit: Callable[[dict], None], model: str | None = None,
-            off: frozenset[str] = frozenset(), pipeline: str = "ours"):
+            off: frozenset[str] = frozenset(), pipeline: str = "ours", decider: str = "apertus"):
         """Emits one event per stage, each with its time since the drop, and always ends with done.
         model picks one of the readers, the first by default; off names the parts switched off;
-        pipeline "aditya" runs the teammate pipeline, always live, on a cache dir emptied after the run."""
+        pipeline "aditya" runs the teammate pipeline, always live, on a cache dir emptied after the run;
+        decider picks who decides for our pipeline, and the "apertus_decision" switch makes it code."""
         started = time.monotonic()
 
         def emit_at(stage: str, **details):
@@ -396,7 +408,8 @@ class Demo:
                 reader.on_call = on_call
             gateway_before, tokens_before = reader.gateway_calls, reader.tokens
             with ThreadPoolExecutor(4) as side:
-                self.predict_streamed(pdf_path, reader, side, emit_at, off, teammate=teammate_cache is not None)
+                self.predict_streamed(pdf_path, reader, side, emit_at, off, teammate=teammate_cache is not None,
+                                      decider="code" if "apertus_decision" in off else decider)
         except Exception as error:  # noqa: BLE001
             # Any failure ends this invoice on the page and in the log; the server keeps serving.
             traceback.print_exc()
@@ -409,10 +422,11 @@ class Demo:
 
     def predict_streamed(self, pdf_path: Path, reader: ObservedClient | ObservedTeammateClient,
                          side: ThreadPoolExecutor, emit_at: Callable[..., None], off: frozenset[str] = frozenset(),
-                         teammate: bool = False):
+                         teammate: bool = False, decider: str = "apertus"):
         with pymupdf.open(pdf_path) as document:
             thumbnails = [thumbnail(page) for page in document]
-        emit_at("pdf", name=pdf_path.name, pages=len(thumbnails), thumbnails=thumbnails, off=sorted(off))
+        emit_at("pdf", name=pdf_path.name, pages=len(thumbnails), thumbnails=thumbnails, off=sorted(off),
+                decider="code" if teammate else decider)
         decoder = evidence.decode_pdf if teammate else decode_pdf
         qr = side.submit(lambda: None) if "qr" in off else side.submit(decoder, pdf_path)
         qr.add_done_callback(lambda done: done.exception() or emit_at(
@@ -421,6 +435,7 @@ class Demo:
         second.add_done_callback(lambda done: done.exception() or emit_at(
             "second_text", source=self.mode()["second_ocr"], lines=(done.result() or "").count("\n"),
             off="second_ocr" in off))
+        second.add_done_callback(lambda done: emit_at("boxes", pages=page_boxes(pdf_path, self.ocr_boxes(pdf_path))))
 
         if self.ocr_base_url:
             renders = render_pages(pdf_path, self.renderer)
@@ -445,8 +460,13 @@ class Demo:
         else:
             result = predict(pdf_path.stem, text, second.result, qr.result,
                              SwitchedReader(reader, off) if off else reader, self.records, report, rules_off(off),
-                             "apertus_decision" in off)
+                             decider)
         emit_at("result", **{**result, "extraction": result["extraction"].model_dump(mode="json")})
+
+    def ocr_boxes(self, pdf_path: Path) -> list | None:
+        """The line boxes PP-OCRv6 left beside its text for this PDF, when it ran live."""
+        path = self.second_ocr.out_dir / f"{pdf_path.stem}.boxes.json" if self.second_ocr else None
+        return json.loads(path.read_text()) if path and path.exists() else None
 
     def second_text(self, pdf_path: Path) -> str | None:
         if self.second_ocr:
@@ -469,6 +489,23 @@ def cached_text(text_dir: Path, pdf_path: Path) -> str:
     if not path.exists():
         raise ValueError(f"replay mode needs {path}: only invoices OCR'd before can be replayed")
     return path.read_text()
+
+
+def page_boxes(pdf_path: Path, ocr_pages: list | None) -> list[list[dict]]:
+    """Each page's printed lines with their boxes as fractions of the page: from the text layer when it is usable,
+    else from PP-OCRv6's boxes; a page with neither has none, and the page shows no box."""
+    pages = []
+    with pymupdf.open(pdf_path) as document:
+        for number, page in enumerate(document):
+            if usable_text(page.get_text(sort=True).strip()):
+                width, height = page.rect.width, page.rect.height
+                pages.append([{"text": " ".join(span["text"] for span in line["spans"]).strip(),
+                               "box": [round(line["bbox"][0] / width, 4), round(line["bbox"][1] / height, 4),
+                                       round(line["bbox"][2] / width, 4), round(line["bbox"][3] / height, 4)]}
+                              for block in page.get_text("dict")["blocks"] for line in block.get("lines", [])])
+            else:
+                pages.append((ocr_pages[number] if ocr_pages and number < len(ocr_pages) else None) or [])
+    return pages
 
 
 def thumbnail(page: pymupdf.Page) -> str:
@@ -560,13 +597,14 @@ def handler_for(demo: Demo, samples: dict[str, Path]) -> type[BaseHTTPRequestHan
 
         def do_POST(self):
             """The PDF is the body, its file name the X-Filename header, the Apertus model the optional X-Model header,
-            the parts to switch off X-Off and the pipeline X-Pipeline; the answer is server-sent events, which proxies pass on without buffering."""
+            the parts to switch off X-Off, the pipeline X-Pipeline and who decides X-Decision; the answer is server-sent events, which proxies pass on without buffering."""
             length = int(self.headers.get("Content-Length", 0))
             name = re.sub(r"[^\w.-]", "_", Path(self.headers.get("X-Filename", "invoice.pdf")).name)
             model = self.headers.get("X-Model") or demo.default_model
             try:
                 off = parse_switches(self.headers.get("X-Off"))
                 pipeline = parse_pipeline(self.headers.get("X-Pipeline"), off)
+                decider = parse_decider(self.headers.get("X-Decision"))
             except ValueError as error:
                 self.send_error(400, str(error))
                 return
@@ -594,7 +632,7 @@ def handler_for(demo: Demo, samples: dict[str, Path]) -> type[BaseHTTPRequestHan
             def run_then_release():
                 """The run finishes and frees the demo even when the page goes away mid-stream."""
                 try:
-                    demo.run(pdf_path, events.put, model, off, pipeline)
+                    demo.run(pdf_path, events.put, model, off, pipeline, decider)
                 finally:
                     demo.busy.release()
 

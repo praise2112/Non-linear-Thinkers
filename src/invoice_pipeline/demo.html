@@ -157,6 +157,8 @@
   /* Each page is sized to fit the viewer whole, so a second page is one scroll or click away. */
   #pages { display: grid; gap: 10px; height: 58vh; overflow: auto; border-radius: 6px; position: relative; padding: 6px;
            background: var(--washi); container-type: size; scroll-snap-type: y proximity; }
+  #pages .bbox { position: absolute; border: 2.5px solid #c0392b; border-radius: 4px; background: rgba(192, 57, 43, 0.12);
+                 box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.18); pointer-events: none; z-index: 2; }
   #pages img { max-width: 100%; max-height: 100cqh; margin: 0 auto; display: block; border-radius: 4px; scroll-snap-align: start;
                box-shadow: 0 1px 4px rgba(42, 29, 24, 0.25); cursor: zoom-in; }
   #page-bar { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 6px; font: 600 12px var(--mono);
@@ -485,7 +487,7 @@
     <div class="team">Non-linear Thinkers · Hack Apertus x Artificialy</div>
   </div>
   <button type="button" class="tool" id="hero-toggle" aria-pressed="false">Hide the duel</button>
-  <div id="runtime"><div class="seg" id="pipeline-seg" hidden></div><div class="seg" id="model-seg" hidden></div></div>
+  <div id="runtime"><div class="seg" id="pipeline-seg" hidden></div><div class="seg" id="decider-seg" hidden></div><div class="seg" id="model-seg" hidden></div></div>
 </header>
 
 <section id="arena">
@@ -679,6 +681,9 @@ const TEAMMATE_STAGES = {
 const TEAMMATE_LANES = { second: "Spelling text", fields: "Apertus: extract", totals: "Apertus: no totals read", reasks: "Apertus: reread", decide: "Decide (code)" };
 function teammate() { return state?.pipeline === "aditya"; }
 function codeDecides() { return teammate() || state.off.includes("apertus_decision"); }
+// Code decides and Apertus words only a held invoice's reason: a paid invoice makes no decision call.
+function explainsHolds() { return !codeDecides() && state.decider === "explain_holds"; }
+function noDecisionCall(e) { return codeDecides() || (explainsHolds() && e.decision === "pay"); }
 const LANES = [
   ["ocr", "LightOnOCR", "ocr"],
   ["second", "PP-OCRv6", "ocr"],
@@ -705,7 +710,7 @@ const TAUNTS = { pay: ["The supplier is waiting!", "Pay it!", "Hai!"], not: ["No
 const VERDICTS = { pay: "PAY", not_pay: "DO NOT PAY" };
 const $ = (id) => document.getElementById(id);
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-let state, timer, mode = {}, running = false, model, pipeline = "ours", baseline = null, lastFile = null, oursDiagram = "";
+let state, timer, mode = {}, running = false, model, pipeline = "ours", decider = "explain_holds", baseline = null, lastFile = null, oursDiagram = "";
 
 // All page text from invoices, the model or the server goes through textContent.
 function el(tag, className, text) {
@@ -737,7 +742,7 @@ function renderRuntime() {
   if (mode.replay) chips.push(el("span", "chip", "recorded OCR and Apertus answers"));
   const gpu = (mode.stack || []).find(([role]) => role === "GPU");
   if (gpu) chips.push(el("span", "chip", gpu[1]));
-  $("runtime").replaceChildren(...chips, $("pipeline-seg"), $("model-seg"));
+  $("runtime").replaceChildren(...chips, $("pipeline-seg"), $("decider-seg"), $("model-seg"));
   const roles = Object.fromEntries(mode.stack || []);
   document.querySelectorAll("#pipeline small[data-role]").forEach((small) => {
     const role = small.dataset.role;
@@ -754,9 +759,11 @@ function pickPipeline(name) {
   pipeline = name;
   document.querySelectorAll("#pipeline-seg button").forEach((b) => b.classList.toggle("on", b.dataset.pipeline === name));
   $("model-seg").hidden = name === "aditya" || (mode.models || []).length < 2;
+  $("decider-seg").hidden = name === "aditya" || !(mode.deciders || []).length;
   oursDiagram ||= $("pipeline").innerHTML;
   $("pipeline").innerHTML = name === "aditya" ? $("teammate-diagram").innerHTML : oursDiagram;
   $("pipeline").classList.toggle("teammate", name === "aditya");
+  if (name !== "aditya" && (mode.deciders || []).length) pickDecider(decider);
   document.querySelectorAll("#wi-switches .switch").forEach((button) => {
     const why = unavailable(button.dataset.name);
     if (why) button.setAttribute("aria-pressed", "false");
@@ -765,6 +772,14 @@ function pickPipeline(name) {
   });
   updateWhatIf();
   renderRuntime();
+}
+
+function pickDecider(name) {
+  decider = name;
+  document.querySelectorAll("#decider-seg button").forEach((b) => b.classList.toggle("on", b.dataset.decider === name));
+  const node = $("n-decision");
+  if (node && pipeline !== "aditya") node.innerHTML = name === "explain_holds"
+    ? "<b>Code decides</b><small>Apertus explains a hold</small>" : "<b>Apertus decides</b><small>pay or not, and why</small>";
 }
 
 function pickModel(name) {
@@ -795,6 +810,18 @@ fetch("/mode").then((r) => r.json()).then((m) => {
     return button;
   }));
   $("pipeline-seg").hidden = pipelines.length < 2;
+  const deciders = m.deciders || [];
+  $("decider-seg").replaceChildren(...deciders.map(([name, label]) => {
+    const button = el("button", "", label);
+    button.type = "button";
+    button.dataset.decider = name;
+    button.title = name === "explain_holds" ? "Fast: a paid invoice makes 2 Apertus calls; a held one asks Apertus for its reason"
+      : "As submitted: Apertus makes every decision from the checks";
+    button.addEventListener("click", () => { if (!running) pickDecider(name); });
+    return button;
+  }));
+  $("decider-seg").hidden = !deciders.length;
+  if (deciders.length) pickDecider(decider);
   $("wi-switches").replaceChildren(...(m.switches || []).map(([name, label, effect]) => {
     const button = el("button", "switch", label);
     button.type = "button";
@@ -892,7 +919,7 @@ function flatten(value, prefix = "", out = {}) {
 function renderWhatIf(result) {
   const box = $("whatif-result");
   if (!state.off.length || !baseline || baseline.name !== state.name || baseline.model !== state.model
-      || baseline.pipeline !== state.pipeline) {
+      || baseline.pipeline !== state.pipeline || baseline.decider !== state.decider) {
     box.hidden = true;
     $("reveal-whatif").hidden = true;
     return;
@@ -1039,7 +1066,7 @@ function showError(message) {
 }
 
 function reset(name, off = [], quiet = false) {
-  state = { model: pipeline === "aditya" ? mode.teammate_model : model, pipeline, stages: Object.fromEntries(STAGES.map(([key]) => [key, { status: "pending" }])), calls: [], lines: [], fields: {},
+  state = { model: pipeline === "aditya" ? mode.teammate_model : model, pipeline, decider: (mode.deciders || []).length ? decider : "apertus", stages: Object.fromEntries(STAGES.map(([key]) => [key, { status: "pending" }])), calls: [], lines: [], fields: {},
             started: performance.now(), revealDone: 0, hits: [], name, pull: 0, off, quiet };
   running = true;
   const firstRun = document.body.classList.contains("idle");
@@ -1217,9 +1244,46 @@ function openPage(index) {
   $("lightbox").hidden = false;
 }
 
+function compact(text) { return String(text).toLowerCase().replace(/[\s'’`.,:;|_\-–/]/g, ""); }
+
+// The printed line's box on the page: a line holding the value wins, else the line the OCR text printed it on.
+function boxFor(row) {
+  const value = row.querySelector(".value")?.textContent || "";
+  const printed = row.dataset.line !== "" ? state.lines[Number(row.dataset.line)] || "" : "";
+  const iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  const wanted = [value, ...(iso ? [`${iso[3]}${iso[2]}${iso[1]}`, `${iso[3]}${iso[2]}${iso[1].slice(2)}`] : [])]
+    .map(compact).filter((v) => v.length >= 3 && v !== "none");
+  const line = compact(printed);
+  let best = null;
+  (state.boxes || []).forEach((page, index) => page.forEach((box) => {
+    const text = compact(box.text);
+    if (text.length < 3) return;
+    const score = wanted.some((v) => text.includes(v)) ? 1000 - text.length
+      : line.length >= 4 && text.length >= 4 && (line.includes(text) || text.includes(line)) ? Math.min(text.length, line.length) : 0;
+    if (score && (!best || score > best.score)) best = { score, page: index, box: box.box };
+  }));
+  return best;
+}
+
+function showBox(row) {
+  $("pages").querySelectorAll(".bbox").forEach((b) => b.remove());
+  const found = boxFor(row);
+  const img = found && pageImages()[found.page];
+  if (!img) return;
+  const [x0, y0, x1, y1] = found.box;
+  const mark = el("div", "bbox");
+  Object.assign(mark.style, { left: `${img.offsetLeft + x0 * img.width - 3}px`, top: `${img.offsetTop + y0 * img.height - 3}px`,
+                              width: `${(x1 - x0) * img.width + 6}px`, height: `${(y1 - y0) * img.height + 6}px` });
+  const pages = $("pages");
+  pages.append(mark);
+  if (mark.offsetTop < pages.scrollTop || mark.offsetTop + mark.offsetHeight > pages.scrollTop + pages.clientHeight)
+    pages.scrollTo({ top: mark.offsetTop - pages.clientHeight / 3, behavior: calm ? "auto" : "smooth" });
+}
+
 function focusLine(row) {
   document.querySelectorAll("#ocr div.focus, #fields tr.focus").forEach((d) => d.classList.remove("focus"));
   row.classList.add("focus");
+  showBox(row);
   const line = $(`l${row.dataset.line}`);
   if (!line) return;
   line.classList.add("focus");
@@ -1247,6 +1311,7 @@ function renderFields(rows) {
     tr.append(el("td", "label", row.label), value, where);
     tr.addEventListener("mouseenter", () => focusLine(tr));
     tr.addEventListener("click", () => focusLine(tr));
+    tr.addEventListener("mouseleave", () => $("pages").querySelectorAll(".bbox").forEach((b) => b.remove()));
     return tr;
   }));
   document.querySelectorAll("#ocr div.hit").forEach((d) => d.classList.remove("hit"));
@@ -1298,7 +1363,9 @@ function showDecision(e) {
   const verdict = el("div", "verdict", VERDICTS[e.decision]);
   verdict.append(el("span", "", ""));
   const reason = codeDecides() ? "Code decided from the checks; Apertus was not asked, so there is no sentence."
-    : `Apertus ${shortModel(state.model)}: “${e.reason}”`;
+    : !explainsHolds() ? `Apertus ${shortModel(state.model)}: “${e.reason}”`
+    : e.decision === "pay" ? "Code decided: every check passed, so Apertus was not asked."
+    : `Code held it. Apertus ${shortModel(state.model)} explains: “${e.reason}”`;
   $("decision").replaceChildren(verdict, rules, el("div", "reason", reason));
   $("n-decision").classList.add(`verdict-${e.decision}`);
   paintWires();
@@ -1311,11 +1378,12 @@ function revealVerdict(e) {
   const overlay = $("reveal");
   overlay.className = `overlay ${e.decision}`;
   $("reveal-verdict").textContent = VERDICTS[e.decision];
-  $("reveal-kicker").textContent = codeDecides() ? "Code decides" : `Apertus ${shortModel(state.model)} decides`;
+  $("reveal-kicker").textContent = codeDecides() || explainsHolds() ? "Code decides" : `Apertus ${shortModel(state.model)} decides`;
   const rules = $("reveal-rules");
   rules.replaceChildren();
   if (!ruleChips(rules, true)) rules.append(el("div", "clean", `All ${CONTROLS.length} code checks pass.`));
-  const sentence = codeDecides() ? "Code decided from the checks. No Apertus sentence." : `“${e.reason}”`;
+  const sentence = codeDecides() ? "Code decided from the checks. No Apertus sentence."
+    : explainsHolds() && e.decision === "pay" ? "Every check passed, so code paid it without asking Apertus." : `“${e.reason}”`;
   const words = sentence.split(/(\s+)/).map((word) => el("span", "w", word));
   $("reveal-sentence").replaceChildren(...words);
   renderTotals();
@@ -1411,6 +1479,9 @@ function onEvent(e) {
       openBar("totals", e.at);
       setStage("totals_read", "running", "");
       break;
+    case "boxes":
+      state.boxes = e.pages;
+      break;
     case "second_text":
       if (e.off) { setStage("second_text", "skipped", "switched off: no second text"); break; }
       closeBar("second", e.at);
@@ -1458,17 +1529,20 @@ function onEvent(e) {
       setStage("decision", "running", "");
       break;
     case "decision":
-      if (codeDecides()) closeBar("decide", e.at, e.at);
+      if (noDecisionCall(e)) closeBar("decide", e.at, e.at);
       later(() => {
-        const how = teammate() ? "decided by code from the failed checks" : "decided by code: switched off";
-        setStage("decision", "done", codeDecides() ? `${e.decision}, ${how}` : e.decision + callSeconds("decision"), e.at);
+        const how = teammate() ? "decided by code from the failed checks"
+          : explainsHolds() ? "decided by code: every check passed, no Apertus call" : "decided by code: switched off";
+        const detail = noDecisionCall(e) ? `${e.decision}, ${how}`
+          : explainsHolds() ? `${e.decision}, decided by code; Apertus wrote the reason${callSeconds("decision")}` : e.decision + callSeconds("decision");
+        setStage("decision", "done", detail, e.at);
         showDecision(e);
       });
       state.decision = e.decision;
       break;
     case "result":
       $("row").replaceChildren(...jsonNodes(JSON.stringify({ id: e.id, extraction: e.extraction, decision: e.decision }, null, 2)));
-      if (!state.off.length) baseline = { name: state.name, model: state.model, pipeline: state.pipeline, decision: e.decision, extraction: e.extraction,
+      if (!state.off.length) baseline = { name: state.name, model: state.model, pipeline: state.pipeline, decider: state.decider, decision: e.decision, extraction: e.extraction,
                                           rules: e.rules_fired.map((h) => h.rule) };
       renderWhatIf(e);
       break;
@@ -1505,7 +1579,7 @@ async function run(file, off = [], quiet = false) {
   reset(file.name, off, quiet);
   let finished = false;
   try {
-    const response = await fetch("/run", { method: "POST", body: file, headers: { "X-Filename": file.name, "X-Model": model, "X-Off": off.join(","), "X-Pipeline": state.pipeline } });
+    const response = await fetch("/run", { method: "POST", body: file, headers: { "X-Filename": file.name, "X-Model": model, "X-Off": off.join(","), "X-Pipeline": state.pipeline, "X-Decision": state.decider } });
     if (response.status === 409) return showError("Another invoice is still running on the server. Wait for it to finish.");
     if (!response.ok) return showError(`The server refused the PDF (${response.status}).`);
     const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();

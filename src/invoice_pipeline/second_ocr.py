@@ -3,10 +3,12 @@
 A page with a usable text layer takes that text instead of the OCR.
 
 Invoices with an <id>.txt are skipped, so reruns resume. With --serve the model stays loaded:
-each PDF path read on stdin is written to <out-dir>/<id>.txt, then that path is printed.
+each PDF path read on stdin is written to <out-dir>/<id>.txt, with the OCR'd pages' line boxes in
+<id>.boxes.json, then the text path is printed.
 """
 
 import argparse
+import json
 import os
 import sys
 from multiprocessing import Pool
@@ -77,7 +79,9 @@ def serve(out_dir: Path, device: str, threads: int):
         pdf_path = Path(line.strip())
         out_path = out_dir / f"{pdf_path.stem}.txt"
         try:
-            write_text_atomically(out_path, invoice_text(pdf_path))
+            pages = invoice_pages(pdf_path)
+            write_text_atomically(out_path.with_suffix(".boxes.json"), json.dumps([page["boxes"] for page in pages]))
+            write_text_atomically(out_path, joined_text(pages))
         except Exception as error:  # noqa: BLE001
             print(f"{out_path}\t{error!r}", flush=True)
             continue
@@ -91,20 +95,32 @@ def transcribe_invoice(job: tuple[Path, Path]) -> str:
 
 
 def invoice_text(pdf_path: Path) -> str:
+    return joined_text(invoice_pages(pdf_path))
+
+
+def joined_text(pages: list[dict]) -> str:
+    return "\n\n".join(page["text"] for page in pages) + "\n"
+
+
+def invoice_pages(pdf_path: Path) -> list[dict]:
+    """Each page's text; an OCR'd page also has its line boxes as fractions of the page, a text-layer page None."""
     pages = []
     for page in pymupdf.open(pdf_path):
         native = page.get_text(sort=True).strip()
         if usable_text(native):
-            pages.append(native)
+            pages.append({"text": native, "boxes": None})
             continue
         pixmap = page.get_pixmap(dpi=200)
         image = np.frombuffer(pixmap.samples, np.uint8).reshape(pixmap.height, pixmap.width, pixmap.n)
         bgr = np.ascontiguousarray(image[:, :, 2::-1])
         result = ocr.predict(bgr)[0]
-        lines = [{"text": text, "box": [int(v) for v in box]}
-                 for text, box in zip(result["rec_texts"], result["rec_boxes"])]
-        pages.append("\n".join(line["text"] for line in reading_order(lines)))
-    return "\n\n".join(pages) + "\n"
+        lines = reading_order([{"text": text, "box": [int(v) for v in box]}
+                               for text, box in zip(result["rec_texts"], result["rec_boxes"])])
+        size = (pixmap.width, pixmap.height, pixmap.width, pixmap.height)
+        pages.append({"text": "\n".join(line["text"] for line in lines),
+                      "boxes": [{"text": line["text"], "box": [round(v / d, 4) for v, d in zip(line["box"], size)]}
+                                for line in lines]})
+    return pages
 
 
 def usable_text(text: str) -> bool:
